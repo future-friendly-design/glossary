@@ -17,7 +17,7 @@ related:
 contrasts_with:
   - internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -76,12 +76,12 @@ Say your shop in English adds Arabic. The components have passed the tests of in
 
    | You can see | The page with the test | Only a reader can say |
    | --- | --- | --- |
-   | Is a label cut off? | [Text expansion](text-expansion.md), [Truncation](truncation.md) | Is the line broken in a good place? |
+   | Is a label cut off, also above or below? | [Text expansion](text-expansion.md), [Truncation](truncation.md), [Line height](../../design-terms/typography/line-height.md) | Is the line broken in a good place? |
    | Are all forms of a message with a number in the list? | [ICU](icu.md) | Is each sentence right? |
    | In an Arabic list, do Arabic names stand before "Anna"?<sup>22</sup> | The page on collation | Do people find a name where they look? |
    | Do text fields and shortcuts work? | [Input method editor](input-method-editor.md), [Keyboard layout](keyboard-layout.md) | Can people type as they do every day? |
    | Do the text, pictures and arrows stand as on the Arabic card? | Internationalization | Is a line with two languages in order? |
-   | Is there an empty box? | [Tofu](../fonts/tofu.md) | Do the letters look right? |
+   | Is there an empty box? | [Tofu](../fonts/tofu.md) | Does the text look right? |
 
 5. **Let the reader use the product.** The designer writes a few tasks, such as "buy a cup", and sits beside the reader.<sup>23</sup> Ask what each label, button and error message tells them, and whether people would say it like this.
 6. **Repair what the reader found,** and show it to them again:
@@ -93,7 +93,7 @@ Say your shop in English adds Arabic. The components have passed the tests of in
    | A wrong date, price or order | The developer |
    | A sentence in pieces | The writer and the developer make it one message |
 
-The language is ready when the reader can do every task, and nothing is left that your team said must stop the release. A new text later goes through steps 3 to 6.
+The language is ready when the reader can do every task, and no problem is left that stops the release. A new text later goes through steps 3 to 6.
 
 ### Common mistake
 
@@ -121,9 +121,10 @@ The language is ready when the reader can do every task, and nothing is left tha
 
 <details>
 
-<summary>To fit the translated text: what can change in length or direction? (4)</summary>
+<summary>To fit the translated text: what can change in length, height or direction? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let it grow with its text, because the translation may be longer than the label it was drawn for
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A translation can need more of it, and you can see marks that are cut off without reading the language
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Arabic and Hebrew start on the right, so in those versions labels and icons change places, and the arrow for "next" points the other way
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. A translation can also be shorter or taller, so test for all three
 * [Truncation](truncation.md): cutting text short to fit. It can hide the very words that somebody translated, so make it the last choice

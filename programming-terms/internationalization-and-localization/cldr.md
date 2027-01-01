@@ -14,7 +14,7 @@ related: [icu, locale, language-tag, collation, internationalization]
 child_of: internationalization
 contrasts_with: [icu]
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors: [sam-gordashko]
 further_reading:
   - title: "Unicode CLDR Project"
@@ -51,7 +51,7 @@ And this is what two browsers showed when we asked for the name of each language
 
 **How a language gets into CLDR.** People who use the language supply the data and check it, on a website called the [Survey Tool](https://cldr.unicode.org/index/survey-tool). It is usually open once a year.<sup>11</sup> Anyone can look, and you need an account to propose something.<sup>12</sup> Native speakers can get a guest account.<sup>13</sup> A new language is added only when somebody promises to supply its data.<sup>14</sup> If the basic data does not come, CLDR can take the language out again.<sup>15</sup> When people disagree, they vote. All guests together have one vote, and the vote of an organization counts four times as much. A tribal government, a university or an NGO, an organization that does not belong to a government, can apply to be one.<sup>16</sup>
 
-What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a font for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
+What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a font with a shape for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
 
 CLDR is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>17</sup>
 
@@ -69,7 +69,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format() + " / " + new Intl.RelativeTimeFormat(tag).format(-2, "hour")
    ```
 
-   The name, the date and "2 hours ago" have to be in the language. A code such as `M04` or `-2 h` means that the words are missing. If one part is wrong, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
+   The name, the date and "2 hours ago" have to be in the language. A code such as `M04` or `-2 h` means that the words are missing. If one part is wrong, check the language code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **If a date or a time was wrong in any browser, choose together with the community.** Each way works in every browser, whatever is missing:

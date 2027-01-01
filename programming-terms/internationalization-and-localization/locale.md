@@ -10,7 +10,7 @@ related: [language-tag, cldr, icu, internationalization, localization, collation
 child_of: internationalization
 contrasts_with: [language-tag]
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Locale (MDN)"
@@ -39,7 +39,7 @@ For example, here are one date and one number in six locales. The first part of 
 | `fr-FR` | French, France | `03/04/2026` | `123 456,789` |
 | `ar-EG` | Arabic, Egypt | `٣ أبريل ٢٠٢٦` | `١٢٣٬٤٥٦٫٧٨٩` |
 
-This is what Chrome 159 and Firefox 162 wrote.<sup>2</sup> The last date has the month as a word. Its row has the digits of the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).
+This is what Chrome 159 and Firefox 162 wrote.<sup>2</sup> The last date has the month as a word. Its row has digits of the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).
 
 **A locale is easy to mix up with a [language tag](language-tag.md).** The code often looks the same, and it answers another question. A language tag says which language a text is in.<sup>3</sup> A locale says how the reader expects dates and numbers to be written.<sup>4</sup> Say a page in English, for readers in Canada, quotes a sentence in French. The quote has the language tag `fr`. The date below it follows the locale `en-CA`.
 
@@ -61,7 +61,7 @@ Locales are one of the tools of [internationalization (i18n)](internationalizati
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a locale is part of the code behind your [components](../../design-terms/component.md), and is related to the settings that a person can change and to [localization](localization.md), the work of adapting a product to one language and place. It matters because `3/4/2026` is 3 April for a reader in India and March 4 for a reader in the United States, and neither of them sees a mistake. So your team has to decide where the product learns whose habits to follow for dates, numbers and prices, and what a person can change. Then people read the right day and the right price.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a locale is part of the code behind your [components](../../design-terms/component.md), and is related to the settings that a person can change and to [localization](localization.md), the work of adapting a product to one language and place. It matters because `3/4/2026` is 3 April for a reader in India and March 4 for a reader in the United States, and neither of them sees a mistake. So your team has to decide where the product learns whose habits to follow for dates, numbers, prices and [sorted lists](collation.md), and what a person can change. Then people read the right day and the right price.
 
 Say your shop is in English and French for Canada, and it adds Arabic for Egypt. Some people in Egypt will read it in English. The product can learn the locale in five ways:
 
@@ -77,7 +77,7 @@ The team takes these steps:
 
 1. **List your locales, each with its place.** The designer does this with the people who decide where you sell. Without a place, the software chooses one itself: `en` gave the date `4/3/2026`, as in the United States, and `fr` gave the one for France.<sup>16</sup>
 2. **Choose which of the five comes first, and write it in the specification.** For example: what the person chose, and only without that the phone or the browser. The product remembers the choice for the next visit.
-3. **Draw two settings, one for the language and one for the region.** A person can read English and live in Egypt. The developer joins the two into one locale, here `en-EG`. Look at what comes out: `en-EG` gave `4/3/2026`, and somebody in Egypt can read that as 4 March. So use the long form, with the month as a word: "April 3, 2026".<sup>17</sup>
+3. **Draw two settings, one for the language and one for the region.** A person can read English and live in Egypt. The developer joins the two into one locale, here `en-EG`. Look at what comes out: `en-EG` gave `4/3/2026`, and somebody in Egypt can read that as 4 March. So use the long form, with the month as a word: "April 3, 2026".<sup>17</sup> The language setting can also switch your language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the design decisions that change with the active language.
 4. **Ask people who read Arabic which digits they expect.** `ar-EG` gave ١٢٣. Plain `ar`, and `ar-AE` for the United Arab Emirates, gave 123. If your readers in Egypt prefer 123, the developer writes `ar-EG-u-nu-latn`.<sup>18</sup> The [font](../fonts/font.md) needs the digits that you choose.
 5. **Mark every date, number and price as a value.** The designer writes "date, long form" in the specification, and not "April 3, 2026". The component leaves room for the longest one, and software writes the value.
 6. **Test it.** The developer shows a date and the price of 1,234.50 Canadian dollars in each locale. The designer compares the price with the three on this page, and asks somebody who reads Arabic whether the one for `ar-EG` is right. A new version of the software can change a detail, so ask somebody who reads the language before you call it a mistake. The developer finds the cause of a difference. These are the usual ones:
@@ -124,11 +124,12 @@ The team takes these steps:
 
 <details>
 
-<summary>To design for more than one locale: what is left for people to do? (3)</summary>
+<summary>To design for more than one locale: what is left for people to do? (4)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A date or a price can come out longer, shorter or in other digits, so leave room for that in each component that shows one
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that dates, numbers and prices are values that software formats, so that nobody types them as fixed text
 * [Localization (l10n)](localization.md): adapting a product to one language and place. Software can look up the formats for a locale, and people still have to translate the words and check the pictures
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. When a person chooses another language, the typeface can change too, so look at each language with its own
 
 </details>
 

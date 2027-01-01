@@ -23,7 +23,7 @@ child_of: internationalization
 contrasts_with:
   - locale
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,7 +51,7 @@ Software reads the tag, and changes what it does with the text:
 
 | What changes | What the software does with the tag |
 | --- | --- |
-| The shapes of the [characters](../text-in-software/character.md) | [Chinese, Japanese and Korean](../../language-terms/writing-systems-and-scripts/cjk.md) share many characters, and readers of each language expect small differences in the shapes.<sup>3</sup> Some browsers choose a [font](../fonts/font.md) by the tag.<sup>4</sup> In some fonts, it also changes letters, as [ISO 639](../../language-terms/linguistics/iso-639.md) shows for Bulgarian |
+| The shapes of the [characters](../text-in-software/character.md) | [Chinese, Japanese and Korean](../../language-terms/writing-systems-and-scripts/cjk.md) share many characters, and readers of each language expect small differences in the shapes.<sup>3</sup> Some browsers choose a [font](../fonts/font.md) by the tag.<sup>4</sup> In some fonts, it also changes the shapes of letters, as [ISO 639](../../language-terms/linguistics/iso-639.md) shows for Bulgarian |
 | Text read aloud | A screen reader, software that reads the screen aloud, can load the right rules of pronunciation<sup>5</sup> |
 | Long words at the end of a line | The browser breaks a word with a hyphen only when it knows the language and has its rules<sup>6</sup> |
 | Your own styles | A rule in [CSS](../css.md), the code that styles web pages, can be for one language only. `:lang(ur)` is for Urdu |
@@ -76,7 +76,7 @@ Language tags are one of the tools of [internationalization (i18n)](internationa
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a language tag is part of the code of your [components](../../design-terms/component.md), and is related to fonts and to [accessibility](../../design-terms/design-systems/accessibility.md). It matters because software goes by the tag when it chooses the shapes for a name, or the pronunciation for a quote. So your team has to decide which texts in a design get a language tag of their own, and who writes it down. Then people see their name in the shapes that they expect, and a screen reader can say a quote in its own language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a language tag is part of the code of your [components](../../design-terms/component.md), and is related to fonts and to [accessibility](../../design-terms/design-systems/accessibility.md). It matters because software goes by the tag when it chooses the shapes for a name, the pronunciation for a quote, or a style that your CSS has for one language. So your team has to decide which texts in a design get a language tag of their own, and who writes it down. Then people see their name in the shapes that they expect, and a screen reader can say a quote in its own language.
 
 Say your page is in English. It shows a review by 直美 (Naomi), and a quote in Arabic. The form for reviews asked for the language of the name, and Naomi chose Japanese. The designer knows that the quote is in Arabic. But nobody told the developer, so both texts count as English. Naomi sees the name in Chinese shapes, and a screen reader can read the quote by English rules.
 
@@ -88,7 +88,7 @@ Your own rule can start from this table:
 | A quote, a title or a name in the design | The person who put it there | The designer writes it beside the text in the [handoff](../../design-terms/design-systems/handoff.md): "Arabic, `ar`, right to left". The developer puts it in the code |
 | A translated page | The translator | The developer takes it from the list of translations, such as `fr-CA`. A text that is still in English there needs `en`, and on an Arabic page also `dir="ltr"` |
 | An article | Its writer | The writer, in a field for the language. Your team adds this field to the form where articles are written |
-| What people type, such as names and comments | The person who typed it | The person, in a field beside the text: "Which language is your name in?" The developer puts the answer in the code. Without an answer, do not guess from the country or the characters: the developer writes an empty tag, `lang=""`.<sup>16</sup> 直美 can then still get Chinese shapes. With `dir="auto"`, the browser finds the direction from the first letter. For an Arabic comment that starts with "iPhone", that is wrong, so when you know that the text is Arabic, use `dir="rtl"` ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)) |
+| What people type, such as names and comments | The person who typed it | The person, in a field beside the text: "Which language is your name in?" The developer puts the answer in the code. Without an answer, do not guess from the country or the characters: the developer writes an empty tag, `lang=""`.<sup>16</sup> 直美 can then still get Chinese shapes. With `dir="auto"`, the browser finds the direction from the first character that has one, such as a letter. For an Arabic comment that starts with "iPhone", that is wrong, so when you know that the text is Arabic, use `dir="rtl"` ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)) |
 
 Then test the page:
 

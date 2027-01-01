@@ -15,7 +15,7 @@ child_of: internationalization
 contrasts_with:
   - input-method-editor
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,7 +46,7 @@ On a phone, the keyboard on the screen has a layout too. People hold a key down 
 
 One [language](../../language-terms/linguistics/language.md) can have several layouts.<sup>7</sup> So the language does not tell you where a person's keys are.
 
-**A keyboard layout is easy to mix up with an [input method editor (IME)](input-method-editor.md).** A layout is a fixed rule: with the French layout, one key gives `é`, every time. An IME asks the person to choose: `shi` gives し, and then 詩 or 市.
+**A keyboard layout is easy to mix up with an [input method editor (IME)](input-method-editor.md).** A layout is a fixed rule: with the French layout, one key gives `é`, every time. An IME makes the text from several keys, and often asks the person to choose: `shi` gives し, and then 詩 or 市.
 
 **Many languages have no good layout.** For most of the world's languages, support for typing is missing, or it does not give people what they need.<sup>8</sup> After a [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages, gets into [Unicode](../text-in-software/unicode.md), the shared list of characters, it often takes many years until people can type it.<sup>9</sup> [CLDR](cldr.md), a shared collection of data about languages, has a format in which a community can describe its layout.<sup>10</sup>
 
@@ -70,8 +70,8 @@ The team takes these steps:
 
 1. **The designer lists the shortcuts, with what each one stands for.** Undo and save are characters, because people know them by the letter: Ctrl+Z, Ctrl+S. A shortcut that depends on where the fingers rest is a place. Many games use W, A, S and D to move. On a French keyboard, the same places have Z, Q, S and D.<sup>15</sup>
 2. **Choose keys that people have.** `[`, `/` and `\` are easy on a United States keyboard, and other layouts may not have a key for them.<sup>16</sup> So for a command such as Ctrl+`[`, the designer chooses a letter that nothing else uses, not even the browser.
-3. **Build it.** The designer gives the developer this rule: "For a shortcut with a letter, compare the letter that the key gives (`key`), and ignore capitals. When the key gives a character of another script, such as я, compare the place (`code`). For a shortcut that is a place, compare only the place." TanStack Hotkeys, an open-source library, has such a rule, and [explains it](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts).<sup>17</sup> On some layouts, a key in the place of a letter gives a sign, such as `;` in Greek or `'` in Sinhala. There, the shortcut does nothing.
-4. **Show the key in the menu.** For a letter, draw it, such as Ctrl+Z. A sign such as `\` needs other keys on other layouts. VS Code, a program for writing code, shows the keys of each layout: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>18</sup>
+3. **Build it.** The designer gives the developer this rule: "For a shortcut with a letter, compare the letter that the key gives (`key`), and ignore capitals. When the key gives a character of another script, such as я, compare the place (`code`). For a shortcut that is a place, compare only the place." TanStack Hotkeys, an open-source library, has such a rule, and [explains it](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts).<sup>17</sup> On some layouts, a key in the place of a letter gives something else, such as `;` in Greek or `'` in Sinhala. There, the shortcut does nothing.
+4. **Show the key in the menu.** For a letter, show that letter, such as Ctrl+Z. A sign such as `\` needs other keys on other layouts, so show those. VS Code, a program for writing code, shows the keys of each layout: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>18</sup>
 5. **Give every shortcut a second way,** such as a button or a menu, and let people change it. For a shortcut that is one character alone, such as N, the accessibility standard WCAG 2.2 has a requirement at Level A. One of these has to be true: people can turn the shortcut off, people can add a key such as Ctrl to it, or it works only while people are using that part of the page.<sup>19</sup>
 6. **Test it.** Somebody adds the French, German and Russian layouts to a computer. On a Mac, this is in System Settings, Keyboard, Text Input, Edit. "Show Keyboard Viewer" in the Input menu then shows what each key gives.<sup>20</sup> After a change in the drawing, press Ctrl, or Cmd on a Mac, with these keys:
    * French, the key that gives `z`: undo.

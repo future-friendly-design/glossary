@@ -16,7 +16,7 @@ related:
 contrasts_with:
   - localization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ It is often written "i18n", because there are 18 letters between the i and the n
 
 For example, here is one card in three languages:
 
-<figure><img src="../../.gitbook/assets/internationalization-three-cards.png" alt="One card in English, German and Arabic, with a picture of a cup, a title, a price and a button with an arrow. In German, the title needs two lines, and the button is wider and stands lower. In Arabic, the picture is on the right, the text starts on the right, and the arrow stands left of the label and points left. The price is €12.50 in English and 12,50 € in German, and has Arabic digits in Arabic. The handle of the cup is on the right in all three."><figcaption><p>The words, the price and the sides change. The picture of the cup does not. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/internationalization-three-cards.png" alt="One card in English, German and Arabic, with a picture of a cup, a title, a price and a button with an arrow. In German, the title needs two lines, and the button is wider and stands lower. In Arabic, the picture is on the right, the text starts on the right, and the arrow stands left of the label and points left. The price is €12.50 in English and 12,50 € in German, and has the digits ١٢٫٥٠ in Arabic. The handle of the cup is on the right in all three."><figcaption><p>The words, the price and the sides change. The picture of the cup does not. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
 This is one [component](../../design-terms/component.md), and some of its parts can change. A product that was made in one [language](../../language-terms/linguistics/language.md) often has parts that cannot. Internationalization finds and changes them:
 
@@ -62,7 +62,7 @@ This is one [component](../../design-terms/component.md), and some of its parts 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. A side or a width that cannot change is then wrong on all of them. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. A side or a width that cannot change is then wrong on all of them. One [line height](../../design-terms/typography/line-height.md) may not suit every language either, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
 
 Say your product has this card, only in English. The team takes these steps before anybody translates it:
 
@@ -71,7 +71,7 @@ Say your product has this card, only in English. The team takes these steps befo
    | Part | What is fixed | What can change |
    | --- | --- | --- |
    | Picture | Its size and the drawing: the handle of the cup stays on the right | Its side, and the file. It has no words in it, because a translator cannot reach them |
-   | Title | All of it can be read | The number of lines. The card gets taller |
+   | Title | All of it can be read | The number of lines, and the line height. The card gets taller |
    | Price | The amount and the currency | The digits, the comma, the side of the €. Software writes them |
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
@@ -82,7 +82,7 @@ Say your product has this card, only in English. The team takes these steps befo
    * The picture stands on the right, and the handle of the cup is still on its right side.
    * The arrow stands left of the label and points left, with the same space between them.
 
-   English text or a button can have a direction of its own, and still look as in English, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
+   Some parts can still stand as in English, because the code gives them a direction of their own, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
 
 5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. In euros, the price has to show €.
 
@@ -96,7 +96,7 @@ The component is ready when it passes these three tests, and all its texts are i
 
 ### In practice
 
-* **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** Children are the parts inside, such as the icon in a button. Logical properties are names in [CSS](../css.md), the code that styles web pages, that say start and end, and not left and right: `padding-inline-start`, and not `padding-left`.<sup>23</sup> Use the same two words for the layers in your design file, and for [properties](../../design-terms/design-systems/component-property.md) and [tokens](../../design-terms/design-token.md) that are about one side: `icon-start`, and not `icon-left`. The start is on the left in English and on the right in Arabic,<sup>24</sup> and the name is right in both. The designer and the developer agree on it before the component is published. A new name later can be a [breaking change](../../design-terms/breaking-change.md).
+* **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** Children are the parts inside, such as the icon in a button. Logical properties are names in [CSS](../css.md), the code that styles web pages, that say start and end, and not left and right: `padding-inline-start`, and not `padding-left`.<sup>23</sup> Use the same two words for the layers in your design file, and for [properties](../../design-terms/design-systems/component-property.md) and tokens that are about one side: `icon-start`, and not `icon-left`. The start is on the left in English and on the right in Arabic,<sup>24</sup> and the name is right in both. The designer and the developer agree on it before the component is published. A new name later can be a [breaking change](../../design-terms/breaking-change.md).
 * **In the rules for the words in your product, ask for whole sentences.** "You have {count} new messages" is one message. A translator has to be able to move the gap to any place in it.<sup>25</sup>
 
 ***
@@ -132,12 +132,14 @@ The component is ready when it passes these three tests, and all its texts are i
 
 <details>
 
-<summary>To design components that hold any language: what happens when the words change? (5)</summary>
+<summary>To design components that hold any language: what happens when the words change? (7)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let its text wrap and its box grow, because a button drawn to fit "Search" may cut off a translation
 * [Component library](../../design-terms/design-systems/component-library.md): the components a team publishes for others to use. When you change what a component does with a long label, publish the library again, or products keep the version they have
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Settle there whether text wraps, grows its box or is cut, because the same question comes up again on every screen
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Some languages need more of it, so a box with a fixed height can cut off their marks
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. The shortest labels tend to grow the most, so test buttons and tabs first
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for a language can hold a higher line height, and the component stays the same
 * [Truncation](truncation.md): cutting text short to fit. It hides words from the reader, so make it the last choice
 
 </details>

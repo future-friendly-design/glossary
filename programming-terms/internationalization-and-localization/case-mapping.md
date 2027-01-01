@@ -24,7 +24,7 @@ related:
   - orthography
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,7 +47,7 @@ tags:
 
 Case mapping is the process software uses to change text from one letter case to another, such as from lowercase to uppercase.<sup>1</sup>
 
-For example, a button has the word `save`, and people see `SAVE`. Nobody typed the capitals. The software put another [character](../text-in-software/character.md) in the place of each letter: `S` is not a different look of `s`, but a character of its own.
+For example, a button has the word `save`, and people see `SAVE`. Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: `S` is not a different look of `s`, but a character of its own.
 
 Letter case is the pairing of two forms of the same letter, a capital one and a small one, such as A and a.<sup>2</sup> Only some [scripts](../../language-terms/writing-systems-and-scripts/script.md), sets of symbols used to write one or more languages, have it. [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) do, and so do Cherokee<sup>3</sup> and Adlam.<sup>4</sup> Many have no case at all, among them [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md) and [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md).<sup>5</sup>
 
@@ -71,7 +71,7 @@ Case mapping is one of the things [internationalization (i18n)](internationaliza
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), case mapping is part of your [text styles](../../design-terms/design-systems/text-style.md), and is related to the languages you support and to their language tags. It matters because one setting for capitals in a style changes the letters in every language that has capitals, and can spell a word wrongly. So your team has to decide in which languages a text style may change words to capitals. Then people read their words as they would write them.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), case mapping is part of your [text styles](../../design-terms/design-systems/text-style.md), and is related to the languages you support and to their language tags. It matters because one setting for capitals in a style changes the letters in every language that has capitals, and can spell a word wrongly. One setting does not suit every language, so capitals may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide in which languages a text style may change words to capitals. Then people read their words as they would write them.
 
 Say your buttons are in capitals, and the product adds Turkish, Greek, German, Georgian and Hindi. The first question is whether you need the capitals. Without them, you have none of the problems below. If you keep them, start from this table. Show somebody who reads each language, such as your translator, a label in capitals, and ask: would you write it like this?
 
@@ -80,7 +80,7 @@ Say your buttons are in capitals, and the product adds Turkish, Greek, German, G
 | Azerbaijani, Greek, Turkish | Yes, with the language tag | The developer checks that each text has its tag, such as `lang="tr"` |
 | German | Yes, for words that your team writes | The designer leaves room for the longer word ([text expansion](text-expansion.md)). If your translator prefers ẞ, the writer types the whole word, STRAẞE |
 | Georgian | Not on a button. For a heading, ask your translator | Mtavruli is used only sometimes, for titles and emphasis.<sup>17</sup> The developer turns the setting off, as below |
-| Arabic, Chinese, Hindi, Japanese, Korean | They change only Latin letters, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal: the choice may need to live in a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take their place. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
+| Arabic, Chinese, Hindi, Japanese, Korean | They change only letters that have a capital form, as in `iPhone` | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal that your tokens may need a language theme. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take the place of capitals. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
 
 Is your language not here? Ask somebody who reads it, and add a row.
 
@@ -89,7 +89,10 @@ Is your language not here? Ask somebody who reads it, and add a row.
 The team then takes these steps:
 
 1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
-2. **Turn the setting off where the table says no.** In Figma, a text style holds the letter case, so the designer makes a second style without capitals. In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian. A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
+2. **Turn the setting off where the table says no.**
+   * In Figma, a text style holds the letter case, so the designer makes a second style without capitals.
+   * In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian.
+   * A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
 3. **Test the style.** The developer puts these words into it, each with its tag: `istanbul` (`tr`), `άσπρος` (`el`), `straße` (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
    * `İSTANBUL` has a dot on the first letter, and `ΑΣΠΡΟΣ` has no accent.
    * `STRASSE` fits into the button.
@@ -97,7 +100,7 @@ The team then takes these steps:
 
    The developer finds the cause of a difference, often a missing tag.
 
-4. **If a Georgian heading keeps its capitals, look at the shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>18</sup> The small letter კ reaches below the line:
+4. **If you use capitals in a Georgian heading, look at their shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>18</sup> The small letter კ reaches below the line:
 
 <figure><img src="../../.gitbook/assets/case-mapping-georgian.png" alt="The Georgian word აკაკი three times. As typed, two of its letters reach below the line. In capitals in Noto Sans Georgian, all letters are taller and stand on the line. In capitals in Menlo, two letters still reach below the line."><figcaption><p>In Menlo, the capitals have the same shapes as the small letters. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
