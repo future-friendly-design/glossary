@@ -21,7 +21,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -42,21 +42,21 @@ tags:
 
 A character encoding is the agreed way of turning [characters](character.md) into bytes, the small numbers a computer can store, and back again so they can be displayed as text in software.<sup>1</sup>
 
-A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn `c`, `a`, and `t` into numbers, and turn those numbers back into letters when the file is opened again. For that to work, the software that saves the file and the software that opens it must agree on what the numbers in the file mean. That agreement is the character encoding.
+A computer can only store numbers. Not letters, not shapes, only numbers. So to save the word "cat", something has to turn "c", "a", and "t" into numbers, and turn those numbers back into letters when the file is opened again. For that to work, the software that saves the file and the software that opens it must agree on what the numbers in the file mean. That agreement is the character encoding.
 
-Today there are two kinds of number. The first is the character's [code point](code-point.md), its number in [Unicode](unicode.md), the standard that aims to give every character a number.<sup>2</sup> For example, `é` has the number 233. The second kind is the bytes in the file. The character encoding says which bytes stand for which code point. An encoding called [UTF-8](utf-8.md) saves 233 as two bytes, 195 and 169.
+Today there are two kinds of number. The first is the character's [code point](code-point.md), its number in [Unicode](unicode.md), the standard that aims to give every character a number.<sup>2</sup> For example, é has the number 233. The second kind is the bytes in the file. The character encoding says which bytes stand for which code point. An encoding called [UTF-8](utf-8.md) saves 233 as two bytes, 195 and 169.
 
-Latin-1 is one of the older lists for character encoding, still sitting in older files and databases. Here are three characters in UTF-8 and Latin-1. `न` belongs to [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the [script](../../language-terms/writing-systems-and-scripts/script.md) that Hindi is written in:
+Latin-1 is one of the older lists for character encoding, still sitting in older files and databases. Here are three characters in UTF-8 and Latin-1. न belongs to [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the [script](../../language-terms/writing-systems-and-scripts/script.md) that Hindi is written in:
 
 | Character | Unicode's number | Stored by UTF-8 as | Stored by Latin-1 as   |
 | --------- | ---------------- | ------------------ | ---------------------- |
-| `A`       | 65               | 65                 | 65                     |
-| `é`       | 233              | 195, 169           | 233                    |
-| `न`       | 2344             | 224, 164, 168      | cannot store it at all |
+| A       | 65               | 65                 | 65                     |
+| é       | 233              | 195, 169           | 233                    |
+| न       | 2344             | 224, 164, 168      | cannot store it at all |
 
-Two things can go wrong. The first is about reading. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page, the shapes you see, can be different from the characters being stored in the file to represent the text. Save `é` as UTF-8, and the file holds the bytes 195 and 169. Software that uses Latin-1 takes each byte for a whole character, so you see `Ã` for 195 and `©` for 169. That failure has a name, mojibake.<sup>3</sup> If nobody has saved the wrong text, a developer can still open the file with the right encoding.
+Two things can go wrong. The first is about reading. If the software that saves the text uses one character encoding and the software that opens it uses a different one, the text being shown as [glyphs](../fonts/glyph.md) on the page, the shapes you see, can be different from the characters being stored in the file to represent the text. Save é as UTF-8, and the file holds the bytes 195 and 169. Software that uses Latin-1 takes each byte for a whole character, so you see Ã for 195 and © for 169. That failure has a name, mojibake.<sup>3</sup> If nobody has saved the wrong text, a developer can still open the file with the right encoding.
 
-The second is about saving. Latin-1 simply has no number for `न`, so a product using it cannot store the `न` in a name at all. Not truncated, not garbled. Impossible. Some software then stops with an error, and some saves a plain `?` in its place.<sup>4</sup>
+The second is about saving. Latin-1 simply has no number for न, so a product using it cannot store the न in a name at all. Not truncated, not garbled. Impossible. Some software then stops with an error, and some saves a plain "?" in its place.<sup>4</sup>
 
 Early character encodings did two jobs at once: they listed the characters, and set the number that each one was saved as. Many had room for about 256 characters. Some covered English and some European [languages](../../language-terms/linguistics/language.md), and left no room for Hindi, Chinese, or Amharic, because the people who built them were not designing for those languages. Usually, two encodings could not be mixed in one page or one database, the place where a product keeps its saved data.<sup>5</sup>
 
@@ -66,13 +66,13 @@ Unicode split those two jobs. Unicode owns the list and its numbers. The charact
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a character encoding is part of the code that stores text, and is related to the [components](../../design-terms/component.md) where people type, such as a form field. It matters because one older encoding, in any tool behind the form, can limit whose names the product can save. So your team has to decide which names, in more than one script, every form is tested with, and to ask for UTF-8 in every tool and database that can use it, old ones too. Then people see their names the way they typed them.
 
-Somebody types their name, नमन, into a form, and the next page shows `???`. Some software behind the form used a character encoding that has no numbers for these characters, so it saved a `?` for each one. Correcting the encoding afterwards does not bring the name back. If no other tool still has it, the person has to type it again.
+Somebody types their name, नमन, into a form, and the next page shows ???. Some software behind the form used a character encoding that has no numbers for these characters, so it saved a "?" for each one. Correcting the encoding afterwards does not bring the name back. If no other tool still has it, the person has to type it again.
 
 A name such as Anna usually goes through, so the team may not notice. That is why every form is tested with नमन as well as Anna.
 
 ### Common mistake
 
-Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool has a default that is probably UTF-8 but might not be. The bug then hides, because plain English letters look right in almost every encoding that browsers can read.<sup>8</sup> It appears the first time somebody enters an accented name, a curly [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md), an emoji, or any script other than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). By then the broken text is usually already saved, so a developer has to correct both the setting and the saved text. `Ã©` can often be turned back into `é`,<sup>9</sup> and a plain `?` cannot.
+Assuming it is already handled. Encoding is invisible when it works, so nobody checks it, and every tool has a default that is probably UTF-8 but might not be. The bug then hides, because plain English letters look right in almost every encoding that browsers can read.<sup>8</sup> It appears the first time somebody enters an accented name, a curly [quotation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md), an emoji, or any script other than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). By then the broken text is usually already saved, so a developer has to correct both the setting and the saved text. Ã© can often be turned back into é,<sup>9</sup> and a plain "?" cannot.
 
 ### In practice
 
@@ -85,10 +85,10 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 
 | What you see | What usually happened | What to do |
 | --- | --- | --- |
-| Odd characters, such as `Ã©` | The right characters were stored, then read with the wrong encoding | Ask a developer to set the software to the encoding that the text was saved in, for `Ã©` usually UTF-8. If `Ã©` itself is saved, ask them to turn it back. For a CSV file in a spreadsheet, the page on UTF-8 says how to open it again |
-| `�` | The software read something that it could not turn into a character:<sup>13</sup> the wrong encoding, or text that was cut in the middle of a character | Ask a developer what is stored, because it may still be right |
-| A plain `?` inside a name | The character was lost when a step saved or exported the text | Look for an earlier step that still has the name |
-| A code such as `&#2344;` where `न` should be | A web form sent the code, because the encoding of its page cannot store the character<sup>14</sup> | Ask a developer to make the page use UTF-8, and to turn the code back into the character |
+| Odd characters, such as Ã© | The right characters were stored, then read with the wrong encoding | Ask a developer to set the software to the encoding that the text was saved in, for Ã© usually UTF-8. If Ã© itself is saved, ask them to turn it back. For a CSV file in a spreadsheet, the page on UTF-8 says how to open it again |
+| � | The software read something that it could not turn into a character:<sup>13</sup> the wrong encoding, or text that was cut in the middle of a character | Ask a developer what is stored, because it may still be right |
+| A plain "?" inside a name | The character was lost when a step saved or exported the text | Look for an earlier step that still has the name |
+| A code such as `&#2344;` where न should be | A web form sent the code, because the encoding of its page cannot store the character<sup>14</sup> | Ask a developer to make the page use UTF-8, and to turn the code back into the character |
 | Empty boxes, called [tofu](../fonts/tofu.md) | A [font coverage](../fonts/font-coverage.md) problem: the characters arrived, but no available font has a glyph for them | Add a font that has glyphs for them |
 
 ***
@@ -108,10 +108,10 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 <summary>To find out why a name looks wrong or cannot be found: what do you see? (5)</summary>
 
 * [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. When only some characters of a name are boxes, or look like another font, check this and not the encoding
-* [Normalization](normalization.md): rewriting text into one consistent form. A name such as José can look right and still not be found, because `é` can be stored in two ways in the same encoding
+* [Normalization](normalization.md): rewriting text into one consistent form. A name such as José can look right and still not be found, because é can be stored in two ways in the same encoding
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or an apostrophe. In English text, a curly apostrophe or quotation mark that turns into odd characters can be the first sign of a wrong encoding
-* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character, such as an emoji. When software cuts the text between the two, a reader can see `�`, or a small box in Firefox. A wrong encoding can show `�` too, so check both
-* [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. It can have a question mark or an X inside. The name is still stored correctly, so add a font that has its characters. A plain `?` with no box around it is something else: that character was probably lost
+* [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character, such as an emoji. When software cuts the text between the two, a reader can see �, or a small box in Firefox. A wrong encoding can show � too, so check both
+* [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. It can have a question mark or an X inside. The name is still stored correctly, so add a font that has its characters. A plain "?" with no box around it is something else: that character was probably lost
 
 </details>
 
@@ -142,9 +142,9 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 
 <summary>To see whose names are at risk: which text did older encodings leave out? (5)</summary>
 
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for `न`, so software that uses it cannot store that character in a name
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. Latin-1, an older encoding, has no number for न, so software that uses it cannot store that character in a name
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar. Many older encodings had room only for English and some European languages, so names in other languages may be lost in old files and databases
-* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English, French and many other languages. Its plain letters look right in almost every encoding, and `é` may not, so test with accents too
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write English, French and many other languages. Its plain letters look right in almost every encoding, and é may not, so test with accents too
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Test each form with a name in a script your team does not use, because English text can look right in the wrong encoding
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. An older encoding could not hold the characters of every one, so a list with names from many countries was hard to keep in one database
 
@@ -155,8 +155,8 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 <summary>To repair it in the right place: is it the text or the font? (3)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. If the wrong ones are already saved, correcting the encoding is not enough, and the saved names have to be repaired too
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Choosing another one does not repair `Ã©`, because the software is asking it for the wrong characters
-* [Glyph](../fonts/glyph.md): the shape a font holds for a character. Clear shapes that make no sense, such as `Ã©`, point to the encoding. A missing glyph often shows as a box
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Choosing another one does not repair Ã©, because the software is asking it for the wrong characters
+* [Glyph](../fonts/glyph.md): the shape a font holds for a character. Clear shapes that make no sense, such as Ã©, point to the encoding. A missing glyph often shows as a box
 
 </details>
 
@@ -194,4 +194,4 @@ For files and the web, the answer is always UTF-8. The WHATWG, the group that wr
 11. "alias for the utf8mb3 character set, but this usage is now deprecated" and "The recommended character set for MySQL is utf8mb4" - MySQL 8.4 Reference Manual, 12.9.3 The utf8 Character Set [https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8.html](https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8.html); "Supports BMP characters only (no support for supplementary characters)" - 12.9.2 The utf8mb3 Character Set [https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8mb3.html](https://dev.mysql.com/doc/refman/8.4/en/charset-unicode-utf8mb3.html)
 12. "All three encoding forms can be used to represent the full range of encoded characters in the Unicode Standard" - The Unicode Standard, Version 18.0, Core Specification, Chapter 2, section 2.5 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 13. "On encoding, use ? (ASCII character). On decoding, use � (U+FFFD, the official REPLACEMENT CHARACTER)", for the setting "replace". Without a setting, the software stops: "The default error handler is 'strict'" - Python documentation: codecs [https://docs.python.org/3/library/codecs.html](https://docs.python.org/3/library/codecs.html)
-14. "when a resource uses the windows-1252 encoding a server will not be able to distinguish between an end user entering “💩” and “`&#128169;`” into a form", on the encoding that browsers use when a page says Latin-1 - Encoding Standard, WHATWG, Security background [https://encoding.spec.whatwg.org/#security-background](https://encoding.spec.whatwg.org/#security-background). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: from a page in Latin-1, both sent `&#2344;` for `न`
+14. "when a resource uses the windows-1252 encoding a server will not be able to distinguish between an end user entering “💩” and “`&#128169;`” into a form", on the encoding that browsers use when a page says Latin-1 - Encoding Standard, WHATWG, Security background [https://encoding.spec.whatwg.org/#security-background](https://encoding.spec.whatwg.org/#security-background). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: from a page in Latin-1, both sent `&#2344;` for न

@@ -18,7 +18,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,21 +36,21 @@ tags:
 
 A precomposed character is a single [character](character.md) that can also be stored as several characters.<sup>1</sup>
 
-For example, `é` is one precomposed character. The same letter can also be stored as two characters: a plain `e`, and then a character that only adds the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>2</sup> A character that is added in this way is called a [combining mark](combining-mark.md).
+For example, é is one precomposed character. The same letter can also be stored as two characters: a plain "e", and then a character that only adds the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>2</sup> A character that is added in this way is called a [combining mark](combining-mark.md).
 
-Both ways look the same on the screen, and neither is wrong. But the stored numbers are different. In [Unicode](unicode.md), the standard that aims to give every character a number, the number ([code point](code-point.md)) of the precomposed `é` is U+00E9. The two characters are U+0065 and U+0301. So software that compares the stored characters one by one does not see the same letter.
+Both ways usually look the same on the screen, and neither is wrong. But the stored numbers are different. In [Unicode](unicode.md), the standard that aims to give every character a number, the number ([code point](code-point.md)) of the precomposed é is `U+00E9`. The two characters are `U+0065` and `U+0301`. So software that compares the stored characters one by one does not see the same letter.
 
-[Normalization](normalization.md) rewrites text so that every `é` is stored in the same way.<sup>3</sup> A form called NFC usually gives precomposed characters.<sup>4</sup> Another form, NFD, takes them apart:<sup>5</sup> `é` into a letter and a [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable `한` into its three letters.
+[Normalization](normalization.md) rewrites text so that every é is stored in the same way.<sup>3</sup> A form called NFC usually gives precomposed characters.<sup>4</sup> Another form, NFD, takes them apart:<sup>5</sup> é into a letter and a [mark](../../language-terms/writing-systems-and-scripts/mark.md), and the Korean syllable 한 into its three letters.
 
-A letter with a mark is not always one character, even in NFC. The Yoruba letter ẹ́ has no precomposed character.<sup>6</sup> The Hindi letter क़ does have one, U+0958. But it is on a list of exceptions that NFC always stores in parts: the consonant, and then the dot below it.<sup>7</sup>
+A letter with a mark is not always one character, even in NFC. The Yoruba letter ẹ́ has no precomposed character.<sup>6</sup> The Hindi letter क़ does have one, `U+0958`. But it is an exception: NFC always turns it into two characters, the consonant and then the dot below it.<sup>7</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a precomposed character is part of content, the words that your team writes, and is related to normalization and to the [components](../../design-terms/component.md) that search those words. It matters because the same word can be in your content in two ways that look the same, and a search for one can miss the other. So your team has to decide in which of the two ways its own content is saved, such as labels and help pages. The usual choice is NFC, so that `é` is saved as one character.<sup>8</sup> Then a search is more likely to find the page that a person needs.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a precomposed character is part of content, the words that your team writes, and is related to normalization and to the [components](../../design-terms/component.md) that search those words. It matters because the same word can be in your content in two ways that look the same, and a search for one can miss the other. So your team has to decide in which of the two ways its own content is saved, such as labels and help pages. The usual choice is NFC, so that é is saved as one character.<sup>8</sup> Then a search is more likely to find the page that a person needs.
 
-Say a writer has a photo with the name Québec on a Mac, and copies that name into the title of a help page. Finder, the app that shows the files on a Mac, can take the `é` in a file name apart.<sup>9</sup> So the title can now hold the `é` as two characters. It looks right, and the writer does not notice. Then somebody types Québec into the search of your help pages, with the `é` as one character. If the search compares the stored characters one by one, it does not find the page.
+Say a writer has a photo with the name Québec on a Mac, and copies that name into the title of a help page. Finder, the app that shows the files on a Mac, can take the é in a file name apart.<sup>9</sup> So the title can now hold the é as two characters. It looks right, and the writer does not notice. Then somebody types Québec into the search of your help pages, with the é as one character. If the search compares the stored characters one by one, it does not find the page.
 
-So a developer adds a step to the tool where your team writes its content: when a text is saved, the tool turns it into NFC. No writer has to look for the right `é`. To test the step, the developer saves the title as `"Québec".normalize("NFD")`, which has 7 characters, and checks that the saved title has 6.
+So a developer adds a step to the tool where your team writes its content: when a text is saved, the tool turns it into NFC. No writer has to look for the right é. To test the step, the developer saves the title as `"Québec".normalize("NFD")`, which has 7 characters, and checks that the saved title has 6.
 
 This step is for the words of your own team. The name of a customer stays as that person typed it, and the search compares normalized copies, because people can type both ways. NFC also does not fit the text of every [language](../../language-terms/linguistics/language.md).<sup>10</sup> For example, it replaces some variants of [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) with the usual ones.<sup>11</sup> So before you turn the step on for Chinese or Japanese, ask somebody who writes the language whether a name in your content has such a variant.
 
@@ -70,9 +70,9 @@ This step is for the words of your own team. The name of a customer stays as tha
 
 <summary>To find a name that is stored in two ways: how do you make both match? (3)</summary>
 
-* [Code point](code-point.md): the number Unicode gives a character. It shows a developer what you cannot see: `é` is `U+00E9` in one piece, and `U+0065` with `U+0301` in two
+* [Code point](code-point.md): the number Unicode gives a character. It shows a developer what you cannot see: é is `U+00E9` in one piece, and `U+0065` with `U+0301` in two
 * [Combining mark](combining-mark.md): the other way to store an accent, as a character after its letter. Both look the same on the screen, so a list can hold one name twice
-* [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because a plain comparison does not match the two kinds of `é`
+* [Normalization](normalization.md): rewriting text into one consistent form. Do it before software compares two names, because a plain comparison does not match the two kinds of é
 
 </details>
 
@@ -92,7 +92,7 @@ This step is for the words of your own team. The name of a customer stays as tha
 <summary>To test a form with real names: what changes when the accent is separate? (4)</summary>
 
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Test a name with the accent stored in each way, because both can reach your product
-* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. `é` is one in both cases, so a counter that uses clusters gives both names the same length
+* [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. é is one in both cases, so a counter that uses clusters gives both names the same length
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. The form NFD stores marks separately, so the number of characters goes up and the word looks the same
 * [Unicode](unicode.md): the standard that gives every character a number. It allows both ways, so choose one form, such as NFC, for comparing text. Some accented letters still stay two characters in NFC, so do not refuse those
 
