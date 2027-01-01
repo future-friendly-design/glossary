@@ -33,6 +33,7 @@ Every other section is there only when it adds something, because "not every ent
 | --- | --- | --- |
 | Definition | What the term is, with the facts about it and an example close to the start | Never |
 | Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters. It brings no new fact about the term | The page is about one script or a family of scripts, where the rules table or the shared features table does this. A pointer page has none either |
+| In your tools and code | Where a setting is in design tools, CSS or an operating system, and the lines to write | There is no real list of settings; see [below](#in-your-tools-and-code) |
 | How teams do it | Published design systems side by side, each linked to the page where it was checked | Teams do not really differ |
 | Example | One real case, or a few that build on each other | The Definition, or a table on the page, already shows it |
 | Do and don't | What to do about it and what to avoid, as a table | It would add nothing |
@@ -107,7 +108,7 @@ Then write:
 **No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
 A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
-For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. Hindi is written in the Devanagari script, where the symbols of a word are meant to touch, so your team sets the tracking to zero for Hindi, and the words stay whole."
+For one that is filled in, read the first paragraph of this section on [Tracking](../../design-terms/typography/tracking.md).
 
 **These pages keep their own openings:** every page in Writing systems & scripts, because they are Sam's own writing, and Baseline, because she said yes to its words ("Yes, use it", 2026-12-27).
 A page gets on this list only with Sam's own words about that opening, quoted, with the date. An approved layout is not an approved wording. Both rules are Claude's proposal, after she asked on 2027-01-01 why this section on Line height "is not written the same way as the other entries in typography".
@@ -141,6 +142,16 @@ Give a new reader this section alone, without the page's title. The reader:
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
 Then compare the drawing with the sources, or with the systems map if there is one.
+
+## In your tools and code
+
+For somebody who has the tool open: where the setting is, and the lines to write. It comes straight after "Why it matters in design systems". The page to copy is [OpenType features](../../programming-terms/fonts/opentype-features.md#in-your-tools-and-code).
+Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). The rules below are Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
+
+- **Only for a real list of settings.** A table of what something looks like, or the explanation of a picture, stays where it is. So does a setting that is one step of a plan or of the guidance.
+- **The Definition keeps the few words that a reader needs there,** with a link down to this section.
+- **"Why it matters" still tells its whole story without it.**
+- **After you move text here,** check that every term is still explained where it first appears, and that the source numbers are in order.
 
 ## What may repeat, and what may not
 
@@ -286,7 +297,7 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2027-01-01: which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0041 |
+| Last changed | 2027-01-01: "In your tools and code", which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0042 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2027-01-01, 93 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects, Line height and Vertical text. They get it when the section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
