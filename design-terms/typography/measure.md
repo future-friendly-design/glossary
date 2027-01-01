@@ -1,14 +1,12 @@
 ---
 term: Measure
 slug: measure
-aliases: [line length]
-keywords:
-  - line length
+aliases: []
 tags: [typography]
 level: intermediate
 depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
-related: [line-height, typography]
+related: [line-length, line-height, typography]
 status: voice-passed
 updated: 2027-01-01
 contributors: [sam-gordashko]
@@ -130,15 +128,11 @@ Chinese, Japanese and Korean text is different, because its characters are usual
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Measure</summary>
+<summary>Backlinks: 6 pages that link to Measure</summary>
 
-**Typography (3):** [Legibility](legibility.md) · [Line height](line-height.md) · [Readability](readability.md)
+**Typography (3):** [Legibility](legibility.md) · [Line length](line-length.md) · [Readability](readability.md)
 
 **Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
-
-**Language & linguistic terms (1):** [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md)
-
-**Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
 **Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 

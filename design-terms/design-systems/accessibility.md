@@ -146,7 +146,7 @@ To try this in your own system, start here.
 <summary>To set text that people can read: what may they change themselves? (4)</summary>
 
 * [Line height](../typography/line-height.md): how much space each line takes up. Some readers raise it to 1.5 times the font size, and add space between paragraphs, words and characters as well. Test all four together, at the values WCAG 2.2 gives, because nothing may be lost (Level AA, with an exception for some languages and scripts)
-* [Measure](../typography/measure.md): how long a line of text is. At WCAG 2.2's strictest level, AAA, readers must be able to get lines of 80 characters or fewer, or 40 in Chinese, Japanese and Korean. The browser may already let them
+* [Line length](../typography/line-length.md): how long a line of text is. At WCAG 2.2's strictest level, AAA, readers must be able to get lines of 80 characters or fewer, or 40 in Chinese, Japanese and Korean. The browser may already let them
 * [Readability](../typography/readability.md): how comfortably somebody can read a longer text. WCAG 2.2 (Level AA) asks that nothing is lost when a reader changes the spacing of the text. A line height of 1.5 in your design does not prove that
 * [Spacing](../design-tokens/spacing.md): the empty space around things and between them. Readers can enlarge text to 200 percent, and nothing may be lost (WCAG 2.2, Level AA, with exceptions). That is easier when the space and the box grow with the text
 
@@ -182,13 +182,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Accessibility</summary>
+<summary>Backlinks: 34 pages that link to Accessibility</summary>
 
 **Design systems (9):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Mode](mode.md) · [Selection state](selection-state.md) · [Style](style.md) · [Validation state](validation-state.md)
 
 **Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
 
-**Typography (6):** [Legibility](../typography/legibility.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Measure](../typography/measure.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
+**Typography (7):** [Legibility](../typography/legibility.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Line length](../typography/line-length.md) · [Measure](../typography/measure.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
 
 **Design tokens (7):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Density](../design-tokens/density.md) · [Elevation](../design-tokens/elevation.md) · [Emphasis](../design-tokens/emphasis.md) · [Spacing](../design-tokens/spacing.md)
 
