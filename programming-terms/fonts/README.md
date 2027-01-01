@@ -98,7 +98,7 @@ Font weight is how thick the strokes of a font are, from very thin to very heavy
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.
 
-One more term shares the word "script" without sharing the meaning. A script typeface is a style of typeface that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
+One more term shares the word "script" without sharing the meaning. A script typeface is a style of typeface that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). In programming, a [script](../script-programming.md) is a set of instructions that a computer follows. The category of typeface comes from Latin type; other scripts have handwriting-based styles of their own.
 
 [**Script (typeface)**](../../design-terms/typography/script-typeface.md)
 

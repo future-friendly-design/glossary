@@ -106,7 +106,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used to write one or more languages.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with two other things. A script typeface looks like handwriting, and a script is also a set of symbols used to write one or more languages. In programming, a [script](../../programming-terms/script-programming.md) is a set of instructions that a computer follows.
 
 [**Small caps**](small-caps.md)
 

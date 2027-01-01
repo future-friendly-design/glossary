@@ -162,7 +162,7 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 24 pages that link to Figma variable</summary>
+<summary>Backlinks: 25 pages that link to Figma variable</summary>
 
 **Design systems (12):** [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md)
 
@@ -172,7 +172,7 @@ To try this in your own file, start here.
 
 **Systems thinking (1):** [Systems thinking](systems-thinking/systems-thinking.md)
 
-**Programming Terms (1):** [CSS](../programming-terms/css.md)
+**Programming Terms (2):** [CSS](../programming-terms/css.md) · [Script (programming)](../programming-terms/script-programming.md)
 
 </details>
 

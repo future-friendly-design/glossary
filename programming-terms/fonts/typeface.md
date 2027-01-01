@@ -108,7 +108,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 * [Font](font.md): the file that carries the typeface into software. A licence is for the font files, and the look of a product comes from the typeface
 * [Glyph](glyph.md): the shape a font holds for a character. The typeface is the design that these shapes share
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface can have every letter of English and still lack a letter with two marks, such as the ễ
-* [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, so say which of the two you mean
+* [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, or instructions for a computer, so say which one you mean
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as the letter "e". In this glossary, the word does not mean an icon or a logo. A typeface gives each symbol its look
 
 </details>
@@ -169,7 +169,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 <details>
 
-<summary>Backlinks: 74 pages that link to Typeface</summary>
+<summary>Backlinks: 75 pages that link to Typeface</summary>
 
 **Font terms (12):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [Variable font](variable-font.md)
 
@@ -183,7 +183,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 **Design systems (6):** [Figma variable](../../design-terms/figma-variable.md) · [Platform](../../design-terms/design-systems/platform.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
 
-**Programming Terms (1):** [CSS](../css.md)
+**Programming Terms (2):** [CSS](../css.md) · [Script (programming)](../script-programming.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
