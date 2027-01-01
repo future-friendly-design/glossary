@@ -65,11 +65,11 @@ Next, your product adds French. It is written in the same script, and at the sam
 
 To get from a number of characters to a width:
 
-1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 34: in our test in five [fonts](../../programming-terms/fonts/font.md), no line was then longer than 40.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the text size, so for text at `1rem`, `36rem` holds about 36, which is under every maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), ask a reader, as above, because software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>19</sup>
-2. **Set two paragraphs from your product** in Figma, in your typeface and text size. Each needs at least five lines. Make the text layer 576 pixels wide.
-3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>20</sup> and take the number of characters that includes the spaces.<sup>21</sup> Divide it by the number of lines: 920 characters in 10 lines is 92.
+1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 34: in our test in five [fonts](../../programming-terms/fonts/font.md), no line was then longer than 40.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the text size, so `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. That is under every maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number, because software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>19</sup> Start with your English maximum, and ask a reader, as above.
+2. **Set two paragraphs from your product** in Figma, in the typeface, weight and size of your paragraphs. Each needs at least five lines. Make the text layer 576 pixels wide.
+3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>20</sup> and take the number of characters that includes the spaces.<sup>21</sup> Divide it by the number of lines in Figma: 920 characters in 10 lines is 92.
 4. **Work out the width.** Multiply the width by the number you want, and divide by the number you counted: 576 × 73 ÷ 92 is about 457. Set the text layer to that width, and count again. Stop when you are 1 character away or less.
-5. **Save the width as a token, in `rem`.** Divide the pixels by 16, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`.
+5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your text size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1.
 
 To set it:
 
@@ -80,8 +80,8 @@ To set it:
 
 | Do | Don't |
 | --- | --- |
-| Put the maximum width on the paragraph itself. In CSS, that is `max-width: 36rem` (576px). In Figma, it is "Add max width" on the text layer. [The steps](#in-your-tools-and-code) are above. | Put it on the card around the text. With 24px of space inside each edge, a card of `36rem` leaves `33rem` for the text, and a line gets shorter: about 68 characters, not 73.<sup>27</sup> |
-| Give each size of paragraph text its own maximum. Text at `1.25rem` (20px) needs `45rem` to hold as many characters as text at `1rem` (16px) does in `36rem`.<sup>27</sup> | Use `36rem` for both. The larger text then has about 58 characters in a line.<sup>27</sup> |
+| Put the maximum width on the paragraph itself. In CSS, that is `max-width: 36rem` (576px). In Figma, it is "Add max width" on the text layer. [The steps](#in-your-tools-and-code) are above. | Put it on the card around the text. With 24px of space inside each edge, a card of `36rem` leaves `33rem` for the text, and a line gets shorter: in Open Sans, about 68 characters, not 73.<sup>27</sup> |
+| Give each size of paragraph text its own maximum. If text at `1rem` (16px) has `36rem`, text at `1.25rem` (20px) needs 1.25 times as much, `45rem`, to hold as many characters.<sup>27</sup> Round up to a whole `rem`. | Use `36rem` for both. In Open Sans, the larger text then has about 58 characters in a line, not 73.<sup>27</sup> |
 
 ### Common mistake
 
@@ -96,7 +96,7 @@ To set it:
 1. **Set the sentence on one line,** in your typeface and at the size of your paragraphs. In Figma, set the text layer to Auto width, so that the line does not break.<sup>33</sup>
 2. **Use the boldest [weight](../../programming-terms/fonts/font-weight.md) that your paragraphs use,** such as semi-bold. Bold text is usually wider, so the regular text fits too.
 3. **Read the width of the text layer.** In Inter, semi-bold, at 16px, it is 614px.
-4. **Divide by 16, and round up to a whole `rem`.** 614 ÷ 16 is about 38.4, so the maximum is `39rem`.
+4. **Divide by 16, whatever your text size, and round up to a whole `rem`.** 614 ÷ 16 is about 38.4, so the maximum is `39rem`.
 5. **Save it as a token,** and do the same for each size of paragraph text. This one is `brand-calculated.line-length-max.body-md`. `brand-calculated` means that the value was worked out for one brand, and `body-md` is the medium size for paragraphs.
 
 This gives longer lines than the steps under "In your tools and code": about 80 characters of regular text on average, in our test in six fonts.<sup>34</sup> Choose it when you want fewer lines on the page. For shorter lines, follow [those steps](#in-your-tools-and-code), also for another script. [Readability](readability.md#future-friendly-approach-to-readability) shows how the maximum works together with the line height and the font size.
@@ -220,7 +220,7 @@ If another way suits your team, use it.
 24. "The max-width CSS property sets the maximum width of an element" - max-width, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-width](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-width)
 25. "If the writing mode is vertically oriented, the value of max-inline-size relates to the maximal height of the element; otherwise, it relates to the maximal width of the element" - max-inline-size, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-inline-size](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/max-inline-size)
 26. Our own test, January 2027: the English text in Open Sans at `1rem`, in Chrome 159 and Firefox 162 on a Mac, with the text size in the settings of the browser at 16 and then at 20. With a maximum of `36rem` a line held 73 characters both times. With `576px` it held 73, and then 58
-27. Our own test, January 2027: the Declaration in English, in Open Sans, in Chrome 159 and Firefox 162 on a Mac. At 16px, a line held 73 characters on average with `36rem`, and 68 with `33rem`. At 20px, it held 58 with `36rem`, and 73 with `45rem`. Another text gives different numbers
+27. Our own test, January 2027: the Declaration in English, in Open Sans, in Chrome 159 and Firefox 162 on a Mac. At 16px, a line held 73 characters on average with `36rem`, and 68 with `33rem`. At 20px, it held 58 with `36rem`, and 73 with `45rem`. In EB Garamond and Inter too, 20px text in `45rem` held as many characters as 16px text in `36rem`. Another text gives different numbers
 28. The ch unit is "measured as the used advance measure of the “0” (ZERO, U+0030) glyph in the font used to render it" - CSS Values and Units Module Level 4, W3C Working Draft, 12 March 2024 [https://www.w3.org/TR/2024/WD-css-values-4-20240312/](https://www.w3.org/TR/2024/WD-css-values-4-20240312/)
 29. "despite what the letters ch might imply, ch units are not “character” units" - What is the CSS ‘ch’ Unit?, Eric Meyer [https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/](https://meyerweb.com/eric/thoughts/2018/06/28/what-is-the-css-ch-unit/)
 30. Our own test, December 2026: an English text of 1,585 characters, at 16px, in Chrome 159 and Firefox 162 on a Mac. We divided the width of 66 zeros by the average width of a character in the text. The fonts were Open Sans, EB Garamond, Inter, Roboto, DM Sans, Source Sans 3, Arial, Georgia, Verdana and Times New Roman. Source Sans 3 gave the lowest number, and DM Sans the highest. With the other English texts we tried, the numbers ran from 79 to 100. Real lines hold a few fewer, because they break between words. Another text gives different numbers
