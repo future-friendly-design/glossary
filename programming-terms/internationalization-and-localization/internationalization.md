@@ -78,13 +78,13 @@ Say your product has this card, only in English. The team takes these steps befo
 
 2. **Build it.** The developer takes each text from the list and the line height from a token, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction in the code, and not the language.
 3. **Test the room.** The developer puts fake text into the card ([pseudolocalization](pseudolocalization.md)). The designer looks: can you read all of the title and the label, do both stay inside the button and the card, and does the arrow keep its size? After a repair, look at the English card again.
-4. **Test the sides.** The developer switches the test version to right to left, in the same way as the product will do it for Arabic. The words can stay in English. The designer compares the card with the Arabic one:
+4. **Test the sides.** The developer switches the test version to right to left, as the product will for Arabic. On a web page, that is `dir="rtl"`. The words can stay in English. The designer compares the card with the Arabic one:
    * The picture stands on the right, and the handle of the cup is still on its right side.
    * The arrow stands left of the label and points left, with the same space between them.
 
    Some parts can still stand as in English, because the code gives them a direction of their own, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
 
-5. **Test the price.** The developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. In euros, the price has to show €.
+5. **Test the price.** The developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale.
 
 The designer reports what is different, and the developer finds the cause. For the sides, it is often a left or right in the code, in place of start or end.
 

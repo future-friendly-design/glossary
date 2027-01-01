@@ -96,7 +96,7 @@ The team takes these steps:
 
 Only somebody who reads the language can say whether the visible part makes sense.
 
-People who enlarge the text meet more cuts. WCAG 2.2 requires, at Level AA, that nothing is lost when the text is twice as large.<sup>13</sup> W3C explains that a label in a small space may still be cut, when people can open the full text and something besides the cut tells them so.<sup>14</sup> A "Show more" button does both. So do step 5 again with the browser zoom at 200%.
+People who enlarge the text meet more cuts. WCAG 2.2 requires, at Level AA, that nothing is lost when the text is twice as large.<sup>13</sup> W3C explains that a label in a small space may still be cut, when people can open the full text and something besides the dots says so.<sup>14</sup> A "Show more" button does both. So do step 5 again with the browser zoom at 200%.
 
 ### Common mistake
 
