@@ -39,7 +39,7 @@ For example, here are six names, in the order of three languages:
 | Danish | Anna, Olle, Zlatan, Ärla, Örjan, Åsa |
 | German | Anna, Ärla, Åsa, Olle, Örjan, Zlatan |
 
-In Swedish, å, ä and ö are letters of their own, and they come after z.<sup>2</sup> In German, ä is usually sorted with a.<sup>3</sup> English gives the same order here.<sup>4</sup> Each list is right for the people who read that [language](../../language-terms/linguistics/language.md).
+In Swedish, å, ä and ö are letters of their own, and they come after "z".<sup>2</sup> In German, ä is usually sorted with "a".<sup>3</sup> English gives the same order here.<sup>4</sup> Each list is right for the people who read that [language](../../language-terms/linguistics/language.md).
 
 Other things change the order too:
 
@@ -116,7 +116,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 * [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and two languages with the same alphabet can order it differently
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give "ch" a place of its own
 * [ICU](icu.md): ready-made code that sorts by the rules in CLDR, and can make the letters down the side. A browser sorts with such rules too, but Chrome 159 and Firefox 162 did not offer these letters
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts "ä" after "z" and German can put it with "a", so the same names can come in another order
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts ä after "z" and German can put it with "a", so the same names can come in another order
 * [Locale](locale.md): a code for a language, and often a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's. Give the region too: `fr-CA` sorts accents in another order than `fr`
 * [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 

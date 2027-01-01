@@ -34,7 +34,7 @@ tags:
 
 Text expansion is the growth in the space a piece of text needs when it is translated into another language.<sup>1</sup>
 
-For example, a link that says "FAQ" in English says "Häufig gestellte Fragen" ("frequently asked questions") in German, on the same website.<sup>2</sup> That is 23 [characters](../text-in-software/character.md) in place of 3. A button can cut such a label, grow with it, or let it wrap, which means that the text continues on the next line:
+For example, a link that says FAQ in English says "Häufig gestellte Fragen" ("frequently asked questions") in German, on the same website.<sup>2</sup> That is 23 [characters](../text-in-software/character.md) in place of 3. A button can cut such a label, grow with it, or let it wrap, which means that the text continues on the next line:
 
 <figure><img src="../../.gitbook/assets/text-expansion-three-buttons.png" alt="Four blue buttons. In English, the button says FAQ. In German with the same fixed width, only the start of the label is visible, and it is cut in the middle of a letter. In the third, the button is wide enough for the whole German label. In the fourth, the German label is on two lines and the button is taller."><figcaption><p>One label in English and in German, in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
@@ -51,7 +51,7 @@ Short texts grow the most.<sup>3</sup> These are average lengths for text transl
 
 When a label of 5 characters becomes 15, this page calls it 3 times as long. Other guides call the same thing 300%, or "200% longer".
 
-Some labels grow much more: "FAQ" became more than 7 times as long. And longer is not the only change:
+Some labels grow much more: FAQ became more than 7 times as long. And longer is not the only change:
 
 | What changes | An example | What can go wrong |
 | --- | --- | --- |
@@ -67,11 +67,11 @@ Text expansion is one of the things [internationalization (i18n)](internationali
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), text expansion is part of content, the words in your product, and is related to the [components](../../design-terms/component.md) that hold them and to the languages you support. It matters because a label that fits its button in English can stick out of the button, or lose its end, in German. So your team has to decide how long a label may get in each component, and what the component does then: wrap or grow. Then people can read the whole label in their own language.
 
-Say your product has a button for "FAQ", and it adds German. The button has a fixed width, so the German label is cut off. The team looks at the English screens, and does not notice. When the button can grow, people see the whole label, but there may be no room left for the button beside it. So the row of buttons needs a rule too.
+Say your product has a button for FAQ, and it adds German. The button has a fixed width, so the German label is cut off. The team looks at the English screens, and does not notice. When the button can grow, people see the whole label, but there may be no room left for the button beside it. So the row of buttons needs a rule too.
 
 Before there is a translation, the team takes these steps:
 
-1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. Never draw less than 25 characters, because very short labels can grow far more: "FAQ" would get 9, and the German label has 23. At this length, the component has to look good. A longer label must still be readable.
+1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. Never draw less than 25 characters, because very short labels can grow far more: FAQ would get 9, and the German label has 23. At this length, the component has to look good. A longer label must still be readable.
 2. **Choose what the component does, and write it in its specification.** For example:
    * A button or a link grows. When it is as wide as the space around it, its text wraps.
    * A row of buttons continues on a second line.

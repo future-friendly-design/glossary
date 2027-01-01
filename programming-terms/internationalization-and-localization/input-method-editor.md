@@ -57,7 +57,7 @@ People use an IME to type Chinese, Japanese and Korean,<sup>6</sup> and some use
 
 * Somebody writes by hand on a touch screen.<sup>8</sup>
 * An Android phone suggests the rest of an English word, and often keeps the word unfinished until the space.<sup>9</sup>
-* On some keyboard layouts, people press ^ and then "e" to write "ê", a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). This needs no IME, but browsers have to report a composition here too.<sup>10</sup>
+* On some keyboard layouts, people press ^ and then "e" to write ê, a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). This needs no IME, but browsers have to report a composition here too.<sup>10</sup>
 
 Input method editors are one of the things [internationalization (i18n)](internationalization.md) has to plan for.<sup>11</sup> That is the design and development work that makes a product able to be adapted to other [languages](../../language-terms/linguistics/language.md) and places.
 
@@ -121,7 +121,7 @@ The team takes these steps:
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. The field can show several that the person does not want before the right one, so a limit on the length should wait until they confirm
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A text field is one, and a search or a chat is often built with it, so say in its specification what it does until the person confirms the text
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for text that is not finished once, for the text field, so that each search and each chat does not need its own
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press ^ and then "e" to write "ê", so text that is not finished yet can happen in French too
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. On some keyboards people press ^ and then "e" to write ê, so text that is not finished yet can happen in French too
 * [Full-width](../text-in-software/full-width.md): a wide form of a digit or a letter. Turn wide digits into ordinary ones when the person sends the form, and not while they are still typing
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. The ones in the field may still be replaced. Do not send a message on an Enter pressed while the person is choosing, because that Enter can mean "use this one"
 

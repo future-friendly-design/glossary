@@ -47,7 +47,7 @@ tags:
 
 Case mapping is the process software uses to change text from one letter case to another, such as from lowercase to uppercase.<sup>1</sup>
 
-For example, a button has the word "save", and people see "SAVE". Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: "S" is not a different look of "s", but a character of its own.
+For example, a button has the word "save", and people see SAVE. Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: "S" is not a different look of "s", but a character of its own.
 
 Letter case is the pairing of two forms of the same letter, a capital one and a small one, such as A and a.<sup>2</sup> Only some [scripts](../../language-terms/writing-systems-and-scripts/script.md), sets of symbols used to write one or more languages, have it. [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) do, and so do Cherokee<sup>3</sup> and Adlam.<sup>4</sup> Many have no case at all, among them [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md) and [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md).<sup>5</sup>
 
@@ -55,7 +55,7 @@ Which capital is right can depend on the [language](../../language-terms/linguis
 
 | Text | In capitals | What changed |
 | --- | --- | --- |
-| Turkish "istanbul" | İSTANBUL | Turkish has an i with a dot and an ı without one, and each keeps its own capital.<sup>7</sup> Azerbaijani does the same.<sup>8</sup> By English rules it is ISTANBUL, with the capital of the other letter |
+| Turkish "istanbul" | İSTANBUL | Turkish has an "i" with a dot and an ı without one, and each keeps its own capital.<sup>7</sup> Azerbaijani does the same.<sup>8</sup> By English rules it is ISTANBUL, with the capital of the other letter |
 | German "straße" | STRASSE | One letter became two, so the word is longer. The official German rules allow STRASSE and also STRAẞE, with a capital ẞ.<sup>9</sup> The browsers write SS |
 | Greek άσπρος ("white") | ΑΣΠΡΟΣ | A vowel usually loses its accent.<sup>10</sup> By English rules it is ΆΣΠΡΟΣ, with the accent |
 | Georgian ადამიანი ("person") | ᲐᲓᲐᲛᲘᲐᲜᲘ | [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) has a second set of letters, Mtavruli, for headlines and emphasis.<sup>11</sup> [Unicode](../text-in-software/unicode.md), the shared list of characters, treats them as capitals |
@@ -109,7 +109,7 @@ The two words have to look different. If not, the cause is often a font like Men
 
 ### Common mistake
 
-**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>22</sup> "STRASSE" comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>23</sup> Keep the text the way the person typed it, and let the style change only what people see.
+**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>22</sup> STRASSE comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>23</sup> Keep the text the way the person typed it, and let the style change only what people see.
 
 ***
 
@@ -129,7 +129,7 @@ The two words have to look different. If not, the cause is often a font like Men
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German ß becomes two, so a label can get longer
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of "i" is "İ" in Turkish and "I" in English, so one rule for capitals cannot serve both
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of "i" is İ in Turkish and "I" in English, so one rule for capitals cannot serve both
 * [Language tag](language-tag.md): a short code that says which language a text is in. Without `tr` on it, a Turkish word gets English capitals, so each text in another language needs its own tag, and not only the page
 * [Locale](locale.md): a code for a language, and often a place. A reader's locale can be English while a city on the page has a Turkish name, so choose the capitals by the language of the text
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Only some have capitals, so check this for each one you support

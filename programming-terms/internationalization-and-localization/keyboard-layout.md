@@ -42,7 +42,7 @@ For example, here are the same keys under two layouts:
 
 The layout is a setting in the software. The keys stay where they are, and the layout changes what they give.<sup>2</sup> So the print on a key can be wrong.<sup>3</sup> For example, the key with 2 on a keyboard from the United States gives é with the French layout, and 2 only together with Shift.<sup>4</sup>
 
-On a phone, the keyboard on the screen has a layout too. People hold a key down to get more [characters](../text-in-software/character.md), such as a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>5</sup> Some physical keyboards have a key for the accent alone. It types nothing until the next key: ^ and then "e" give "ê".<sup>6</sup>
+On a phone, the keyboard on the screen has a layout too. People hold a key down to get more [characters](../text-in-software/character.md), such as a letter with an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>5</sup> Some physical keyboards have a key for the accent alone. It types nothing until the next key: ^ and then "e" give ê.<sup>6</sup>
 
 One [language](../../language-terms/linguistics/language.md) can have several layouts.<sup>7</sup> So the language does not say where the keys are.
 
