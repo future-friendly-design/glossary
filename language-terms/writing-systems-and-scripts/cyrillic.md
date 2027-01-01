@@ -179,15 +179,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Cyrillic script</summary>
+<summary>Backlinks: 25 pages that link to Cyrillic script</summary>
 
 **Writing systems & script terms (6):** [Alphabet](alphabet.md) · [Greek script](greek-script.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Orthography](orthography.md) · [Text direction](text-direction.md)
 
 **Language & linguistic terms (3):** [ISO 639](../linguistics/iso-639.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
 
 **Typography (5):** [Cap height](../../design-terms/typography/cap-height.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [x-height](../../design-terms/typography/x-height.md)
-
-**Programming Terms (1):** [Script (programming)](../../programming-terms/script-programming.md)
 
 **Font terms (6):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 

@@ -135,7 +135,7 @@ The team takes these steps:
 
 <details>
 
-<summary>Backlinks: 47 pages that link to Locale</summary>
+<summary>Backlinks: 46 pages that link to Locale</summary>
 
 **Internationalization & localization terms (8):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Collation](collation.md) · [ICU](icu.md) · [Internationalization (i18n)](internationalization.md) · [Language tag](language-tag.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md)
 
@@ -144,8 +144,6 @@ The team takes these steps:
 **Language & linguistic terms (10):** [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
 **Typography (1):** [Figure styles](../../design-terms/typography/figure-styles.md)
-
-**Programming Terms (1):** [Script (programming)](../script-programming.md)
 
 </details>
 
