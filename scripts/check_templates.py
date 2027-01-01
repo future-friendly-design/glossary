@@ -13,13 +13,17 @@ that every page needs, {Script} stands for a name, and "..." stands for any endi
 It prints a reminder when a page has a section that its template does not list, or lacks one that every page needs.
 It does not look at the order, or at the smaller #### headings. scripts/references.py checks the part below the ***.
 
-The wording is in scripts/words-to-avoid.txt. Code and the quotes under Cited sources are left out.
+The wording is in scripts/words-to-avoid.txt. There, code and the quotes under Cited sources are left out.
+
+It also lists the inline code that holds a letter of another script, or a Latin letter with a mark, because what a
+reader is meant to see is plain text. It cannot judge English words. Strings that look like code are left out.
 """
 import argparse
 import os
 import posixpath
 import re
 import subprocess
+import unicodedata
 
 from pages import list_files, printable, without_code
 
@@ -107,6 +111,53 @@ def wording(texts, words):
             yield f"{path} says \"{' '.join(m[0].split())}\", which {WORDS} asks us to avoid. Leave it out, or say what happens in plain words"
 
 
+# What only code has: quotes around a value, a call, a tag, an entity, an escape, an address, braces or a semicolon,
+# a file ending, a custom property, or square brackets around the whole string or a list
+LOOKS_LIKE_CODE = re.compile(r"""[{}<>;=\\]|&\#|://|["'] *[:,)]|["']\.|\w\(|\w\.[A-Za-z][A-Za-z0-9]{1,4}\Z|\A(?:--|[.#@:/])\w|\A\[.*\]\Z|\]\.\w""", re.S)
+
+
+def is_sample(string):
+    """Whether it has a letter of a script other than Latin, or a mark, and does not look like code."""
+    def foreign(c):
+        name = unicodedata.name(c, "")
+        # A letter such as ø or ł has its stroke in its name, and no separate mark
+        return unicodedata.category(c).startswith("M") or c.isalpha() and (not name.startswith("LATIN ") or " WITH " in name)
+    return any(map(foreign, unicodedata.normalize("NFD", string))) and not LOOKS_LIKE_CODE.search(string)
+
+
+def text_blocks(body):
+    """The paragraphs, list items, table rows and headings, without the code blocks. Backticks pair only inside one of them."""
+    blocks, fence = [""], None
+    for line in body.split("\n"):
+        mark = re.match(r"[ \t]*(`{3,}(?=[^`]*$)|~{3,})(.*)", line)
+        if fence:  # it ends at a fence of the same kind that is at least as long, with nothing after it
+            if mark and mark[1].startswith(fence) and not mark[2].strip():
+                fence = None
+        elif mark:
+            fence = mark[1]
+            blocks.append("")
+        elif re.match(r"[ \t]*(?:$|[|>]|#{1,6}[ \t]|[*+-][ \t]|\d+[.)][ \t])", line):
+            blocks += [line, ""] if re.match(r"[ \t]*[|#]", line) else [line]
+        else:
+            blocks[-1] += "\n" + line
+    return blocks
+
+
+def samples(text):
+    """The strings in inline code that a reader is probably meant to see, each once. Cited sources count, because our own tests and notes are there."""
+    body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
+    found = (m[2].strip() for b in text_blocks(body) for m in re.finditer(r"(?<![`\\])(`+)(?!`)(.*?)(?<!`)\1(?!`)", b, re.S))
+    return list(dict.fromkeys(s for s in found if is_sample(s)))
+
+
+def samples_in_code(texts):
+    for path, text in sorted(texts.items()):
+        found = samples(text)
+        if found:
+            yield (f"{path} has {len(found)} in inline code that a reader may be meant to see: {' | '.join(found)}. "
+                   f"Write a sample as plain text, and leave it when somebody types it as code; see {FOLDER}/every-page.md, \"Inline code\"")
+
+
 def read(path):
     with open(path, encoding="utf-8") as f:
         return f.read()
@@ -128,6 +179,7 @@ def main():
     found = list(reminders(texts, templates))
     if os.path.isfile(WORDS):
         found += wording(texts, read_words(read(WORDS)))
+    found += samples_in_code(texts)
     for line in found:
         print(("::notice::" if os.environ.get("GITHUB_ACTIONS") else "reminder: ") + printable(line))
     print(f"{len(pages)} entries compared with their templates, {len(found)} reminders")
