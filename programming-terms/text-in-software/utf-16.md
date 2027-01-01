@@ -14,7 +14,7 @@ related:
   - character-encoding
 child_of: character-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -69,7 +69,7 @@ Say your team writes the specification of a message field. The designer lists th
 
 To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to show the whole family at its end, before any dots. A 👍 can hide a mistake here, because it is only one character.
 
-Another programming language can count in another way. Python, for example, counts characters,<sup>7</sup> so it gives 5 for 👨‍👩‍👧. So ask what the server counts, the computer that receives the message.
+The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask what the server counts.
 
 ***
 
