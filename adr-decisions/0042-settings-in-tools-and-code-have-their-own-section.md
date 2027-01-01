@@ -23,7 +23,7 @@ With it, she relayed two checks from another agent, for after a move: every term
 - Using it in Sam's own subjects, such as design tokens, when one of those pages has a list like this.
 
 **Typography, 2027-01-01:** a page that was already there gets the section after Sam has read that page.
-Line length was written new that day, and had the section from the start.
+A new page does not wait (Claude's reading). Line length was written new that day, and had the section from the start.
 
 **What was turned down:** keeping every list of settings in the Definition.
 It stood between what the term is and why it matters, and somebody with the tool open had to look for it there.
