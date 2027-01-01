@@ -17,6 +17,9 @@ The wording is in scripts/words-to-avoid.txt. There, code and the quotes under C
 
 It also lists the inline code that holds a letter of another script, or a Latin letter with a mark, because what a
 reader is meant to see is plain text. It cannot judge English words. Strings that look like code are left out.
+
+And it lists two things that GitBook can draw wrongly, on landing pages too: a table cell that starts with a right-to-left
+letter and also holds English, and a numbered step that is drawn as part of the text before it. See scripts/display.py.
 """
 import argparse
 import os
@@ -25,6 +28,7 @@ import re
 import subprocess
 import unicodedata
 
+from display import english_in_cells, lost_steps, text_blocks, without_frontmatter
 from pages import list_files, printable, without_code
 
 FOLDER = "maintainer-docs/entry-templates"
@@ -104,7 +108,7 @@ def read_words(text):
 
 def wording(texts, words):
     for path, text in sorted(texts.items()):
-        body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
+        body = without_frontmatter(text)
         body = without_code(re.split(r"^## Cited sources\b", body, maxsplit=1, flags=re.M)[0])
         body = re.sub(r"\]\([^)]*\)", "]", body)
         for m in sorted((m for w in words for m in w.finditer(body)), key=lambda m: m.start()):
@@ -125,27 +129,9 @@ def is_sample(string):
     return any(map(foreign, unicodedata.normalize("NFD", string))) and not LOOKS_LIKE_CODE.search(string)
 
 
-def text_blocks(body):
-    """The paragraphs, list items, table rows and headings, without the code blocks. Backticks pair only inside one of them."""
-    blocks, fence = [""], None
-    for line in body.split("\n"):
-        mark = re.match(r"[ \t]*(`{3,}(?=[^`]*$)|~{3,})(.*)", line)
-        if fence:  # it ends at a fence of the same kind that is at least as long, with nothing after it
-            if mark and mark[1].startswith(fence) and not mark[2].strip():
-                fence = None
-        elif mark:
-            fence = mark[1]
-            blocks.append("")
-        elif re.match(r"[ \t]*(?:$|[|>]|#{1,6}[ \t]|[*+-][ \t]|\d+[.)][ \t])", line):
-            blocks += [line, ""] if re.match(r"[ \t]*[|#]", line) else [line]
-        else:
-            blocks[-1] += "\n" + line
-    return blocks
-
-
 def samples(text):
     """The strings in inline code that a reader is probably meant to see, each once. Cited sources count, because our own tests and notes are there."""
-    body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
+    body = without_frontmatter(text)
     found = (m[2].strip() for b in text_blocks(body) for m in re.finditer(r"(?<![`\\])(`+)(?!`)(.*?)(?<!`)\1(?!`)", b, re.S))
     return list(dict.fromkeys(s for s in found if is_sample(s)))
 
@@ -158,6 +144,15 @@ def samples_in_code(texts):
                    f"Write a sample as plain text, and leave it when somebody types it as code; see {FOLDER}/every-page.md, \"Inline code\"")
 
 
+def display(texts):
+    for path, text in sorted(texts.items()):
+        for cell in english_in_cells(text):
+            yield (f"{path} has a table cell that starts with a right-to-left letter and also holds English: \"{cell}\". GitBook draws the "
+                   "whole cell from right to left. Start it with an English word, unless the whole cell is a sample in that language")
+        for step in lost_steps(text):
+            yield f"{path} has \"{step}\" straight after a line of text. If it is a numbered step, put an empty line before it, or it is drawn as part of that text"
+
+
 def read(path):
     with open(path, encoding="utf-8") as f:
         return f.read()
@@ -167,19 +162,23 @@ def main():
     parser = argparse.ArgumentParser(description="Remind us when a page and its template differ. It never fails.")
     parser.add_argument("--compare", metavar="COMMIT", help="only the entries changed since COMMIT")
     args = parser.parse_args()
-    pages = {p for p in list_files() if p.split("/")[0].endswith("terms") and p.endswith(".md") and posixpath.basename(p) != "README.md"}
+    pages = {p for p in list_files() if p.split("/")[0].endswith("terms") and p.endswith(".md")}
     if args.compare:
         diff = subprocess.run(["git", "-c", "core.quotepath=off", "diff", "--name-only", args.compare], capture_output=True, text=True)
         if diff.returncode:
             print(f"reminder: git could not compare with {printable(args.compare)}, so no page was read")
             return
         pages &= set(diff.stdout.splitlines())
+    landing = {p for p in pages if posixpath.basename(p) == "README.md"}  # read only for how they are drawn
+    pages -= landing
     templates = {f[:-3]: read_template(read(f"{FOLDER}/{f}")) for f in (os.listdir(FOLDER) if os.path.isdir(FOLDER) else []) if f.endswith(".md")}
     texts = {p: read(p) for p in pages}
     found = list(reminders(texts, templates))
     if os.path.isfile(WORDS):
         found += wording(texts, read_words(read(WORDS)))
     found += samples_in_code(texts)
+    texts |= {p: read(p) for p in landing}
+    found += display(texts)
     for line in found:
         print(("::notice::" if os.environ.get("GITHUB_ACTIONS") else "reminder: ") + printable(line))
     print(f"{len(pages)} entries compared with their templates, {len(found)} reminders")

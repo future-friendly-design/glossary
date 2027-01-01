@@ -103,6 +103,7 @@ Both are optional, so never hold an entry back because it has none.
   When no term is clearly the parent, use the main term of the section, such as `design-token` or `design-system`.
 - `contrasts_with: [theme]` lists terms that people easily mix up with this one.
   Add it to both entries, and only when at least one of the pages says how the two differ. Both pages should say it (proposed): see [every-page.md, "Definition"](maintainer-docs/entry-templates/every-page.md#definition).
+  Pages with the same name, such as Script and Script (typeface), also have a box under the title: see [the same file](maintainer-docs/entry-templates/every-page.md#pages-with-the-same-name).
 - Put the parent and every contrasted term in `related` too, so a tool that reads only `related` misses nothing; the check does not look for this.
 - Do not type `content_type` on an entry, because a script can fill it in: a page here is a term unless its `entry_type` says otherwise.
   Do not use `covers` either; it is for guides and articles in other repos, to say which terms they teach.
@@ -112,6 +113,8 @@ Both are optional, so never hold an entry back because it has none.
   Link a sibling entry by filename: `[Display](slug.md)`, and an entry in another folder by its relative path: `[Script](../../language-terms/writing-systems-and-scripts/script.md)`.
 - In the `Key terms` and `Related terms` lists, use the target entry's display name, e.g. `[Code point](code-point.md)`.
   In inline prose, use the wording that reads naturally in the sentence, e.g. `the work that makes [localization](localization.md) possible`.
+
+- When two entries have the same name, such as Script and Script (typeface), read the sentence and link the one it means. No check can see this.
 
 ## GitBook syntax (custom blocks)
 Entries are plain markdown today.

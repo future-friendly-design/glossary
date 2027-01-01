@@ -1,7 +1,7 @@
 # 0012. A GitHub Action checks that a new entry is joined up to the rest of the glossary
 
 **Status:** Accepted
-**Last updated:** 2026-12-25
+**Last updated:** 2027-01-01
 
 ### What we learned:
 Adding an entry means updating other files too: `SUMMARY.md`, the section's landing page, the entries it links to, and the root `README.md` when a section is new.
@@ -24,5 +24,8 @@ Two lists in the script hold known gaps: topic tags and one `related` slug with 
 Remove an item when its entry is written.
 On 2026-12-25 the script also began to check the `child_of` and `contrasts_with` fields; see [0027](0027-fields-say-how-terms-connect.md).
 
+**Added 2027-01-01 (Claude's choice):** the script fails a pull request when a source number comes right after Arabic or Hebrew letters, because a browser always draws it in front of them. On `main` it is a reminder, like a missing link-back.
+Two more display mistakes are reminders in `scripts/check_templates.py`, because they can be right: a table cell that starts with a right-to-left letter and also holds English can be a sample, and a number that starts a line can be part of the sentence.
+
 ### Documented in:
-`scripts/check_glossary.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("When you add an entry, update these too").
+`scripts/check_glossary.py`; `scripts/display.py`; `.github/workflows/check-glossary.yml`; AGENTS.md ("When you add an entry, update these too").

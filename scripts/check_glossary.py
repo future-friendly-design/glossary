@@ -32,7 +32,8 @@ What it checks:
 - Every page with the References layout: the parts below the ***, their order, the parent, the other
   names, and the groups of terms with their counts, reasons and A to Z order. See scripts/references.py.
 - Every entry: its search `keywords` match its `aliases` and `tool_names`. scripts/keywords.py writes them.
-  With --link-backs-warn the problems with link-backs, Backlinks, References and keywords are printed but do not fail.
+- Every entry and landing page: no source number right after Arabic or Hebrew letters. See scripts/display.py.
+  With --link-backs-warn the problems with link-backs, Backlinks, References, keywords and these numbers are printed but do not fail.
 """
 import argparse
 import posixpath
@@ -43,6 +44,7 @@ from collections import Counter
 import yaml
 
 import backlinks
+import display
 import keywords
 import references
 from pages import RELATED_SECTION, links_in, list_files, printable, without_code
@@ -231,6 +233,11 @@ def check(files):
     taken = keywords.taken(entries)
     link_backs += filter(None, (keywords.problem(p, data, taken) for p, data in entries.items() if data))
 
+    for p in filter(in_terms, pages):
+        for place in display.misplaced_numbers(text[p]):
+            link_backs.append(f"{p}: a source number comes right after Arabic or Hebrew letters, and is drawn in front of them: {place!r}. "
+                              "Put an English word between them, or change the order of the words")
+
     # Links between entries go both ways. A Backlinks block repeats links from other pages, so it holds none of its own
     targets = {p: {path for _, path in links_in(p, backlinks.own_text(body[p]))} for p in entries}
     newer = {p for p in entries if backlinks.is_newer(text[p])}
@@ -274,7 +281,7 @@ def check(files):
 
 def main():
     parser = argparse.ArgumentParser(description="Check the glossary's entries and the pages that list them.")
-    parser.add_argument("--link-backs-warn", action="store_true", help="print missing link-backs without failing")
+    parser.add_argument("--link-backs-warn", action="store_true", help="print missing link-backs, and the others named at the top, without failing")
     args = parser.parse_args()
     fails, link_backs, waiting, loose, entries, pages = check(list_files())
     if not entries:

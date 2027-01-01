@@ -47,6 +47,7 @@ When a real alternative was turned down, write a decision record too.
 A check on GitHub reminds us when a changed page has a section its template does not list, or lacks one that every page needs.
 It also points out wording on the list in `scripts/words-to-avoid.txt`, such as "where it bites".
 It lists words in inline code that a reader is meant to see, in another script or with a marked letter, such as é ([the rule](every-page.md#inline-code)).
+It also points out [two things that are drawn wrongly](every-page.md#right-in-the-file-wrong-on-the-page), on landing pages too.
 It never fails. It reads the table under "Headings, in order" in each file, so keep that table's form: each heading in backticks, and "Every one" for a section that every page needs.
 To see the reminders for every page, run `python3 scripts/check_templates.py`.
 
