@@ -49,7 +49,7 @@ The same spelling has another meaning in [components](../component.md), where it
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), leading is part of typography, and is related to [line height](line-height.md) and to [handoff](../design-systems/handoff.md), when a design goes to the people who build it. It matters because people use this one word for two measurements, so the same number can give two different line heights. So your team has to decide which of the two a number means, and save it under one name, line height. Then people see the space between the lines that the designer chose, also on the website.
+If we zoom out to look at a [design system](../design-system.md), leading is part of typography, and is related to [line height](line-height.md) and to [handoff](../design-systems/handoff.md), when a design goes to the people who build it. It matters because people use this one word for two measurements, so the same number can give two different line heights. So your team has to decide which of the two a number means, and save it under one name, line height. Then, on the website too, people see the space that the designer chose between the lines.
 
 A [brand](../design-tokens/brand.md) guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
 

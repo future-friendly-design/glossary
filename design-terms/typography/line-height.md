@@ -65,7 +65,7 @@ Line height is also connected to:
 
 | Do | Don't |
 | --- | --- |
-| Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese or อยู่ in Thai. It passes when, at every size the text style uses, no mark is cut off by a box one line tall that hides the rest. | Test with English and call every language done. |
+| Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese or อยู่ in Thai. Put them in a box one line tall that hides the rest. It passes when no mark is cut off, at every size the text style uses. | Test with English and call every language done. |
 | Check the line height of headings as well as paragraphs, because the lines of a heading are often tighter. | Fix the paragraphs and stop there. |
 
 ### Common mistake
