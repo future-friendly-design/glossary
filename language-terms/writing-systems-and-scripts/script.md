@@ -18,6 +18,7 @@ related:
   - font-coverage
   - writing-system
   - script-typeface
+  - script-programming
 child_of: writing-system
 status: voice-passed
 updated: 2026-06-18T00:00:00.000Z
@@ -32,6 +33,7 @@ further_reading:
     type: resource
 contrasts_with:
   - script-typeface
+  - script-programming
 license: CC-BY-4.0
 tags:
   - writing-systems-scripts
@@ -40,7 +42,7 @@ tags:
 # Script
 
 {% hint style="info" %}
-This is the writing-systems sense of "script." For the type-design classification, see [Script (typeface)](../../design-terms/typography/script-typeface.md); the computing sense (a program) is out of scope in this glossary. A script applied to one [language](../linguistics/language.md) with its spelling and punctuation rules is a [writing system](writing-system.md).
+This is the writing-systems sense of "script." For the type-design classification, see [Script (typeface)](../../design-terms/typography/script-typeface.md); for the computing sense (a program), see [Script (programming)](../../programming-terms/script-programming.md). A script applied to one [language](../linguistics/language.md) with its spelling and punctuation rules is a [writing system](writing-system.md).
 {% endhint %}
 
 ## Definition
