@@ -3,7 +3,7 @@
 The parts that are the same for every kind of entry.
 The template for each kind says which sections it has and in what order; [the list is in the README](README.md).
 
-On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. They may also link a word that already stands there. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
+On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. They may also link a word that already stands there (Claude's reading). The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
 ## Two principles for the whole page
 
@@ -64,10 +64,10 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 #### Could somebody do it tomorrow?
 
 Sam, 2027-01-01, about the table on Readability: "what size are we choosing? Be specific. What is success criterion? "real" paragraph at "real" width? Compared to a fake paragraph and a fake width?"
-So each Do, bullet, numbered step and piece of advice, anywhere on a page, can be carried out from its own words. The points are Claude's proposal ([record 0046](../../adr-decisions/0046-advice-can-be-carried-out-from-its-own-row.md)):
+All of the rule is Claude's proposal from those words ([record 0046](../../adr-decisions/0046-advice-can-be-carried-out-from-its-own-row.md)). It is for each Do, bullet, step and piece of advice, anywhere on a page:
 
-- **It says what to do, how much, with which tool or setting, on which text, and how you see that it is done.** Or it links to the place that says so, which can be a section of the same page. Text higher up does not count without that link, because a reader may start at the table.
-- **Leave one of these out only when the row makes it plain.** "Align left" needs no tool, no amount and no sign that it is done. A sign can stand for the amount: "raise the line height until no mark is cut off".
+- **It says what to do, how much, with which tool or setting, on which text, and how you see that it is done.** Or it links to the place that says so, which can be a section of the same page. Text higher up counts only with that link.
+- **Leave one of these out only when the row makes it plain.** "Align left" needs no tool, no amount and no sign that it is done. Any other row that tells somebody to choose, set or change a value or a setting gives the amount, or links to it. Only "until", with what you then see, can stand for the amount: "raise the line height until no mark is cut off".
 - **Explain a special term in the row,** in a few words: "success criterion 1.4.12, a rule in the accessibility standard WCAG 2.2". A link alone is not an explanation.
 - **Name the thing in place of "real":** "a paragraph from your own help page", "the width of the card". The word can stay when the row shows what it means: "real words that have marks above or below, such as MẪU".
 - **Advice can stay general** when it says when to decide, what not to rely on or whom to ask, and why. Once it tells somebody to choose a value, set something or run a test, it needs the points above.

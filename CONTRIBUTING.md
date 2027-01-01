@@ -126,7 +126,7 @@ The pitfall practitioners actually hit.
 ### In practice          (deep entries only)
 What this means for the reader's work: connections to design tools, design tokens,
 accessibility, and language or script support. Somebody could do each point tomorrow, from
-its own words (proposed). Link a source that shows it, not just tells it.
+its own words or a link in them (proposed). Link a source that shows it, not just tells it.
 
 ***
 
