@@ -23,7 +23,7 @@ child_of: theme
 contrasts_with:
   - density
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,7 +84,7 @@ Supporting every breakpoint a framework offers. A framework is a ready-made set 
 | `responsive.font-size.body-md` | `1rem` (16px) | `1rem` (16px) |
 | `responsive.font-size.label-md` | `0.875rem` (14px) | `0.875rem` (14px) |
 
-The names start with `responsive` because that is where the switch happens. The [text style](../design-systems/text-style.md) page explains `display`, `statement`, `body` and `label`. The big sizes change at the breakpoint. The sizes for reading and for labels do not.
+The names start with `responsive` because that is where the switch happens. The [text style](../design-systems/text-style.md) page explains `display`, `statement`, `body` and `label`. The big sizes change at the breakpoint. The sizes for reading and for labels do not. [Readability](../typography/readability.md#future-friendly-approach-to-readability) shows how these sizes work together with the line height and the line length.
 
 Your product may need more than two. To find out, try this.
 
@@ -108,11 +108,12 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>To decide what changes at each width: what gets smaller, and what stays? (5)</summary>
+<summary>To decide what changes at each width: what gets smaller, and what stays? (6)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): WCAG 2.2 requires content that scrolls up and down to work at a width of 320 CSS pixels with no sideways scrolling, at Level AA, with some exceptions. A page zoomed to 400% can reach that width on a laptop
 * [Decision token](decision-token.md): named for how a value is meant to be used. A heading can use the same name on a phone and a laptop, and get another size at the breakpoint
 * [Density](density.md): how tight or roomy the spacing in an interface is. It is about how much somebody wants to see, and not about the size of the screen
+* [Readability](../typography/readability.md): how comfortably a reader moves through a block of text. Large headings can get smaller on a phone, while paragraphs keep their size
 * [Spacing](spacing.md): the empty space between things and inside them. It changes with the screen in some systems and not in others, so agree on it with your developers
 * [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button can stay the same size
 
@@ -134,9 +135,11 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Breakpoint</summary>
+<summary>Backlinks: 10 pages that link to Breakpoint</summary>
 
 **Design tokens (3):** [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
+
+**Typography (1):** [Readability](../typography/readability.md)
 
 **Design systems (5):** [Accessibility](../design-systems/accessibility.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 
