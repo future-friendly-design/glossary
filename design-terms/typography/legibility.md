@@ -54,7 +54,7 @@ Think of the last time you copied a parcel number from a screen and had to guess
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields. A language can need its own typeface too. Poppins has no ễ for Vietnamese, so a browser takes it from another font. That is a signal that your tokens may need a language theme.
 
 Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold such a zero. The steps are under "When two characters look alike".
 
@@ -72,7 +72,7 @@ Set the string in the real font, at the smallest size your text will appear. We 
 
 In the second line, `esa` and `eco` show whether small round letters still look different. In the last line, compare the "rn" in "turn" with the "m" in "tum". The groups do not have to be real words.
 
-Test real names too, such as Illia and Nguyễn. The font Poppins has no ễ, so a browser takes it from another font. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
+Test real names too, such as Illia and Nguyễn. [Font coverage](../../programming-terms/fonts/font-coverage.md) helps when a letter is missing.
 
 Other scripts have other shapes that are easy to confuse. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>16</sup> Beh ب has a single dot below the shared shape. Teh ت has two dots above it,<sup>17</sup> so the dots must stay clear when the text is small.
 
@@ -80,7 +80,7 @@ Write a test string for each script in your product, with somebody who reads it.
 
 #### When two characters look alike
 
-**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there. That is a signal that your tokens may need a language theme. The page on letter spacing says what to do in Figma.
+**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
 
 **If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
 
