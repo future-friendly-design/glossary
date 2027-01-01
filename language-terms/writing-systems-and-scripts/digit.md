@@ -159,7 +159,7 @@ This works for every set in the table above, and for other sets of ten digits. I
 
 * **In a search,** compare copies of both texts, and keep the names as people typed them.
 * **In a field,** use `type="text"`, or `type="tel"` for a phone number, because Chrome kept nothing of १२३४ with `type="number"`. Check the number after `plainDigits`, and not before, as the steps on the page about [full-width](../../programming-terms/text-in-software/full-width.md) show.
-* **For an amount,** the signs differ too: 1.234,50 in German is 1,234.50 in English. A free tool by Adobe, NumberParser, reads them with `new NumberParser(locale, { style: "currency", currency: "INR" }).parse(plainDigits(text))`.<sup>23</sup> In our test, it read prices in 23 locales, with and without the currency sign, and gave `NaN` ("not a number") for 12a, so that the form can refuse it. But it took 1.5 in German for 15. So show people the amount again before you save it.
+* **For an amount,** the signs differ too: 1.234,50 in German is 1,234.50 in English. A free tool by Adobe, NumberParser, reads them with `new NumberParser(locale, { style: "currency", currency: "INR" }).parse(plainDigits(text))`, with the currency of your prices in place of `INR`.<sup>23</sup> In our test, it read prices in 23 locales, with and without the currency sign, and gave `NaN` ("not a number") for 12a, so that the form can refuse it. But it took 1.5 in German for 15. So show people the amount again before you save it.
 
 ***
 
