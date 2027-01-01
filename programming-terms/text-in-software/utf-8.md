@@ -63,7 +63,7 @@ So the designer writes "20 grapheme clusters" beside the field, and asks a devel
 
 This is a place to start, and not a guarantee. For a limit below 8, ask for more, because one short word can go over it: राष्ट्र ("nation") is 2 clusters and 21 bytes. And 20 of the family emoji take 360 bytes. So the designer also writes the message that people see when a text is too long to save.
 
-These texts show whether the database has too little room. They are for a limit of 20. For a limit of 50, for example, repeat राष्ट्रीय, which is 3 clusters, 16 times, and the emoji 50 times. A developer saves each one and opens it again:
+These texts show whether the database has too little room. They are for a limit of 20. For another limit, repeat राष्ट्रीय, which is 3 clusters, as many times as fits in the limit, and the emoji as many times as the limit. For 50, that is 16 times and 50 times. A developer saves each one and opens it again:
 
 | Save this | What has to happen |
 | --- | --- |

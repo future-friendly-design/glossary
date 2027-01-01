@@ -34,7 +34,7 @@ tags:
 
 The Unicode Standard is the published specification that defines [Unicode](unicode.md), maintained by the Unicode Consortium.
 
-Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that é has the number `U+00E9`, shows an example of its shape, and says that "e" followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
+Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that é has the number `U+00E9`, shows an example of how the letter looks, and says that "e" followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
 
 It has four parts,<sup>1</sup> and each one answers another kind of question:
 
@@ -51,7 +51,7 @@ When a script is in the standard, people still cannot always write or read it on
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), the Unicode Standard is part of the rules behind your code and your fonts, and is related to the scripts that you support and to the devices that people use. It matters because a phone or a browser can be older than the characters that somebody types, or not have a font for them. So your team has to decide, for each script you support, whether to choose a font that people's devices already have, or to send one with your product. First look up the version that added the script, on the page of [supported scripts](https://www.unicode.org/standard/supported.html). The newer the version, the less you can rely on a device to have a font for the script. Then people see their own words, and not boxes.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), the Unicode Standard is part of the rules behind your code and your fonts, and is related to the scripts that you support and to the devices that people use. It matters because a phone or a browser can be older than the characters that somebody types, or not have a font for them. So your team has to decide, for each script you support, whether to choose a font that people's devices already have, or to send one with your product. Then people see their own words, and not boxes. To decide, look up the version that added the script, on the page of [supported scripts](https://www.unicode.org/standard/supported.html). The newer the version, the less you can rely on a device to have a font for the script.
 
 Say your product supports Mundari, a [language](../../language-terms/linguistics/language.md) of India. It is written in several scripts,<sup>6</sup> and one of them, Nag Mundari, came into Unicode with version 15.0, in September 2022.<sup>7</sup> So the team tests the devices. In December 2026, a designer opens a page with real words on a Mac. The Mac has a font for it, and Chrome shows the letters. Firefox shows boxes, on the same computer, also when the code names that font.<sup>8</sup> One box on one device that you support is enough to decide.
 

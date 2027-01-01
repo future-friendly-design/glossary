@@ -69,7 +69,7 @@ Say your team writes the specification of a message field. The designer lists th
 
 To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to end with the whole emoji, or with the whole emoji and then three dots. A 👍 can hide a mistake here, because it is only one character.
 
-The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask a developer what the server counts, and to make it count grapheme clusters too.
+The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask a developer to make the server count grapheme clusters too.
 
 ***
 
