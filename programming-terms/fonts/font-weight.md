@@ -21,7 +21,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,7 +45,7 @@ Font weight is how thick the strokes of a font are, from very thin to very heavy
 
 The strokes are the lines that a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md), such as a letter, is made of. They are not the outline that Figma calls a stroke. For example, regular and **bold** are two weights.
 
-A [typeface](typeface.md), also called a font family, may come in nine weights, or two, or only one. Each weight is usually a file of its own, a [font](font.md).<sup>2</sup> So a weight is not a setting that works on any text: the software needs a font that has it.
+A [typeface](typeface.md), which tools list as a font family, may come in nine weights, or two, or only one. Each weight is usually a file of its own, a [font](font.md).<sup>2</sup> So a weight is not a setting that works on any text: the software needs a font that has it.
 
 Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.md), the code that styles web pages. The usual numbers go from 100 to 900. In one font family, a bigger number should never look lighter than a smaller one.<sup>4</sup> These names often go with the numbers:<sup>5</sup>
 
@@ -89,24 +89,24 @@ A [variable font](variable-font.md) is one file that can hold a whole range of w
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), font weight is part of [typography](../../terms/typography.md), and is related to your [text styles](../../design-terms/design-systems/text-style.md) and to the fonts for each [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). It matters because a difference in weight can show people what is important, and that difference can disappear in a font with few weights. So your team has to decide how many steps of weight the system uses, so that the steps stay different in every font family. Then people can see what is important in each language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), font weight is part of [typography](../../terms/typography.md), and is related to your [text styles](../../design-terms/design-systems/text-style.md) and to the fonts for each [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). It matters because a difference in weight can show people what is important, and that difference can disappear in a font with few weights. One weight may not suit every language, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide how many steps of weight the system uses, so that the steps stay different in every font family. Then people can see what is important in each language.
 
 Say your product shows a list of messages in English. A message that nobody has opened is in medium, and the others are in regular. Then the product adds [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md). The Thai font that the designer chose has only regular and bold. So the browser shows medium as regular, and all messages look the same in Thai. No error appears.
 
 Your team can find this before the people who read Thai do:
 
 1. **List the weights that exist.** A designer asks a developer which font files the product loads for each script, and which weights each file has. The designer writes the list beside the text styles.
-2. **Compare the list with your steps.** Save each step as a number in a [design token](../../design-terms/design-token.md), a design decision with a name, because the names of weights differ. Then look at each font family. If it has no weight for one of your steps, that step will look like another one.
+2. **Compare the list with your steps.** Save each step as a number in a design token, because the names of weights differ. Then look at each font family. If it has no weight for one of your steps, that step will look like another one.
 3. **Decide what to do about that step.** The designer brings these choices to the team:
    * Choose another Thai font, one that has medium. Ask somebody who reads Thai whether the font is easy to read.
    * Use fewer steps in the whole system, such as only regular and bold.
    * Show the difference in a second way too, such as with a dot beside the message.
-   * Give the token another number for Thai. A weight that does not suit every language is a signal: it may need to live in a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. In the case above, medium becomes 700. Do this only if medium and bold may look the same in Thai.
-4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts, so the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. Only a step for which you chose the dot or another number may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on faux bold has a test for that.
+   * Give the token another number for Thai, in the language theme. In the case above, medium becomes 700. Do this only if medium and bold may look the same in Thai.
+4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on faux bold has a test for that.
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>14</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, the developer first checks that the page loads this weight of the Thai font, and that both texts have the same size. If so, look for a Thai font with strokes about as thick as those of your English font.
 
-This is the order when your team adds a script. Start with the list of weights in step 1. Then choose which files to load (the page on variable fonts), look for faked styles (the page on faux bold), and decide how the language shows titles and emphasis ([Faux italic](faux-italic.md)). When the rules for that language are in place, look for faked styles again.
+The list of weights in step 1 is one part of adding a language. The page on [font terms](README.md#when-you-add-a-language) has all the parts in order, such as choosing a typeface, and looking for a faked bold and a [faux italic](faux-italic.md), which is a faked slant.
 
 ***
 
@@ -165,9 +165,9 @@ This is the order when your team adds a script. Start with the list of weights i
 
 <details>
 
-<summary>Backlinks: 25 pages that link to Font weight</summary>
+<summary>Backlinks: 26 pages that link to Font weight</summary>
 
-**Font terms (9):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
+**Font terms (10):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
 **Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md)
 

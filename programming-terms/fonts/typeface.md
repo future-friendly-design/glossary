@@ -17,7 +17,7 @@ related:
   - typography
 child_of: typography
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -55,35 +55,35 @@ While it's tempting to use the terms font and typeface interchangeably, they are
 | What should our product look like? | The typeface. |
 | What do we hold a licence for? | The fonts. A licence is permission to use the font files.<sup>5</sup> |
 | What does a page download? | The font files. |
-| What does a [design token](../../design-terms/design-token.md) such as `font-family-body` hold? | The name of a typeface, or several names in order.<sup>6</sup> |
+| What does a [design token](../../design-terms/design-token.md), a named design decision such as `font-family-body`, hold? | The name of a typeface, or several names in order.<sup>6</sup> |
 | Where are the shapes for each language? | In the fonts.<sup>7</sup> |
 
 In Figma, a design tool, and in [CSS](../css.md), the code that styles web pages, you choose a typeface by its font family. Figma's help uses both words, and says that a font family is the collection of styles that make up a typeface.<sup>8</sup>
 
 A typeface often comes in several [weights](font-weight.md), such as regular and bold, and in more than one style, such as upright and italic.<sup>9</sup> Each combination is usually a font of its own.
 
-A typeface is drawn for particular scripts. Noto Sans has letters for Latin, and none for the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).<sup>10</sup> Even in a script that it was drawn for, a letter can be missing. Another typeface, Poppins, has every letter of English, but not the ễ that Vietnamese needs.<sup>11</sup>
+A typeface is drawn for particular scripts. Noto Sans has letters for Latin, and none for the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).<sup>10</sup> Even in a script that it was drawn for, a symbol or a [mark](../../language-terms/writing-systems-and-scripts/mark.md) can be missing. Another typeface, Poppins, has every letter of English, but not the ễ that Vietnamese needs.<sup>11</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a typeface is part of typography, and is related to the scripts of the languages you support and to your [text styles](../../design-terms/design-systems/text-style.md). It matters because the typeface gives your words their look, and it may have no design for one of your scripts. So your team has to decide which typeface gives each script its look. Then people see a look that your team chose, in every language of your product.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a typeface is part of typography, and is related to the scripts of the languages you support and to your [text styles](../../design-terms/design-systems/text-style.md). It matters because the typeface gives your words their look, and it may have no design for one of your scripts. One typeface may not suit every language, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your design tokens that changes with the active language. So your team has to decide which typeface gives each script its look. Then people see a look that your team chose, in every language of your product.
 
-Say your [brand](../../design-terms/design-tokens/brand.md) uses Poppins, and your product adds Arabic. Poppins has no Arabic letters,<sup>12</sup> so a designer looks for a second typeface that sits well beside it. Somebody who reads Arabic looks at real words in it, and says whether they are easy to read and fit the brand.
+Say your [brand](../../design-terms/design-tokens/brand.md) uses Poppins, and your product adds Arabic. Poppins has no Arabic letters,<sup>12</sup> so the browser would usually show them in another font, a [fallback font](fallback-font.md) that nobody chose. So a designer chooses one on purpose: a second typeface that sits well beside Poppins. Somebody who reads Arabic looks at real words in it, and says whether they are easy to read and fit the brand.
 
-Then the designer gives a developer the name of the new typeface, with the weights that the design uses, and the developer adds its fonts to the product. The token `font-family-body` keeps its name. The designer adds a [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) for Arabic, and in that theme the token holds the new typeface.
+Then the designer gives a developer the name of the new typeface, with the weights that the design uses, and the developer adds its fonts to the product. The token `font-family-body` keeps its name. In the language theme, the designer gives it the new typeface for Arabic. French can keep Poppins, if Poppins has every symbol and mark that French needs, such as the ç. So you do not always need a language theme: a language that needs another value is the signal for it.
 
-Arabic letters often need more room than Latin ones, so the designer checks the [line height](../../design-terms/typography/line-height.md) of each text style. If Arabic needs another value, that is a signal that line height may need to live in the theme for Arabic too. Arabic also runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so most of the layout of an Arabic page is mirrored.
+Arabic letters often need more room than Latin ones, so the designer checks the [line height](../../design-terms/typography/line-height.md) of each text style. If Arabic needs another value, line height may need to live in the language theme too. Arabic also runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md), so most of the layout of an Arabic page is mirrored.
 
 ### Common mistake
 
-**Choosing a typeface for one language, and assuming that it works for the others.** A typeface drawn only for the Latin script has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or Arabic text. Your team does not have to draw the missing letters: that is work for a type designer who knows how the script is written and read.<sup>13</sup> Look for a typeface that has them.
+**Choosing a typeface for one language, and assuming that it works for the others.** A typeface drawn only for the Latin script has nothing to offer [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) or Arabic text. Your team does not have to draw the missing symbols and marks: that is work for a type designer who knows how the script is written and read.<sup>13</sup>
 
 Italic can be missing too. Many scripts have no tradition of it, and fonts for Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) almost always come without one.<sup>14</sup> So if your team uses italic for emphasis, choose another way to show emphasis in those languages.
 
 ### In practice
 
 * **Choose a typeface for each script.** When your main typeface does not have a script, look for a companion with strokes about as thick, symbols that look about as big, and the same feeling, such as friendly or serious. Have someone who reads the language judge it in real words, because a person who cannot read it can only compare shapes. Simplified Chinese, Traditional Chinese, Japanese and Korean share characters, but their readers expect small differences in the shapes, so choose a typeface for each of the four.
-* **Then check it for each language.** A typeface can have a script and still lack a letter, as Poppins does for Vietnamese. If a letter is missing, choose another typeface for that language, or one for the whole product that has every letter. [Font coverage](font-coverage.md) shows how to check, and what to do for single names.
+* **Then check it for each language.** If a symbol or a mark is missing, as the ễ for Vietnamese is in Poppins, choose another typeface for that language, or one that has them all for the whole product. [Font coverage](font-coverage.md) shows how to check, and what to do for single names.
 * **Name the tokens your designs use by role, such as body text, and not by typeface.** `font-family-body` can keep its name when a theme gives it another typeface. The name `font-family-poppins` would then be wrong.
 * **Check the weights and styles before you rely on them.** Every font family has its own,<sup>15</sup> and your product can have fewer than Figma shows. So ask a developer which font files it loads. Where a bold or an italic has no file, software may fake it (see [faux bold](faux-bold.md) and [faux italic](faux-italic.md)).
 
@@ -102,11 +102,12 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 <details>
 
-<summary>To say what you mean: is it the design or the file? (5)</summary>
+<summary>To say what you mean: is it the design or the file? (6)</summary>
 
 * [CSS](../css.md): the code that styles web pages. The code calls a typeface a font family, so look for the property `font-family`
 * [Font](font.md): the file that carries the typeface into software. A licence is for the font files, and the look of a product comes from the typeface
 * [Glyph](glyph.md): the shape a font holds for a character. The typeface is the design that these shapes share
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface can have every letter of English and still lack a letter with two marks, such as the ễ
 * [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, so say which of the two you mean
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as the letter e. In this glossary, the word does not mean an icon or a logo. A typeface gives each symbol its look
 
@@ -145,7 +146,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 <summary>To change the typeface: what do you look at again? (6)</summary>
 
 * [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has numbers of its own, so a label that looked centred may not
-* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether l, I and 1 look alike, so check codes and passwords
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether "l", "I" and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
 * [Measure](../../design-terms/typography/measure.md): the length of a line. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic. When the new typeface is for one of them, most of the layout is mirrored too
@@ -155,11 +156,12 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 <details>
 
-<summary>To save your choice: where does the typeface go in the system? (5)</summary>
+<summary>To save your choice: where does the typeface go in the system? (6)</summary>
 
 * [Brand](../../design-terms/design-tokens/brand.md): can have a typeface of its own. That typeface is a choice for the scripts it was drawn for, so choose one for each other script
 * [Design system](../../design-terms/design-system.md): "we use this typeface" does not say which weights, styles and files, so write those down as well
 * [Design token](../../design-terms/design-token.md): a design decision with a name. A token called `font-family-body` can hold one typeface for English and another for Arabic, when a theme gives it a value for each
+* [Fallback font](fallback-font.md): the font software uses when yours has no shape for a character. If you choose no typeface for a script, people see that script in a fallback
 * [Text style](../../design-terms/design-systems/text-style.md): saves the typeface with its weight, size and line height. When the typeface changes, check the other three
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language or brand
 
@@ -167,9 +169,9 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 <details>
 
-<summary>Backlinks: 71 pages that link to Typeface</summary>
+<summary>Backlinks: 73 pages that link to Typeface</summary>
 
-**Font terms (10):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [Noto fonts](noto-fonts.md) · [Variable font](variable-font.md)
+**Font terms (12):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [Variable font](variable-font.md)
 
 **Writing systems & script terms (32):** [Abjad](../../language-terms/writing-systems-and-scripts/abjad.md) · [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Featural script](../../language-terms/writing-systems-and-scripts/featural-alphabet.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 

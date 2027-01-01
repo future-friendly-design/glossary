@@ -58,7 +58,7 @@ A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set 
 | Weight 700, from a font that goes from 300 to 600 | 600, the heaviest that the font has. Nothing is faked |
 | Weight 700, from a font that goes from 300 to 500 | 500, thickened by the browser: faux bold |
 | Italic, from a font with no italic and no slant | [Faux italic](faux-italic.md): the upright shapes, slanted by the browser |
-| Text in a script that the font does not have | Another font, called a [fallback font](fallback-font.md), with weights of its own |
+| Text in a script that the font does not have | Usually another font, called a [fallback font](fallback-font.md), with weights of its own |
 
 The first two rows differ because the browser thickens only a weight below 600. The page on font weight has the whole rule.
 
@@ -80,7 +80,7 @@ A variable font can suit a system where typography is part of the visual identit
 
 Say your product is in English and Arabic, and a developer suggests a variable font. The designer and the developer answer four questions together:
 
-1. **How many weights do we use from each font family?** The designer counts them in the [text styles](../../design-terms/design-systems/text-style.md). Count each family by itself. Regular and bold in an English family and in an Arabic family is two and two, and not four. With one or two, standard fonts are often smaller. With three or more, the variable font usually is. The developer compares the sizes of the files that the product would load.
+1. **How many weights do we use from each font family?** The designer counts them in the [text styles](../../design-terms/design-systems/text-style.md). Count each family by itself. Regular and bold in an English family and in an Arabic family is two and two, and not four. With one or two, standard fonts are often smaller. With three or more, the variable font usually is. The developer compares the sizes of the files that the product would load, after any [font subsetting](font-subsetting.md), which makes a smaller copy of a file.
 2. **Does the file have our scripts and our languages?** A variable font covers only the [characters](../text-in-software/character.md) that somebody drew, like any other font. If it has no Arabic, you need a second font for Arabic, variable or not. [Font coverage](font-coverage.md) shows how to check.
 3. **Does it have the range and the italic that we need?** The developer opens a page that uses the font in Firefox. In the developer tools, the Fonts tab shows its axes.<sup>13</sup> If the italic is a second variable font, the developer adds its size.
 4. **What does the font for the other script do with our numbers?** Say the English text uses 550, and the Arabic font has only 400 and 700. Above 500, the browser goes up to the next heavier weight, so it shows the Arabic text in 700.<sup>14</sup> Then the English is a little heavier than medium, and the Arabic beside it is bold. The designer can use a number that both fonts have, such as 400 or 700, or look for an Arabic font that has 550 too. A third way is a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language: there, Arabic gets a number of its own.
@@ -90,7 +90,7 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 ### In your tools and code
 
 * **In Figma:** a variable font has a Variable tab in the type settings, with a slider for each axis.<sup>15</sup>
-* **In [CSS](../css.md),** the code that styles web pages: the font is loaded with a rule called `@font-face`. A developer can cause a faux bold there by mistake. When 400 is the only weight in such rules, the browser fakes 700, although the font has it. So the developer writes the whole range there, such as `font-weight: 100 900`, or adds a rule for each weight that you use.<sup>16</sup> To show a text in 550, the developer writes `font-weight: 550` in the rule for that text.<sup>17</sup>
+* **In [CSS](../css.md),** the code that styles web pages: the font is loaded with a rule called `@font-face`. A developer can cause a faux bold there by mistake. If this rule names only 400, the browser fakes the bold, although the real bold is in the file. So the developer writes the whole range there, such as `font-weight: 100 900`, or adds a rule for each weight that you use.<sup>16</sup> To show a text in 550, the developer writes `font-weight: 550` in the rule for that text.<sup>17</sup>
 
 ***
 
@@ -106,9 +106,10 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 
 <details>
 
-<summary>To decide on a variable font: what does it give that ordinary fonts do not? (3)</summary>
+<summary>To decide on a variable font: what does it give that ordinary fonts do not? (4)</summary>
 
 * [Faux bold](faux-bold.md): bold that software imitates by thickening the regular shapes. The bold in a variable font comes from the type designer's own drawings
+* [Font subsetting](font-subsetting.md): making a smaller copy of a font file. Compare a variable font with standard fonts after the cut, because people download the copies
 * [Font weight](font-weight.md): how thick the strokes are. In a variable font it can be any number inside the range, such as 550
 * [Typography](../../terms/typography.md): a variable font gives finer control over the look of text, which helps most when typography is part of what people recognize
 
@@ -143,9 +144,9 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Variable font</summary>
+<summary>Backlinks: 8 pages that link to Variable font</summary>
 
-**Font terms (6):** [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font weight](font-weight.md) · [OpenType](opentype.md) · [Typeface](typeface.md)
+**Font terms (7):** [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [OpenType](opentype.md) · [Typeface](typeface.md)
 
 **Design systems (1):** [Variation](../../design-terms/design-systems/variation.md)
 

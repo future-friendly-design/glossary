@@ -19,7 +19,7 @@ related:
   - unicode-standard
 child_of: font
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,17 +89,17 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Look for an SIL font when one of these is true:
 
-* Your font lacks a letter that the language needs, or Noto has no family for the script. For Kirat Rai, Google Fonts had no Noto family on 30 December 2026, and it had Kanchenjunga.<sup>39</sup>
+* Your font lacks a symbol or a mark that the language needs, or Noto has no family for the script. For Kirat Rai, Google Fonts had no Noto family on 30 December 2026, and it had Kanchenjunga.<sup>39</sup>
 * A reader says that the shapes in your font are not the ones that people use.
 * The text is for people who are learning to read.
 
 Say your product adds Cree, for people who live near James Bay in Canada. The designer shows a page in Noto Sans Canadian Aboriginal to somebody who reads Cree there. This reader can read every word, and says that the shapes are not the ones that their community is used to. Now your team takes five steps:
 
-1. **Look for a font.** The designer searches for "Cree" on SIL's page, and finds BJCree. If SIL has nothing for your script or language, search on Google Fonts, and ask the people who write the language which fonts they use. If a font lacks one letter, you can ask its makers to add it. SIL takes such requests, and does not promise to follow them.<sup>40</sup>
+1. **Look for a font.** The designer searches for "Cree" on SIL's page, and finds BJCree. If SIL has nothing for your script or language, search on Google Fonts, and ask the people who write the language which fonts they use. If a font lacks one symbol, you can ask its makers to add it. SIL takes such requests, and does not promise to follow them.<sup>40</sup>
 2. **Compare the two fonts with the reader.** The designer shows the same real text from the product in both. Is every word written the way you expect? Which shapes do you know? The designer and the reader choose together. If the reader prefers the Noto font, keep that one.
 3. **Take the files from SIL.** The developer downloads the font from its page at SIL. The files for the web are in the same package.<sup>41</sup> Google Fonts has some SIL fonts too, and SIL warns that those copies may have fewer characters, and may not support some languages properly.<sup>42</sup> If you use such a copy, show that copy to the reader.
-4. **Keep the licence with the files.** The developer puts the file `OFL.txt` beside the font files. This matters most for a smaller copy, which is called [font subsetting](font-subsetting.md): the tool fontTools took the licence text out of the copy in our test.<sup>43</sup> For such a copy, look at the lines about copyright too, at the top of `OFL.txt`. If they say "with Reserved Font Name", the words after that must not be used in the name of the copy. For Charis, they are "Charis" and "SIL". For BJCree, those lines reserved no name on 30 December 2026.<sup>44</sup> The developer writes the new name into the font file, and into the [CSS](../css.md), the code that styles web pages.
-5. **Add the font to the list for that language.** [Fallback font](fallback-font.md) explains the list. The name in the list has to be the name under which the page loads the font: Google Fonts still says "Charis SIL", and a page that asked for "Charis" got another font.<sup>45</sup> So check under Rendered Fonts, as in step 5 on the page about Noto fonts. Then look at the finished page with the reader. [Font coverage](font-coverage.md) shows how to test real words.
+4. **Keep the licence with the files.** The developer puts the file `OFL.txt` beside the font files. This matters most for a smaller copy, which is called [font subsetting](font-subsetting.md): the tool fontTools took the licence text out of the copy in our test.<sup>43</sup> For such a copy, look at the lines about copyright too, at the top of `OFL.txt`. If they say "with Reserved Font Name", give the copy a name without the words that come after it. For Charis, they are "Charis" and "SIL". For BJCree, those lines reserved no name on 30 December 2026.<sup>44</sup> The developer writes the new name into the font file, and into the [CSS](../css.md), the code that styles web pages.
+5. **Add the font to the list for that language.** [Fallback font](fallback-font.md) explains the list. Use the same name in the list as in the code that loads the font: Google Fonts still says "Charis SIL", and a page that asked for "Charis" got another font.<sup>45</sup> So check under Rendered Fonts, as in step 5 on the page about Noto fonts. Then look at the finished page with the reader. [Font coverage](font-coverage.md) shows how to test real words.
 
 ***
 

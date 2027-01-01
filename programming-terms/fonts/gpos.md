@@ -15,7 +15,7 @@ related:
   - text-shaping
 child_of: opentype
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,7 +51,7 @@ In a horizontal line, placing is often simple: place a glyph, move along by its 
 | A mark above or below a letter | The Arabic vowel marks in بَ (ba), بِ (bi) and بُ (bu)<sup>4</sup> | The mark floats beside the letter, or touches it |
 | A mark on another mark | The two marks of the Vietnamese ế, in a font that builds it from parts. The upper mark is a [tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md)<sup>5</sup> | The two marks touch |
 | The dots of a letter, in a font that keeps each dot as a glyph of its own | The dot of ب in Noto Sans Arabic<sup>6</sup> | The dot moves away from its letter, also in a word with no vowel marks |
-| Two letters with a gap between them | `A` beside `V` | The pair looks too far apart. Closing the gap is called [kerning](../../design-terms/typography/kerning.md)<sup>7</sup> |
+| Two letters with a gap between them | "A" beside "V" | The pair looks too far apart. Closing the gap is called [kerning](../../design-terms/typography/kerning.md)<sup>7</sup> |
 
 The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) scripts need this too, when an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is a glyph of its own.<sup>8</sup> For é, many fonts have one ready glyph, and then there is nothing to place.
 
@@ -63,7 +63,7 @@ Software should always place marks,<sup>11</sup> and people can switch kerning o
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), GPOS is part of the font files that your product loads, and is related to your [text styles](../../design-terms/design-systems/text-style.md) and to the marks in your [languages](../../language-terms/linguistics/language.md). It matters because a text style puts one font on many labels, and that font decides where the marks in all of them stand. So your team has to decide which words with marks a font has to pass, before a text style gets that font. Then people can read every word, with each mark where it belongs.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), GPOS is part of the font files that your product loads, and is related to your [text styles](../../design-terms/design-systems/text-style.md) and to the marks in your [languages](../../language-terms/linguistics/language.md). It matters because a text style puts one font on many labels, and the measurements in that font decide where the marks in all of them stand. So your team has to decide which words with marks a font has to pass, before a text style gets that font. Then people can read every word, with each mark where it belongs.
 
 Say your product is in Arabic, and the designer gives the text style for labels a new font. The labels look right, because everyday Arabic is usually written without its short vowel marks.<sup>13</sup> Later the product adds lessons for children, and those words have vowel marks. Now the marks hang beside their letters. The new font is the cause, and until now no label showed it.
 
@@ -78,10 +78,10 @@ So test the font before it goes into the text style. These words are a start:
 
 Then take four steps:
 
-1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: an Arabic letter has another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
-2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font, and its marks can look right. A font that is installed on the computer can stand in for your file too. Step 2 on the page about GSUB says how to see both.
+1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: most Arabic letters have another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
+2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font. Then the marks can look right, and nobody has tested your font. A font that is installed on the computer can stand in for your file too. Step 2 on the page about GSUB says how to see both.
 3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the real size. If a mark is cut off, the [line height](../../design-terms/typography/line-height.md) may be too small.
-4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes.
+4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes. The [typeface](typeface.md) (the design) may then need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
 
 Keep the words beside the text style, and use them again each time its font changes. A checker for [font coverage](font-coverage.md) cannot replace this test, because a font can have a glyph for every mark and still put the marks in the wrong place.
 
@@ -138,6 +138,15 @@ Keep the words beside the text style, and use them again each time its font chan
 * [OpenType features](opentype-features.md): named groups of instructions. The one called `kern` controls the kerning, and you can switch it off
 * [Shaping engine](../text-shaping-and-layout/shaping-engine.md): the software that reads the measurements and places the glyphs. When a mark is wrong in one tool only, look at the tool
 * [Text shaping](../text-shaping-and-layout/text-shaping.md): the whole step of picking and placing shapes. The placing is the last part of it
+
+</details>
+
+<details>
+
+<summary>To keep another font for one language: where do you save it? (2)</summary>
+
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can keep the old font for one language when the new one fails the test
+* [Typeface](typeface.md): the design that a font carries. Its page follows one case, from the choice to the token
 
 </details>
 
