@@ -35,7 +35,7 @@ You may meet the word measure in a guideline about typography, or in code. The U
 
 If we zoom out to look at a [design system](../design-system.md), measure is part of typography, and is related to [readability](readability.md), how comfortably a reader moves through a block of text, to the [components](../component.md) that hold paragraphs, such as a card or a dialog, and to the [typefaces](../../programming-terms/fonts/typeface.md) and [scripts](../../language-terms/writing-systems-and-scripts/script.md) (sets of symbols used to write languages) your product uses. It matters because in a very long line, it is easy to lose your place.<sup>4</sup> So your team has to decide how wide a block of text can get, and check that width again when the typeface or the script changes. Then people can find the start of the next line, also on a wide screen.
 
-Say the guideline of your [brand](../design-tokens/brand.md) asks for "a measure of 66 characters". First ask whether that is an average or a maximum. In advice about print, 66 is often the ideal length of a line,<sup>5</sup> and not a limit. In English, most lines end before the maximum, so for an average of 66, the maximum needs room for about 70. Somebody may want to type `66ch` in the CSS, but in our test in ten fonts, that had room for about 80 to 100.<sup>6</sup> [Line length](line-length.md#common-mistake) says why.
+Say the guideline of your [brand](../design-tokens/brand.md) asks for "a measure of 66 characters". First ask whether that is an average or a maximum. Often, 66 is given as the ideal length of a line,<sup>5</sup> and not as a limit. In English, most lines end before the maximum, so for an average of 66, the maximum needs room for about 70. Somebody may want to type `66ch` in the CSS, but in our test in ten fonts, that had room for about 80 to 100.<sup>6</sup> [Line length](line-length.md#common-mistake) says why.
 
 Your team finds the width with real text, and saves it as a [token](../design-token.md), a named design decision that tools and code share. For its name, choose the words that your team knows, such as `line-length-max`.
 
@@ -103,9 +103,9 @@ Change the width of a paragraph of body text until this sentence just fits on on
 
 <details>
 
-<summary>Backlinks: 4 pages that link to Measure</summary>
+<summary>Backlinks: 3 pages that link to Measure</summary>
 
-**Typography (3):** [Legibility](legibility.md) · [Line length](line-length.md) · [Readability](readability.md)
+**Typography (2):** [Line length](line-length.md) · [Readability](readability.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

@@ -191,7 +191,7 @@ If another string suits your text better, use it.
 
 <summary>To make a whole page easy to read: what is left when every character is clear? (2)</summary>
 
-* [Measure](measure.md): the length of a line. A paragraph with clear characters can still be tiring when its lines are too long
+* [Line length](line-length.md): how far a line runs. A paragraph with clear characters can still be tiring when its lines are too long
 * [Readability](readability.md): how comfortably a reader moves through a block of text. Clear characters help, and they are not enough
 
 </details>
