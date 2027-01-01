@@ -53,9 +53,9 @@ In [typography](../../terms/typography.md), figure styles are the different desi
 
 "Figure" is the word typographers use for a digit.<sup>2</sup> Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. The table describes the number 1867 in each style:
 
-| Style | What it is | In 1867 | Good for |
+| Style | What it is | In the number 1867 | Good for |
 | --- | --- | --- | --- |
-| Lining, a shape | Digits that line up at the top and bottom, usually at the height of capital letters, the [cap height](cap-height.md).<sup>3</sup> The name is about height, and not about columns. | All four digits are about equally tall. | Text in all capitals, such as "GATE 42"<sup>4</sup> |
+| Lining, a shape | Digits that line up at the top and bottom, usually at the height of capital letters, the [cap height](cap-height.md).<sup>3</sup> The name is about height, and not about columns. | All four digits are about equally tall. | Text in all capitals, such as GATE 42<sup>4</sup> |
 | Oldstyle, a shape | Digits designed to look more like lowercase letters.<sup>5</sup> | Usually, the 1 is short, the 8 and the 6 have an [ascender](ascender.md) that rises higher, and the 7 has a [descender](descender.md) that drops below the [baseline](baseline.md).<sup>6</sup> | The text of a paragraph<sup>7</sup> |
 | Tabular, a width | Every digit takes the same width,<sup>8</sup> so the digits line up in a column. | The 1 takes as much room as the 8. | Columns of numbers<sup>9</sup> |
 | Proportional, a width | Each digit takes a width that suits its own shape.<sup>10</sup> | The 1 usually takes less room than the 8. | The text of a paragraph, where it tends to look more even<sup>11</sup> |
