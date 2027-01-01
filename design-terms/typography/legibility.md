@@ -157,9 +157,9 @@ When the typeface changes, start again.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Legibility</summary>
+<summary>Backlinks: 10 pages that link to Legibility</summary>
 
-**Typography (5):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
+**Typography (6):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (3):** [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

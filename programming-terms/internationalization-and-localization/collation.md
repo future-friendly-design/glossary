@@ -13,7 +13,7 @@ summary: Collation is the set of rules that software follows to put text in orde
 related: [locale, icu, cldr, localization, internationalization]
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Collator (MDN)"
@@ -39,18 +39,18 @@ For example, here are six names, in the order of three languages:
 | Danish | Anna, Olle, Zlatan, Ärla, Örjan, Åsa |
 | German | Anna, Ärla, Åsa, Olle, Örjan, Zlatan |
 
-In Swedish, å, ä and ö are letters of their own, and they come after z.<sup>2</sup> In German, ä is usually sorted with a.<sup>3</sup> English gives the same order here.<sup>4</sup> Each list is right for the people who read that [language](../../language-terms/linguistics/language.md).
+In Swedish, å, ä and ö are letters of their own, and they come after "z".<sup>2</sup> In German, ä is usually sorted with "a".<sup>3</sup> English gives the same order here.<sup>4</sup> Each list is right for the people who read that [language](../../language-terms/linguistics/language.md).
 
 Other things change the order too:
 
 | What changes it | Example |
 | --- | --- |
 | What the list is for | In a German phone book, Öl ("oil") comes before Ofen ("oven"). In a dictionary, it comes after<sup>5</sup> |
-| Which set of rules somebody chooses | Spanish has an optional set, called traditional, that puts words with ch after all the others with c<sup>6</sup> |
+| Which set of rules somebody chooses | Spanish has an optional set, called traditional, that puts words with "ch" after all the others with "c"<sup>6</sup> |
 | Sound or shape | [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) can be sorted by how they are said, or by how they are drawn<sup>7</sup> |
 | Which part of a name counts | People in Thailand and Iceland expect a list by given name, and not by family name<sup>8</sup> |
 
-Letters down the side of a long list let people jump to a part of it. This index depends on the language too:
+An index down the side of a long list lets people jump to a part of it. It depends on the language too:
 
 <figure><img src="../../.gitbook/assets/collation-two-lists.png" alt="Two lists of contacts. In the Swedish one, the headings are A, O, Z, Å, Ä and Ö, and the letters down the side go from A to Z, followed by Å, Ä and Ö. A last group, marked with three dots, has the name Иван. In the Japanese one, the headings are あ, さ, た and や, and the side has ten symbols. Each Japanese name has small symbols beside it. A last group, No reading yet, has one name without them."><figcaption><p>A drawing of two lists of contacts. The small symbols beside a Japanese name are its reading: they write down how the name is said. Two groups at the end are for names that fit nowhere else.</p></figcaption></figure>
 
@@ -73,11 +73,11 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a list of contacts in English, with a button "A to Z". It adds Swedish and Japanese. The team takes these steps:
 
-1. **Follow the person who reads the list,** and not the names, and not always the language of the product. The order is the one on the page about locale: first the language that this person chose in your product, and otherwise the one of the phone or browser. Say your product is only in German, and a customer has a browser in Danish. Then the list is in Danish order, with Åse at the end and Å at the side.<sup>13</sup> German with the region Denmark still puts Åse under A. For such readers, offer the order as a setting, as a Mac does for Japanese.<sup>14</sup> The designer writes this in the specification, and the developer gives the whole locale to the code that sorts and to the index. The region can matter: French in Canada has another order for accents than French in France.
-2. **Add a field for the reading of a Japanese name,** which is how the name is said, written in [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) or [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), two scripts of Japanese. The usual characters do not show it: the family name 東海林 can be Tōkairin or Shōji. W3C, the group that writes web standards, says that a form needs this field for sorting.<sup>15</sup> If your form has two fields for a name, each one gets a reading. In a sign-up form, people type their own. Somebody who adds another person may not know it, so the field can stay empty. Japanese names without a reading, also the ones that you already have, stand in a group "No reading yet" at the end. Whoever knows the person can fill it in later. Do not let software guess ([phoneme](../../language-terms/linguistics/phoneme.md)).
+1. **Follow the person who reads the list,** and not the names, and not always the language of the product. The page about locale helps you choose where the product learns their language, such as from their choice in your product, and without one, from the phone or browser. Say your product is only in German, and a customer has a browser in Danish. Then the list is in Danish order, with Åse at the end.<sup>13</sup> German with the region Denmark still puts Åse under A. For such readers, offer the order as a setting, as a Mac does for Japanese.<sup>14</sup> The designer writes this in the specification, and the developer gives the whole locale to the code that sorts and to the index. The region can matter: French in Canada has another order for accents than French in France.
+2. **Add a field for the reading of a Japanese name,** which is how the name is said, written in [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) or [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), two scripts of Japanese. The usual characters (kanji) do not show it: the family name 東海林 can be Tōkairin or Shōji. W3C, the group that writes web standards, says that a form needs this field for sorting.<sup>15</sup> If your form has two fields for a name, each one gets a reading. In a sign-up form, people type their own. Somebody who adds another person may not know it, so the field can stay empty. Japanese names without a reading, also the ones that you already have, stand in a group "No reading yet" at the end. Whoever knows the person can fill it in later. Do not let software guess ([phoneme](../../language-terms/linguistics/phoneme.md)).
 3. **Draw the index for each language,** from the table above. In Arabic, it stands on the other side, because the layout is mirrored ([text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)). The developer can build it with [ICU](icu.md), ready-made code.<sup>16</sup> The page on [graphemes](../text-in-software/grapheme.md) shows how to check the headings with a reader.
-4. **Decide where names in another script go.** The rules have an order for them: in Swedish, the Russian name Иван (Ivan) comes after Ö, and in Japanese, Anna comes before the Japanese names.<sup>17</sup> They have no letter at the side. If many of your contacts have names in one other script, add the letters of that script to the index. Otherwise, one group "…" is enough.
-5. **Change the button.** In Swedish, the last letter is Ö, and many scripts have no A. "A to Z" fits only some languages in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Write what the list is sorted by, such as "Name".
+4. **Decide where names in another script go.** The rules have an order for them: in Swedish, the Russian name Иван (Ivan) comes after Ö, and in Arabic, Anna comes after the Arabic names.<sup>17</sup> They have no place in the index. If many of your contacts have names in one other script, add the index of that script. Otherwise, one group with the heading "…" is enough.
+5. **Change the button.** In Swedish, the last letter is Ö, and many scripts have no "A". "A to Z" fits only some languages in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Write what the list is sorted by, such as "Name".
 6. **Test it.** The developer adds these names, with the reading for the Japanese ones: Zlatan, 東海林 (しょうじ), Örjan, 佐藤 (さとう), de Vries, Åsa, Иван, Anna, 青木 (あおき), Ärla. The designer opens the list in each language, and compares:
 
    | Language | The order<sup>17</sup> |
@@ -85,7 +85,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
    | Swedish | Anna, de Vries, Zlatan, Åsa, Ärla, Örjan, Иван, 青木, 佐藤, 東海林 |
    | Japanese | Anna, Ärla, Åsa, de Vries, Örjan, Zlatan, 青木, 佐藤, 東海林, Иван |
 
-   The developer finds the cause of a difference. These are the usual ones:
+   The developer finds the cause of a difference, usually one of these:
 
    * Åsa is near Anna in the Swedish list: the code that sorts did not get the language.
    * De Vries is after Zlatan: the list is sorted by the numbers that the computer stores for each [character](../text-in-software/character.md), and no language does that.<sup>18</sup>
@@ -95,7 +95,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
 ### Common mistake
 
-**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time. The browser does the same, with no error, when it has no rules for a language, as Chrome 159 has none for Icelandic. So the developer asks it with `Intl.Collator.supportedLocalesOf`, and sorts with ICU when the answer is empty.<sup>20</sup> For some languages, such as Plains Cree, CLDR has no order either. Then somebody who reads the language says whether the general order is right.
+**Sorting without naming the language.** Then the browser uses its own language, also when the person chose another one in your product. In our test, a page marked as Swedish still had Åsa beside Anna, because the browser was in English.<sup>19</sup> In a Swedish browser, the same list looks right, so your Swedish tester may not see the mistake. The developer names the locale each time. The browser also uses its own language, with no error, when it has no rules for the one you name, as Chrome 159 has none for Icelandic. So the developer asks it with `Intl.Collator.supportedLocalesOf`, and sorts with ICU when the answer is empty.<sup>20</sup> For some languages, such as Plains Cree, CLDR has no order either. Then somebody who reads the language says whether the general order is right.
 
 ***
 
@@ -114,9 +114,9 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 <summary>To choose the order of a list: whose rules does it follow? (6)</summary>
 
 * [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and two languages with the same alphabet can order it differently
-* [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give `ch` a place of its own
+* [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give "ch" a place of its own
 * [ICU](icu.md): ready-made code that sorts by the rules in CLDR, and can make the letters down the side. A browser sorts with such rules too, but Chrome 159 and Firefox 162 did not offer these letters
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts `ä` after `z` and German can put it with `a`, so the same names can come in another order
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts ä after "z" and German can put it with "a", so the same names can come in another order
 * [Locale](locale.md): a code for a language, and often a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's. Give the region too: `fr-CA` sorts accents in another order than `fr`
 * [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 
@@ -140,11 +140,11 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
 <summary>To build the list: what happens when nobody chooses the rules? (6)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts `de Vries` after `Zlatan`, which is not the order of any language
+* [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts "de Vries" after "Zlatan", which is not the order of any language
 * [Component](../../design-terms/component.md): a reusable piece of an interface. In the specification of each one that sorts, such as a table, say whose order it follows, and if it sorts like a dictionary or like a phone book
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for sorted lists there, because somebody who does not see a name in its usual place may think that it is missing
 * [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. The headings of a list go by it: Slovak has a heading CH after H, and code that takes the first character gives C
-* [Normalization](../text-in-software/normalization.md): turning text that is stored in two ways into one form. A search that ignores accents is a separate step, and the rules of the language say whether `Asa` may find `Åsa`
+* [Normalization](../text-in-software/normalization.md): turning text that is stored in two ways into one form. A search that ignores accents is a separate step, and the rules of the language say whether "Asa" may find "Åsa"
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way a script runs. When the page runs from right to left, the index moves to the other side, so place it by start and end
 
 </details>
@@ -184,7 +184,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 14. "Click the "List sort order" pop-up menu, then choose a sort order" - Choose a sort order for lists in Japanese on Mac, Apple Support, read 30 December 2026 [https://support.apple.com/guide/japanese-input-method/choose-a-sort-order-for-lists-in-japanese-jpim60d0de04/mac](https://support.apple.com/guide/japanese-input-method/choose-a-sort-order-for-lists-in-japanese-jpim60d0de04/mac)
 15. "for sorting Japanese names you will need an additional field for them to type how their name is pronounced, since you can't always tell how to pronounce it from the ideographic characters" and "Japanese people will commonly provide a phonetic version of their name" - Personal names around the world, W3C Internationalization [https://www.w3.org/International/questions/qa-personal-names](https://www.w3.org/International/questions/qa-personal-names)
 16. "AlphabeticIndex supports the creation of a UI index appropriate for a given language" - Class AlphabeticIndex, ICU4J 79 [https://unicode-org.github.io/icu-docs/apidoc/released/icu4j/com/ibm/icu/text/AlphabeticIndex.html](https://unicode-org.github.io/icu-docs/apidoc/released/icu4j/com/ibm/icu/text/AlphabeticIndex.html). In our test, December 2026, Chrome 159 and Firefox 162 had no such part for websites. The same page says about a second alphabet: "it is a good idea to call addLabels(ULocale.English)", when many names have Latin letters
-17. Our test, December 2026, in Chrome 159 and Firefox 162, with `Intl.Collator` for `sv` and `ja`. The Japanese names were sorted by their reading. `tr` put Ceren before Çağla, and `en` put Çağla first. For the groups at the side: "There are special buckets for before the first character, between buckets of different scripts, and after the last bucket" - Unicode Technical Standard #35, version 49, Part 5: Collation, Index Characters [https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html)
+17. Our tests, December 2026 and January 2027, in Chrome 159 and Firefox 162, with `Intl.Collator` for `sv`, `ja`, `tr`, `en` and `ar`. The Japanese names were sorted by their reading. `tr` put Ceren before Çağla, and `en` put Çağla first. For `ar`, names in Arabic came before Anna, as the rules say: "reorder Arab" - CLDR 49.1, common/collation/ar.xml [https://github.com/unicode-org/cldr/blob/release-49-1/common/collation/ar.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/collation/ar.xml). For the groups at the side: "There are special buckets for before the first character, between buckets of different scripts, and after the last bucket" - Unicode Technical Standard #35, version 49, Part 5: Collation, Index Characters [https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html)
 18. "it is not even possible to arrange the encoding for characters so that simple binary string comparison produces the desired collation order for any particular language" - Unicode Technical Standard #10: Unicode Collation Algorithm, version 18.0.0, section 1.1.1 [https://www.unicode.org/reports/tr10/tr10-55.html](https://www.unicode.org/reports/tr10/tr10-55.html)
 19. "The runtime's default locale is used when undefined is passed" - Intl.Collator() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/Collator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/Collator). Our test, December 2026, in Chrome 159 and Firefox 162, both set to English: a page with `lang="sv"`, sorted with `localeCompare` and no language
 20. "returns an array containing those of the provided locales that are supported in collation without having to fall back to the runtime's default locale" - Intl.Collator.supportedLocalesOf(), MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/supportedLocalesOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Collator/supportedLocalesOf). Our test, December 2026: the answer was empty in Chrome 159 for Icelandic, Azerbaijani, Welsh and Georgian, among others, and Chrome sorted Icelandic names as in English. Firefox 162 had rules for these four

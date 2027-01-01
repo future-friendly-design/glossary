@@ -23,7 +23,7 @@ child_of: internationalization
 contrasts_with:
   - cldr
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,7 +81,7 @@ This is what the forms look like for "hours":
 
 <figure><img src="../../.gitbook/assets/icu-hours-in-arabic.png" alt="Two rows of six labels, for 0, 1, 2, 3, 11 and 100 hours. In English, only 1 hour has another word, and every label has a number. In Arabic, the labels for 1 and 2 are a single word each, with no number, and the label for 3 has another word than the ones for 0, 11 and 100."><figcaption><p>Hours in English and in Arabic, with the name of the form below each one. In Arabic, 1 and 2 have no digit at all. Chrome 159 on a Mac, December 2026. Firefox 162 wrote the same.</p></figcaption></figure>
 
-A newer way to write messages, MessageFormat 2.0, has been stable in CLDR since March 2025.<sup>10</sup> In ICU, parts of it are still a preview.<sup>11</sup> The message then looks different, and the forms are the same.<sup>12</sup>
+A newer way to write messages, MessageFormat 2.0, has been stable in CLDR since March 2025.<sup>10</sup> In ICU, parts of it are still a preview.<sup>11</sup> A message written in it looks different, and the forms are the same.<sup>12</sup>
 
 ICU is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>13</sup>
 
@@ -95,13 +95,13 @@ Say your cart has a label, "3 items in your cart", and the product adds French a
 2. **Send it as one message.** The developer puts all the versions into one message. Then one translator sees them together, and can move the number to another place in the sentence.<sup>14</sup> The writer adds a note: what is counted, and where people see it.
 3. **Translate every form.** The translator writes as many forms as the language has, and not as many as English. Some translation tools can fill in the right number of forms. In Crowdin, its help page says, the translator clicks "Copy Source" for this.<sup>15</sup> The developer checks this before the work starts, in the tool that your translators use.
 4. **Draw one component, with one place for the whole sentence.** The designer does not put the number in a box of its own, because in Arabic it can be missing. The designer draws the longest version, and the one for an empty cart. The page on [text expansion](text-expansion.md) says how much room to leave.
-5. **Test the numbers.** CLDR has a [list of the forms of each language](https://www.unicode.org/cldr/charts/49/supplemental/language_plural_rules.html), with the numbers that use each one. For each form under "cardinal", the developer shows the label with the first two whole numbers, and with one above 20 if there is one.<sup>16</sup> Leave out numbers that your product never shows, such as 1,000,000, and add 1.5 if it has halves. Somebody who reads the language says whether each sentence is right.
+5. **Test the numbers.** CLDR has a [list of the forms of each language](https://www.unicode.org/cldr/charts/49/supplemental/language_plural_rules.html), with the numbers that use each one. Under "cardinal" (numbers for counting), the developer shows the label with the first two whole numbers of each form, and with one above 20 if there is one.<sup>16</sup> Leave out numbers that your product never shows, such as 1,000,000, and add 1.5 if it has halves. Somebody who reads the language says whether each sentence is right.
 
 If a form is missing, ICU uses `other`, and no error appears. In our test, an Arabic message with only `one` and `other` gave the wrong form for 2 and for 3.<sup>17</sup> So a test with only 1 and 100 finds nothing.
 
 ### Common mistake
 
-**Asking in the code whether the number is 1.** Many products have a rule such as "if the number is 1, show `hour`, and otherwise show `hours`". It is right in English. In French, 0 takes the same form as 1: "0 heure", and not "0 heures".<sup>18</sup> In Arabic, the rule finds two of the six forms. The number belongs in the message, where the translator can write each form. For the same reason, write the form `one` there, and not `=1`. The form `one` is for 0 and 1 in French, and `=1` is only for 1.<sup>19</sup> Use the equals sign only for a sentence that is different, as for the empty cart.
+**Asking in the code whether the number is 1.** Many products have a rule such as this: if the number is 1, show "hour", and otherwise show "hours". It is right in English. In French, 0 takes the same form as 1: "0 heure", and not "0 heures".<sup>18</sup> In Arabic, the rule finds two of the six forms. The number belongs in the message, where the translator can write each form. For the same reason, write the form `one` there, and not `=1`. The form `one` is for 0, 1 and 1.5 in French, and `=1` is only for 1.<sup>19</sup> Use the equals sign only for a sentence that is different, as for the empty cart.
 
 ***
 
