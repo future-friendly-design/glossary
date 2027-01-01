@@ -110,7 +110,7 @@ Check the whole [writing system](writing-system.md), not just the fact that it i
 
 <summary>To choose a font: does it have everything the script needs? (4)</summary>
 
-* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a letter. A language can add many to an alphabet, as in the Vietnamese `ế`
+* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a letter. A language can add many to an alphabet, as in the Vietnamese ế
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. "Supports Latin" is not enough: check every language you support, because each can add letters
 * [Mark](mark.md): a symbol that is added to another symbol. Marks can be cut off when the line height was chosen for plain letters, so test letters that carry them
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One drawn for one alphabet may have nothing for another, so choose one for each script you support

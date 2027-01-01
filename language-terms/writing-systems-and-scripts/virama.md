@@ -46,7 +46,7 @@ tags:
 
 A virama is a mark in [Brahmic scripts](brahmic-scripts.md) that cancels the vowel sound built into a consonant.
 
-For example, in [Devanagari](devanagari.md) `क` (ka) plus a virama gives `क्` (a bare k); `क्` plus `त` (ta) then forms the conjunct `क्त` (kta).
+For example, in [Devanagari](devanagari.md) क (ka) plus a virama gives क् (a bare k); क् plus त (ta) then forms the conjunct क्त (kta).
 
 ### Why it matters in design systems
 
@@ -73,7 +73,7 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 
 * [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A virama removes that vowel and leaves only the consonant
 * [Brahmic scripts](brahmic-scripts.md): a family of related scripts, and many of them use a virama. In Tamil it usually stays visible as a dot, and in Devanagari it often joins two consonants
-* [Devanagari script](devanagari.md): a script where a virama can join consonants. `क` with a virama is `क्`, and adding `त` makes `क्त`
+* [Devanagari script](devanagari.md): a script where a virama can join consonants. क with a virama is क्, and adding त makes क्त
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A virama is the kind of mark that cancels a built-in vowel
 * [Matra](matra.md): a mark that changes the vowel built into a consonant to a different one. A virama removes that vowel and does not add another
 
@@ -86,8 +86,8 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Tools differ in how well they do it, so test a word with a virama early
 * [Conjunct](conjunct.md): a joined form of two or more consonants. In scripts such as Devanagari, a virama between two consonants asks software to make one
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Depending on the font, a virama may be a small visible stroke or disappear into a conjunct
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Devanagari, a virama after the consonant ra can lead to this, as in `कर्म`
-* [Reph](reph.md): a small hook that the consonant ra can become in some Indic scripts. In Devanagari `कर्म`, a virama is stored after the ra, but the reader sees only the hook
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Devanagari, a virama after the consonant ra can lead to this, as in कर्म
+* [Reph](reph.md): a small hook that the consonant ra can become in some Indic scripts. In Devanagari कर्म, a virama is stored after the ra, but the reader sees only the hook
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. The font can have a conjunct, but software has to act on the virama to show it
 
 </details>

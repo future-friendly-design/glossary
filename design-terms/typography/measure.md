@@ -108,7 +108,7 @@ Chinese, Japanese and Korean text is different, because its characters are usual
 * [Font](../../programming-terms/fonts/font.md): in CSS, `1ch` is the width of the zero in the font, so a width of `66ch` does not always mean 66 characters
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. In Thai text, a vowel mark above a consonant can add to the count, and not to the length of the line
 * [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Each one counts as a character in the measure
-* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts `é` as one character, and it can also count as two
+* [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. Software usually counts é as one character, and it can also count as two
 * [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md): in Thai text, it can add a character to the count, and adds nothing to the length of the line
 
 </details>

@@ -32,7 +32,7 @@ tags:
 
 A syllabary is a type of [script](script.md) where each symbol stands for a whole syllable rather than a single sound. Japanese hiragana and katakana are syllabaries,<sup>1</sup> and so is the Cherokee script that Sequoyah created.<sup>2</sup>
 
-For example, the hiragana `あ` (a) and `い` (i) are two separate, unrelated [symbols](symbol.md), one for each syllable.
+For example, the hiragana あ (a) and い (i) are two separate, unrelated [symbols](symbol.md), one for each syllable.
 
 Each symbol standing for a whole syllable is what sets a syllabary apart from an [alphabet](alphabet.md), which spells a syllable out of separate consonant and vowel letters.<sup>3</sup>
 
@@ -68,11 +68,11 @@ For a [design system](../../design-terms/design-system.md) the payoff is knowing
 * [Alphabet](alphabet.md): a type of script with separate letters for consonants and vowels. A syllabary has one symbol for the whole syllable
 * [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md): a syllabary where turning a symbol changes its vowel. Check the font for each language, because some need symbols beyond the common Cree set
 * [Hiragana script](hiragana.md): one of two syllabaries used to write Japanese. It is normally mixed with katakana and kanji, so choose a font that has all three
-* [Katakana script](katakana.md): one of two syllabaries used to write Japanese. It is used for words from other languages, such as `ハロー` ("hello"), and to make Japanese words stand out
+* [Katakana script](katakana.md): one of two syllabaries used to write Japanese. It is used for words from other languages, such as ハロー ("hello"), and to make Japanese words stand out
 * [Logographic](logographic.md): the type of script whose symbols stand for words or units of meaning. It needs thousands of symbols, so do not plan the font for a syllabary in the same way
 * [Mark](mark.md): a symbol that is added to another symbol. A syllabary can use marks too: in hiragana, one turns か (ka) into が (ga), so check that your font shows them
 * [Script](script.md): a set of symbols, marks and rules for writing. A syllabary is one type, and one language can use it together with other types
-* [Symbol](symbol.md): one visual element of a script. In a syllabary, each symbol stands for a whole syllable, so the Cherokee word `ᎣᏏᏲ` ("osiyo") has only three
+* [Symbol](symbol.md): one visual element of a script. In a syllabary, each symbol stands for a whole syllable, so the Cherokee word ᎣᏏᏲ ("osiyo") has only three
 
 </details>
 

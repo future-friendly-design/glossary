@@ -37,7 +37,7 @@ tags:
 
 The tsheg is a punctuation symbol used in Tibetan script to separate syllables.
 
-For example, the dot between the syllables in [Tibetan](tibetan-script.md) `བོད་ཡིག` is a tsheg.
+For example, the dot between the syllables in [Tibetan](tibetan-script.md) བོད་ཡིག is a tsheg.
 
 ### Why it matters in design systems
 

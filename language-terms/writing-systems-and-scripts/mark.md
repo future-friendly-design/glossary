@@ -47,14 +47,14 @@ While this glossary doesn't cover every mark for every script, here's the list o
 
 | Mark term                               | What it does                         |    Example   | Found in                                                                                            |
 | --------------------------------------- | ------------------------------------ | :----------: | --------------------------------------------------------------------------------------------------- |
-| [Diacritic](diacritic.md)               | changes a letter's sound or meaning  |   `e` → `é`  | [Latin script](latin-script.md)                                                                     |
-| [Tone mark](tone-mark.md)               | marks the tone of a syllable         |   `a` → `á`  | Vietnamese, Mandarin pinyin                                                                         |
-| Vowel mark                              | adds a vowel to a consonant          |  `क` → `कि`  | [Arabic](arabic-script.md) ([harakat](harakat.md)), [Devanagari](devanagari.md) ([matra](matra.md)) |
-| [Nukta](nukta.md)                       | changes a consonant's value          |  `क` → `क़`  | Devanagari                                                                                          |
-| [Virama](virama.md)                     | cancels a consonant's built-in vowel |  `क` → `क्`  | Devanagari                                                                                          |
+| [Diacritic](diacritic.md)               | changes a letter's sound or meaning  |   e → é  | [Latin script](latin-script.md)                                                                     |
+| [Tone mark](tone-mark.md)               | marks the tone of a syllable         |   a → á  | Vietnamese, Mandarin pinyin                                                                         |
+| Vowel mark                              | adds a vowel to a consonant          |  क → कि  | [Arabic](arabic-script.md) ([harakat](harakat.md)), [Devanagari](devanagari.md) ([matra](matra.md)) |
+| [Nukta](nukta.md)                       | changes a consonant's value          |  क → क़  | Devanagari                                                                                          |
+| [Virama](virama.md)                     | cancels a consonant's built-in vowel |  क → क्  | Devanagari                                                                                          |
 | [Punctuation mark](punctuation-mark.md) | structures text, a separate sense    | stands alone | most scripts                                                                                        |
 
-[Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) a unique number, groups marks a different way: not by what they do, but by how they sit on the base. A [combining mark](../../programming-terms/text-in-software/combining-mark.md) can be nonspacing, [spacing combining](../../programming-terms/text-in-software/spacing-combining-mark.md), or [enclosing](../../programming-terms/text-in-software/enclosing-mark.md).<sup>1</sup> An enclosing mark wraps all the way around, the way the keycap emoji `1️⃣` puts a box around the digit `1`.
+[Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) a unique number, groups marks a different way: not by what they do, but by how they sit on the base. A [combining mark](../../programming-terms/text-in-software/combining-mark.md) can be nonspacing, [spacing combining](../../programming-terms/text-in-software/spacing-combining-mark.md), or [enclosing](../../programming-terms/text-in-software/enclosing-mark.md).<sup>1</sup> An enclosing mark wraps all the way around, the way the keycap emoji 1️⃣ puts a box around the digit 1.
 
 ### Why it matters in design systems
 
@@ -70,7 +70,7 @@ So covering the marks in the font is necessary, not sufficient: the [shaping](..
 
 ### Common mistake
 
-This one is about software, not type. A computer can store the same accented letter in more than one way: `é` as a single character, or as the letter `e` plus a separate combining mark. On screen they look identical, but to the computer they are different, so two words a person reads as the same can fail to match: a search misses them, a "remove duplicates" step keeps both, a character count comes out wrong. The fix is [normalization](../../programming-terms/text-in-software/normalization.md): the computer rewrites the text into one standard form before it stores or compares it, so the two spellings become equal.<sup>3</sup> This is a storage decision, separate from whether the font draws the mark correctly.
+This one is about software, not type. A computer can store the same accented letter in more than one way: é as a single character, or as the letter "e" plus a separate combining mark. On screen they look identical, but to the computer they are different, so two words a person reads as the same can fail to match: a search misses them, a "remove duplicates" step keeps both, a character count comes out wrong. The fix is [normalization](../../programming-terms/text-in-software/normalization.md): the computer rewrites the text into one standard form before it stores or compares it, so the two spellings become equal.<sup>3</sup> This is a storage decision, separate from whether the font draws the mark correctly.
 
 ### In practice
 
@@ -90,16 +90,16 @@ This one is about software, not type. A computer can store the same accented let
 
 <summary>To see where it fits: what is it part of, and what kinds are there? (10)</summary>
 
-* [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning, such as the accent in `é`
+* [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning, such as the accent in é
 * [Harakat](harakat.md): the optional vowel marks of the Arabic script. They are written above and below the consonants to show short vowels
-* [Matra](matra.md): a mark added to a consonant in a Brahmic script to write its vowel, such as the one in `कि`
-* [Nukta](nukta.md): a dot-shaped mark below a consonant in many Indic scripts. This mark changes the sound, as in `क` and `क़`
+* [Matra](matra.md): a mark added to a consonant in a Brahmic script to write its vowel, such as the one in कि
+* [Nukta](nukta.md): a dot-shaped mark below a consonant in many Indic scripts. This mark changes the sound, as in क and क़
 * [Punctuation mark](punctuation-mark.md): a symbol that structures text, such as a comma. The name has the word "mark", but a punctuation mark stands alone
 * [Script](script.md): a set of symbols, marks and rules for writing. Marks are some of the visual elements that make up a script
 * [Script rules](script-rules.md): say how the symbols of a script behave, such as where a mark can be placed and how marks stack
 * [Symbol](symbol.md): one visual element of a script. A mark is a kind of symbol that changes or goes with another symbol
 * [Tone mark](tone-mark.md): a kind of diacritic. This mark shows the tone of a syllable, as in Vietnamese
-* [Virama](virama.md): a mark that cancels the vowel built into a consonant in Brahmic scripts, as in `क` and `क्`
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant in Brahmic scripts, as in क and क्
 
 </details>
 
@@ -139,8 +139,8 @@ This one is about software, not type. A computer can store the same accented let
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores and counts. A mark can count as a character of its own, so test character limits with accented text
 * [Code point](../../programming-terms/text-in-software/code-point.md): the number Unicode gives to a character. A letter with its accent can be stored as one code point or as two
 * [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. Many marks are stored this way, so cutting text by counting characters can remove a mark and leave its letter
-* [Enclosing mark](../../programming-terms/text-in-software/enclosing-mark.md): a combining mark that goes around the character before it, such as the box around the digit in `1️⃣`
-* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form, so that an `é` saved as one character matches an `é` saved with a separate mark
+* [Enclosing mark](../../programming-terms/text-in-software/enclosing-mark.md): a combining mark that goes around the character before it, such as the box around the digit in 1️⃣
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form, so that an é saved as one character matches an é saved with a separate mark
 * [Spacing combining mark](../../programming-terms/text-in-software/spacing-combining-mark.md): a combining mark that takes up its own width on the line, such as some vowel marks in Indic scripts
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It groups combining marks by how they sit on the letter they belong to, not by what they do
 
