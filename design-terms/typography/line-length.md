@@ -65,7 +65,7 @@ Next, your product adds French. It is written in the same script, and at the sam
 
 To get from a number of characters to a width:
 
-1. **Choose an average to aim for.** For a range, choose a number inside it. For a maximum, choose a lower one, because some lines are longer than the average. In Chinese and Japanese, most characters are equally wide, so there the width of 40 characters is the maximum. In our test with English in twelve [fonts](../../programming-terms/fonts/font.md), an average of 66 kept every line under 80.<sup>18</sup>
+1. **Choose an average to aim for.** For a range, choose a number inside it. For a maximum, choose a lower one, because some lines are longer than the average. In Chinese and Japanese, most characters are equally wide, so there the maximum is the width of the number you chose, such as 48 characters in Chinese. In our test with English in twelve [fonts](../../programming-terms/fonts/font.md), an average of 66 kept every line under 80.<sup>18</sup>
 2. **Choose the typeface and the text size first.** Then set two or more real paragraphs in them. If one of them changes later, start again.
 3. **Count.** Leave out the last line of each paragraph, and divide the number of characters by the number of lines. In Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol, which do not make the line longer.<sup>19</sup>
 4. **Change the width** until the average is right. If the new maximum is wider than the old one, look at the [line height](line-height.md) too, because longer lines usually need more space between them.<sup>20</sup>
