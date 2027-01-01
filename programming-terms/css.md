@@ -75,17 +75,17 @@ The change can also stop on the way. The new CSS may not be published yet. A dev
 
 **When a button does not match its design,** the designer first looks alone, in Chrome or Firefox:
 
-1. **Open the page again.** Close all private windows, which Chrome calls Incognito, and open the page in a new one, so that the browser uses no old copy.<sup>9</sup> Use the same theme as before. If the button still does not match, go on.
+1. **Open the page again.** Close all private windows, which Chrome calls Incognito, and open the page in a new one, so that the browser uses no old copy.<sup>9</sup> Use the same theme as before. If the button matches now, you may have seen an old copy. If not, go on.
 2. **Select the button.** Right-click it, and select Inspect. A panel opens, with one line of the HTML marked. If that line is only the label, point at the lines above it until the whole button is highlighted on the page, and select that line.<sup>10</sup> If the button disappears with its menu, ask a developer to look.<sup>11</sup>
 3. **Read the colour.** Open the tab Computed, and type `background-color` in the search field below this tab. You see the background colour that the browser uses,<sup>12</sup> such as `rgb(0, 0, 255)`, the `blue` of the example. Figma's colour picker can show RGB too.<sup>13</sup> If you see no colour, or `rgba(0, 0, 0, 0)`, you may have selected only the label.
 4. **Take a picture of the rules.** In Chrome, open the tab Styles. In Firefox, the rules are in a column beside the tab Computed, or in the tab Rules.<sup>14</sup> Type `background` in the search field above the rules. A name, such as `var(--brand-signature)`, or a colour, such as `#0000ff`, is only a hint: another rule may win, or a tool may have replaced a name with its value.<sup>15</sup>
 
-The designer sends the developer the colour, the picture and the name of the token, and asks three questions. Has the new value reached the CSS on the site? Which rule gives the button its colour? Does that rule use the token?
+The designer sends the developer the colour, the picture and the name of the token, and asks three questions. Has the new value reached the CSS on the site? Which rule gives the button its colour? Does that rule get the colour from the token?
 
 **When the developer has repaired it,** the new blue can look right although somebody typed it. So try other colours on a test copy of the site:
 
 1. In the token file, the developer gives the token a colour that nobody can miss for each theme, such as pink for light and orange for dark, and rebuilds the test copy.
-2. The designer closes all private windows, and opens the test copy in a new one. Look at the button and other parts with this blue, and point at them. Press only what the developer says is safe, because a press can still send or delete something real. Do this in each theme, first with the setting of your computer, then with the site's own switch, if it has one.
+2. The designer closes all private windows, and opens the test copy in a new one. Look at the button and other parts with this blue, and point at them. A press can still send or delete something real, so ask the developer what is safe to press, and press only that. Do all of this in each theme, first with the setting of your computer, then with the site's own switch, if it has one.
 3. What stays blue does not get its colour from this token. Ask the developer about it, and about a part in the colour of the other theme.
 4. The developer enters the new blue in the token file for each theme, and publishes the site. The designer again closes all private windows, opens the site in a new one, and reads the colour in each theme.
 
@@ -120,7 +120,7 @@ These are easy to mix up when a designer and a developer talk.
 <summary>To take a design decision to a web page: how does it get into the CSS? (7)</summary>
 
 * [Design system](../design-terms/design-system.md): holds the decisions that many pages share, and on a website CSS is where they become visible
-* [Design token](../design-terms/design-token.md): one decision with a name. When a CSS rule uses the name, a new value reaches the page after a tool or a person writes it into the CSS and the site is published
+* [Design token](../design-terms/design-token.md): one decision with a name. When a CSS rule uses the name, a new value can reach the page after a tool or a person writes it into the CSS and the site is published
 * [Figma variable](../design-terms/figma-variable.md): can share a name and a value with a CSS variable, but changing it in Figma does not change the CSS by itself
 * [Handoff](../design-terms/design-systems/handoff.md): for a website, this is when a design goes to the people who write the CSS. Somebody who copies a value by hand can copy it wrongly
 * [Platform](../design-terms/design-systems/platform.md): CSS is for the web, so an iOS or Android app may need the same decision in other code
