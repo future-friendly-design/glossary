@@ -11,7 +11,6 @@ Sam asked on 2026-12-29 for both to be in the project guide. The words in quotat
 
 - **Put the key information first:** "front loading the key information is actually a super helpful writing principle for technical documents I apply myself when I write manually."
   - The page, each section and each paragraph start with what the reader needs most. "Why it matters in design systems" keeps [Sam's opening](#why-it-matters-in-design-systems), which places the term first.
-  - A Definition usually says what the thing is, then gives an example that shows it, and then the details. Sam said of one on Ascender that "it jumps around". See [Definition](#definition).
 - **Write for grade 7 or lower,** as a guide: "simple to understand (grade 7 reading level perhaps)" (Sam). A text that Sam called "pretty cryptic" measured 7.8, so a low grade is not enough.
 
 ## Headings
@@ -66,7 +65,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 In the text, the tables and the reasons beside related terms. Where Script or Autonym breaks a rule here, the page is right. Sam gave the first rule, the example in the second and the last rule; the rest is Claude's wording.
 
-- **It is simple.** Sam, 2026-12-28: "The glossary should be simple to read and understand." About a page whose facts had been checked, she asked: "What even are we trying to say here?"
+- **It is simple.** Sam, 2026-12-28: "The glossary should be simple to read and understand."
 - **It is literally true:** the right one acts, on the right thing. Sam found "Another language in the same script often needs little work on the fonts" on a page that had passed its reviews, and asked: "why is a language working on a font file?" (2026-12-26). The page now says "you can often keep the same font". A figure of speech that nobody can misread is fine, such as "the script rules will help you decide" on Script. So is a mistaken idea in quotation marks.
 - **Name the exact thing when a reader could take one for another:** the language, its script, its text or its speakers; a typeface, a font or a font file; a component, a token or the team.
 - **Name who does it only when a reader could picture the wrong one,** or miss that somebody has to do it.
@@ -98,13 +97,33 @@ GitBook's highlight is allowed where it helps (Sam), and is no rule. Today `chec
 - When the term is a type of something, say "a type of". An abugida is "a type of script", so that it does not read as one example of a script. Categories of symbol keep their own kind: ideographic is "an ideographic symbol".
 - The first sentence has no links, apart from the parts of a script's anatomy and the kinds of page whose template says otherwise.
 - **A page about a resource, a standard or an organization** says early who runs it, and links to the resource itself, as [ISO 639](../../language-terms/linguistics/iso-639.md) does. Here the first sentence can link who runs it. Two such pages were "missing the governing agency and a link to the actual resource" (Sam, 2026-12-28).
-- **The usual order** is what the thing is, an example, then the details (Claude's proposal, from Sam's principle above):
+- **The usual order** is what the thing is, an example, then the details (Claude's proposal, from Sam's principle above, and after she said of one on Ascender that "it jumps around"):
   1. **What it is:** the first sentence, and straight after it only what the other points in this section ask for, such as the parent or who runs it, and a few words on a term that the reader has just met.
   2. **An example that shows it,** led in with "For example" where that fits. Leave it out where the template for the kind of page keeps examples elsewhere, as [own-subject.md](own-subject.md) does. When the term is a type, name the things of that type and show them.
-  3. **The details:** in one to four sentences, the term among its neighbours, with links. Then the facts that a reader needs later, such as other scripts, exceptions, and a second meaning of the word last.
+  3. **The details:** in one to four sentences, the term among its neighbours, with links. Then the facts that a reader needs later, such as other scripts and exceptions, with a second meaning of the word last.
 - **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". When the parent is Typography, the first sentence names it instead, except on Typeface, which names it in the second.
 - **Two terms that people mix up: both pages say how they differ,** each from its own side, above the `***`. A reason under Related terms alone comes too late. Copy [Ascender](../../design-terms/typography/ascender.md) and [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md). These are the terms in `contrasts_with`. Sam, about those pages: "we mention ascender and decender on the ascent and decent page but not the other way around" (2026-12-29). Using it for every such pair is Claude's proposal.
 - It is neutral, and agrees with what the section's landing page says about the term.
+
+### Pages with the same name
+
+Sam, 2027-01-01, about script in typography, in writing and in programming: "When we have the same term with different entires based on the part of the system its used in we should call that out across all touchpoints and be sure we are linking to the right term always."
+How we do it is Claude's proposal ([record 0044](../../adr-decisions/0044-pages-with-the-same-name-say-which-one-they-are.md)):
+
+- **Each page has a box,** straight under the title: what the word means here, then one sentence for each other page.
+
+  ```markdown
+  {% hint style="info" %}
+  This page is about "script" in typography: a typeface drawn to look like handwriting. For a set of symbols used to write one or more languages, see [Script](path.md).
+  {% endhint %}
+  ```
+
+  A meaning has the same few words in every box, and they need no source number, because its page has the source. A box that Sam wrote keeps her words, apart from two things: a new page gets its sentence there, and a sentence that the new page makes false is corrected. She sees the words first.
+- **The page is clear without the box.** Search shows only the title and the summary, and an AI agent may read one section. So the title has the field in brackets, "Script (typeface)", and the first sentence says which meaning it is. Only the page with the meaning used most in the glossary can have the bare word as its title.
+- **Everywhere else, the words say which one.** In the sidebar, a card and a group, the link text is the full title. In a sentence, write "script typeface". Read the sentence around each link, because no check sees that it leads to the wrong meaning.
+- **The pages name each other in `contrasts_with`.** The box is where they say how they differ, so the Definition does not say it again.
+
+**When the other meaning has no page with the same name,** say it at the end of the Definition, with a source, and only when somebody could do the wrong thing. [Character](../../programming-terms/text-in-software/character.md) uses a box there, because it has more to explain.
 
 ## Why it matters in design systems
 
@@ -118,23 +137,23 @@ Her reason: "We are building teaching resources, its ok if the templates read as
 
 Then write:
 
-1. **One real case, told plainly:** who does what, what changes, and what changes next. Somebody in the case uses this page's term, and each paragraph says what the term does there. Sam asked about a case on Ethnologue: "How is any of this related to ethnolog or SIL Global?"
+1. **One real case, told plainly:** who does what, what changes, and what changes next. Somebody in the case uses this page's term, and each paragraph says what the term does there.
 2. **What to check,** if there is something.
 
-**No new fact about the term comes in here.** Sam, 2026-12-28: "That section is about connecting the dots from the topic to the rest of the glossary and other not-yet documented parts of a design system."
+**No new fact about the term comes in here.** The section connects the term to the rest of the system, also to parts that have no page yet.
 A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
 
 For one that is filled in, read the first paragraph of this section on [Tracking](../../design-terms/typography/tracking.md).
 
 **These pages keep their own openings:** every page in Writing systems & scripts, because they are Sam's own writing, and Baseline, because she said yes to its words ("Yes, use it", 2026-12-27).
-A page gets on this list only with Sam's own words about that opening, quoted, with the date. An approved layout is not an approved wording. Both rules are Claude's proposal, after she asked on 2027-01-01 why this section on Line height "is not written the same way as the other entries in typography".
+A page gets on this list only with Sam's own words about that opening, quoted, with the date. An approved layout is not an approved wording. Both rules are proposed ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
 
 ### Fill in the blanks
 
 - **{topic}** is the term. Add "the" or "a" where English needs it, and explain the term in a few words if the reader may not know it.
 - **{its larger system}** is a part of a design system that a designer knows, such as typography, components, content, tokens or code. Name two when both are true, as on Baseline: "typography and text rendering ad two parts of a system map" (Sam). When the term is outside the design system, as a catalogue of languages is, say so in this blank. Explain a name that a beginner may not know: "language support (the work that lets people use a product in their own language)".
 - **{one to three others}** are the closest connections, each with a link. Name only parts that the opening then uses. The rest go in the case, in a table or in the related terms.
-- **The last two blanks** say why the term matters. A list of related parts does not. Give something that a design system team decides or does, and not which language to add, which is the product team's choice (Claude's proposal, after Sam asked: "but why is it about what language to add in the DS? I'm confused."). To find the reason, first read the pages linked in and out of this one, and ask what they say together. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
+- **The last two blanks** say why the term matters. A list of related parts does not. Give something that a design system team decides or does, and not which language to add, which is the product team's choice (proposed). To find the reason, first read the pages linked in and out of this one, and ask what they say together. Say it positively: "the content needs to positively address that" (Sam). What breaks, and how to fix it, goes under Common mistake.
 
 ### Keep it true and simple
 
@@ -162,7 +181,7 @@ Then compare the drawing with the sources, or with the systems map if there is o
 ## In your tools and code
 
 For somebody who has the tool open: where the setting is, and the lines to write. It comes straight after "Why it matters in design systems". The page to copy is [OpenType features](../../programming-terms/fonts/opentype-features.md#in-your-tools-and-code).
-Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). She was offered it for "only the pages with real tool settings", and the two checks at the end are ones that she relayed from another agent. The rest is Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
+Sam decided that other pages can have it too, "where it helps" (2027-01-01). Which parts below are proposed is in [record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md).
 
 - **Only for a real list of settings.** A table of what something looks like, or the explanation of a picture, stays where it is. So does a setting that is one step of a plan or of the guidance.
 - **The Definition keeps the few words that a reader needs there,** with a link down to this section.
@@ -177,7 +196,7 @@ That is teaching, and not repetition to cut. Sam, 2026-12-28: "It also allows us
 
 **Two things are still cut:**
 
-- **The same point twice on one page.** Sam, about Language: "We already talk about multi-language before the table, why also below the table?"
+- **The same point twice on one page.**
 - **All the detail on every page.** Sam does not want to "bloat every term with all the information". The full explanation is on one page, and the others link to it ([record 0019](../../adr-decisions/0019-a-fact-lives-on-one-page.md)).
 
 ## Example
@@ -197,7 +216,15 @@ It does not repeat "Why it matters" or the example.
 
 - A table of scripts or languages "that do X" opens with a line that says the glossary does not cover every one, and to select a linked term to read more. That line has no source number.
 - Check each row against a source of its own, never by family.
-- What a reader needs goes before the table. Text after it is only for something new, and never goes over the same ground again. Sam said this about two tables on Language, and using it on every page is Claude's proposal ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
+- What a reader needs goes before the table. Text after it is only for something new, and never goes over the same ground again (proposed for every page; [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
+
+## Right in the file, wrong on the page
+
+- **A source number after Arabic or Hebrew letters** is drawn in front of them, also with a full stop in between. Put an English word between them: "appear as كتب in a word", and then the number. `check_glossary.py` finds it.
+- **A table cell that starts with Arabic or Hebrew and also holds English** is drawn from right to left. Start it with an English word, unless the whole cell is a sample in that language.
+- **A numbered step** needs an empty line before it when it follows a paragraph. Without one, any number but 1 is drawn as part of the paragraph.
+
+`check_templates.py` prints a reminder for the last two.
 
 ## Length
 
@@ -313,7 +340,7 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2027-01-01: what stands in inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0043 |
+| Last changed | 2027-01-01: pages with the same name, what is drawn wrongly, inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. The reasons are in records 0036 to 0045 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
 | "Why it matters" from the template | On 2027-01-01, 94 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
