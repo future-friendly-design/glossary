@@ -55,12 +55,13 @@ In many font files, one of the three pairs is a top and a bottom limit for Windo
 
 CJK fonts can use one pair for another job as well. When such a font is made for both horizontal and [vertical text](../../terms/vertical-text.md), the rules of [OpenType](opentype.md), a font file format, say that the pair called `sTypoAscender` and `sTypoDescender` has to mark the top and the bottom of the box that each glyph is designed in.<sup>10</sup> So these two numbers do not tell you how far a [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) or a mark reaches.
 
-In CSS, a developer can give a font other numbers, with `ascent-override` and `descent-override`. This works for a font that the team declares in the code with `@font-face`, and not for one that the device picks.<sup>11</sup> A developer takes four steps:
+In CSS, a developer can give a font other numbers, with `ascent-override` and `descent-override`. This works for a font that the team declares in the code with `@font-face`, and not for one that the device picks.<sup>11</sup> To keep a label in its place when a new font replaces the old one, a developer takes five steps:
 
-1. **Find the numbers.** They are in the file of the other font, and the website FontDrop can show them. Each one is divided by the units per em, the size of the grid that the font was drawn on, and written as a percentage, without a minus sign.<sup>12</sup>
+1. **Find the numbers of the old font.** They are in its file, and the website FontDrop can show them. Divide each one by the units per em, the size of the grid that the font was drawn on, and write it as a percentage, without a minus sign.<sup>12</sup>
 2. **Choose a pair.** A file can hold three pairs. If they are the same, copy that pair. If they differ, browsers and computers can use different ones.<sup>13</sup> Then start with the pair called `hhea`, which a Mac often uses.
-3. **Compare the label before and after,** on a Mac and on Windows, and in more than one browser. If the label still moves, try the next pair.
-4. **If no pair keeps the label in place in every browser,** use a [vertical trim](../../design-terms/typography/vertical-trim.md), which removes the extra space above and below the text, or other padding, and check the label in each browser.
+3. **Write the pair into the `@font-face` rule of the new font,** such as `ascent-override: 107%; descent-override: 29%;`. If each weight has a rule of its own, write the pair into every one.
+4. **Compare the label before and after,** on a Mac and on Windows, and in more than one browser. If the label still moves, try the next pair.
+5. **If no pair keeps the label in place in every browser,** use a [vertical trim](../../design-terms/typography/vertical-trim.md), which removes the extra space above and below the text, or other padding, and check the label in each browser.
 
 Safari supports `ascent-override` and `descent-override` only since version 27.3, from December 2026,<sup>14</sup> so in older versions the text can still move.
 

@@ -59,7 +59,7 @@ Its partner is [faux bold](faux-bold.md), where the software thickens the shapes
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), faux italic is part of the code that shows your text, and is related to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because italic has a meaning in English, and many [scripts](../../language-terms/writing-systems-and-scripts/script.md) have no tradition of putting italic words into upright text.<sup>9</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. Italic may not suit every language, so the setting for italic, or the [weight](font-weight.md) that takes its place, may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). So your team has to decide what takes the place of italic in a script that has none. Then people can see in their own language which words are a title, and which words matter.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), faux italic is part of the code that shows your text, and is related to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because italic has a meaning in English, and many [scripts](../../language-terms/writing-systems-and-scripts/script.md) have no tradition of putting italic words into upright text.<sup>9</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. Italic may not suit every language, so the setting for italic, or the [weight](font-weight.md) that takes its place, may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). So your team has to decide what takes the place of italic where it does not suit the language. Then people can see in their own language which words are a title, and which words matter.
 
 Say your product sells books, and it shows each title in italic. In English, italic can mean three things: emphasis, a title, or a phrase from another language.<sup>10</sup> Then the product adds Japanese and Hindi. The fonts for them have no italic, so the browser slants the titles. In Japanese, the slant can make the text harder to read.<sup>11</sup> And readers of Japanese and Hindi may expect a title to be marked in another way. Here is what we found for five languages:
 
@@ -133,14 +133,21 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 
 <details>
 
-<summary>To set a rule for the system: what should happen when there is no italic? (9)</summary>
+<summary>To replace italic: what can show a title or emphasis? (4)</summary>
 
-* [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic and no drawn oblique, and you can set it for one language only
 * [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
-* [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold a weight or a colour for emphasis, and not the brackets around a title, because those are part of the text
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Mark the meaning in the text, and not only the slant, so each language can show it in its own way
 * [Font weight](font-weight.md): how thick the strokes are. Bold can take the place of italic, when the font for that language has a real bold
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): one of the scripts of Japanese. A word written in it can stand out, as italic does in English. That is the choice of the writer, and no style can do it
+
+</details>
+
+<details>
+
+<summary>To save the choice for one language: what do you set up? (5)</summary>
+
+* [CSS](../css.md): the code that styles web pages. `font-synthesis-style: none` keeps text upright when there is no italic and no drawn oblique, and you can set it for one language only
+* [Design token](../../design-terms/design-token.md): a design decision with a name. It can hold a weight or a colour for emphasis, and not the brackets around a title, because those are part of the text
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ja`. The browser needs it to use the rule for that language
 * [Text style](../../design-terms/design-systems/text-style.md): a set of text settings with a name. Name it for its job, such as title, because in another language a title may not be italic
 * [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. A theme for Hindi can keep the text upright, where English has italic
