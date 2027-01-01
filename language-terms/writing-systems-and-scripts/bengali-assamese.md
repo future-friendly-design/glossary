@@ -128,7 +128,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Bengali, the script is called বাংলা লিপি
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Bengali and Assamese separately
-* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes prices in Bengali with ০ to ৯ unless a developer names another set, so check that your font has them
+* [Digit](digit.md): a symbol for a whole number from zero to nine. In our test, Chrome and Firefox wrote prices in Bengali with ০ to ৯. For Bengali in India, CLDR 49.1 has 0 to 9 first, so ask readers there, and name the set in the locale
 * [Language](../linguistics/language.md): the Bengali-Assamese script is used to write several, such as Bengali (also called Bangla) and Assamese
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With it, software can look up what is usual for Bengali or for Assamese
 * [Orthography](orthography.md): the rules one language has for using a script. Assamese uses ৰ for "ra", and Bengali uses র
