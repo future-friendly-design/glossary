@@ -21,7 +21,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | --- | --- |
 | `## Definition` | Every one. Opens with "In typography, ..." |
 | `### Why it matters in design systems` | Every one |
-| `### In your tools and code` | Only for a real list of settings; see [every-page.md](every-page.md#in-your-tools-and-code) |
+| `### In your tools and code` | Only for a real list of settings; see [every-page.md](every-page.md#in-your-tools-and-code). A page that was there before 2027-01-01 gets it after Sam has read that page |
 | `### Example` or `### Examples` | Only when it adds something the Definition does not show |
 | `### Do and don't` | Only when there is guidance to give |
 | `### Common mistake` | Only when there is a real one |
@@ -77,7 +77,7 @@ The points below are Claude's, apart from the words in quotation marks.
 | | |
 | --- | --- |
 | State | Still changing. The opening of the Definition, and what "Why it matters" holds, are settled |
-| Last changed | 2027-01-01: "Future friendly approach to ..." and "In your tools and code" no longer wait, and Legibility is a second page to copy; see records 0028 and 0042. Script has three meanings. A page to copy for each part, in place of Line height for the whole page. Only Baseline keeps its own opening. Sam's reason for "not right now", and what never goes in "Future friendly approach to ...". 2026-12-29: Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| Last changed | 2027-01-01: "Future friendly approach to ..." no longer waits, and Legibility is a second page to copy; see record 0028. "In your tools and code" is on Line length, and older pages get it after Sam has read them; see record 0042. Script has three meanings. A page to copy for each part, in place of Line height for the whole page. Only Baseline keeps its own opening. Sam's reason for "not right now", and what never goes in "Future friendly approach to ...". 2026-12-29: Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
 | In the current shape | All 18 pages, Letter spacing included, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md) |
 | Open | Which other pages get "Future friendly approach to ...", and what each one says. Line height and Legibility have it. Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |
