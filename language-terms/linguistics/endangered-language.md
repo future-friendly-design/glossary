@@ -87,7 +87,7 @@ Deciding from the number of speakers that a language is not worth supporting. UN
 
 ### Example
 
-The territory of the Heiltsuk (Haíɫzaqv) Nation is on the Central Coast of British Columbia, with Wáglísla (Bella Bella) at its heart.<sup>15</sup> Haíɫzaqvḷa has had its own orthography since the 1970s.<sup>16</sup> But until September 2024, two capital letters that the language needs were missing from Unicode.<sup>17</sup> Unicode calls them Latin capital letter lambda (U+A7DA) and Latin capital letter lambda with stroke (U+A7DC). The second one is the capital of `ƛ`.<sup>18</sup>
+The territory of the Heiltsuk (Haíɫzaqv) Nation is on the Central Coast of British Columbia, with Wáglísla (Bella Bella) at its heart.<sup>15</sup> Haíɫzaqvḷa has had its own orthography since the 1970s.<sup>16</sup> But until September 2024, two capital letters that the language needs were missing from Unicode.<sup>17</sup> Unicode calls them Latin capital letter lambda (`U+A7DA`) and Latin capital letter lambda with stroke (`U+A7DC`). The second one is the capital of ƛ.<sup>18</sup>
 
 [Heiltsuk Revitalization](https://heiltsukrevitalization.com/), the [University of British Columbia](https://www.ubc.ca/) and the type design company [Typotheque](https://www.typotheque.com/) worked together to add them.<sup>19</sup> Now that the two letters are in Unicode, everybody can store and exchange them in the same way. To type and see them, people also need an updated keyboard and font.<sup>20</sup> In our test in Chrome 159 on a Mac (December 2026), both letters still showed as boxes, because the fonts on that Mac had no shapes for them.
 

@@ -163,8 +163,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. In Arabic, these parts can reach much further up than in Latin, and vowel marks add more height
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. In Arabic, these parts can reach much further down, so they can touch the next line
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of "b". In Arabic, these parts can reach much further up than in Latin, and vowel marks add more height
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of "g". In Arabic, these parts can reach much further down, so they can touch the next line
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Keep it at zero for Arabic, because extra space can pull joined letters apart
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Choose the value with real Arabic text, not from English, and test with vowel marks if your product shows them
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Arabic letters or marks end up outside the text box
@@ -175,7 +175,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (5)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. An Arabic letter and the vowel mark on it are two characters, as in `بَ`
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. An Arabic letter and the vowel mark on it are two characters, as in بَ
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Direction is a separate job, so Arabic can run the correct way and still have letters that do not join
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. Tools can use different ones, so test a joined Arabic word in every tool your team uses, not only in the browser
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Without it, Arabic comes out as separate letters even with the right font

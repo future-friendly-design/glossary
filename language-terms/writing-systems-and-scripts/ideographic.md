@@ -34,7 +34,7 @@ tags:
 
 ## Definition
 
-An ideographic symbol stands for an idea or concept directly, rather than for the sounds of a word. [Unicode](../../programming-terms/text-in-software/unicode.md)'s example is `♻`, which denotes the concept of recycling.<sup>1</sup> As a [script](script.md) classification it would sit alongside [logographic](logographic.md), [alphabet](alphabet.md), and the other type categories, with one crucial difference: no complete [writing system](writing-system.md) is actually ideographic.
+An ideographic symbol stands for an idea or concept directly, rather than for the sounds of a word. [Unicode](../../programming-terms/text-in-software/unicode.md)'s example is ♻, which denotes the concept of recycling.<sup>1</sup> As a [script](script.md) classification it would sit alongside [logographic](logographic.md), [alphabet](alphabet.md), and the other type categories, with one crucial difference: no complete [writing system](writing-system.md) is actually ideographic.
 
 ### Why it matters in design systems
 
@@ -60,13 +60,13 @@ Getting this right is both an accuracy and a respect issue when you write docume
 
 * [Alphabet](alphabet.md): a type of script whose letters stand for sounds. An ideographic symbol stands for an idea, not for the sounds of a word
 * [Han characters script](han-characters.md): often called ideographic, but each one stands for a word. Do not write in your documentation that they are pictures of ideas
-* [Language](../linguistics/language.md): a system of words and grammar. An ideographic symbol such as `♻` is not tied to one language, but a Han character stands for a word in a particular language
+* [Language](../linguistics/language.md): a system of words and grammar. An ideographic symbol such as ♻ is not tied to one language, but a Han character stands for a word in a particular language
 * [Logographic](logographic.md): the type of script whose symbols stand for words or units of meaning. Use this word when you write about Chinese characters, not "ideographic"
 * [Logosyllabary](logosyllabary.md): a more exact name for a script like Chinese, where a character stands for a word or unit of meaning and also for a syllable. An ideographic symbol stands for an idea
-* [Pictographic](pictographic.md): describes a symbol that looks like the thing it stands for, such as `✈`. An ideographic symbol is more abstract, so do not use the two names as if they were the same
+* [Pictographic](pictographic.md): describes a symbol that looks like the thing it stands for, such as ✈. An ideographic symbol is more abstract, so do not use the two names as if they were the same
 * [Script](script.md): a set of symbols, marks and rules for writing. Types of script are named for what each symbol stands for: here, an idea and not a sound or a word
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It still uses the older word "ideographs" for Han characters, which does not mean that they stand for ideas
-* [Writing system](writing-system.md): the symbols and rules for writing one language. No complete writing system is ideographic, so symbols such as `♻` cannot replace written text
+* [Writing system](writing-system.md): the symbols and rules for writing one language. No complete writing system is ideographic, so symbols such as ♻ cannot replace written text
 
 </details>
 

@@ -39,7 +39,7 @@ tags:
 
 Harakat are the optional vowel marks of the [Arabic script](arabic-script.md), written above and below the consonants to show short vowels.
 
-For example, the Arabic letter `ب` (b) takes a different short vowel with each mark: `بَ` (ba), `بِ` (bi), `بُ` (bu).
+For example, the Arabic letter ب (b) takes a different short vowel with each mark: بَ (ba), بِ (bi), بُ (bu).
 
 ### Why it matters in design systems
 
@@ -64,7 +64,7 @@ For the Arabic language, the Arabic script is an [abjad](abjad.md): it writes co
 
 * [Abjad](abjad.md): a type of script that usually leaves short vowels out. When Arabic is written this way, harakat are the optional marks that show the short vowels
 * [Arabic script](arabic-script.md): the script that harakat belong to. If your product shows them, test the line height with them, because they add height above and below
-* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a symbol. Harakat change how a consonant is read, as in `بَ` (ba) and `بِ` (bi)
+* [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a symbol. Harakat change how a consonant is read, as in بَ (ba) and بِ (bi)
 * [Mark](mark.md): a symbol that changes or goes with another symbol. Harakat are vowel marks, because they add a short vowel to a consonant
 
 </details>

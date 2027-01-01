@@ -61,7 +61,7 @@ When you add a language in a script without capitals, such as [Arabic](../../lan
 
 | Do | Don't |
 | --- | --- |
-| In one Figma text layer, type a large `Hx` in the old and new font.<sup>17</sup> Compare their heights. | Compare only font sizes. |
+| In one Figma text layer, type a large "Hx" in the old and new font.<sup>17</sup> Compare their heights. | Compare only font sizes. |
 | Choose a label size that keeps the x about the same height. Lowercase letters matter more in small text.<sup>18</sup> For labels in capitals, compare the H. Then check the icon. | Match only the H. The new x can be much shorter than the old.<sup>19</sup> |
 | Test labels in the product, with your languages' accents, such as É (French) and Ế (Vietnamese). For cut-off accents, see the page Line height. | Use `overflow: hidden` with a trim. This can hide accents, so Ế looks like E.<sup>20</sup> |
 

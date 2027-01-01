@@ -163,8 +163,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Thai marks can reach well above Latin ascenders
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of `g`. Thai text can reach well below Latin descenders
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of "b". Thai marks can reach well above Latin ascenders
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of "g". Thai text can reach well below Latin descenders
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Thai, adding more does not show the reader where words end
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Thai needs more than Latin, or its marks can touch the next line or be cut off
 * [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Thai marks end up outside the text box

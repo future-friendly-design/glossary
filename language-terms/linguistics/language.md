@@ -175,10 +175,10 @@ Some languages are the example on another page:
 
 <summary>To list languages in a language picker: what do you call each one, which code goes with it, and in what order? (7)</summary>
 
-* [Autonym](autonym.md): the name people use for their own language. Show it in the picker, as in `日本語`, because a reader may not be able to read the rest of the page
+* [Autonym](autonym.md): the name people use for their own language. Show it in the picker, as in 日本語, because a reader may not be able to read the rest of the page
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): a shared collection of data about languages. It has the names of many languages, but ask speakers when a name is missing or looks wrong
 * [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. "A to Z" does not say where names in other scripts go, so decide on the order and write it down
-* [Exonym](exonym.md): the name outsiders use for a language, such as "German" for `Deutsch`. In a form that asks which languages somebody speaks, show the names in the language of the page
+* [Exonym](exonym.md): the name outsiders use for a language, such as "German" for "Deutsch". In a form that asks which languages somebody speaks, show the names in the language of the page
 * [ISO 639](iso-639.md): the standard for language codes. In your data, use a code and not a name as the ID, because two languages can have the same name. A web page needs the language tag, such as `fr` and not `fra`
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Give each name in the picker its own tag, so that a screen reader can change its pronunciation
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a code for a language and a place, such as `fr-CA`. Let people choose the two separately, because somebody can read one language and use the date format of another place

@@ -37,7 +37,7 @@ tags:
 
 An abugida is a type of [script](script.md) where each consonant carries a built-in vowel that added marks change to write a different one.<sup>1</sup> Most [Brahmic scripts](brahmic-scripts.md), the family that includes [Devanagari](devanagari.md), are abugidas.
 
-For example, in Devanagari the consonant `क` stands for "ka", the consonant with its built-in "a" already included. Adding the i-[matra](matra.md) writes `कि` ("ki"), swapping the built-in vowel for a new one. The matra is typed after `क` but displays to its left, so software has to reorder it for display.<sup>2</sup>
+For example, in Devanagari the consonant क stands for "ka", the consonant with its built-in "a" already included. Adding the i-[matra](matra.md) writes कि ("ki"), swapping the built-in vowel for a new one. The matra is typed after क but displays to its left, so software has to reorder it for display.<sup>2</sup>
 
 This built-in vowel is what places an abugida between two other script types: an [alphabet](alphabet.md), which gives every consonant and vowel its own separate letter,<sup>3</sup> and an [abjad](abjad.md), which usually leaves short vowels unwritten.<sup>4</sup>
 
@@ -98,8 +98,8 @@ So most abugidas need real [shaping](../../programming-terms/text-shaping-and-la
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For most abugidas it also needs instructions for merging and placing them, and a font can leave those out
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Seeing every glyph in a grid proves little for an abugida, so test real words
 * [Mark](mark.md): a symbol that is added to another symbol. In most abugidas, marks show the vowel, and they can sit to the left, right, above or below the consonant
-* [Matra](matra.md): the vowel mark in Brahmic scripts. It replaces the built-in vowel: in Devanagari, `क` is "ka" and `कि` is "ki"
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. The vowel mark in `कि` is typed second but appears first, so this is correct and not a bug
+* [Matra](matra.md): the vowel mark in Brahmic scripts. It replaces the built-in vowel: in Devanagari, क is "ka" and कि is "ki"
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. The vowel mark in कि is typed second but appears first, so this is correct and not a bug
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. A tool that skips this step shows most abugidas wrongly, even with a good font, so test in the tools you use
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. For an abugida, choosing one is the small part of the job, so plan time to test the marks
 
