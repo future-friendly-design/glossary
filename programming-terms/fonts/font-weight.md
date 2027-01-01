@@ -63,7 +63,7 @@ Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.m
 
 The names can differ between families: 400 can also be called Book or Roman.<sup>6</sup>
 
-Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Do this for each script.
+Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for small text in that script.
 
 When a web page asks for a weight that the family does not have, the browser uses one that the family has.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
 
@@ -83,9 +83,9 @@ This picture shows the first two families with a Thai word:
 
 <figure><img src="../../.gitbook/assets/font-weight-missing-medium.png" alt="The Thai word ข้อความ in regular, medium and bold, in two rows. In the first row, each word is heavier than the one before it. In the second row, regular and medium look the same, and only bold is heavier."><figcaption><p>The word ข้อความ ("message") in Noto Sans Thai. Above, the page has 400, 500 and 700. Below, it has only 400 and 700. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-A developer can forbid the faux bold in CSS, as the page on [faux bold](faux-bold.md#in-practice) shows. That does not help with a missing medium. It looks like regular with or without that line, because the browser does not fake a medium.
+A developer can forbid the faux bold in CSS, as the page on [faux bold](faux-bold.md#in-practice) shows. That does not help with a missing medium, because the browser does not fake one.
 
-Figma, a design tool, works in another way. Its menu shows the weights that the font family has,<sup>11</sup> and it does not make a faux bold, its support team said in January 2025.<sup>12</sup> When a file uses a font style that is not on your computer, Figma shows a missing font error, until you install the font.<sup>13</sup>
+Figma, a design tool, works in another way. Its menu shows the weights that the font family has,<sup>11</sup> and it does not make a faux bold, its support team said in January 2025.<sup>12</sup> When a file uses a font style that is not on your computer, Figma shows a missing font error. Install the font, or choose another one.<sup>13</sup>
 
 A [variable font](variable-font.md) is one file that can hold a whole range of weights. Then the page can use any number in that range, such as 550.<sup>14</sup>
 
@@ -97,14 +97,14 @@ Say your product shows a list of messages in English. A message that nobody has 
 
 Your team can find this before the people who read Thai do:
 
-1. **List the weights that exist.** A designer asks a developer which font files the product loads for each script, and which weights each file has. The designer writes the list beside the text styles.
-2. **Compare the list with your steps.** Save each step as a number in a design token, because the names of weights differ. Then look at each font family. If it has no weight for one of your steps, that step will look like another one.
+1. **List the weights that exist.** A designer asks a developer which font files the product loads for each script, and which weights each file has. The designer keeps the list with the documentation of the text styles.
+2. **Compare the list with your steps of weight.** Save each step as a number in a design token, because the names of weights differ. Then look at each font family. If it has no weight for one of your steps, that step will look like another one, or become a faux bold.
 3. **Decide what to do about that step.** The designer brings these choices to the team:
    * Choose another Thai font, one that has medium. Ask somebody who reads Thai whether the font is easy to read.
    * Use fewer steps in the whole system, such as only regular and bold.
    * Show the difference in a second way too, such as with a dot beside the message.
    * Give the token another number for Thai, in the language theme. In the case above, medium becomes 700. Then medium and bold look the same in Thai, so do this only if nobody has to tell them apart.
-4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on [faux bold](faux-bold.md#in-practice) has a test for that.
+4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many [Noto fonts](noto-fonts.md) of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [fallback fonts](fallback-font.md#in-practice) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on [faux bold](faux-bold.md#in-practice) has a test for that.
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>15</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, the developer first checks that the page loads this weight of the Thai font, and that both texts have the same size. If so, look for a Thai font with strokes about as thick as those of your English font.
 
@@ -211,6 +211,6 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 10. Our own test, as in the source above. The two browsers used the same weight every time
 11. "Every font family will come with its own selection of styles." - Explore text properties, Figma Learn, read in December 2026 [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 12. "At present, Figma does not support faux font weights." - Figma Community Support, Figma Forum, 17 January 2025 [https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html](https://forum.figma.com/suggest-a-feature-11/be-able-to-set-to-italic-with-the-blinker-font-8093/index2.html)
-13. "If someone uses a font style in a file but you don't have that style on your computer, you'll get a missing font error." - Missing font alert in Figma Design, Figma Learn, read in December 2026 [https://help.figma.com/hc/en-us/articles/360039956994](https://help.figma.com/hc/en-us/articles/360039956994)
+13. "If someone uses a font style in a file but you don't have that style on your computer, you'll get a missing font error.", and "Install the font on your computer", and "You can use this approach to select an alternative font" - Missing font alert in Figma Design, Figma Learn, read in December 2026 [https://help.figma.com/hc/en-us/articles/360039956994](https://help.figma.com/hc/en-us/articles/360039956994)
 14. "a user agent using a font which supports a range of weights should behave the same as if a font is present at each individual weight in the range" - CSS Fonts Module Level 4, W3C Working Draft: 2.2. Font weight: the font-weight property [https://www.w3.org/TR/css-fonts-4/#font-weight-prop](https://www.w3.org/TR/css-fonts-4/#font-weight-prop)
 15. Our own measurement, December 2026, of two Latin fonts that both say that their weight is 700. The capital I, one plain stroke, is 13.5 percent of the font size wide in DM Sans Bold, and 16.2 percent in Montserrat Bold
