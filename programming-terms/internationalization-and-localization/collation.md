@@ -46,7 +46,7 @@ Other things change the order too:
 | What changes it | Example |
 | --- | --- |
 | What the list is for | In a German phone book, Öl ("oil") comes before Ofen ("oven"). In a dictionary, it comes after<sup>5</sup> |
-| Which set of rules somebody chooses | Spanish has an optional set, called traditional, that puts words with ch after all the others with c<sup>6</sup> |
+| Which set of rules somebody chooses | Spanish has an optional set, called traditional, that puts words with "ch" after all the others with "c"<sup>6</sup> |
 | Sound or shape | [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) can be sorted by how they are said, or by how they are drawn<sup>7</sup> |
 | Which part of a name counts | People in Thailand and Iceland expect a list by given name, and not by family name<sup>8</sup> |
 
@@ -77,7 +77,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 2. **Add a field for the reading of a Japanese name,** which is how the name is said, written in [hiragana](../../language-terms/writing-systems-and-scripts/hiragana.md) or [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), two scripts of Japanese. The usual characters (kanji) do not show it: the family name 東海林 can be Tōkairin or Shōji. W3C, the group that writes web standards, says that a form needs this field for sorting.<sup>15</sup> If your form has two fields for a name, each one gets a reading. In a sign-up form, people type their own. Somebody who adds another person may not know it, so the field can stay empty. Japanese names without a reading, also the ones that you already have, stand in a group "No reading yet" at the end. Whoever knows the person can fill it in later. Do not let software guess ([phoneme](../../language-terms/linguistics/phoneme.md)).
 3. **Draw the index for each language,** from the table above. In Arabic, it stands on the other side, because the layout is mirrored ([text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)). The developer can build it with [ICU](icu.md), ready-made code.<sup>16</sup> The page on [graphemes](../text-in-software/grapheme.md) shows how to check the headings with a reader.
 4. **Decide where names in another script go.** The rules have an order for them: in Swedish, the Russian name Иван (Ivan) comes after Ö, and in Arabic, Anna comes after the Arabic names.<sup>17</sup> They have no place in the index. If many of your contacts have names in one other script, add the index of that script. Otherwise, one group with the heading "…" is enough.
-5. **Change the button.** In Swedish, the last letter is Ö, and many scripts have no A. "A to Z" fits only some languages in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Write what the list is sorted by, such as "Name".
+5. **Change the button.** In Swedish, the last letter is Ö, and many scripts have no "A". "A to Z" fits only some languages in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md). Write what the list is sorted by, such as "Name".
 6. **Test it.** The developer adds these names, with the reading for the Japanese ones: Zlatan, 東海林 (しょうじ), Örjan, 佐藤 (さとう), de Vries, Åsa, Иван, Anna, 青木 (あおき), Ärla. The designer opens the list in each language, and compares:
 
    | Language | The order<sup>17</sup> |

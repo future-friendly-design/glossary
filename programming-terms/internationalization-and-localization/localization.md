@@ -38,7 +38,7 @@ tags:
 
 Localization is the work of adapting a product to one particular language and place.<sup>1</sup> For example, the English word "views" under a photo is "consultations" in the French version of the same product.<sup>2</sup>
 
-It is often written "l10n", because there are 10 letters between the l and the n.<sup>3</sup>
+It is often written "l10n", because there are 10 letters between the "l" and the "n".<sup>3</sup>
 
 **Localization is easy to mix up with [internationalization](internationalization.md),** the work that makes a product able to be adapted. Designers and developers do the internationalization first, and mostly once. Translators and others then do the localization, for each language.<sup>4</sup>
 

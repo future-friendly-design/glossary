@@ -38,7 +38,7 @@ A keyboard layout is the set of rules that decides which character appears when 
 
 For example, here are the same keys under two layouts:
 
-<figure><img src="../../.gitbook/assets/keyboard-us-french.png" alt="The left part of two keyboards. On the United States layout, Z is the first key of the bottom row. On the French layout, called AZERTY, Z is the second key of the top row, and W is the first key of the bottom row."><figcaption><p>A drawing. The blue key gives Z. On the French layout, W stands in the old place of Z, with the dashed line.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/keyboard-us-french.png" alt="The left part of two keyboards. On the United States layout, Z is the first key of the bottom row. On the French layout, called AZERTY, Z is the second key of the top row, and W is the first key of the bottom row."><figcaption><p>A drawing. The blue key gives "Z". On the French layout, "W" stands in the old place of "Z", with the dashed line.</p></figcaption></figure>
 
 The layout is a setting in the software. The keys stay where they are, and the layout changes what they give.<sup>2</sup> So the print on a key can be wrong.<sup>3</sup> For example, the key with 2 on a keyboard from the United States gives é with the French layout, and 2 only together with Shift.<sup>4</sup>
 
@@ -56,11 +56,11 @@ Keyboard layouts are one of the things [internationalization (i18n)](internation
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a keyboard layout is part of how people type and give commands in your product, and is related to the [components](../../design-terms/component.md) with a shortcut, such as a menu, and to the languages you support. It matters because a shortcut that was chosen on one keyboard can do something else on another, or nothing. So your team has to decide what each shortcut stands for: a character, or the place of a key. Then people press the key that they see in the menu, and get what they expect.
 
-Say your team builds a drawing tool on keyboards from the United States, and Ctrl+Z is undo. The code can ask for the character that the key gives (`key`), or for the place of the key (`code`).<sup>13</sup> The developer chose the place. Then a colleague in France presses Ctrl and Z, and nothing is undone, because the code waits for the key in the bottom row. In December 2026, somebody with a French layout pressed Ctrl+Z in a program, and it changed the background picture of their screen.<sup>14</sup>
+Say your team builds a drawing tool on keyboards from the United States, and Ctrl+Z is undo. The code can ask for the character that the key gives (`key`), or for the place of the key (`code`).<sup>13</sup> The developer chose the place. Then a colleague in France presses Ctrl and "Z", and nothing is undone, because the code waits for the key in the bottom row. In December 2026, somebody with a French layout pressed Ctrl+Z in a program, and it changed the background picture of their screen.<sup>14</sup>
 
 Asking only for the character has a problem too: with an Arabic, Greek or Russian layout, no key gives a "z":<sup>15</sup>
 
-| What the code asks for | French or German, the key that gives "z" | Russian, the key that gives я, in the place of Z |
+| What the code asks for | French or German, the key that gives "z" | Russian, the key that gives я, in the place of "Z" |
 | --- | --- | --- |
 | The place | Nothing | Undo |
 | The character | Undo | Nothing |
@@ -68,15 +68,15 @@ Asking only for the character has a problem too: with an Arabic, Greek or Russia
 
 The team takes these steps:
 
-1. **The designer lists the shortcuts, with what each one stands for.** Undo and save are characters, because people know them by the letter: Ctrl+Z, Ctrl+S. A shortcut that depends on where the fingers rest is a place. Many games use W, A, S and D to move. On a French keyboard, the same places have Z, Q, S and D.<sup>16</sup>
+1. **The designer lists the shortcuts, with what each one stands for.** Undo and save are characters, because people know them by the letter: Ctrl+Z, Ctrl+S. A shortcut that depends on where the fingers rest is a place. Many games use "W", "A", "S" and "D" to move. On a French keyboard, the same places have "Z", "Q", "S" and "D".<sup>16</sup>
 2. **Choose keys that people have.** The square bracket (\[), the slash (/) and the backslash (\\) are easy on a United States keyboard, and other layouts may not have a key for them.<sup>17</sup> So for a command such as Ctrl+\[, the designer chooses a letter that nothing else uses, not even the browser.
 3. **Build it.** The designer gives the developer this rule: "For a shortcut with a letter, compare the letter that the key gives (`key`), and ignore capitals. When the key gives a character of another script, such as я, compare the place (`code`). For a shortcut that is a place, compare only the place." TanStack Hotkeys, an open-source library, has such a rule, and [explains it](https://tanstack.com/hotkeys/latest/docs/guides/key-matching-and-layouts).<sup>18</sup> On some layouts, a key in the place of a letter gives something else, such as the question mark (;) in Greek or an apostrophe (') in Sinhala. There, the shortcut does nothing.
 4. **Show the key in the menu.** For a letter, show that letter, such as Ctrl+Z. A sign such as the backslash (\\) needs other keys on other layouts, so show those, as VS Code, a program for writing code, does: Cmd+\ becomes Ctrl+Shift+Alt+Cmd+7 for German.<sup>19</sup>
-5. **Give every shortcut a second way,** such as a button or a menu, and let people change it. For a shortcut that is one character alone, such as N, the accessibility standard WCAG 2.2 has a requirement at Level A. One of these has to be true: people can turn the shortcut off, people can add a key such as Ctrl to it, or it works only while people are using that part of the page.<sup>20</sup>
+5. **Give every shortcut a second way,** such as a button or a menu, and let people change it. For a shortcut that is one character alone, such as "N", the accessibility standard WCAG 2.2 has a requirement at Level A. One of these has to be true: people can turn the shortcut off, people can add a key such as Ctrl to it, or it works only while people are using that part of the page.<sup>20</sup>
 6. **Test it.** Somebody adds the French, German and Russian layouts to a computer. On a Mac, this is in System Settings, Keyboard, Text Input, Edit. "Show Keyboard Viewer" in the Input menu then shows what each key gives.<sup>21</sup> After a change in the drawing, press Ctrl, or Cmd on a Mac, with these keys:
    * French, the key that gives "z": undo.
    * Russian, the key that gives я: undo.
-   * German, the key that gives "y", in the place of Z: no undo.
+   * German, the key that gives "y", in the place of "Z": no undo.
 
    The developer finds the cause of a difference. Often the code does not follow the rule in step 3.
 

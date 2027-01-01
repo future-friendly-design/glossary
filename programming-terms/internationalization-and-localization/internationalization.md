@@ -37,7 +37,7 @@ tags:
 
 Internationalization is the design and development work that makes a product able to be adapted to other languages and places.<sup>1</sup>
 
-It is often written "i18n", because there are 18 letters between the i and the n.<sup>2</sup>
+It is often written "i18n", because there are 18 letters between the "i" and the "n".<sup>2</sup>
 
 For example, here is one card in three languages:
 
