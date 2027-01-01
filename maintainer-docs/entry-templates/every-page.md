@@ -58,7 +58,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - Name the term, and start with the advice a designer needs most.
 - Write each row from the side of this page's term. Advice that is only about another term goes on that term's page.
 - In a "Don't", the reason usually needs a sentence of its own. "Use a flag, because ..." reads as a reason to do it.
-- Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave `English (English)`.
+- Try the advice literally, on an odd case and in the tool it is about. A draft for Autonym gave "English (English)".
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
 - To test it, cover the page's title. Which term is it about, and which row matters most?
 
@@ -73,6 +73,18 @@ In the text, the tables and the reasons beside related terms. Where Script or Au
 - **It never says that something is advice.** Sam: "We should never be stating something is advice." A requirement from a standard is named in its own row or sentence, with the standard and the level, as on [Language](../../language-terms/linguistics/language.md): "The accessibility standard WCAG 2.2 requires this at Level A." Naming it that way is Claude's proposal; see [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md).
 
 A writer reads what they meant, so give the changed sentences to a fresh reader, who writes down for each one who does what to which exact thing. An AI reader has to be Opus. Have the fixes read too, because new words bring new mistakes.
+
+## Inline code
+
+Sam decided these three on 2027-01-01 ([record 0043](../../adr-decisions/0043-inline-code-is-for-code-and-samples-are-plain-text.md)):
+
+- **Inline code is for what somebody types or reads as code:** a value (`1.5rem`), a CSS property (`line-height`), a token or layer name (`button-neutral`), a language tag (`fr-CA`), a code point (`U+00E9`), a file name (`OFL.txt`).
+- **What the reader is meant to see is plain text:** a word, a letter, a number or a mark, also when it is wrong on screen (Ã©). A Canadian reads "colour", and the CSS property is `color`.
+- **An English sample word, or a single letter of one, has quotation marks in a sentence:** the "b" in "bold". Leave them out in a table cell that holds only the sample, and for another script (नमस्ते), a letter with a mark (é), a name (José), words in capitals and numbers.
+
+Claude proposes two more, and not for pages that Sam wrote, because they add words: a meaning goes in brackets after the word, "evlerim" ("my houses"), and a punctuation mark has its name first, a question mark (?).
+
+GitBook's highlight is allowed where it helps (Sam), and is no rule. Today `check_safety.py` refuses its tag, `<mark>`.
 
 ## Definition
 
@@ -137,7 +149,7 @@ A page gets on this list only with Sam's own words about that opening, quoted, w
 
 Give a new reader this section alone, without the page's title. The reader:
 
-1. says in their own words why the term matters, and, given only the opening first (with its list, if it has one), can finish "So my team has to decide ..."
+1. says in their own words why the term matters, and, given only the opening first, can finish "So my team has to decide ..."
 2. then draws the map: the term, its larger system, what it is related to, and what changes what
 
 If the first answer is wrong or vague, write the section again, even when every fact in it is right.
@@ -146,7 +158,7 @@ Then compare the drawing with the sources, or with the systems map if there is o
 ## In your tools and code
 
 For somebody who has the tool open: where the setting is, and the lines to write. It comes straight after "Why it matters in design systems". The page to copy is [OpenType features](../../programming-terms/fonts/opentype-features.md#in-your-tools-and-code).
-Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). The rules below are Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
+Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). She was offered it for "only the pages with real tool settings", and she passed on the two checks at the end. The rest is Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
 
 - **Only for a real list of settings.** A table of what something looks like, or the explanation of a picture, stays where it is. So does a setting that is one step of a plan or of the guidance.
 - **The Definition keeps the few words that a reader needs there,** with a link down to this section.
@@ -157,7 +169,7 @@ Asked if other pages should get this heading too, Sam said: "Yes, where it helps
 
 **The same connection may be on several pages,** each time from the side of that page's term, in a sentence or two, with a link to the page that has the detail.
 Line height says what a language does to it, Font says it from the font, and Dialect from the dialect.
-That is teaching, and not repetition to cut. Sam, 2026-12-28: "It also allows us to teach the same concept from multiple perspectives (systems thinking again here), you learn how working on multi-language designs systems need to consider so many different parts, like line height, which may have different requirements depending on the languages you support, and then you realize you may need different token values, or to look at a different font".
+That is teaching, and not repetition to cut. Sam, 2026-12-28: "It also allows us to teach the same concept from multiple perspectives" ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md) has the rest).
 
 **Two things are still cut:**
 
@@ -260,13 +272,13 @@ Names to search for go in `aliases`, and a script copies them to `keywords`; see
 This is the full map of the term: every term the page links, tables included, apart from the parent, and the ones a reader would go to next.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
-- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. Do not make a group for one leftover term if it fits another.
+- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
 - **There is no limit on the number of groups,** and each one has to help a reader ([record 0037](../../adr-decisions/0037-the-references-part-of-a-page.md)).
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
 - **A term is in one group,** the one it fits best.
 - **Every term has a short reason,** after a colon: how it is connected to this page's term. A few words on what the term means can come first, and are never the whole reason.
-- A term that the page names only to say that it means something else can stay out when it links here, as Script (typeface) does on Line height, and `references.py` prints a reminder about it. When it does not link here, put it in a group, with the difference as its reason.
+- A term that the page names only to say that it means something else can stay out when it links here, and `references.py` prints a reminder about it. When it does not link here, put it in a group, with the difference as its reason.
 
 **Writing a reason:**
 
@@ -297,8 +309,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2027-01-01: "In your tools and code", which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0042 |
+| Last changed | 2027-01-01: what stands in inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0043 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| "Why it matters" from the template | On 2027-01-01, 93 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects, Line height and Vertical text. They get it when the section is next written or reviewed |
+| "Why it matters" from the template | On 2027-01-01, 94 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
 | Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

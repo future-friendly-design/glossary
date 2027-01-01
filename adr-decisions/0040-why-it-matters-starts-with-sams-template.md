@@ -1,6 +1,6 @@
 # 0040. "Why it matters" starts with Sam's template, in her words
 
-**Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28" still proposed
+**Status:** Accepted, with the parts under "What Claude proposed" and "Added 2026-12-28", and the two rules for the list under "Added 2027-01-01", still proposed
 **Last updated:** 2027-01-01
 
 > Revision note (2026-12-28): the end of the template below has changed, and Sam's own words in it have not.
@@ -97,7 +97,7 @@ A few older pages still give choosing a language as a reason, such as Ethnologue
 
 **Added 2027-01-01, which pages keep their own openings:** Line height comes off the list.
 Sam asked: "RE Lineheight in gitbook, the why it matters in design systems section lost its systems thinking approach and is not written the same way as the other entries in typography. How come?"
-Agents had written that opening on 2026-12-26, before her template. She had approved the layout of the page, and the list took that as a yes to the wording.
+Agents had written that opening on 2026-12-26, before her template. She had approved the layout of the part below the `***`, and the list took that as a yes to the wording.
 Claude proposes that a page gets on the list only with her own words about that opening, quoted, with the date, and that an approved layout is not an approved wording.
 Autonym and Phoneme came off the list earlier. They have started with the template since 2026-12-30, when she said "Yes, all seven" about seven Linguistics pages.
 
