@@ -58,7 +58,7 @@ In some [scripts](../../language-terms/writing-systems-and-scripts/script.md), a
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), tracking (called letter spacing in Figma and CSS) is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the scripts your languages are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make a small label easier to read in English, and break up the words in a script whose characters are meant to touch. One setting does not work for all languages, so tracking may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which languages keep the tracking of a text style, and which ones need another value. Then a small label is easier to read, and the words in every language stay whole.
+If we zoom out to look at a [design system](../design-system.md), tracking (called letter spacing in Figma and CSS) is part of typography, and is related to [legibility](legibility.md), how easily a reader can recognise characters, to [readability](readability.md), how comfortably they move through a block of text, to your [text styles](../design-systems/text-style.md) and to the scripts your languages are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make the characters in a small label easier to tell apart in English, and break up the words in a script whose characters are meant to touch. One setting does not work for all languages, so tracking may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text styles need tracking, which languages keep it, and which ones need another value. Then a small label can be more legible, a paragraph stays readable, and the words in every language stay whole.
 
 Take a small label in capitals, such as SETTINGS on a button. Some fonts, especially at different sizes and when the [weights](../../programming-terms/fonts/font-weight.md) are a little bit thicker, start to look very smushy, and you may be tempted to add some spacing between those letters so that it's easier to read. So your team adds a tracking of 50 to the text style, as a letter spacing of `5%` in Figma, and every button gets it. That may work if you're only working in English.
 
@@ -135,11 +135,12 @@ So your team sets the tracking to zero for Hindi, and the line stays whole. That
 
 <details>
 
-<summary>To make text easy to read: when does more space help? (8)</summary>
+<summary>To make text easy to read: when does more space help? (9)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): some people themselves add space between characters. No content is allowed to get lost when they do, up to 0.12 times the font size
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, and a little tracking can keep Latin letters apart
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Letters can start to look crowded in a thicker weight, so look at the tracking again when you change it
+* [Legibility](legibility.md): how easily a reader can recognise each character. A little tracking can keep the letters of a small label apart
 * [Ligature](../../programming-terms/fonts/ligature.md): two or more letters drawn as one shape, such as the ffi in office. Tracking takes an optional one apart, so the word can look different
 * [Readability](readability.md): how comfortably a reader moves through a block of text. Lowercase text at reading sizes does not usually need tracking
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. When its letters connect, tracking can pull them apart, so keep it at zero

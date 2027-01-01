@@ -45,7 +45,7 @@ These are some numbers that people quote. The first four are for the team that s
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), measure is part of typography, and is related to the [components](../component.md) that hold paragraphs, such as a card or a dialog, and to the [typefaces](../../programming-terms/fonts/typeface.md) and scripts your product uses. It matters because in a very long line, it is easy to lose your place.<sup>14</sup> So your team has to decide how wide a block of text can get, and check that width again when the typeface or the script changes. Then people can find the start of the next line, also on a wide screen.
+If we zoom out to look at a [design system](../design-system.md), measure is part of typography, and is related to [readability](readability.md), how comfortably a reader moves through a block of text, to the [components](../component.md) that hold paragraphs, such as a card or a dialog, and to the [typefaces](../../programming-terms/fonts/typeface.md) and scripts your product uses. It matters because in a very long line, it is easy to lose your place.<sup>14</sup> So your team has to decide how wide a block of text can get, and check that width again when the typeface or the script changes. Then people can find the start of the next line, also on a wide screen.
 
 Picture an article on a wide screen, with text that runs from one edge to the other. For people with some reading or vision disabilities, lines that long can become a serious barrier.<sup>15</sup>
 
