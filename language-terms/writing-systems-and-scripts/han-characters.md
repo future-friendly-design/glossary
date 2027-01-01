@@ -215,7 +215,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (3):** [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Phoneme](../linguistics/phoneme.md)
 
-**Typography (5):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
+**Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Tofu](../../programming-terms/fonts/tofu.md)
 
