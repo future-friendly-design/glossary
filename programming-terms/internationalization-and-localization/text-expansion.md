@@ -16,7 +16,7 @@ related:
   - pseudolocalization
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -67,7 +67,7 @@ Text expansion is one of the things [internationalization (i18n)](internationali
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), text expansion is part of content, the words in your product, and is related to the [components](../../design-terms/component.md) that hold them and to the languages you support. It matters because a label that fits its button in English can stick out of the button, or lose its end, in German. So your team has to decide how long a label may get in each component, and what the component does then: wrap or grow. Then people can read the whole label in their own language.
 
-Say your product has a button for "FAQ", and it adds German. The button has a fixed width, so the German label is cut off. The team looks at the English screens, and does not notice.
+Say your product has a button for "FAQ", and it adds German. The button has a fixed width, so the German label is cut off. The team looks at the English screens, and does not notice. When the button can grow, people see the whole label, but there may be no room left for the button beside it. So the row of buttons needs a rule too.
 
 Before there is a translation, the team takes these steps:
 

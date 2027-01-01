@@ -18,7 +18,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -73,7 +73,7 @@ A font is a file, so it does nothing by itself. A [shaping engine](../text-shapi
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType is part of the font files that your product loads, and is related to the fonts you choose and to the scripts of your languages. It matters because most fonts are OpenType fonts, and the name does not say what a font can do. So your team has to decide which questions to ask about a font before you choose it. Then people can read their language in the font that your team chose.
 
-Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would usually show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. The designer can find out what a font lacks before anybody builds the page, with these questions:
+Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would usually show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. That font may need more room for each line than Open Sans. With a set [line height](../../design-terms/typography/line-height.md), the line usually does not grow, and a mark above or below an Arabic letter can be cut off. The designer can find out what a font lacks before anybody builds the page, with these questions:
 
 | Question | Who finds out, and how | Read more |
 | --- | --- | --- |
@@ -144,12 +144,13 @@ Then the designer and the developer put the test words into each place that show
 
 <details>
 
-<summary>To add a script: does the font you have already cover it? (4)</summary>
+<summary>To add a script: does the font you have already cover it? (5)</summary>
 
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used for Russian and other languages. Some fonts made for English have it too, so look before you add a second font
 * [Design system](../../design-terms/design-system.md): it names the fonts for each script. Write down what each font can do, and not only that it is an OpenType font
 * [Fallback font](fallback-font.md): the font that software uses when yours has no shape for a character. If nobody asks what the font has, the browser may choose this one for a whole language
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): some fonts for English have it, and others do not. The name of the format does not tell you
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A font for another script may not fit the value that you chose for the first one, so test it again
 
 </details>
 

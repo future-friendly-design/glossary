@@ -17,7 +17,7 @@ related:
   - normalization
 child_of: character
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -85,7 +85,7 @@ So the team takes these steps:
 2. **Write the answers in the specification.** For example: "Latin and Devanagari: the first grapheme cluster of the name. Every other name: a picture of a person." Thai comes into the list when a reader has answered.
 3. **Build it once, in the component.** A developer looks up the script of the first character in Unicode's data,<sup>9</sup> and not in a list such as A to Z, which leaves out Č. A bracket, a digit from 0 to 9 or an emoji belongs to no script, so such a name gets the picture. The avatar keeps the letter as it was typed, because [capitals](../internationalization-and-localization/case-mapping.md) differ by language.
 4. **Test it with these names.** Here, readers have checked only Latin and Devanagari, as in step 2. Émile with a separate accent has to show É, and émile has to show é. Čapek, typed in the ordinary way, has to show Č, and श्रेया (Shreya) has to show श्रे. Адам, (Anna) and 👍🏽 have to show the picture.<sup>2</sup> When a reader has answered for Thai, ไพลิน has to show that choice. This shows whether the component follows the specification. To store the accent separately, a developer writes `"Émile".normalize("NFD")`. NFD is the form of [normalization](normalization.md) that takes accents apart.
-5. **Ask the same readers to look at the finished avatars.** A cluster can be wide, such as श्रे, so it also has to fit in the circle.
+5. **Ask the same readers to look at the finished avatars.** A mark above makes a cluster taller, as in श्रे, so it also has to fit in the circle.
 
 A script is not a language, so one thing stays open. Chovanec, the Slovak name, gets a C, because nothing in the name tells the software that it is Slovak.
 
