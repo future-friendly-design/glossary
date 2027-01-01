@@ -61,14 +61,14 @@ The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script
 Three details are easy to miss:
 
 * **Letters that connect are not always a ligature.** In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), most letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md). Each letter can still have a glyph of its own.
-* **Not every لا is a single glyph.** Noto Sans Arabic makes it from two glyphs, drawn only for this pair.<sup>12</sup> Inside that file, it is not a ligature as the first sentence of this page says. But readers see the same shape, and need it just as much, so people call it a ligature too.
+* **Not every لا is a single glyph.** Noto Sans Arabic makes it from two glyphs, drawn only for this pair.<sup>12</sup> So, by the first sentence of this page, it is not a ligature there. But readers see the same shape, and need it just as much, so people call it a ligature too.
 * **Some icon fonts use ligatures.** The code holds a name, such as `home`, and the font shows an icon in its place.<sup>13</sup>
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a ligature is part of [typography](../../terms/typography.md), and is related to your fonts, to [letter spacing](../../design-terms/typography/letter-spacing.md) and to the scripts of your languages. It matters because one setting for ligatures can suit one text and spoil another. So your team has to decide which text keeps its ligatures, and where they are switched off. Then people can read each text as it was meant.
 
-Say a designer spaces out an English heading with the word "Office". In Figma, a design tool, the letters after each "f" can stay stuck to it. Somebody asked about exactly this in Figma's forum in 2025, and switching off the ligatures solved it.<sup>14</sup> On a web page, the browser separates the letters by itself, because letter spacing switches off ligatures that are only a style choice.<sup>15</sup> So the design and the finished page can look different.
+Say a designer spaces out an English heading with the word "Office". In Figma, a design tool, the new space can be missing after each "f". Somebody asked about exactly this in Figma's forum in 2025, and switching off the ligatures solved it.<sup>14</sup> On a web page, the browser separates the letters by itself, because letter spacing switches off ligatures that are only a style choice.<sup>15</sup> So the design and the finished page can look different.
 
 This is a plan to start from:
 
@@ -77,12 +77,13 @@ This is a plan to start from:
 | Paragraphs and headings | Keep what the font does | Nobody has to do anything |
 | A heading in English with added letter spacing | Off | The designer switches off Ligatures in the Figma [text style](../../design-terms/design-systems/text-style.md), the saved settings for this heading: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
 | Code samples | Off | In the [CSS](../css.md), the code that styles web pages, the developer writes `font-variant-ligatures: none;` in the rule that sets the font of the code, below the font. A part inside with a `font` of its own needs the line too.<sup>17</sup> The designer switches off Ligatures and Contextual Alternates in Figma |
-| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, not even in a heading.<sup>18</sup> Persian and Urdu use this script too. For Hindi, the page on letter spacing has the one exception. The CSS line above does not touch required ligatures<sup>19</sup> |
+| A heading with a curve that you do not want, such as the one in "ct" | Discretionary ones off | The designer switches off Rare Ligatures, Figma's name for this kind, under Letterforms too.<sup>16</sup> The developer takes out the CSS that asks for them, `discretionary-ligatures` or `"dlig"` |
+| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, not even in a heading.<sup>18</sup> Persian and Urdu use this script too. Nobody adds it to Hindi either, except in a decorative banner, as the page on letter spacing says. `font-variant-ligatures: none` does not touch required ligatures<sup>19</sup> |
 | Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, the developer finds the cause. Often the icon font did not load, or a rule for text has reached the icon<sup>20</sup> |
 
 **Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so a reader can take one for the other. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
 
-Then the designer looks at the finished page. In the spaced heading, the gaps are even. If "ffi" is still one shape, the developer looks for a line that asks for `liga`. In the code, `!` and `=` are two signs. In an Arabic word such as سلام, ل and ا are still one shape. This look does not show letter spacing in Arabic, because Chrome and Firefox added none in our test. So the developer looks for it in the code.
+Then the designer looks at the finished page. In the spaced heading, the gaps are even. If "ffi" is still one shape, the developer looks for a line that asks for `liga`, and takes it out. In the code, `!` and `=` are two signs. In an Arabic word such as سلام, ل and ا are still one shape. This look does not show letter spacing in Arabic, because Chrome and Firefox added none in our test. So the developer checks in the code that Arabic text has no letter spacing.
 
 ### Common mistake
 
@@ -90,7 +91,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 ### In practice
 
-* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top, and somebody who reads the language says whether the word is right. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes:
+* **Test a required ligature with a real word.** Set the letter spacing to zero, and copy سلام into each tool and each font that you use. The designer compares it with the picture at the top, and somebody who reads the language says whether the word is right. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes:
   * The shape is drawn like this on purpose, or left out on purpose, as in a few modern fonts.<sup>24</sup>
   * The font lacks the shape by mistake.
   * A line of CSS has switched it off.
@@ -101,12 +102,12 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 [Alegreya](https://fonts.google.com/specimen/Alegreya) is a free font with two of the kinds in the table, `liga` and `dlig`. The preview on its page cannot switch them, so try this:<sup>25</sup>
 
-1. On that page, select "Get font", then "Download all". Open the zip file.
-2. Drag `Alegreya-VariableFont_wght.ttf` onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
-3. Under "Tester", replace the text with The act. The "T" and the "h" are one shape already.
+1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
+2. Drag `Alegreya-VariableFont_wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Tester", select the text, and type The act in its place. The "T" and the "h" are one shape already.
 4. Select the button beside `dlig`, and a curve connects the "c" and the "t". Then select the button beside `liga` twice, so that it says "Off", and the "T" and the "h" come apart.
 
-If nothing changes while the button says "On", the font has no ligature of that kind for your text. A developer can test the same file with `font-variant-ligatures` in the CSS.
+Test your own font file in the same way. If the text looks the same with a button on "On" and on "Off", while all the other buttons say "Default", the font has nothing for that feature in your text.
 
 ***
 

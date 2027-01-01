@@ -140,10 +140,11 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 <details>
 
-<summary>To check a font before you use a weight: does the font have it? (5)</summary>
+<summary>To check a font before you use a weight: does the font have it? (6)</summary>
 
 * [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. It is not the same as a nearby weight, which is real
 * [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Many of its families have only one weight, so look at the family before you plan your steps
+* [Small caps](../../design-terms/typography/small-caps.md): small capital letters. Arabic, Hindi and Thai have no capitals, so a heading there can need a bold instead. Check that the font for that script has one
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Its lines are the strokes that get thicker, so one with many lines can fill up in a heavy weight
 * [Typeface](typeface.md): the design that a font carries. One may come in nine weights and another in one, so look at the family before you plan with it
 * [Variable font](variable-font.md): one file that can hold a range of weights. You can use any number inside its range, and not only the hundreds

@@ -82,7 +82,7 @@ Say your product is in English and Arabic, and a developer suggests a variable f
 
 1. **How many weights do we use from each font family?** The designer counts them in the [text styles](../../design-terms/design-systems/text-style.md). Count each family by itself. Regular and bold in an English family and in an Arabic family is two and two, and not four. With one or two, standard fonts are often smaller. With three or more, the variable font usually is. The developer compares the sizes of the files that the product would load, after any [font subsetting](font-subsetting.md), which makes a smaller copy of a file.
 2. **Does the file have our scripts and our languages?** A variable font covers only the [characters](../text-in-software/character.md) that somebody drew, like any other font. If it has no Arabic, you need a second font for Arabic, variable or not. [Font coverage](font-coverage.md) shows how to check.
-3. **Does it have the range and the italic that we need?** The developer opens a page that uses the font in Firefox. In the developer tools, the Fonts tab shows its axes.<sup>13</sup> If the italic is a second variable font, the developer adds its size.
+3. **Does it have the range and the italic that we need?** Test the file as under "Try it in a real font", which shows each axis with its two ends. On a page that already uses the font, the developer tools of Firefox show the axes in the Fonts tab.<sup>13</sup> If the italic is a second variable font, the developer adds its size.
 4. **What does the font for the other script do with our numbers?** Say the English text uses 550, and the Arabic font has only 400 and 700. Above 500, the browser goes up to the next heavier weight, so it shows the Arabic text in 700.<sup>14</sup> Then the English is a little heavier than medium, and the Arabic beside it is bold. The designer can use a number that both fonts have, such as 400 or 700, or look for an Arabic font that has 550 too. A third way is a language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language: there, Arabic gets a number of its own.
 
 A weight that a designer sets with the slider in Figma, a design tool, reaches your product only if the product loads the variable font too. So the designer tells the developer the name of the font and the number. [In your tools and code](#in-your-tools-and-code) shows where the slider is, and what the developer writes to load the font.
@@ -90,18 +90,18 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 ### In your tools and code
 
 * **In Figma:** a variable font has a Variable tab in the type settings, with a slider for each axis.<sup>15</sup>
-* **In [CSS](../css.md),** the code that styles web pages: the font is loaded with a rule called `@font-face`. A developer can cause a faux bold there by mistake. If this rule names only 400, the browser fakes the bold, although the real bold is in the file. So the developer writes the whole range there, such as `font-weight: 100 900`, or adds a rule for each weight that you use.<sup>16</sup> To show a text in 550, the developer writes `font-weight: 550` in the rule for that text.<sup>17</sup>
+* **In [CSS](../css.md),** the code that styles web pages: the font is loaded with a rule called `@font-face`. A developer can cause a faux bold there by mistake. If this rule names only 400, the browser fakes the bold, although the real bold is in the file. So the developer writes the whole range of the font there, such as `font-weight: 100 900` for Inter, or adds a rule for each weight that you use.<sup>16</sup> To show a text in 550, the developer writes `font-weight: 550` in the rule for that text.<sup>17</sup>
 
 #### Try it in a real font
 
-[Inter](https://fonts.google.com/specimen/Inter) is a free variable font with two axes, weight and optical size. To move along one of them, try this:<sup>18</sup>
+[Inter](https://fonts.google.com/specimen/Inter) is a free variable font with two axes, weight and optical size. To move along the weight axis, try this:<sup>18</sup>
 
-1. On that page, select "Get font", then "Download all". Open the zip file.
-2. Drag `Inter-VariableFont_opsz,wght.ttf` onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
+2. Drag `Inter-VariableFont_opsz,wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
 3. Under "Variable", find the row `wght`. The numbers 100 and 900 are its lightest and its heaviest weight.
-4. Move the slider in that row. The text gets heavier or lighter, and the box at the end of the row shows the number.
+4. In the box at the end of the row, type 500, then 550, then 600. The text gets a little heavier each time. You can also move the slider.
 
-If there is no slider, the font is not a variable font. A developer can test the same file with the CSS above.
+Test your own font file in the same way. If there is no slider, that file is not a variable font. Its family can still have one, in another file.
 
 ***
 
