@@ -80,7 +80,7 @@ Say your buttons are in capitals, and the product adds Turkish, Greek, German, G
 | Azerbaijani, Greek, Turkish | Yes, with the language tag | The developer checks that each text has its tag, such as `lang="tr"` |
 | French | Yes | The accents stay, as in É.<sup>17</sup> Leave room above the letters |
 | German | Yes, for words that your team writes | The designer leaves room for the longer word ([text expansion](text-expansion.md)). If your translator prefers ẞ, the writer types the whole word, STRAẞE |
-| Georgian | Not on a button. For a heading, ask your translator | Mtavruli is used only sometimes, for titles and emphasis.<sup>18</sup> |
+| Georgian | Not on a button. For a heading, ask your translator | The developer turns the setting off for buttons. Mtavruli is used only sometimes, for titles and emphasis.<sup>18</sup> |
 | Arabic, Chinese, Hindi, Japanese, Korean | No. They change only letters that have a capital form, as in iPhone | A label that stood out by its capitals does not stand out here. The designer chooses something else, and that is a signal that your tokens may need a language theme. The page on [small caps](../../design-terms/typography/small-caps.md) says what can take the place of capitals. If you choose bold, the page on [faux bold](../fonts/faux-bold.md) has a test for it |
 
 Is your language not here? Ask somebody who reads it, and add a row.
@@ -91,7 +91,7 @@ The team then takes these steps:
 
 1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
 2. **Turn the setting off where the table says no.**
-   * In Figma, a text style holds the letter case, so the designer makes a second style without capitals.
+   * In Figma, a theme cannot change the letter case,<sup>19</sup> so the designer makes a second text style without capitals.
    * In the code, a language theme can do it. Without one, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian. Add the other languages with a no.
    * A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
 3. **Test the style.** The developer puts these words into it, each with its tag: "istanbul" (`tr`), άσπρος (`el`), "straße" (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
@@ -101,15 +101,15 @@ The team then takes these steps:
 
    The developer finds the cause of a difference, often a missing tag.
 
-4. **If you use capitals in a Georgian heading, look at their shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>19</sup> The small letter კ reaches below the line:
+4. **If you use capitals in a Georgian heading, look at their shapes.** The designer puts აკაკი there twice, with and without the setting. The capitals are all equally high and stand on the line.<sup>20</sup> The small letter კ reaches below the line:
 
 <figure><img src="../../.gitbook/assets/case-mapping-georgian.png" alt="The Georgian word აკაკი three times. As typed, two of its letters reach below the line. In capitals in Noto Sans Georgian, all letters are taller and stand on the line. In capitals in Menlo, two letters still reach below the line."><figcaption><p>In Menlo, the capitals have the same shapes as the small letters. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
-The two words have to look different. If not, the cause is often a font like Menlo, or an old browser.<sup>20</sup> Try Noto Sans Georgian, or test another font.
+The two words have to look different. If not, the cause is often a font like Menlo, or an old browser.<sup>21</sup> Try Noto Sans Georgian, or test another font.
 
 ### Common mistake
 
-**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>21</sup> "STRASSE" comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>22</sup> Keep the text the way the person typed it, and let the style change only what people see.
+**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>22</sup> "STRASSE" comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>23</sup> Keep the text the way the person typed it, and let the style change only what people see.
 
 ***
 
@@ -225,7 +225,8 @@ The two words have to look different. If not, the cause is often a font like Men
 16. "Case mapping, at first, appears simple. However there are variations that need to be considered when treating the full range of Unicode in diverse languages" - Internationalization Glossary, W3C Group Note [https://www.w3.org/TR/i18n-glossary/#def\_case\_mapping](https://www.w3.org/TR/i18n-glossary/#def_case_mapping)
 17. "On veille donc, en bonne typographie, à utiliser systématiquement les capitales accentuées" - Questions de langue, Académie française [https://www.academie-francaise.fr/questions-de-langue](https://www.academie-francaise.fr/questions-de-langue). In our test, January 2027, Chrome 159 and Firefox 162 kept the accents in ÉTÉ and NOËL
 18. "Modern Georgian uses only the mkhedruli style of lettering, though occasionally its mtavruli variants are used for emphasis or titles" - Georgian (Mkhedruli & Mtavruli) Orthography Notes, Richard Ishida [https://r12a.github.io/scripts/geor/ka.html](https://r12a.github.io/scripts/geor/ka.html)
-19. "All letters written in the Mtavruli style appear with an equal height standing on the baseline" - The Unicode Standard, Version 18.0, Chapter 7, section 7.7 Georgian [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
-20. "This situation lead Chrome and Firefox in 2018 to add workarounds to their browsers that prevented the conversion of Mkhedruli characters to Mtavruli when using CSS text-transform:uppercase" - Georgian Gap Analysis, W3C [https://www.w3.org/TR/geor-gap/](https://www.w3.org/TR/geor-gap/). In our test, December 2026, Chrome 159 and Firefox 162 both changed the letters
-21. "No casing operations are reversible" - The Unicode Standard, Version 18.0, Chapter 5, section 5.18.3 Reversibility [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
-22. "Automatically converting from ALL-CAPS Greek to lowercase is very difficult, since there are no indications about where the tonos accent needs to appear" - Summarized test results: case conversion, W3C Internationalization [https://www.w3.org/International/i18n-tests/results/case-conversion](https://www.w3.org/International/i18n-tests/results/case-conversion)
+19. "Number variables can be applied to" the font size, the font weight, the line height and more, and the letter case is in none of the lists - Overview of variables, collections, and modes, Figma Learn, read 1 January 2027 [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+20. "All letters written in the Mtavruli style appear with an equal height standing on the baseline" - The Unicode Standard, Version 18.0, Chapter 7, section 7.7 Georgian [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-7/)
+21. "This situation lead Chrome and Firefox in 2018 to add workarounds to their browsers that prevented the conversion of Mkhedruli characters to Mtavruli when using CSS text-transform:uppercase" - Georgian Gap Analysis, W3C [https://www.w3.org/TR/geor-gap/](https://www.w3.org/TR/geor-gap/). In our test, December 2026, Chrome 159 and Firefox 162 both changed the letters
+22. "No casing operations are reversible" - The Unicode Standard, Version 18.0, Chapter 5, section 5.18.3 Reversibility [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
+23. "Automatically converting from ALL-CAPS Greek to lowercase is very difficult, since there are no indications about where the tonos accent needs to appear" - Summarized test results: case conversion, W3C Internationalization [https://www.w3.org/International/i18n-tests/results/case-conversion](https://www.w3.org/International/i18n-tests/results/case-conversion)

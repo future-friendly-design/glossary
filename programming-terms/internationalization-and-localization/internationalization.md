@@ -71,8 +71,8 @@ Say your product has this card, only in English. The team takes these steps befo
    | Part | What is fixed | What can change |
    | --- | --- | --- |
    | Picture | Its size and the drawing: the handle of the cup stays on the right | Its side, and the file. It has no words in it, because a translator cannot reach them |
-   | Title | All of it can be read | The number of lines, the line height, and the card's height |
-   | Price | The amount and the currency | The digits, the comma, the side of the €. Software writes them |
+   | Title | All of it can be read | The number of lines and the line height, and with them the height of the card |
+   | Price | The amount and the currency | The digits, the comma, the side of the currency sign. Software writes them |
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
