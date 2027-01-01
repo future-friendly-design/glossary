@@ -3,7 +3,14 @@
 For every entry in `design-terms/typography/`.
 Read [every-page.md](every-page.md) for the parts that all pages share.
 
-**Page to copy:** [Line height](../../design-terms/typography/line-height.md), for the whole page. For a term with few connections, copy the length of [Ascender](../../design-terms/typography/ascender.md). For a term that is also the name of a setting, look at [Letter spacing](../../design-terms/typography/letter-spacing.md) too: it says what the term is first, and then what the setting does.
+**Pages to copy,** each for one part:
+
+| Page | Copy it for | What Sam said yes to |
+| --- | --- | --- |
+| [Tracking](../../design-terms/typography/tracking.md) | The opening of "Why it matters in design systems" | That its first paragraph says why one setting may not suit every language, and what that means for the tokens ("Yes, all four pages", 2027-01-01). No yes to its exact words is recorded |
+| [Line height](../../design-terms/typography/line-height.md) | The table in "Why it matters in design systems", after the opening; "Do and don't"; everything below the `***` | The layout below the `***` ("agree on the layout", 2026-12-26), the table ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)), and the form of "Do and don't" (see below). Not the opening |
+| [Ascender](../../design-terms/typography/ascender.md) | The Definition, and the length of a page with few connections | How its Definition starts ("Yes, use it", 2026-12-29) |
+| [Letter spacing](../../design-terms/typography/letter-spacing.md) | A term that is also the name of a setting: what the term is first, and then what the setting does | Nothing recorded about this |
 
 ## Headings, in order
 
@@ -49,7 +56,8 @@ Other typography pages get the section too, where she has a way of her own to sh
 
 The points below are Claude's, apart from the words in quotation marks.
 
-- **Not yet.** Wait for that pass, and do not add the section to a page before it. On 2026-12-26 she said "not right now" for Letter spacing and Measure, and that holds until then.
+- **Not yet.** Wait for that pass, and do not add the section to a page before it. On 2026-12-26 she said "not right now" for Letter spacing and Measure, and that holds until then. Her reason: "Its all very specific to the font choices so I wouldn't want to be suggestive here where there is less of a proven approach (compared to line height)."
+- **What never goes in it:** anything about a client, a project or an internal tool, and any value that belongs to one brand.
 - Write it from her newest accepted decision records, and from the tips and rules of thumb in her own working notes on typography, which are private. A note marked "to confirm" is not a decision, and where two differ, the newer one wins.
 - Never write it from one moment in a workshop. The first draft on Line height did that, and it said the opposite of how she works.
 - A reviewer compares every piece of advice on the page, not only this section, with those records and notes.
@@ -60,7 +68,7 @@ The points below are Claude's, apart from the words in quotation marks.
 | | |
 | --- | --- |
 | State | Still changing. The opening of the Definition, and what "Why it matters" holds, are settled |
-| Last changed | 2026-12-29: "Future friendly approach to ..." is for other pages too, in a later pass. Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. Baseline and Line height keep their own openings. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| Last changed | 2027-01-01: a page to copy for each part, in place of Line height for the whole page. Only Baseline keeps its own opening. Sam's reason for "not right now", and what never goes in "Future friendly approach to ...". 2026-12-29: "Future friendly approach to ..." is for other pages too, in a later pass. Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
 | In the current shape, apart from the new opening of "Why it matters" | All 17 pages, Letter spacing included, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md) |
 | Open | Which pages get "Future friendly approach to ...", and what each one says, in the later pass. Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |

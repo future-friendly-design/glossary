@@ -44,6 +44,6 @@ Here Example comes after Common mistake. On a [standard term](standard-term.md) 
 | Last changed | 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons are in records 0037 to 0039, and "Do and don't" replaced In practice, because guidance needs both what to do and what to avoid |
 | Older shape | None in the middle sections: 20 of the 21 pages have "Do and don't". The other, [SILICON](../../language-terms/linguistics/silicon.md), is about an organization, and has only Definition and "Why it matters" |
 | References layout | All 21 pages have it |
-| "Why it matters" from the template | 14 of the 21 pages, on 2026-12-28. The others get it when the section is next written or reviewed, unless they keep their own opening. On Language the section is a table, and it can stay one after the opening |
+| "Why it matters" from the template | All 21 pages, on 2027-01-01. On Language, a table follows the opening |
 | With an Example section | [Endangered language](../../language-terms/linguistics/endangered-language.md) |
 | Decided by | Sam wrote the opening of "Why it matters" for Phoneme, and said that dos and don'ts matter. She approved the approach on Autonym (2026-12-26). The table and the order are Claude's proposals |
