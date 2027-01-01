@@ -10,7 +10,7 @@ depth: deep
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [line-height, typography]
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors: [sam-gordashko]
 further_reading:
   - title: "Line length (Butterick's Practical Typography)"
@@ -49,9 +49,9 @@ If we zoom out to look at a [design system](../design-system.md), measure is par
 
 Picture an article on a wide screen, with text that runs from one edge to the other. For people with some reading or vision disabilities, lines that long can become a serious barrier.<sup>15</sup>
 
-A new typeface can fit more characters in each line, even when the column stays the same width. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>16</sup> which is more than any number in the table above. Chrome 159 and Firefox 162 gave the same numbers (December 2026). So check the width again when the typeface changes.
+A new typeface can fit more characters in each line, even when the column stays the same width. We set the same English text in the same column twice, at the same font size. In Open Sans, a line held about 79 characters on average. In EB Garamond, it held about 92,<sup>16</sup> which is more than any number in the table above. Chrome 159 and Firefox 162 gave the same numbers (December 2026). So for EB Garamond, your team makes the column narrower, or the text larger.
 
-When you add a language in another script, look for the number of characters that suits it, and set a width of its own. When the measure changes, look at the line height next.
+When you add a language in another script, look for the number of characters that suits it, and set a width of its own. If the lines get longer, they usually need more line height too.<sup>4</sup>
 
 ### Example
 
