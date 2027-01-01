@@ -16,7 +16,7 @@ related:
   - text-shaping
 child_of: opentype
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,25 +51,25 @@ Some swaps are needed, and others are a style choice:
 
 | What is typed | What appears | Is the swap needed? |
 | --- | --- | --- |
-| The Arabic letters ك, ت and ب | كتب | Yes. The letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md) |
+| The Arabic letters ك, ت and ب | كتب | Yes. Most letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md) |
 | The Arabic letters ل and ا | لا | Yes. The pair is written as one shape<sup>6</sup> |
 | The Devanagari consonants क and ष, with a [mark](../../language-terms/writing-systems-and-scripts/mark.md) between them that removes a vowel | क्ष | Yes. The two merge into a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md)<sup>7</sup> |
-| `f` and `i` | One merged "fi", in some fonts | No. It is a style choice<sup>8</sup> |
+| "f" and "i" | One merged "fi", in some fonts | No. It is a style choice<sup>8</sup> |
 
 When several glyphs become one, the new glyph is called a [ligature](ligature.md).<sup>9</sup>
 
 GSUB is easy to mix up with two other terms:
 
-* **[OpenType features](opentype-features.md)** are names for groups of instructions. A feature is the name, and GSUB holds the swaps. For example, software asks for `liga`, and finds the swaps for common ligatures in GSUB.
+* **[OpenType features](opentype-features.md)** are names for groups of instructions. A feature is the name, and GSUB or GPOS holds the instructions. For example, software asks for `liga`, and finds the swaps for common ligatures in GSUB.
 * **[GPOS](gpos.md)** says where to place a glyph. GSUB says which glyph.<sup>10</sup>
 
 A change in the order of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) is no swap. It is called [reordering](../text-shaping-and-layout/reordering.md), and it is the job of the software, and not of GSUB.<sup>11</sup>
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), GSUB is part of the font files that your product loads, and is related to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) of your languages. A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). It matters because a font can have a glyph for every character and still lack the swaps, and no empty box warns you. So your team has to decide which words show whether a font swaps the shapes a script needs. Then people see whole words, written the way they know them.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), GSUB is part of the font files that your product loads, and is related to the [scripts](../../language-terms/writing-systems-and-scripts/script.md) of your languages. A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). It matters because a font can have a glyph for every character and still lack the swaps, and no empty box warns you. So your team has to decide which words show whether a font has the swaps that a script needs. Then people see whole words, written the way they know them.
 
-Say your product adds Arabic, and the designer tests a font with one word, كتب. The letters connect, so the team says yes to the font. But one easy word can hide a gap. We typed كتب in the copy from the picture above, the one with no swaps. The word looked right, in Chrome and in Firefox. This font also has some ready-made connected shapes, and the browsers used those. With the vowel marks of العَرَبِيَّة that went wrong, so this word has a gap.<sup>12</sup>
+Say your product adds Arabic, and the designer tests a font with one word, كتب. The letters connect, so the team says yes to the font. But one easy word can hide a gap. We typed كتب in the copy from the picture above, the one with no swaps. The word looked right, in Chrome and in Firefox. This font also has some ready-made connected shapes, and the browsers used those. The word العَرَبِيَّة, with its vowel marks, had a gap before its last letter.<sup>12</sup>
 
 So test with several words. These are a start. The Arabic words also test the marks, so the page on GPOS uses the same ones. For Hindi, it has two other words:
 
@@ -84,11 +84,14 @@ So test with several words. These are a start. The Arabic words also test the ma
 Then take four steps:
 
 1. **Finish the list.** Somebody who reads the language adds words. Languages can share a script and still have letters of their own. For Pashto, add پښتو ("Pashto"), because the Arabic language does not use its letter ښ. For another script, this person writes the whole list, and says what a wrong shape looks like. If nobody on your team reads the language, ask your translator.
-2. **Show the words in each place where people will read them.** The designer types them in the design tool. The developer puts them in the app, and on a test page that uses the code of your website. Use the regular, the bold and the italic, if your product has them, because each is usually a file of its own. Set the [letter spacing](../../design-terms/typography/letter-spacing.md) to zero. A browser can take letters from another font, so the developer checks that each word comes whole from the font you are testing. The page on [combining marks](../text-in-software/combining-mark.md) says how. If your page loads a font file, the name of the font has to have "Network resource" beside it in Chrome. "Local file" means a font that is installed on this computer, such as the Noto fonts that come with a Mac. Then the test says nothing about the file that your page loads.<sup>14</sup> If your product uses a font of the device on purpose, "Local file" is right. Then test on each kind of device that you support, because its fonts can differ.
+2. **Show the words in each place where people will read them.** Use the regular, the bold and the italic, if your product has them, because each is usually a file of its own. Set the [letter spacing](../../design-terms/typography/letter-spacing.md) to zero.
+   * **The designer** types the words in the design tool.
+   * **The developer** puts them in the app, and on a test page that uses the code of your website. A browser can take letters from another font, so the developer checks that each word comes whole from the font you are testing. The page on [combining marks](../text-in-software/combining-mark.md) says how.
+   * **Then the developer looks where the font comes from.** If your page loads a font file, the name of the font has to have "Network resource" beside it in Chrome. "Local file" means a font that is installed on this computer, such as the Noto fonts that come with a Mac. Then the test says nothing about the file that your page loads.<sup>14</sup> If your product uses a font of the device on purpose, "Local file" is right. Then test on each kind of device that you support, because its fonts can differ.
 3. **Ask the reader.** Is each word written the way you expect? The font passes when the answer is yes for every word. If a word is wrong anywhere, take step 4 before you decide.
 4. **If a word is wrong, find the cause.** Ask three questions, in this order:
    * **Is it the same font file?** An app and a website can load two copies of one font, and a smaller copy can lack the swaps. Making one is called [font subsetting](font-subsetting.md). The developer compares the files, and loads the one that has the swaps.
-   * **Is it the font?** Show the word in the same place, in another font made for that script, such as one of the [Noto fonts](noto-fonts.md). In a design tool, the designer does this. For a website or an app, the developer does it in a test version. If the word is right in the Noto font, your font is usually the cause. The developer first checks that every character of the word comes from your font, as in step 2. Then the designer chooses another font, or writes to its makers.
+   * **Is it the font?** Show the word in the same place, in another font made for that script, such as one of the [Noto fonts](noto-fonts.md). In a design tool, the designer does this. For a website or an app, the developer does it in a test version. If the word is right in the Noto font, your font is usually the cause. The developer first checks that every character of the word comes from your font, as in step 2. Then the designer writes to the makers of your font, or chooses another [typeface](typeface.md) (the design) for that language. It may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
    * **Is it the software?** If the word is wrong in the Noto font too, this is the usual cause. On a website, the developer first looks for a line of code that switches the swaps off. In your own app, your developer repairs it: that part of the app may not use a shaping engine. In a tool from another company, the person who uses it reports it to the company. Until it is repaired, do not show this language there.
 
 No list tests every word. Use these words again when the font changes, or when somebody makes a new copy of its file.
@@ -137,11 +140,13 @@ No list tests every word. Use these words again when the font changes, or when s
 
 <details>
 
-<summary>To fix a shape in the wrong place: is a swap the cause? (3)</summary>
+<summary>To fix a wrong shape or a wrong place: is a swap the cause? (5)</summary>
 
 * [GPOS](gpos.md): the part of a font that says where glyphs go. When a glyph is the one you expect and its position is wrong, look here
 * [Matra](../../language-terms/writing-systems-and-scripts/matra.md): a vowel mark. When one is on the wrong side of its consonant, the cause is usually the software, and not a swap in the font
 * [Reordering](../text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. The software does it, and fonts are told not to try
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can hold another typeface for the language whose swaps your font lacks
+* [Typeface](typeface.md): the design that a font carries. When your font lacks a swap, one language may need another typeface
 
 </details>
 

@@ -185,7 +185,7 @@ Your team can find this before the video goes out:
 * [Design system](../../design-terms/design-system.md): can name a font for each script. It cannot supply the shaping, so write down in which tools a reader has checked each script
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Shaping can show several stored characters as one shape, and a limit on characters can still split them
 * [Line height](../../design-terms/typography/line-height.md): the space that one line takes up. Shaping can put one mark on top of another, as in Thai, so test with words that have both
-* [Surrogate pair](../text-in-software/surrogate-pair.md): two pieces that store one character. Its page says which headings may appear letter by letter, and has texts to test them with
+* [Surrogate pair](../text-in-software/surrogate-pair.md): two pieces that store one character. Its page says which headings may appear piece by piece, and has texts to test them with
 
 </details>
 

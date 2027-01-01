@@ -10,8 +10,8 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | [Tracking](../../design-terms/typography/tracking.md) | The opening of "Why it matters in design systems" | That its first paragraph says why one setting may not suit every language, and what that means for the tokens ("Yes, all four pages", 2027-01-01). No yes to its exact words is recorded |
 | [Line height](../../design-terms/typography/line-height.md) | The table in "Why it matters in design systems", after the opening; "Do and don't"; "Future friendly approach to ..."; everything below the `***` | The layout below the `***` ("agree on the layout", 2026-12-26), the table ("Where the how it matters in design systems gets long, we can use a table for optimal scanning, like we did in line heights", 2026-12-26; [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)), the form of "Do and don't", and what the approach holds (see below for both). Not recorded: the opening, which was written again on 2027-01-01 |
 | [Ascender](../../design-terms/typography/ascender.md) | The Definition, and the length of a page with few connections | How its Definition starts ("Yes, use it", 2026-12-29) |
-| [Letter spacing](../../design-terms/typography/letter-spacing.md) | A term that is also the name of a setting: what the term is first, and then what the setting does | Nothing recorded about this |
-| [Measure](../../design-terms/typography/measure.md) | Example, when a page has one; Common mistake | Nothing recorded about these |
+| [Letter spacing](../../design-terms/typography/letter-spacing.md) | A term that is also the name of a setting: what the term is first, and then what the setting does; Common mistake | Nothing recorded about these |
+| [Measure](../../design-terms/typography/measure.md) | Example, when a page has one | Nothing recorded about this |
 
 ## Headings, in order
 

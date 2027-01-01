@@ -49,7 +49,7 @@ A [glyph](glyph.md) is a shape that a [font](font.md) holds. Tabular figures are
 
 Nobody typed other digits. The feature swapped their glyphs, and the stored [characters](../text-in-software/character.md) stayed the same.
 
-Each feature has a short name of four characters, called a tag, such as `tnum` for tabular figures.<sup>2</sup> The instructions themselves are in two parts of an [OpenType](opentype.md) font: [GSUB](gsub.md) holds the swaps, and [GPOS](gpos.md) holds the places.<sup>3</sup> A feature is the name, and GSUB holds the swaps. For example, `tnum` is the name, and the other digits are listed in GSUB.
+Each feature has a short name of four characters, called a tag, such as `tnum` for tabular figures.<sup>2</sup> The instructions themselves are in two parts of an [OpenType](opentype.md) font: [GSUB](gsub.md) holds the swaps, and [GPOS](gpos.md) holds the places.<sup>3</sup> For example, `tnum` is the name, and the other digits are listed in GSUB.
 
 Some features are needed to write a [script](../../language-terms/writing-systems-and-scripts/script.md) correctly, and others are a style choice.<sup>4</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md).
 
@@ -57,7 +57,7 @@ Some features are needed to write a [script](../../language-terms/writing-system
 | --- | --- | --- | --- |
 | Needed by a script | The letters of the [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) word كتب connect | `init`, `medi`, `fina` | On. Tools are told not to offer a switch<sup>5</sup> |
 | Needed by a script | Two [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) consonants merge into क्ष | `akhn` | On. Tools are told not to offer a switch<sup>6</sup> |
-| A style choice | `f` and `i` become one shape, a [ligature](ligature.md) | `liga` | On, and you can switch it off<sup>7</sup> |
+| A style choice | "f" and "i" become one shape, a [ligature](ligature.md) | `liga` | On, and you can switch it off<sup>7</sup> |
 | A style choice | [Kerning](../../design-terms/typography/kerning.md): the "o" in "To" moves closer to the "T" | `kern` | On in most text, and you can switch it off<sup>8</sup> |
 | A style choice | [Small caps](../../design-terms/typography/small-caps.md): lowercase letters become small capitals | `smcp` | Off<sup>9</sup> |
 | A style choice | Tabular figures, one of the [figure styles](../../design-terms/typography/figure-styles.md) | `tnum` | Off.<sup>10</sup> In some fonts, all digits have one width anyway |
@@ -71,13 +71,13 @@ You can ask for a feature in Figma, a design tool, and in [CSS](../css.md), the 
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType features are part of [typography](../../terms/typography.md), and are related to your [text styles](../../design-terms/design-systems/text-style.md) and to the font for each script. They matter because a text style can ask for a feature in every language, and only some of the fonts may have it. So your team has to decide which optional features a text style switches on, and what happens where a font lacks them. Then prices line up in every language, and nobody loses a feature that their language needs.
 
-Say your product has a text style for prices, with tabular figures on. In English, the prices line up. Then the product adds Hindi, with prices in the digits ० to ९. The developer shows them on a test page in a browser, in two fonts that come with a Mac. In Kohinoor Devanagari, the prices line up, because the font has the feature. In Devanagari Sangam MN they do not, and the browser gives no warning.<sup>16</sup>
+Say your product has a text style for prices, with tabular figures on. In English, the prices line up. Then the product adds Hindi, and your team chooses the digits ० to ९ for its prices. The developer shows them on a test page in a browser, in two fonts that come with a Mac. In Kohinoor Devanagari, the prices line up, because the font has the feature. In Devanagari Sangam MN they do not, and the browser gives no warning.<sup>16</sup>
 
 Your team can plan for this:
 
 1. **Write down what each text style needs.** For most text styles the answer is nothing: they keep what the font does by itself. The designer lists only the features with a job, such as tabular figures for prices.
 2. **Check every font that the style can use.** The designer looks in Figma whether the feature is grey, in the font of each script and in the [fallback fonts](fallback-font.md). Then the designer types the real digits or words, also where the feature is grey. A font can have digits of one width without the feature, and a font with the feature may not use it for every character. The page on figure styles has a test for digits, with kerning off.
-3. **Decide what happens where it is missing.** For prices, look at the digits that you typed. If they line up, keep the font, also when the feature is grey. If they do not, choose another font for that script. Small caps are different: Arabic and Hindi have no capital letters,<sup>17</sup> <sup>18</sup> so small caps have nothing to change there. If small caps show that a line is a heading, use the size, the colour or the [weight](font-weight.md) there.
+3. **Decide what happens where it is missing.** For prices, look at the digits that you typed. If they line up, keep the font, also when the feature is grey. If they do not, choose another font for that script. Small caps are different: Arabic and Hindi have no capital letters,<sup>17</sup> <sup>18</sup> so small caps have nothing to change there. If small caps show that a line is a heading, use the size, the colour or the [weight](font-weight.md) there. Another font, or no small caps, for one language is a signal: that choice may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
 4. **Save it.** The designer switches the feature on in the Figma text style. The developer does the same in CSS, for that style only, with the words under [In your tools and code](#in-your-tools-and-code). In a column of prices, the developer also turns kerning off. The page on figure styles says why.
 5. **Look at the finished page** in each language, with real prices and real words. If a feature works in Figma and not there, [In your tools and code](#in-your-tools-and-code) has the two usual causes.
 
@@ -87,11 +87,11 @@ To switch a feature on:
 
 * **In Figma:** open the type settings, then the Details tab.<sup>19</sup> For tabular figures, look under Numbers, then Style, where they are called Monospace. What you find there depends on the font.<sup>20</sup>
 * **In CSS, with ordinary words,** such as `font-variant-numeric: tabular-nums`.<sup>21</sup>
-* **In CSS, with the tag itself,** such as `font-feature-settings: "tnum"`. This is meant for features that CSS has no words for.<sup>22</sup> Use the words where they exist, because two lists of tags do not add up. When a price has `"ss03"` and the table around it has `"tnum"`, the price loses its tabular figures.<sup>23</sup> Two words for digits do not add up either. When the table has `tabular-nums` and the price has only `lining-nums`, the same happens, so write both for the price: `font-variant-numeric: lining-nums tabular-nums`.<sup>24</sup>
+* **In CSS, with the tag itself,** such as `font-feature-settings: "tnum"`. This is meant for features that CSS has no words for.<sup>22</sup> Use the words where they exist, because a second list of tags replaces the first one. When a price has `"ss03"` and the table around it has `"tnum"`, the price loses its tabular figures.<sup>23</sup> The words for digits replace each other too. When the table has `tabular-nums` and the price has only `lining-nums`, the same happens, so write both for the price: `font-variant-numeric: lining-nums tabular-nums`.<sup>24</sup>
 
 To turn kerning off in CSS, as in a column of prices, the words are `font-kerning: none`.<sup>25</sup> In Figma, kerning is in the Details tab, under "Horizontal Spacing".<sup>26</sup>
 
-The short property `font` undoes all of these lines of CSS, so each line goes in the same rule as the font, below it.<sup>27</sup> A part inside the text with a `font` of its own, such as a bold number, needs the lines too.<sup>28</sup>
+In CSS, a line that starts with `font:` undoes all of these lines, so write them below it, in the same rule.<sup>27</sup> A part inside the text with a `font` of its own, such as a bold number, needs the lines too.<sup>28</sup>
 
 If a feature works in Figma and not on the website, there are two usual causes. Another line with `font` has switched it off, or the website loads a smaller copy of the font, without the feature. The page on small caps shows a case, and what a developer can do.
 
@@ -102,7 +102,7 @@ If a feature works in Figma and not on the website, there are two usual causes. 
 ### In practice
 
 * **Switch small caps off for scripts without capital letters.** If you do not, one browser made Arabic and Hindi words smaller in our test.<sup>31</sup> The page on small caps has the line of CSS for it.
-* **Look at the shapes before you switch on a stylistic set.** In some fonts, a set makes the capital I and the lowercase l look alike.<sup>32</sup> That hurts [legibility](../../design-terms/typography/legibility.md), how easily people can tell characters apart.
+* **Look at the shapes before you switch on a stylistic set.** In some fonts, a set makes the capital "I" and the lowercase "l" look alike.<sup>32</sup> That hurts [legibility](../../design-terms/typography/legibility.md), how easily people can tell characters apart.
 * **Test images, PDF files and charts too,** with words that need features. The page on OpenType says who does it, and what to look for.
 
 ***
@@ -123,7 +123,7 @@ If a feature works in Figma and not on the website, there are two usual causes. 
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. `tnum` makes every digit the same width, so prices line up in a column
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The feature `kern` is usually on, but a browser may turn it off for small text
-* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. A stylistic set can make the I and the l different in one font, and alike in another, so look at them first
+* [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. A stylistic set can make the "I" and the "l" different in one font, and alike in another, so look at them first
 * [Ligature](ligature.md): one glyph that stands for two or more characters. `liga` is for the standard ones, such as "fi", and you can switch it off
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters. `smcp` changes the lowercase letters, and capitals stay as they are
 
@@ -172,11 +172,12 @@ If a feature works in Figma and not on the website, there are two usual causes. 
 
 <details>
 
-<summary>To plan a text style: which features does it ask for? (4)</summary>
+<summary>To plan a text style: which features does it ask for? (5)</summary>
 
 * [Design system](../../design-terms/design-system.md): a rule such as "features: off" in its guidelines can break Arabic and Hindi, so name the features that the rule is for
 * [Font weight](font-weight.md): how thick the strokes are. It can mark a heading in a script that has no small caps
 * [Text style](../../design-terms/design-systems/text-style.md): text settings with one name. It can hold features, but a font for another script may not have them
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give one language another typeface, or switch small caps off there
 * [Typography](../../terms/typography.md): the work of deciding how written text looks. Features are one of its tools, and the font decides which ones you have
 
 </details>
@@ -232,7 +233,7 @@ If a feature works in Figma and not on the website, there are two usual causes. 
 23. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the digits 1111111 at 40px in Figtree. They were 174px wide with tabular figures, and 116px without. Inside an element with its own `"ss03"`, they were 116px when the element around it asked for `"tnum"`, and 174px when it asked for `tabular-nums`
 24. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with the digits 1111111 at 40px in Figtree, inside an element with `tabular-nums`. They were 174px wide, and 116px when they had `lining-nums` of their own. With `lining-nums tabular-nums`, they were 174px again
 25. Our own test, December 2026: the word To in Raleway at 100px, in Chrome 159 and Firefox 162 on a Mac. With `font-kerning: none` below `font` in the same rule, it was 120.5px wide, so kerning was off. With the same line above `font`, or only on the element around it, it was 109.3px, so kerning was on
-26. "Use horizontal spacing, like kerning and kerning pairs, to change the spacing between characters" - Use OpenType features (Figma Learn), read in January 2027 [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features)
+26. "Use horizontal spacing, like kerning and kerning pairs, to change the spacing between characters" - Use OpenType features (Figma Learn), read in January 2027 [https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features](https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features). We did not try it in Figma
 27. "All subproperties of the ‘font’ property are first reset to their initial values, including those listed above plus ‘font-size-adjust’, ‘font-kerning’, all subproperties of ‘font-variant’, and ‘font-feature-settings’" - CSS Fonts Module Level 3, W3C Recommendation, 3.7 Shorthand font property: the font property [https://www.w3.org/TR/css-fonts-3/#font-prop](https://www.w3.org/TR/css-fonts-3/#font-prop)
 28. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. In Figtree, `font-variant-numeric: tabular-nums` worked below `font` in the same rule. It did not work above it, in a later rule that was less specific, or when only `font` was marked `!important`. A part inside with its own `font` lost the feature, until it had the words too
 29. "For OpenType fonts, user agents must enable the default features defined in the OpenType documentation for a given script and writing mode" - CSS Fonts Module Level 3, W3C Recommendation, 7.1 Default features [https://www.w3.org/TR/css-fonts-3/#default-features](https://www.w3.org/TR/css-fonts-3/#default-features)

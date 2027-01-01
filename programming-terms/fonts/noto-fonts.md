@@ -21,7 +21,7 @@ related:
   - unicode
 child_of: font
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,10 +89,11 @@ Say your product is in English, in the font Inter, and it adds Bengali. Your tea
 
 **When does one list go wrong?** When two languages share characters and need different families:
 
-* **Arabic and Urdu.** With Noto Sans Arabic before Noto Nastaliq Urdu, the Urdu text was in Noto Sans Arabic in our test. So the developer writes a second list, only for Urdu: `:lang(ur) { font-family: "Inter", "Noto Nastaliq Urdu", serif; }`. This rule works only where the text has the [language tag](../internationalization-and-localization/language-tag.md) `ur`, and where no stronger or later rule sets another font.<sup>26</sup> So the developer looks under Rendered Fonts here too, as in step 5. If it names another font, check the tag, the rules and the loading, in this order. The rule also reaches icons and code in Urdu text. Look whether they keep their own font: in our test, an icon of a house became the word "home". If they do not, the developer writes two rules after this one: one for the class of the icons, and one for `code:lang(ur), code:lang(ur) *`. Nastaliq is taller, so check the [line height](../../design-terms/typography/line-height.md) too.
+* **Arabic and Urdu.** With Noto Sans Arabic before Noto Nastaliq Urdu, the Urdu text was in Noto Sans Arabic in our test. So the developer writes a second list, only for Urdu: `:lang(ur) { font-family: "Inter", "Noto Nastaliq Urdu", serif; }`. That is a signal: the second list may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). This rule works only where the text has the [language tag](../internationalization-and-localization/language-tag.md) `ur`, and where no stronger or later rule sets another font.<sup>26</sup> So the developer looks under Rendered Fonts here too, as in step 5. If it names another font, check the tag, the rules and the loading, in this order. Nastaliq is taller, so check the [line height](../../design-terms/typography/line-height.md) too.
+  * **Look at icons and code in Urdu text,** because the rule reaches them too. In our test, an icon of a house became the word "home". If they lose their own font, the developer writes two rules after this one. One is for the icons, by the name of the class that they have in the code. The other is for `code:lang(ur), code:lang(ur) *`.
 * **Japanese, Korean, Simplified Chinese and Traditional Chinese.** Each one needs a list of its own. The page on fallback fonts shows how, and says which font comes first.
 
-If a word looks wrong in a Noto font, first take step 4 on the page about GSUB, with a font from another maker in place of the Noto font there. The software can be the cause too. If it is the Noto font, or if you find no other font to compare with, look at the list of known problems on the [project's site](https://notofonts.github.io/). If the problem is not on the list, report it there, and name the program that showed it.<sup>27</sup>
+If a word looks wrong in a Noto font, show it in a font from another maker too. If it is wrong there as well, the software is usually the cause, and step 4 on the page about GSUB says what to do. If it is right there, the Noto font is usually the cause. Then, or if you find no other font to compare with, look at the list of known problems on the [project's site](https://notofonts.github.io/). If the problem is not on the list, report it there, and name the program that showed it.<sup>27</sup>
 
 ***
 
@@ -104,7 +105,7 @@ If a word looks wrong in a Noto font, first take step 4 on the page about GSUB, 
 
 <details>
 
-<summary>To choose a family: which script and which language is it for? (7)</summary>
+<summary>To choose a family: which script and which language is it for? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used for Arabic, Urdu and many other languages. Noto has several families for it, and Urdu usually needs Noto Nastaliq Urdu
 * [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): has Noto Sans Bengali and Noto Serif Bengali. Assamese uses letters that Bengali does not, so check for them
@@ -112,6 +113,7 @@ If a word looks wrong in a Noto font, first take step 4 on the page about GSUB, 
 * [Language](../../language-terms/linguistics/language.md): two of them can share a script and need different families, so choose by the language, and not only by the script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Most families are made for one script, so list your scripts first
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has families with small loops in the letters, and one without them. Ask people who read Thai which one suits your text
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give Urdu another family than Arabic
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. A family for your script can still lack a character that your language needs, so check
 
 </details>

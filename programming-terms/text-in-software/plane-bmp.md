@@ -22,7 +22,7 @@ related:
   - unicode
 child_of: unicode
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,20 +40,20 @@ tags:
 
 A plane is one slice of [Unicode](unicode.md)'s numbering range, 65,536 numbers long;<sup>1</sup> the Basic Multilingual Plane is the first slice, and it holds most of the characters in everyday use.<sup>2</sup>
 
-For example, the letter `A` and the `न` of Hindi are in the first plane, and 👍 is in the next one. The planes are numbered from 0, so these are Plane 0 and Plane 1.
+For example, the letter "A" and न, used to write Hindi, are in the first plane, and 👍 is in the next one. The planes are numbered from 0, so these are Plane 0 and Plane 1.
 
 Unicode is the standard that aims to give every [character](character.md) a number, called its [code point](code-point.md). There are about 1.1 million numbers, in 17 planes:<sup>3</sup>
 
 | Plane | What it holds | For example |
 | --- | --- | --- |
-| 0, the Basic Multilingual Plane (BMP) | Most characters in everyday use | `A`, `न`, 王 |
+| 0, the Basic Multilingual Plane (BMP) | Most characters in everyday use | A, न, 王 |
 | 1 | Most emoji. Many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md), and some that people use today, such as Adlam | 👍 |
-| 2 and 3 | More [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), the characters of Chinese. Most are rare, and a few are common in Cantonese. Also Seal, the old script that Han characters come from | 𨋢, a word for a lift (an elevator)<sup>4</sup> |
+| 2 and 3 | More [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), used to write Chinese and, in part, Japanese and Korean. Most are rare, and a few are common in Cantonese. Also Seal, the old script that Han characters come from | 𨋢, a word for a lift (an elevator)<sup>4</sup> |
 | 4 to 13 | No characters yet<sup>5</sup> | |
 | 14 | A few special characters that people do not see | |
 | 15 and 16 | Numbers that a company or a group can give a meaning of its own | |
 
-You can see the plane in the way that a number is written. After `U+` come digits, and in this way of counting, called hexadecimal, the letters A to F are digits too. Four digits mean the first plane: `न` is `U+0928`, and the last number there is `U+FFFF`. Five or six digits mean another plane: 👍 is `U+1F44D`.
+You can see the plane in the way that a number is written. After `U+` comes the number in hexadecimal, a way of counting in which the letters A to F are digits too. Four digits mean the first plane: न is `U+0928`, and the last number there is `U+FFFF`. Five or six digits mean another plane: 👍 is `U+1F44D`.
 
 Characters outside the first plane also take more room. In [UTF-8](utf-8.md), the usual way to store files, each one takes four bytes. In [UTF-16](utf-16.md), which JavaScript uses inside, each one takes two units, called a [surrogate pair](surrogate-pair.md).
 
@@ -69,7 +69,7 @@ Say your product opens in Hong Kong. A designer looks for a font, and tests the 
 | Noto Sans TC, for Traditional Chinese | Yes | Yes |
 | Noto Sans SC, for Simplified Chinese | Yes | No |
 
-The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢. It has to be the one that the designer chose. Do this on a computer that does not have the font itself. On a computer that has it, a font that is only named in the code, and not loaded, can look right too. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each weight that the product uses.
+The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢. It has to be the one that the designer chose. Do this on a computer that does not have the font itself. On a computer that has it, a font that is only named in the code, and not loaded, can look right too. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each weight that the product uses. If your product shows Simplified Chinese in another font, that is a signal: the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) that changes with the active language.
 
 Then the developer tests the database, the place where the product keeps its saved data: save 𨋢 in a comment, and open the comment again. This shows whether there is room for characters outside the first plane. If 𨋢 is not the same, and the database is MySQL, it may have an old setting. Ask for `utf8mb4`, as the page on [UTF-8](utf-8.md) explains.
 
@@ -91,13 +91,15 @@ An emoji such as 👍 shows the same mistake in a database. It says nothing abou
 
 <details>
 
-<summary>To choose a font or a tool: does it go past the first plane? (6)</summary>
+<summary>To choose a font or a tool: does it go past the first plane? (8)</summary>
 
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep one test character for each script there, so that nobody tests a new tool with English only
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. A token for the typeface can hold one font for Hong Kong and another for Simplified Chinese, so test the character in each of them
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. It can have the common characters of a language and lack the ones in another plane
 * [Font coverage](../fonts/font-coverage.md): the set of characters a font has shapes for. "Supports Chinese" does not say whether that goes past the first plane, so check the character itself
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese and, in part, Japanese and Korean. Some of its characters are in another plane, so test with more than the common ones
 * [Noto fonts](../fonts/noto-fonts.md): a collection of free fonts for many scripts. Those for Hong Kong, Traditional Chinese, Simplified Chinese and Japanese do not hold the same characters, so check yours
+* [Theme](../../design-terms/theme.md): the values of your tokens in one context. When each language has its own font, repeat the test with the theme of that language turned on
 * [UTF-8](utf-8.md): the encoding for files and the web. It takes four bytes for a character outside the first plane, and an old setting in MySQL has room for three
 
 </details>
