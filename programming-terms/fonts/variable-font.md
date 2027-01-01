@@ -92,6 +92,17 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 * **In Figma:** a variable font has a Variable tab in the type settings, with a slider for each axis.<sup>15</sup>
 * **In [CSS](../css.md),** the code that styles web pages: the font is loaded with a rule called `@font-face`. A developer can cause a faux bold there by mistake. If this rule names only 400, the browser fakes the bold, although the real bold is in the file. So the developer writes the whole range there, such as `font-weight: 100 900`, or adds a rule for each weight that you use.<sup>16</sup> To show a text in 550, the developer writes `font-weight: 550` in the rule for that text.<sup>17</sup>
 
+#### Try it in a real font
+
+[Inter](https://fonts.google.com/specimen/Inter) is a free variable font with two axes, weight and optical size. To move along one of them, try this:<sup>18</sup>
+
+1. On that page, select "Get font", then "Download all". Open the zip file.
+2. Drag `Inter-VariableFont_opsz,wght.ttf` onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Variable", find the row `wght`. The numbers 100 and 900 are its lightest and its heaviest weight.
+4. Move the slider in that row. The text gets heavier or lighter, and the box at the end of the row shows the number.
+
+If there is no slider, the font is not a variable font. A developer can test the same file with the CSS above.
+
 ***
 
 ## References
@@ -177,3 +188,4 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 15. "From the Variable tab you can use the sliders and input boxes to change the values of each axis." - Use variable fonts, Figma Learn, read in December 2026 [https://help.figma.com/hc/en-us/articles/5579502031511](https://help.figma.com/hc/en-us/articles/5579502031511)
 16. "To declare the font to be used for a range of font weights, declare a space-separated pair of font-weight values as the value for the font-weight descriptor." - font-weight descriptor, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-weight](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/At-rules/@font-face/font-weight). Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: five variable fonts with weights from 100 to 900. With `font-weight: 400`, 700 was faked. With `100 900`, or with no weight in the rule, it was real. It was also real with two rules for the same file, `400` and `700`, but then 500 looked like 400, and 600 like 700
 17. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: the word Hamburgefonstiv at 100px in the variable font Figtree, loaded with the range `300 900`. It was 789px wide with `font-weight: 500`, 793px with `550` and 797px with `600`
+18. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Inter, version 4.001, and Wakamai Fondue. A file of Inter with only one weight showed no slider there. The licence of Inter is the SIL Open Font License: [https://github.com/google/fonts/tree/main/ofl/inter](https://github.com/google/fonts/tree/main/ofl/inter). The help on Wakamai Fondue says: "Everything is processed inside the browser—your font will not be sent to a server!" [https://wakamaifondue.com/](https://wakamaifondue.com/)

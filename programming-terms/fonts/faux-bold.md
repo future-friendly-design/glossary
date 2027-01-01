@@ -77,14 +77,14 @@ Bold is also not used in the same way in every language. Here are four examples:
 | --- | --- |
 | Chinese | Often used for headings<sup>13</sup> |
 | Hindi | People disagree. In a discussion at W3C, a group wanted to discourage it, and others answered that it has long been used in print.<sup>14</sup> One guide to the script says that it is not a traditional way to make words stand out<sup>15</sup> |
-| Japanese | Writers may avoid it at small sizes, because the [characters](../text-in-software/character.md) are complicated<sup>16</sup> |
+| Japanese | Writers may avoid it at small sizes, because many [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) are complicated<sup>16</sup> |
 | Thai | In newspapers and magazines, common for emphasis and for names of things<sup>17</sup> |
 
 Is your language not here? Ask somebody who reads it, and do not take the answer from another language with the same script.
 
 ### Common mistake
 
-**Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font.** Software chooses a font for each character,<sup>18</sup> so another script is often shown in another font. The brand font may have six weights, and the font for [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) only one. So one bold [text style](../../design-terms/design-systems/text-style.md) can be real in English and faked in Thai.
+**Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font.** Software chooses a font for each [character](../text-in-software/character.md),<sup>18</sup> so another script is often shown in another font. The brand font may have six weights, and the font for [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) only one. So one bold [text style](../../design-terms/design-systems/text-style.md) can be real in English and faked in Thai.
 
 ### In practice
 
@@ -142,7 +142,7 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
 * [Brand](../../design-terms/design-tokens/brand.md): a brand's font may have six weights, and the font for another script only one, so do not check bold only in the brand font
 * [Character](../text-in-software/character.md): software chooses a font for each character, so one line can have real bold and faux bold
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Some characters are too detailed for bold at small sizes, so test bold at the size that people will see
-* [Language](../../language-terms/linguistics/language.md): bold is not the usual way to show importance in every language, so ask somebody who reads it
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese and, in part, for Japanese and Korean. Writers of Japanese may avoid bold at small sizes, so ask somebody who reads the language
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Bold does not suit every script equally well
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. One with many strokes may not look good in bold at a small size, so test bold with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): a font for Thai may have only one weight, so look at your bold style with Thai text
@@ -151,12 +151,13 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
 
 <details>
 
-<summary>To set a rule for the system: what should happen when there is no bold? (6)</summary>
+<summary>To set a rule for the system: what should happen when there is no bold? (7)</summary>
 
 * [CSS](../css.md): the code that styles web pages. `font-synthesis-weight: none` stops a browser from imitating bold, so text whose font has no bold stays lighter
 * [Design system](../../design-terms/design-system.md): list the font for each script, and check that it has the weights your styles use
 * [Design token](../../design-terms/design-token.md): a design decision with a name. Name it for its meaning, such as strong, and its value can be different for each script
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Without a real bold, it can come from something else, such as colour or size
+* [Language](../../language-terms/linguistics/language.md): bold is not the usual way to show importance in every language, so ask somebody who reads it
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar`. A rule that switches faux bold off for one language works only where the tag is right
 * [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give your strong text another colour in a language that has no good bold
 

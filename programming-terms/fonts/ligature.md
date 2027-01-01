@@ -97,6 +97,17 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
   If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find the cause, and, if your page loads a font file, how to see that the word comes from it.
 
+#### Try it in a real font
+
+[Alegreya](https://fonts.google.com/specimen/Alegreya) is a free font with two of the kinds in the table, `liga` and `dlig`. The preview on its page cannot switch them, so try this:<sup>25</sup>
+
+1. On that page, select "Get font", then "Download all". Open the zip file.
+2. Drag `Alegreya-VariableFont_wght.ttf` onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Tester", replace the text with The act. The "T" and the "h" are one shape already.
+4. Select the button beside `dlig`, and a curve connects the "c" and the "t". Then select the button beside `liga` twice, so that it says "Off", and the "T" and the "h" come apart.
+
+If nothing changes while the button says "On", the font has no ligature of that kind for your text. A developer can test the same file with `font-variant-ligatures` in the CSS.
+
 ***
 
 ## References
@@ -202,3 +213,4 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 22. Our own test, December 2026: the accessibility tree of Chrome 159, which screen readers use, held `a != b` for text in Fragment Mono. We did not try a screen reader
 23. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, in Noto Sans Arabic, Arial, Tahoma and five other fonts
 24. "These ligatures occur in almost all font designs, except for a few modern styles" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/). In our look at the font Cairo, December 2026, لا is one glyph, drawn as two upright strokes
+25. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Alegreya, version 2.009, and Wakamai Fondue. Its page on Google Fonts has no switch for features. The licence of Alegreya is the SIL Open Font License: [https://github.com/google/fonts/tree/main/ofl/alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya). The help on Wakamai Fondue says: "Everything is processed inside the browser—your font will not be sent to a server!" [https://wakamaifondue.com/](https://wakamaifondue.com/)
