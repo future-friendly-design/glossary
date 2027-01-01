@@ -18,7 +18,7 @@ related:
   - kerning
   - typography
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -65,11 +65,11 @@ How much space you can add depends on the [script](../../language-terms/writing-
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), letter spacing is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the fonts they use. It matters because a text style sets the spacing of all its labels. So your team has to decide which text styles keep the font's own spacing, and which ones get a little more. Then a small label can be easier to read.
+If we zoom out to look at a [design system](../design-system.md), letter spacing is part of typography, and is related to your [text styles](../design-systems/text-style.md), to the fonts they use and to the languages you support. It matters because a text style sets the spacing of all its labels, in every language. One setting does not work for every language, so letter spacing may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text styles keep the font's own spacing, which ones get a little more, and which languages need another value. Then a small label can be easier to read, and the words stay whole in every language.
 
 Say your small form labels look crowded, so a designer adds a little letter spacing to their text style. Later the font changes, so the designer looks at the labels again.
 
-Then the product adds Arabic, where the value has to be zero. That is a signal: letter spacing may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). In the code, English then keeps the space that your brand chose, and the theme for Arabic overrides it with zero. In Figma, each label style needs a second one for Arabic.
+Then the product adds Arabic, where the value has to be zero. That is a signal to look at the language theme. In the code, English then keeps the space that your brand chose, and the theme for Arabic overrides it with zero. In Figma, each label style needs a second one for Arabic.
 
 ### Do and don't
 

@@ -10,7 +10,7 @@ related:
   - typography
   - letter-spacing
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), kerning is part of typography, and is related to the [typefaces](../../programming-terms/fonts/typeface.md) and fonts your product uses, and to its languages. It matters because most kerning comes with the font, so a new font can change how evenly your words are spaced on every screen, even when nobody touches a setting. So your team has to decide whether a font spaces real words evenly enough, in each language, before it says yes to that font. Then a word in a large headline looks like one word, with no gap that catches the eye.
+If we zoom out to look at a [design system](../design-system.md), kerning is part of typography, and is related to the [typefaces](../../programming-terms/fonts/typeface.md) and fonts your product uses, and to its languages. It matters because most kerning comes with the font, so a new font can change how evenly your words are spaced on every screen, even when nobody touches a setting. One typeface may not work for all your languages, so the typeface may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. Each typeface brings its own kerning, if it has any, so there is usually no kerning value to save for each language. So your team has to decide whether a font spaces real words evenly enough, in each language, before it says yes to that font. Then a word in a large headline looks like one word, with no gap that catches the eye.
 
 Think of a large headline on your home page, with the word "To" in it. Then your [brand](../design-tokens/brand.md) changes its typeface from Raleway to Open Sans. In Raleway, the "o" moves a little closer to the "T". The Open Sans that we tested, from Google Fonts, had no kerning in its file, so the "o" stayed where it was.<sup>22</sup> Now there can be a gap that catches the eye.
 
@@ -80,7 +80,7 @@ The design and the website can also disagree, because each has its own kerning s
 
 1. **The designer writes the setting down.** Beside each [text style](../design-systems/text-style.md), write "kerning on" or "kerning off". Figma's help says that a text style can hold OpenType features, and kerning is one of them.<sup>23</sup>
 2. **The developer sets the same in CSS,** for that text style: `font-kerning: normal` for on, or `none` for off. The line goes below `font` in the same rule, because the short property `font` sets kerning back to `auto`.<sup>24</sup>
-3. **The designer reads the setting on the finished page,** alone, in Chrome or Firefox. Right-click a word in this text style, and select Inspect.<sup>25</sup> Open the tab Computed, and type `kern` in its search field. If nothing shows, tick "Show all" in Chrome, or "Browser styles" in Firefox. You see one or two lines:<sup>26</sup>
+3. **The designer reads the setting on the finished page,** alone, in Chrome or Firefox. Right-click a word in this text style, and select Inspect.<sup>25</sup> Open the tab Computed, and type `kern` in the search field below this tab. If nothing shows, tick "Show all" in Chrome, or "Browser styles" in Firefox. You see one or two lines:<sup>26</sup>
 
 | What you see | What it means |
 | --- | --- |
@@ -113,13 +113,14 @@ The website can still load a file of the font without its kerning. So ask the de
 
 <details>
 
-<summary>To choose or change a font: does its kerning come with it? (6)</summary>
+<summary>To choose or change a font: does its kerning come with it? (7)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. A new brand typeface has its own kerning, so look at the largest headlines again
 * [Design system](../design-system.md): a team that chooses its fonts also chooses the kerning, because the kerning is stored in them
 * [Design token](../design-token.md): a named design decision that tools and code share. No token can add kerning to a font that has none
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. It brings its own kerning, so the gaps can look different
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. It also holds the kerning pairs, if somebody added them
+* [Theme](../theme.md): the styling decisions for one context, such as a language. It can give a language another typeface, with other kerning, so look at real words in that language
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. The gaps between the symbols are part of how it looks, so compare the gaps before you choose a typeface
 
 </details>
