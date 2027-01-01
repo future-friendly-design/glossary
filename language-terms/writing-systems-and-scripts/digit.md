@@ -85,7 +85,7 @@ Say your shop adds Marathi and Hindi, two languages in the Devanagari script. Yo
 
 So the team does this, for each language:
 
-1. **Ask which digits readers expect.** The designer shows two lines, such as these for Hindi, to the person who translates the product and to two customers who read it. Which one do they expect in your shop? For prices in Russian or Chinese, the answer is usually 0 to 9.<sup>12</sup>
+1. **Ask which digits readers expect.** The designer shows two lines, such as these for Hindi, to the person who translates the product and to two customers who read it. Which one do they expect in your shop? For another language, a developer makes the lines with the code [below](#in-your-tools-and-code), once with `-u-nu-latn` and once with the other set. CLDR has 〇 to 九, `hanidec`, for Chinese, and no other set for Russian.<sup>12</sup>
    * ₹1,234.50, 3 अप्रैल 2026, 012-345
    * ₹१,२३४.५०, ३ अप्रैल २०२६, ०१२-३४५
 
@@ -99,12 +99,13 @@ So the team does this, for each language:
    | Where | Paste | What is right |
    | --- | --- | --- |
    | Phone field | A number that the form accepts, such as ०१२३४५ | The same number in 0 to 9, such as 012345, is saved |
-   | Field for an amount | ₹१,२३४.५०, a price as your product shows it | The amount 1234.50 is saved |
-   | Field for an amount | 1,234.50, the same price typed in 0 to 9 | The amount 1234.50 is saved, or the form refuses it |
-   | Field for an amount | 12a | The form refuses it |
+   | Amount field | ₹१,२३४.५०, a price as your product writes it | 1234.50 is saved. If the form refuses the ₹, paste the price without it |
+   | Amount field | ₹१२,३४,५६७, a high price without decimals, written the same way | 1234567 is saved |
+   | Amount field | 1,234.50, and then 1,5 | 1234.50 and 1.5 are saved, or the form refuses them |
+   | Amount field | 12a | The form refuses it |
    | Search, with two products, Test 2026 and Test २०२६ | 2026, and then २०२६ | Each finds both, with the names as you typed them |
 
-   A developer looks at what was saved. The code to repair a field or a search is [below](#in-your-tools-and-code).
+   A developer looks at what was saved. How to repair a field or a search is [below](#in-your-tools-and-code).
 
 ### In your tools and code
 
@@ -258,7 +259,7 @@ This works for every set in the table above, and for other sets of ten digits. I
 9. "The traditional Chinese system for writing numerals is not a decimal radix system" - The Unicode Standard, Version 18.0, Core Specification, 22.3.8 CJK Numerals [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/). The value of 十 is in Table 4-5 of chapter 4
 10. "Digit, Numeral digit, and Numeral are used as synonyms" - Arabic & Persian Layout Requirements, W3C, 6.1 Data formats & numbers [https://www.w3.org/TR/alreq/](https://www.w3.org/TR/alreq/)
 11. "represents self-contained content, potentially with an optional caption" - The Figure with Optional Figure Caption element, MDN [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/figure)
-12. In CLDR 49.1, the element `defaultNumberingSystem` is `deva` for Marathi [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml). For Hindi it takes the general value, `latn`, and the native digits are `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml). Russian and Chinese take the general value too [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml), [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml). Chrome 159 and Firefox 162 wrote both prices as here, with `mr-IN` and `hi-IN`, January 2027
+12. In CLDR 49.1, the element `defaultNumberingSystem` is `deva` for Marathi [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml). For Hindi it takes the general value, `latn`, and the native digits are `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml). For Chinese, the native digits are `hanidec` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml), and for Russian they are the general value, `latn` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml). Chrome 159 and Firefox 162 wrote both prices as here, with `mr-IN` and `hi-IN`, January 2027
 13. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Inter from Google Fonts: each digit from ० to ९ changed when we changed the second font in the list, and the digits 0 to 9 did not. Chrome's developer tools named Devanagari MT for the ten digits in text marked as Hindi or Marathi, and Kohinoor Devanagari in other text. Both come with a Mac. Another device can have another one
 14. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: `hi-IN`, `ar-EG` and `ar`, with and without the name of a set, for a price, a date and a phone number. Both browsers gave the same
 15. "If a font doesn't support a character you input, Figma will render that specific character in a Noto font" - Add text in Chinese, Japanese, and Korean, Figma Learn [https://help.figma.com/hc/en-us/articles/360040449673](https://help.figma.com/hc/en-us/articles/360040449673)
