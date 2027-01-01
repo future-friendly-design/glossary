@@ -14,7 +14,7 @@ related: [icu, locale, language-tag, collation, internationalization]
 child_of: internationalization
 contrasts_with: [icu]
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors: [sam-gordashko]
 further_reading:
   - title: "Unicode CLDR Project"
@@ -51,7 +51,7 @@ And this is what two browsers showed when we asked for the name of each language
 
 **How a language gets into CLDR.** People who use the language supply the data and check it, on a website called the [Survey Tool](https://cldr.unicode.org/index/survey-tool). It is usually open once a year.<sup>11</sup> Anyone can look, and you need an account to propose something.<sup>12</sup> Native speakers can get a guest account.<sup>13</sup> A new language is added only when somebody promises to supply its data.<sup>14</sup> If the basic data does not come, CLDR can take the language out again.<sup>15</sup> When people disagree, they vote. All guests together have one vote, and the vote of an organization counts four times as much. A tribal government, a university or an NGO, an organization that does not belong to a government, can apply to be one.<sup>16</sup>
 
-What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a font for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
+What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a font with a shape for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
 
 CLDR is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>17</sup>
 
@@ -69,7 +69,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format() + " / " + new Intl.RelativeTimeFormat(tag).format(-2, "hour")
    ```
 
-   The name, the date and "2 hours ago" have to be in the language. A code such as `M04` or `-2 h` means that the words are missing. If one part is wrong, check the code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
+   The name, the date and "2 hours ago" have to be in the language. A code such as "M04" or "-2 h" means that the words are missing. If one part is wrong, check the language code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **If a date or a time was wrong in any browser, choose together with the community.** Each way works in every browser, whatever is missing:
@@ -78,7 +78,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    | --- | --- |
    | The month as a word, in their language | Saves the names of the months and the days, the order of day, month and year, and the words for times such as "2 hours ago", with your translations. The community supplies them all |
    | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly.<sup>18</sup> The words for times such as "2 hours ago" still come from your translations |
-   | The date in another language that they read, such as French | Asks the software only for that language, `fr-CA`, and first tests it as in step 2. The date then needs the [language tag](language-tag.md) `fr-CA`. A list of two languages can fail: with `["pa", "hi"]`, Punjabi and then Hindi, Chrome wrote `M04`, and no Hindi.<sup>19</sup> |
+   | The date in another language that they read, such as French | Asks the software only for that language, `fr-CA`, and first tests it as in step 2. The date then needs the [language tag](language-tag.md) `fr-CA`. A list of two languages can fail: with `["pa", "hi"]`, Punjabi and then Hindi, Chrome wrote "M04", and no Hindi.<sup>19</sup> |
 
    The developer uses the saved words only for this language.
 
@@ -106,7 +106,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 <summary>To find out why a date or a list looks wrong: where do you look first? (4)</summary>
 
 * [Collation](collation.md): the rules for putting text in order. CLDR can hold more than one set for a language, as it does for Spanish, so check which set your product asks for
-* [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. In Slovak, `ch` can be one, so the headings in CLDR have CH, and a list that takes the first character of each name shows C
+* [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. In Slovak, "ch" can be one, so the headings in CLDR have CH, and a list that takes the first character of each name shows C
 * [ICU](icu.md): ready-made code that reads CLDR. When the locale is right, a wrong month name is a question about the data, in CLDR or in the copy that the browser has. A product that ignores the reader's language is a question about the code
 * [Locale](locale.md): a code for a language, and often a place, such as `en-US`. Check which one the product asked for, because the right format for the wrong place looks like a mistake in the data
 
@@ -196,6 +196,6 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 16. "the vetters in a CLDR Organization get increased voting weight: 4 times the weight of a guest vetter" and "Other entities may apply to be recognized as a CLDR Organization". The examples include "Tribal governments", universities and "NGOs" - CLDR Organization, Unicode CLDR Project [https://cldr.unicode.org/index/survey-tool/cldr-organization](https://cldr.unicode.org/index/survey-tool/cldr-organization). Guests count together: "they are treated as if they all belong to a single organization" - Survey Tool Accounts, Unicode CLDR Project [https://cldr.unicode.org/index/survey-tool/survey-tool-accounts](https://cldr.unicode.org/index/survey-tool/survey-tool-accounts), and "each organization gets a vote based on the maximum (not cumulative) strength of the votes of its users who voted on that item" - CLDR Process, Unicode CLDR Project [https://cldr.unicode.org/index/process](https://cldr.unicode.org/index/process)
 17. "The standards, data, and algorithms that make up CLDR provide the basis for international language support and cultural adaptation of software" - Unicode CLDR Project [https://cldr.unicode.org/](https://cldr.unicode.org/)
 18. "This method is unambiguous" and "ISO 8601 is people unfriendly" - Date formats, W3C Internationalization [https://www.w3.org/International/questions/qa-date-format](https://www.w3.org/International/questions/qa-date-format)
-19. Our test, 30 December 2026, with about 250 languages. With a list, Chrome 159 and Firefox 162 went on to the second language only when they had nothing for the first. For `["pa", "hi"]`, Chrome wrote "2026 M04 3, Fri" and `-2 h`. With `fr-CA` alone, both wrote "vendredi 3 avril 2026" and "il y a 2 heures"
+19. Our test, 30 December 2026, with about 250 languages. With a list, Chrome 159 and Firefox 162 went on to the second language only when they had nothing for the first. For `["pa", "hi"]`, Chrome wrote "2026 M04 3, Fri" and "-2 h". With `fr-CA` alone, both wrote "vendredi 3 avril 2026" and "il y a 2 heures"
 20. "People may file tickets with bug fixes or feature requests" - Unicode CLDR Project: How to Contribute? [https://cldr.unicode.org/](https://cldr.unicode.org/)
-21. Our test, 30 December 2026: Firefox 162 wrote `Njenuarĩ`, the name in CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/ki.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/ki.xml). CLDR 49.1 has `Mũgaa` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ki.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ki.xml). Chrome 159 wrote the date in English
+21. Our test, 30 December 2026: Firefox 162 wrote "Njenuarĩ", the name in CLDR 48 [https://github.com/unicode-org/cldr/blob/release-48/common/main/ki.xml](https://github.com/unicode-org/cldr/blob/release-48/common/main/ki.xml). CLDR 49.1 has "Mũgaa" [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ki.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ki.xml). Chrome 159 wrote the date in English

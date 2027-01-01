@@ -18,7 +18,7 @@ related:
   - text-expansion
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -65,7 +65,7 @@ Not every sign is a mistake. Brand names and names that people typed stay plain.
 
 The test does not replace a test of the real translation.<sup>9</sup> It cannot show these things:
 
-* **Another [script](../../language-terms/writing-systems-and-scripts/script.md),** a set of symbols used to write one or more languages. The accented letters are still [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). They do not show whether [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters join, whether your [font](../fonts/font.md) has Thai, or whether taller text fits.
+* **Another [script](../../language-terms/writing-systems-and-scripts/script.md),** a set of symbols used to write one or more languages. The accented letters are still [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md). They do not show whether [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters join, whether your [font](../fonts/font.md) has Thai, or whether taller text [fits its lines](../../design-terms/typography/line-height.md).
 * **The layout from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md).** Some tools have a second fake language for this. That language runs the page from right to left and shows the English text backwards,<sup>10</sup> but it is not real Arabic or [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md).
 * **Text that gets shorter.** The test leaves this out.<sup>11</sup>
 * **Whether the words are right.** Only people who read the language can say that. The page on [localization](localization.md) explains their test.
@@ -80,7 +80,7 @@ Say your team has built the card from the picture, and German comes next year. I
 
 The team takes these steps:
 
-1. **Decide what stops a release, and write it down.** For example: a cut in a text that may never be cut, text that was typed into the code, and a sentence in pieces stop it, because people lose words, or a translator cannot change them. A label that wraps onto two lines and looks less good does not. The page on truncation helps with the list of text that may never be cut.
+1. **Decide what stops a release, and write it down.** For example, stop it for a cut in a text that may never be cut, for text that was typed into the code, and for a sentence in pieces. There, people lose words, or a translator cannot change them. A label that wraps and looks less good can wait. The page on truncation helps with the list of text that may never be cut.
 2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 30 characters, enough for a label of up to 15:
    * `[Šéţţîñĝš one two three four five]` has spaces, so it can wrap, which means that it continues on the next line.
    * `[Šéţţîñĝšéţţîñĝšéţţîñĝšéţţîñĝš]` is one long word, like those in German or Finnish.
@@ -109,7 +109,7 @@ A long fake word may break onto the next line without a hyphen. That is right to
   }
   ```
 
-  "Save" becomes "\[Save SaveSaveSaveSaveSaveSave]", 31 characters with one long word. Load the page again, and it is gone. This worked in Chrome 159 and Firefox 162.<sup>14</sup> It shows only where there is no room. It changes text that was typed into the code too, so it cannot find that. And a sentence with one bold word gets several pairs of brackets, which is not a mistake here.
+  "Save" becomes "\[Save SaveSaveSaveSaveSaveSave]", 31 characters with one long word. Load the page again, and it is gone. This worked in Chrome 159 and Firefox 162.<sup>14</sup> It shows only where there is no room. It changes text that was typed into the code too, so it cannot show you which text that is. And a sentence with one bold word gets several pairs of brackets, which is not a mistake here.
 * **For the whole test, use a tool that swaps the list of texts.** The developer looks for "pseudo" in the documentation of the tool that your product uses for translations. FormatJS, a set of code for web pages, has it.<sup>15</sup> Android and Apple's Xcode have fake languages for apps, also one that runs from right to left.<sup>16</sup> <sup>17</sup> We did not try these three. If the tool makes short labels shorter than 25 characters, test those with the two texts from step 2.
 
 ***
@@ -145,12 +145,13 @@ A long fake word may break onto the next line without a hyphen. That is right to
 
 <details>
 
-<summary>To know what is still untested: what do you check with real text? (6)</summary>
+<summary>To know what is still untested: what do you check with real text? (7)</summary>
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. Some tools mix in a few from other scripts. They can help to show a font problem, and they are not words that anybody can read
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. The accented letters may all look right in a font that has nothing for Thai or Arabic
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The test uses no real one, so only somebody who knows the language can say whether the words are right
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script most fake translations are written in. A design that passes with them can still cut off the marks of another script
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. Thai and Arabic can reach further up and down than the accented letters of the fake text, so test them with real words
 * [Localization (l10n)](localization.md): adapting a product to one language and place. The test can start before that work, and it does not replace a test of the translated product
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. In some, symbols join, stack or change places, and only real text shows whether that works
 

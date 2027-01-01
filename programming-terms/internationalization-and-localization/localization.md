@@ -17,7 +17,7 @@ related:
 contrasts_with:
   - internationalization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -38,7 +38,7 @@ tags:
 
 Localization is the work of adapting a product to one particular language and place.<sup>1</sup> For example, the English word "views" under a photo is "consultations" in the French version of the same product.<sup>2</sup>
 
-It is often written "l10n", because there are 10 letters between the l and the n.<sup>3</sup>
+It is often written "l10n", because there are 10 letters between the "l" and the "n".<sup>3</sup>
 
 **Localization is easy to mix up with [internationalization](internationalization.md),** the work that makes a product able to be adapted. Designers and developers do the internationalization first, and mostly once. Translators and others then do the localization, for each language.<sup>4</sup>
 
@@ -46,7 +46,7 @@ Translation is only one part of localization.<sup>5</sup> These things can chang
 
 Supporting more than one [language](../../language-terms/linguistics/language.md) is not only about translating the words. It is also about testing the translated content with people who read the language, to make sure that it still makes sense.<sup>9</sup> <sup>10</sup> This matters even more when the text was translated automatically, because every word can be correct and the message can still be wrong.<sup>11</sup> <sup>12</sup>
 
-For example, in 2020 the ACLU of Texas, a civil rights organization, checked the voting information that counties in Texas give in Spanish. One county used a translation tool that changed "Party Chair", the title of a person who leads a political party, to `Presidente de Fiesta`.<sup>13</sup> `Fiesta` is a correct Spanish word for a party where people celebrate. A political party is a `partido`.<sup>14</sup> Somebody who reads Spanish can notice this when they see the finished page.
+For example, in 2020 the ACLU of Texas, a civil rights organization, checked the voting information that counties in Texas give in Spanish. One county used a translation tool that changed "Party Chair", the title of a person who leads a political party, to "Presidente de Fiesta".<sup>13</sup> "Fiesta" is a correct Spanish word for a party where people celebrate. A political party is a "partido".<sup>14</sup> Somebody who reads Spanish can notice this when they see the finished page.
 
 People find more problems when they see the words in the product itself, on the real button or in the real error message, than when they read them in a list.<sup>15</sup> [L1 speakers](../../language-terms/linguistics/l1-speakers.md), the people who learned the language first, are good people to ask, if they also read it.
 
@@ -67,7 +67,7 @@ Say your shop in English adds Arabic. The components have passed the tests of in
    | Show another language | People can use the screen without this text | They may not be able to read it. Ask them which language to show |
    | Leave the part out, or link to it and name its language | It is an extra, such as news | People miss something, and do not know it. USAGov writes "en inglés" (in English) behind such links on its Spanish site<sup>18</sup> |
 
-   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs the [language tag](language-tag.md) of the language that people really see, here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs `dir="ltr"`. The code sets both from the language that was used for this text. To test that, list the tags as the page on language tag shows: the English text stands there with `en` and `ltr`. Then add the translation, and list them again: no `en` stands beside the Arabic text, and it starts on the right.
+   To show another language, the developer looks for "fallback" in the documentation of your translation tool. The text needs the [language tag](language-tag.md) of the language that people really see, here `lang="en"`. The accessibility standard WCAG 2.2 requires this at Level AA, with a few exceptions.<sup>19</sup> On an Arabic page, it also needs `dir="ltr"`. The code sets both from the language that was used for this text. To test that, list the tags as the page on language tag shows: the English text stands there with `en` and `ltr`. When the translation is there, list them again: no `en` stands beside the Arabic text, and it starts on the right.
 
    <figure><img src="../../.gitbook/assets/localization-missing-translation.png" alt="Two copies of a box with an Arabic title and two Arabic buttons. The question between them is still in English. With nothing set, it says ?Delete 3 files, with the question mark at the beginning. With its own language and direction, it stands at the left and says Delete 3 files? with the question mark at the end."><figcaption><p>An English text in an Arabic box. The second box is right: the question mark is at the end, and the line starts on the left, as English does. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
@@ -76,12 +76,12 @@ Say your shop in English adds Arabic. The components have passed the tests of in
 
    | You can see | The page with the test | Only a reader can say |
    | --- | --- | --- |
-   | Is a label cut off? | [Text expansion](text-expansion.md), [Truncation](truncation.md) | Is the line broken in a good place? |
+   | Is a label cut off, also above or below? | [Text expansion](text-expansion.md), [Truncation](truncation.md), [Line height](../../design-terms/typography/line-height.md) | Is the line broken in a good place? |
    | Are all forms of a message with a number in the list? | [ICU](icu.md) | Is each sentence right? |
    | In an Arabic list, do Arabic names stand before "Anna"?<sup>22</sup> | The page on collation | Do people find a name where they look? |
    | Do text fields and shortcuts work? | [Input method editor](input-method-editor.md), [Keyboard layout](keyboard-layout.md) | Can people type as they do every day? |
    | Do the text, pictures and arrows stand as on the Arabic card? | Internationalization | Is a line with two languages in order? |
-   | Is there an empty box? | [Tofu](../fonts/tofu.md) | Do the letters look right? |
+   | Is there an empty box? | [Tofu](../fonts/tofu.md) | Does the text look right? |
 
 5. **Let the reader use the product.** The designer writes a few tasks, such as "buy a cup", and sits beside the reader.<sup>23</sup> Ask what each label, button and error message tells them, and whether people would say it like this.
 6. **Repair what the reader found,** and show it to them again:
@@ -93,7 +93,7 @@ Say your shop in English adds Arabic. The components have passed the tests of in
    | A wrong date, price or order | The developer |
    | A sentence in pieces | The writer and the developer make it one message |
 
-The language is ready when the reader can do every task, and nothing is left that your team said must stop the release. A new text later goes through steps 3 to 6.
+The language is ready when the reader can do every task, and your team sees no reason to stop the release. New text later goes through steps 3 to 6.
 
 ### Common mistake
 
@@ -121,9 +121,10 @@ The language is ready when the reader can do every task, and nothing is left tha
 
 <details>
 
-<summary>To fit the translated text: what can change in length or direction? (4)</summary>
+<summary>To fit the translated text: what can change in length, height or direction? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Let it grow with its text, because the translation may be longer than the label it was drawn for
+* [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A translation can need more of it, and you can see marks that are cut off without reading the language
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the script rule that says which way text runs. Arabic and Hebrew start on the right, so in those versions labels and icons change places, and the arrow for "next" points the other way
 * [Text expansion](text-expansion.md): the growth in space that translated text often needs. A translation can also be shorter or taller, so test for all three
 * [Truncation](truncation.md): cutting text short to fit. It can hide the very words that somebody translated, so make it the last choice
