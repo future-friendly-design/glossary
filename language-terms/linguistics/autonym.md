@@ -41,9 +41,9 @@ tags:
 
 An autonym is a name that people use for themselves, their language, their script or the place where they live.<sup>1</sup> <sup>2</sup>
 
-For example, `Deutsch` is the autonym of the [language](language.md) that is called "German" in English,<sup>3</sup> and `日本語` is the autonym of Japanese.<sup>4</sup> A [script](../writing-systems-and-scripts/script.md) can have one too. The [Devanagari](../writing-systems-and-scripts/devanagari.md) script is called `देवनागरी` in Hindi.<sup>5</sup>
+For example, "Deutsch" is the autonym of the [language](language.md) that is called "German" in English,<sup>3</sup> and 日本語 is the autonym of Japanese.<sup>4</sup> A [script](../writing-systems-and-scripts/script.md) can have one too. The [Devanagari](../writing-systems-and-scripts/devanagari.md) script is called देवनागरी in Hindi.<sup>5</sup>
 
-An autonym is also called an endonym. A United Nations glossary uses that word for the local name of a place, such as `Aachen`, a German city.<sup>6</sup> The opposite is an [exonym](exonym.md), the name that outsiders use, such as "Aix-la-Chapelle" for the same city.
+An autonym is also called an endonym. A United Nations glossary uses that word for the local name of a place, such as Aachen, a German city.<sup>6</sup> The opposite is an [exonym](exonym.md), the name that outsiders use, such as "Aix-la-Chapelle" for the same city.
 
 ### Why it matters in design systems
 
@@ -51,7 +51,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Somebody on a team might say, "The language picker is already built, so adding Japanese is just one more word in the list!"
 
-It's true that `日本語` is only one word in that list, and an autonym stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
+It's true that 日本語 is only one word in that list, and an autonym stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
 
 The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Somebody then has to check whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
@@ -61,16 +61,16 @@ When the font, the layout and the language tag all fit the name, somebody who ca
 
 #### Examples
 
-A website in Finnish adds Japanese. If the picker says `japani`,<sup>11</sup> a Japanese reader has to know the Finnish word. With `日本語`, they only have to know their own language. But a font chosen for Finnish may not have these symbols, and Japanese text needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
+A website in Finnish adds Japanese. If the picker says "japani",<sup>11</sup> a Japanese reader has to know the Finnish word. With 日本語, they only have to know their own language. But a font chosen for Finnish may not have these symbols, and Japanese text needs more height than Latin text,<sup>12</sup> so the rows may have to grow.
 
-Then the website adds German and Czech. `Deutsch` uses letters the font already has, so little changes except its language tag and its place in the list. `čeština` is in Latin letters too, but some Latin fonts do not have its accented letters.<sup>13</sup>
+Then the website adds German and Czech. "Deutsch" uses letters the font already has, so little changes except its language tag and its place in the list. "čeština" is in Latin letters too, but some Latin fonts do not have its accented letters.<sup>13</sup>
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): `日本語 (Japanese)`. The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The option for the page's own language needs only its autonym. | Show only the exonym, such as "French" for `français`.<sup>15</sup> Somebody who cannot read the page may not find their language. |
-| Translate only the exonym: `日本語 (Japanese)` on an English page becomes `日本語 (japani)` on a Finnish one. | Translate the autonym, or leave every exonym in English.<sup>16</sup> |
+| In a language picker, show the autonym together with the name in the language of the page, which is its [exonym](exonym.md): 日本語 (Japanese). The W3C, which writes standards for the web, says that the exonym is not always necessary or desirable.<sup>14</sup> The option for the page's own language needs only its autonym. | Show only the exonym, such as "French" for "français".<sup>15</sup> Somebody who cannot read the page may not find their language. |
+| Translate only the exonym: 日本語 (Japanese) on an English page becomes 日本語 (japani) on a Finnish one. | Translate the autonym, or leave every exonym in English.<sup>16</sup> |
 | Give each autonym, but not the exonym beside it, its own language tag in the code, and set the direction of autonyms in a script that runs right to left, such as Arabic or Hebrew.<sup>17</sup> At Level AA, WCAG 2.2, the [accessibility](../../design-terms/design-systems/accessibility.md) standard, requires that software can tell the language of each phrase, with exceptions such as proper names.<sup>18</sup> The W3C page that explains this rule uses a list of language names as an example.<sup>19</sup> Test the picker with a screen reader, software that reads the page aloud, because it may read the autonyms in a list of links as if they were in the language of the page.<sup>20</sup> | Let the autonyms take the language tag of the page. |
 | Choose a fallback font for each autonym that has a symbol the main font has no shape for. | Check the autonyms only on your own device, which may have fonts that a reader's device does not. |
 | Ask speakers of the language when CLDR, the shared language data, has no autonym for it. | Guess the autonym, or leave the language out. |
@@ -92,8 +92,8 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <summary>To build a language picker: which languages and names does it show, and in what order? (6)</summary>
 
-* [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. A to Z cannot sort `Deutsch` and `日本語` in one list, so decide on the order and write it down
-* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for the exonym beside each autonym, as in `日本語 (Japanese)`, because the exonym's length changes with the language of the page
+* [Collation](../../programming-terms/internationalization-and-localization/collation.md): the rules for putting text in order. A to Z cannot sort "Deutsch" and 日本語 in one list, so decide on the order and write it down
+* [Component](../../design-terms/component.md): a reusable piece of an interface, such as the picker itself. Leave room for the exonym beside each autonym, as in 日本語 (Japanese), because the exonym's length changes with the language of the page
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Decide there how languages are named and sorted, so that every product has the same picker
 * [Exonym](exonym.md): the name that outsiders use. In a form that asks which languages somebody speaks, show the names in the language of the form. Show autonyms when people choose the language they want to read
 * [Language](language.md): what each option in the picker stands for. Start from the languages your readers use, because a list built from countries repeats some languages and leaves others out
@@ -105,7 +105,7 @@ Then the website adds German and Czech. `Deutsch` uses letters the font already 
 
 <summary>To show every name on the screen: does a font have all the shapes? (5)</summary>
 
-* [Devanagari script](../writing-systems-and-scripts/devanagari.md): a script used to write Hindi and other languages, called `देवनागरी` in Hindi. A font made only for Latin cannot show this name
+* [Devanagari script](../writing-systems-and-scripts/devanagari.md): a script used to write Hindi and other languages, called देवनागरी in Hindi. A font made only for Latin cannot show this name
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the first one has no shape for a symbol. Choose one for each name in the picker that has such a symbol, or the device chooses for you
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A picker can show many scripts in one small menu, so check every name in it and not only the text of the page
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. When a language is offered in two scripts, add the script's own name to each option, written in that script

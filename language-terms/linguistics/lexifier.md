@@ -42,7 +42,7 @@ For example, French is the lexifier of Haitian Creole<sup>3</sup> and of Mauriti
 
 A few pidgins and creoles take most of their words from two languages. For Saramaccan, a creole spoken in Suriname, they are English and Portuguese.<sup>6</sup> The words of a pidgin or a creole tend to come from the everyday speech of the people who used the lexifier when the new language formed, not from the standard French or English taught in schools today.<sup>7</sup>
 
-The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. Linguists do not agree on how much of the grammar came from the lexifier too.<sup>8</sup> The name does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. A pidgin or a creole can have an [orthography](../writing-systems-and-scripts/orthography.md), or spelling rules, of its own. The word "creole" is `créole` in French and `kreyòl` in Haitian Creole.<sup>9</sup> Some linguists call a lexifier the superstrate.<sup>10</sup>
+The name comes from "lexicon", the word linguists use for the vocabulary of a language. It says where the words came from. Linguists do not agree on how much of the grammar came from the lexifier too.<sup>8</sup> The name does not say that people who speak a pidgin or a creole can understand its lexifier, or that the two are written the same way. A pidgin or a creole can have an [orthography](../writing-systems-and-scripts/orthography.md), or spelling rules, of its own. The word "creole" is "créole" in French and "kreyòl" in Haitian Creole.<sup>9</sup> Some linguists call a lexifier the superstrate.<sup>10</sup>
 
 ### Why it matters in design systems
 
@@ -50,7 +50,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 The language that a site shows when a translation is missing is called the fallback. Your team can choose it, with the people who will read it. If nobody chooses, the software may do it for you. [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) is a shared collection of facts about languages, and many products use it. It has a list of which language to try next. For Haitian Creole, the list gives French,<sup>11</sup> its lexifier. A site that follows the list, and has no text in Haitian Creole, can show the page in French. Only a minority of people in Haiti speak French, as the page on [creoles](creole.md) explains, so many readers may not understand it.
 
-Text in the lexifier can mislead people on paper too. In Haiti, the labels on medicine are generally written in French. The linguist Michel DeGraff tells of a woman who misread a label in French. The label told her to take two `cuillères à café`, which means two teaspoons. She understood "two spoons of coffee".<sup>12</sup>
+Text in the lexifier can mislead people on paper too. In Haiti, the labels on medicine are generally written in French. The linguist Michel DeGraff tells of a woman who misread a label in French. The label told her to take two "cuillères à café", which means two teaspoons. She understood "two spoons of coffee".<sup>12</sup>
 
 The list in CLDR does not always pick the lexifier. For Mauritian Creole, which has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) `mfe`, it gives English,<sup>13</sup> and not French. So find out which language your site shows when a translation is missing, and ask speakers whether they can read it. If they cannot, ask a developer to set another fallback language for the [locale](../../programming-terms/internationalization-and-localization/locale.md), the code that stands for the pidgin or creole in the software. How to do that depends on the software. In i18next, for example, which is ready-made code for translations, the setting is called `fallbackLng`.<sup>14</sup> Text in the fallback language also needs the language tag of that language, so that a screen reader can load the right pronunciation rules.<sup>15</sup> If you use an automatic translation in place of a fallback, first test it with people who read the pidgin or creole. The page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), adapting a product to a language and a place, explains why.
 
@@ -107,7 +107,7 @@ Reading "French-based" as "French will do". Many creoles are described by their 
 
 <summary>To check the text itself: do the spelling and the font fit the new language? (2)</summary>
 
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A test with French does not cover Haitian Creole, which uses `ò`, a letter French does not normally use
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A test with French does not cover Haitian Creole, which uses ò, a letter French does not normally use
 * [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. The word "creole" is "créole" in French and "kreyòl" in Haitian Creole, so a French spelling checker can mark correct words as mistakes
 
 </details>

@@ -36,9 +36,9 @@ tags:
 
 A phoneme is the smallest unit of sound in a language that can distinguish one word from another.<sup>1</sup>
 
-For example, the English words `pat` and `bat` differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location, though linguists differ on which parts count as phonemes.<sup>3</sup>
+For example, the English words "pat" and "bat" differ only in their first sound.<sup>2</sup> Change that one sound and you have a different word, so the two sounds are two phonemes of English. Some linguists also use the idea for [sign languages](sign-language.md), where the units are not sounds but parts of a sign, such as the handshape, the movement and the location, though linguists differ on which parts count as phonemes.<sup>3</sup>
 
-In writing, the matching idea is the [grapheme](../../programming-terms/text-in-software/grapheme.md), the smallest unit of a [writing system](../writing-systems-and-scripts/writing-system.md). The two do not always line up. English `read` sounds like "reed" in "I will read the book" and like "red" in "I have read the book".<sup>4</sup>
+In writing, the matching idea is the [grapheme](../../programming-terms/text-in-software/grapheme.md), the smallest unit of a [writing system](../writing-systems-and-scripts/writing-system.md). The two do not always line up. English "read" sounds like "reed" in "I will read the book" and like "red" in "I have read the book".<sup>4</sup>
 
 ### Why it matters in design systems
 
@@ -50,7 +50,7 @@ People's names can also change which fields a form needs. Japanese names are oft
 
 Showing the sounds can change the layout. Where a page shows how a word is said, East Asian writing often uses small text above or beside the word, called `ruby` in HTML,<sup>9</sup> which usually needs a larger [line height](../../design-terms/typography/line-height.md).<sup>10</sup>
 
-Search has the same gap between sound and writing. One phoneme can be spelled in more than one way, as at the start of `fan` and `phone`, so people may type a word the way it sounds, such as `fone`. Search can also match words that sound alike,<sup>11</sup> but a method may not work for every language. One common method, Soundex, is not very useful for names that are not English.<sup>12</sup>
+Search has the same gap between sound and writing. One phoneme can be spelled in more than one way, as at the start of "fan" and "phone", so people may type a word the way it sounds, such as "fone". Search can also match words that sound alike,<sup>11</sup> but a method may not work for every language. One common method, Soundex, is not very useful for names that are not English.<sup>12</sup>
 
 ### Do and don't
 
@@ -78,8 +78,8 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 
 <summary>To connect speech with writing and signing: do their parts line up? (4)</summary>
 
-* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. It is the written match for a phoneme, but the two do not always line up: English `read` can be said in two ways
-* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. `fan` and `phone` start with the same sound, so let search find a word when somebody types it the way it sounds, such as `fone` for `phone`
+* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different. It is the written match for a phoneme, but the two do not always line up: English "read" can be said in two ways
+* [Orthography](../writing-systems-and-scripts/orthography.md): the rules one language has for using a script. "fan" and "phone" start with the same sound, so let search find a word when somebody types it the way it sounds, such as "fone" for "phone"
 * [Sign language](sign-language.md): a language that uses the hands, arms, face and body. Some linguists use the idea of a phoneme for the parts of a sign, such as the shape of the hand
 * [Writing system](../writing-systems-and-scripts/writing-system.md): a script together with the orthography of one language. Spelling and sound do not always line up, so do not guess how a name is said from the way it is written
 
