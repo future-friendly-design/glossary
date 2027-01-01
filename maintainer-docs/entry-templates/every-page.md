@@ -61,6 +61,18 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 - "Do and don't" comes before Common mistake, also on a page where it replaces an In practice that came after.
 - To test it, cover the page's title. Which term is it about, and which row matters most?
 
+#### Could somebody do it tomorrow?
+
+Sam, 2027-01-01, about the table on Readability: "what size are we choosing? Be specific. What is success criterion? "real" paragraph at "real" width? Compared to a fake paragraph and a fake width?"
+So each Do, bullet, numbered step and piece of advice, anywhere on a page, can be carried out from its own words. The points are Claude's proposal ([record 0046](../../adr-decisions/0046-advice-can-be-carried-out-from-its-own-row.md)):
+
+- **It says what to do, how much, with which tool or setting, on which text, and how you see that it is done.** Or it links to the place that says so, which can be a section of the same page. Text higher up does not count without that link, because a reader may start at the table.
+- **Leave one of these out only when the row makes it plain.** "Align left" needs no tool, no amount and no sign that it is done. A sign can stand for the amount: "raise the line height until no mark is cut off".
+- **Explain a special term in the row,** in a few words: "success criterion 1.4.12, a rule in the accessibility standard WCAG 2.2". A link alone is not an explanation.
+- **Name the thing in place of "real":** "a paragraph from your own help page", "the width of the card". The word can stay when the row shows what it means: "real words that have marks above or below, such as MẪU".
+- **Advice can stay general** when it says when to decide, what not to rely on or whom to ask, and why. Once it tells somebody to choose a value, set something or run a test, it needs the points above.
+- **A Don't** names what to avoid, and what goes wrong when that is not plain.
+
 ## Every sentence
 
 In the text, the tables and the reasons beside related terms. Where Script or Autonym breaks a rule here, the page is right. Sam gave the first rule, the example in the second and the last rule; the rest is Claude's wording.
@@ -138,7 +150,7 @@ Her reason: "We are building teaching resources, its ok if the templates read as
 Then write:
 
 1. **One real case, told plainly:** who does what, what changes, and what changes next. Somebody in the case uses this page's term, and each paragraph says what the term does there.
-2. **What to check,** if there is something.
+2. **What to check,** if there is something, so that [somebody could do it tomorrow](#could-somebody-do-it-tomorrow). What the team decides can stay general.
 
 **No new fact about the term comes in here.** The section connects the term to the rest of the system, also to parts that have no page yet.
 A fact about the term itself, such as that a resource has a free and a paid version, goes in the Definition. This section can then use it ([record 0041](../../adr-decisions/0041-facts-about-the-term-are-in-the-definition.md)).
@@ -340,8 +352,8 @@ It is closed, and last in Related terms and mentions.
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2027-01-01: pages with the same name, what is drawn wrongly, inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. The reasons are in records 0036 to 0045 |
-| Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| "Why it matters" from the template | On 2027-01-01, 94 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
-| To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
+| Last changed | 2027-01-01: advice that somebody could carry out tomorrow, pages with the same name, what is drawn wrongly, inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. The reasons are in records 0036 to 0046 |
+| Older shape | None. All 235 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
+| "Why it matters" from the template | On 2027-01-01, 96 of the 208 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
+| To check on older pages, when next reviewed | Whether somebody could do each piece of advice tomorrow. "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
 | Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

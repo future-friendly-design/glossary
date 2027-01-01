@@ -1,7 +1,7 @@
 # 0028. Our own approach has its own section, apart from the definition
 
 **Status:** Accepted
-**Last updated:** 2026-12-29
+**Last updated:** 2027-01-01
 
 ### What we learned:
 Design teams name and organize things in different ways, and the first versions of the naming entries showed only one way: Sam Gordashko's.
@@ -17,6 +17,11 @@ Reading the advice on Dialect, she said: "That last part is really back to the f
 
 On 2026-12-29 she said the same for typography, where only Line height had the section: "We can add a section in the template for the Future friendlly approach to TOPICNAME and you can share some of my skill pro tips/rules of thumb. But that could be a pass across all the typography related terms done separately by an agent after we get the terms sorted."
 So other typography pages can get it in a later pass.
+
+On 2027-01-01 she asked for the section on two more typography pages, so the wait is over (Claude's reading).
+About Legibility: "intead of an example section, could this not be a future friendly approach to testing for legability?"
+About Readability: "We are also missing future friendly approach here", with three ways of hers. She wants them "cross listed here and linked in both places."
+Letter spacing and Measure still wait, because she said "not right now" about those two on 2026-12-26.
 
 ### Why it matters:
 A reader whose team works another way can still trust the definition.

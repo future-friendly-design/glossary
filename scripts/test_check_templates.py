@@ -117,6 +117,16 @@ class Display(unittest.TestCase):
                      "<!-- A note: كتب<sup>5</sup> -->", "Text\n\n<!--\nA note: كتب<sup>5</sup>\n-->", "---\nsummary: كتب<sup>5</sup>\n---\n\ntext", "Ends in كتب\n\n<sup>5</sup>", "Is كتب<br><sup>5</sup>"):
             self.assertEqual(list(d.misplaced_numbers(text)), [], text)
 
+    def test_what_counts_as_code_or_a_comment(self):
+        end = "A word, كتب<sup>5</sup>"
+        for text in ("{% hint style=\"info\" %}\n    " + end + "\n{% endhint %}", "{% tabs %}\n  {% tab %}\n      " + end,  # indented straight after a tag
+                     "Text\n\n    <!-- code\n\n" + end + "\n\nend -->", "\t<!--\n\n" + end + "\n\n-->",  # <!-- inside indented code
+                     "Text \\<!-- " + end + " -->", "<!-- a note --> \\<!-- " + end + " -->"):  # an escaped \<!--
+            self.assertEqual(len(list(d.misplaced_numbers(text))), 1, text)
+        for text in ("{% hint %}\n\n    " + end, "Text\n\n    {% hint %}\n    " + end, "* One\n{% endhint %}\nText\n\n    " + end, "1. One\n\n    <!-- " + end + " -->",
+                     "Text\n    <!-- " + end + " -->", "Two \\\\<!-- " + end + " -->", "Text\n\n    <!-- " + end + " -->"):
+            self.assertEqual(list(d.misplaced_numbers(text)), [], text)
+
     def test_a_cell_that_starts_right_to_left(self):
         for cell in ("ل and ا become لا", "𞤆𞤵𞤤𞤢𞤪 (Pular)", "[سلام](a.md), in the [Arabic script](b.md)", "**“كتب”** means book", "1. שלום, hello", "`كتب` in code", "English<br>كتب means book"):
             self.assertEqual(len(list(d.english_in_cells(f"| a | b |\n| --- | --- |\n| one | {cell} |"))), 1, cell)
