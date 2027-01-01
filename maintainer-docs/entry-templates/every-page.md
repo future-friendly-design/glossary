@@ -63,7 +63,7 @@ For "Do and don't" and "In practice". The table to copy is on [Autonym](../../la
 
 ## Every sentence
 
-In the text, the tables and the reasons beside related terms. Where Script, Autonym or Line height breaks a rule here, the page is right. Sam gave the first rule, the example in the second and the last rule; the rest is Claude's wording.
+In the text, the tables and the reasons beside related terms. Where Script or Autonym breaks a rule here, the page is right. Sam gave the first rule, the example in the second and the last rule; the rest is Claude's wording.
 
 - **It is simple.** Sam, 2026-12-28: "The glossary should be simple to read and understand." About a page whose facts had been checked, she asked: "What even are we trying to say here?"
 - **It is literally true:** the right one acts, on the right thing. Sam found "Another language in the same script often needs little work on the fonts" on a page that had passed its reviews, and asked: "why is a language working on a font file?" (2026-12-26). The page now says "you can often keep the same font". A figure of speech that nobody can misread is fine, such as "the script rules will help you decide" on Script. So is a mistaken idea in quotation marks.
@@ -85,7 +85,7 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
   1. **What it is:** the first sentence, and straight after it only what the other points in this section ask for, such as the parent or who runs it, and a few words on a term that the reader has just met.
   2. **An example that shows it,** led in with "For example" where that fits. Leave it out where the template for the kind of page keeps examples elsewhere, as [own-subject.md](own-subject.md) does. When the term is a type, name the things of that type and show them.
   3. **The details:** in one to four sentences, the term among its neighbours, with links. Then the facts that a reader needs later, such as other scripts, exceptions, and a second meaning of the word last.
-- **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". When the parent is Typography, the first sentence names it instead.
+- **A parent and its children name each other.** A parent term with many children names them in its Definition, linked, as [Internationalization](../../programming-terms/internationalization-and-localization/internationalization.md) does. The second sentence of a child names the parent. When it is something a team uses, write "X is one of the tools of ...", as on [Locale](../../programming-terms/internationalization-and-localization/locale.md). When it is something a product has to be ready for, write "X is one of the things ... has to plan for". When the parent is Typography, the first sentence names it instead, except on Typeface, which names it in the second.
 - **Two terms that people mix up: both pages say how they differ,** each from its own side, above the `***`. A reason under Related terms alone comes too late. Copy [Ascender](../../design-terms/typography/ascender.md) and [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md). These are the terms in `contrasts_with`. Sam, about those pages: "we mention ascender and decender on the ascent and decent page but not the other way around" (2026-12-29). Using it for every such pair is Claude's proposal.
 - It is neutral, and agrees with what the section's landing page says about the term.
 
@@ -109,7 +109,8 @@ A fact about the term itself, such as that a resource has a free and a paid vers
 
 For example, for tracking (Claude's example; the page has its own words): "If we zoom out to look at a design system, tracking is part of typography, and is related to text styles and scripts. It matters because your team chooses the tracking of a text style, and every label with that style gets it. A little space can make a small label in English easier to read. Hindi is written in the Devanagari script, where the symbols of a word are meant to touch, so your team sets the tracking to zero for Hindi, and the words stay whole."
 
-**These pages keep their own openings,** because Sam wrote or approved them: every page in Writing systems & scripts, such as Script, Writing system, Text direction and Symbol, and also Baseline and Line height.
+**These pages keep their own openings:** every page in Writing systems & scripts, because they are Sam's own writing, and Baseline, because she said yes to its words ("Yes, use it", 2026-12-27).
+A page gets on this list only with Sam's own words about that opening, quoted, with the date. An approved layout is not an approved wording. Both rules are Claude's proposal, after she asked on 2027-01-01 why this section on Line height "is not written the same way as the other entries in typography".
 
 ### Fill in the blanks
 
@@ -169,7 +170,7 @@ It does not repeat "Why it matters" or the example.
 
 - A table of scripts or languages "that do X" opens with a line that says the glossary does not cover every one, and to select a linked term to read more. That line has no source number.
 - Check each row against a source of its own, never by family.
-- What a reader needs goes before the table. Text after it is only for something new, as on Line height, and never goes over the same ground again. Sam said this about two tables on Language, and using it on every page is Claude's proposal ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
+- What a reader needs goes before the table. Text after it is only for something new, and never goes over the same ground again. Sam said this about two tables on Language, and using it on every page is Claude's proposal ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)).
 
 ## Length
 
@@ -248,7 +249,7 @@ Names to search for go in `aliases`, and a script copies them to `keywords`; see
 This is the full map of the term: every term the page links, tables included, apart from the parent, and the ones a reader would go to next.
 
 - **A group's label** is a goal, the question it answers, and a count: "To choose or change a font: will the old line height still fit? (3)". Use a goal the reader has, and not the name of a topic.
-- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. With many terms, add a group before one passes eight. Do not make a group for one leftover term if it fits another.
+- **Two to eight terms in a group** is what Line height has, in six groups. A page with few terms needs only one or two groups. Do not make a group for one leftover term if it fits another.
 - **There is no limit on the number of groups,** and each one has to help a reader ([record 0037](../../adr-decisions/0037-the-references-part-of-a-page.md)).
 - **A term that the page links only to explain a word** goes in a group too, with how it is connected as its reason.
 - **The terms go A to Z** by the name shown, ignoring capitals (Sam, 2026-12-26). That name is the `term` in the other page's frontmatter, which can differ from its heading. The groups keep the order you give them: put what a reader needs first at the top.
@@ -275,18 +276,18 @@ It is closed, and last in Related terms and mentions.
 
 [CONTRIBUTING.md](../../CONTRIBUTING.md) has the types of further reading and the rules for sources.
 
-- `<sup>1</sup>` marks a claim. The numbers go up in reading order, tables and "Also called" included, and each has one line under Cited sources.
+- `<sup>1</sup>` marks a claim. The numbers go up by first appearance, tables and "Also called" included, and each has one line under Cited sources.
 - Two numbers side by side need a space between them, `<sup>8</sup> <sup>9</sup>`, because without it GitBook shows them as "89".
-- When one page backs up two claims, it is listed twice, each time with the words that support that claim.
-- When you move a section that has numbers, write the numbers and the list again. Then compare each claim with its source's words, not only the numbers.
+- When one page backs up two claims, it is listed twice, each time with the words that support that claim. When the same words back up two sentences, one line is enough, and its number stands at both, as on [Leading](../../design-terms/typography/leading.md). Sam asked there: "could it not share the same citation number?" (2027-01-01). Using it on every page is Claude's reading.
+- When you move a section that has numbers, write the numbers and the list again. Then compare each claim with its source's words.
 
 ## State of the shared parts
 
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). 2026-12-28: a title explains itself (Claude's proposal, beyond L1 and L2). The reason in "Why it matters" is something a design system team decides or does (Claude's proposal, in record 0040). Others: records 0036 to 0041 |
+| Last changed | 2027-01-01: which pages keep their own openings, and one source number at two sentences. 2026-12-29: two principles for the whole page, the order of a Definition, and two terms that people mix up (the last two are Claude's proposals). Others: records 0036 to 0041 |
 | Older shape | None. All 233 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| "Why it matters" from the template | On 2026-12-28, 26 of the 205 written entries that have this section start with it: 14 in Language & linguistics, 11 in Typography, and Typography itself. Another page gets it, unless it keeps its own opening, when its section is next written or reviewed |
+| "Why it matters" from the template | On 2027-01-01, 93 of the 206 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects, Line height and Vertical text. They get it when the section is next written or reviewed |
 | To check on older pages, when next reviewed | "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
 | Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |

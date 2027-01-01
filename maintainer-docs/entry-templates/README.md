@@ -17,7 +17,7 @@ The page to copy for everything below the `***` is always [Line height](../../de
 | One script, such as Thai | [one-script.md](one-script.md) | [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) | Settled |
 | A family or group of scripts | [family-of-scripts.md](family-of-scripts.md) | [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) | Settled |
 | Design tokens, design systems or systems thinking | [own-subject.md](own-subject.md) | [Naming convention](../../design-terms/design-tokens/naming-convention.md) | Settled |
-| Typography | [typography-term.md](typography-term.md) | [Line height](../../design-terms/typography/line-height.md) | Still changing |
+| Typography | [typography-term.md](typography-term.md) | [Tracking](../../design-terms/typography/tracking.md) for the opening of "Why it matters". The template names a page for each other part | Still changing |
 | Language and linguistics | [linguistics-term.md](linguistics-term.md) | [Autonym](../../language-terms/linguistics/autonym.md) | Still changing |
 | A whole topic, with `entry_type: overview` | [topic-page.md](topic-page.md) | [Characters, encoding & text model](../../terms/characters-encoding.md) | Kept for two pages |
 | A section, in its folder's `README.md` | [landing-page.md](landing-page.md) | [Internationalization & localization](../../programming-terms/internationalization-and-localization/README.md) | Settled |

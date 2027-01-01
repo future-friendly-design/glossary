@@ -1,7 +1,7 @@
 # 0035. One folder holds the entry templates
 
 **Status:** Accepted
-**Last updated:** 2026-12-26
+**Last updated:** 2027-01-01
 
 ### What we learned:
 The shape of each kind of page was written down in several places, and they did not agree.
@@ -35,6 +35,8 @@ The shapes moved as they were. Where the documents disagreed, this is what settl
 - **What Related terms and mentions holds:** Sam chose groups of terms on 2026-12-26, and Backlinks in a closed block were her idea. One block for all of them is Claude's choice. The whole part below the `***` got its own layout later that day; see [0037](0037-the-references-part-of-a-page.md).
 - **Which pages to copy:** a page that has the current shape today. Letter spacing is no longer one of them, because it does not have the current typography shape yet.
 - **"Do and don't" or "In practice":** settled for linguistics and typography, which use "Do and don't". Sam, 2026-12-26: "I'm fine with do and don't if they performed better on agent tests." It is still open for standard terms.
+
+**Added 2027-01-01:** Letter spacing has had the typography shape since 2026-12-29, so the reason under "Which pages to copy" no longer holds. The typography template names it again, for a term that is also the name of a setting.
 
 ### Documented in:
 `maintainer-docs/entry-templates/`; `scripts/check_templates.py`; `CONTRIBUTING.md` ("Entry format"); `AGENTS.md`; `maintainer-docs/how-the-glossary-works.md` ("Page shapes").
