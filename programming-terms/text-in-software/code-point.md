@@ -31,7 +31,7 @@ tags:
 
 ## Definition
 
-A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. Unicode is the standard that aims to give every character a number. The code point is how the character (unit of text) is identified in computer programming. For example, the code point for the character `á` is 225.<sup>1</sup> Developers write that number as `U+00E1`, as explained below.
+A code point is the unique number [Unicode](unicode.md) assigns to a [character](character.md) of text. Unicode is the standard that aims to give every character a number. The code point is how the character (unit of text) is identified in computer programming. For example, the code point for the character á is 225.<sup>1</sup> Developers write that number as `U+00E1`, as explained below.
 
 The code point is what makes text portable: the same number identifies the same character in every system that follows the [Unicode Standard](unicode-standard.md). It also tells apart two characters that look alike. The [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letter "a" is `U+0061`, and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letter а is `U+0430`.<sup>2</sup> One code point can also look different: [fonts](../fonts/font.md) for Chinese and for Japanese can draw the same [Han character](../../language-terms/writing-systems-and-scripts/han-characters.md) in different ways.<sup>3</sup>
 
