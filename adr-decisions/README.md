@@ -77,3 +77,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0040. "Why it matters" starts with Sam's template, in her words](0040-why-it-matters-starts-with-sams-template.md)
 - [0041. Facts about the term are in the Definition, and "Why it matters" only connects](0041-facts-about-the-term-are-in-the-definition.md)
 - [0042. Settings in tools and code have a section of their own](0042-settings-in-tools-and-code-have-their-own-section.md)
+- [0043. Inline code is for code, and samples are plain text](0043-inline-code-is-for-code-and-samples-are-plain-text.md)

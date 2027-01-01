@@ -79,6 +79,26 @@ class Templates(unittest.TestCase):
         for fine in ("WCAG 2.2 requires this at Level A.", "Her advice is short.", "A dog bites.", "`where it bites`", "The trapdoor is quiet.", "[a page](the trap.md)"):
             self.assertEqual(said(fine), "", fine)
 
+    def test_samples_in_inline_code(self):
+        for s in ("क", "नमस्ते", "مرحبا", "日本語", "Москва", "ＳＡＬＥ", "한", "é", "e\u0301", "café", "José", "JosÃ©", "ế", "Kreyòl Ayisyen",
+                  "ø", "Łódź", "ł", "đ", "日本語 (Japanese)", "مرحبا iPhone 2026", "٣ أبريل ٢٠٢٦"):
+            self.assertEqual(c.samples(f"Look at `{s}` here."), [s], s)
+        for s in ("1.5rem", "line-height", "button-neutral", "fr-CA", "U+00E9", "OFL.txt", "tnum", "Mc", "D83D", "bold", "$12.50", "–", "→",
+                  '"José".normalize("NFC")', '"ja": "日本語"', 'lang="ja"', '<p lang="ja">日本語</p>', 'content: "é";', "résumé.pdf",
+                  "https://example.com/é", "&#2344;é", "--größe", "width('é')", "[Šéţţîñĝš one two]", "s = 'é'", "#überschrift", '[..."दीपिका"].length'):
+            self.assertEqual(c.samples(f"Look at `{s}` here."), [], s)
+        for text in ("Plain é and क.", "```\né `क`\n```", "* a list\n\n  ```html\n  `é`\n  ```", "---\nterm: `é`\n---\n\ntext",
+                     "````\n```\n`é`\n```\n`é`\n````", "~~~\n`é`\n~~~", "~~~~\n~~~\n`é`\n~~~~", "```\n`é`\n````", "```\n```\n\nplain",
+                     "A stray ` here.\n\nThen é and ` again.", "| a ` | b |\n| é ` | c |", "* one `\n* é `", "# A `\né `", "An escaped \\` é \\`."):
+            self.assertEqual(c.samples(text), [], text)
+        for text in ("A stray ` here.\n\nThen `é` too.", "A line\nthat `é\nb` wraps", "```\ncode\n```\n\n`é`\n\n```\ncode\n```", "````\n```\n````\n`é`", "| a ` | b |\n| `é` | c |"):
+            self.assertEqual(len(c.samples(text)), 1, text)
+        self.assertEqual(c.samples("`é`, `e` and `é`, then ``क``"), ["é", "क"], "each one once")
+        self.assertEqual(c.samples("## Cited sources\n\n1. Our own test: `é`"), ["é"])
+        line = list(c.samples_in_code({"x.md": "`é` and `क`", "y.md": "`1.5rem`"}))
+        self.assertEqual(len(line), 1)
+        self.assertIn("x.md has 2 in inline code", line[0])
+
 
 if __name__ == "__main__":
     unittest.main()
