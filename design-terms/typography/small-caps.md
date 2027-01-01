@@ -14,7 +14,7 @@ related:
   - faux-bold
   - typeface
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,11 +61,11 @@ Some fonts also hold petite caps, which are shorter still,<sup>18</sup> or digit
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), small caps are part of typography, and are related to the font files in the code and to the languages you support. They matter because they let an acronym such as UNICEF blend into a sentence. So your team has to decide which text gets small caps, and what takes their place in a language that cannot use them. Then people can see in every language what the small caps were there to show.
+If we zoom out to look at a [design system](../design-system.md), small caps are part of typography, and are related to the font files in the code and to the languages you support. They matter because they let an acronym such as UNICEF blend into a sentence. One setting does not work for every language, so small caps may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text gets small caps, and what takes their place in a language that cannot use them. Then people can see in every language what the small caps were there to show.
 
 Say your team chooses EB Garamond for its small caps, and uses them for every acronym. The full font file has them. The copy that Google Fonts sent to our test page in December 2026 did not, so the browsers made their own. The same happened with eight other fonts from Google Fonts, although their full files have small caps. With the full files, both browsers showed the real ones, so a developer can load those instead.<sup>20</sup> Nothing warns your team.
 
-Then think about the languages you support. Say that small caps show people which words are a heading or a category. In Arabic or Hindi, that signal is gone. Your team then has to show it in another way, such as with the size, the colour or the [weight](../../programming-terms/fonts/font-weight.md), and decide which one with somebody who reads the script. In Vietnamese or Russian, small caps can work, but only in a font that has them for every letter. If yours does not, use the other signal there too. So one setting does not work for every language, and the decision may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. In Figma, a language that should not have the small caps, such as Vietnamese in a font without them for every letter, needs another text style.
+Small caps can also show people which words are a heading or a category. In Arabic or Hindi, they cannot do that. Your team then has to show it in another way, such as with the size, the colour or the [weight](../../programming-terms/fonts/font-weight.md), and decide which one with somebody who reads the script. In Vietnamese or Russian, small caps can work, but only in a font that has them for every letter. If yours does not, use the other way there too. When small caps suit one language and not another, that is a signal that your tokens may need a language theme, with the CSS value `all-small-caps` for English and `normal` for Arabic. In Figma, the text style holds the small caps, so Arabic needs a second one. Without tokens, a developer uses the CSS rule under "Do and don't".
 
 ### Examples
 
@@ -133,9 +133,10 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 
 <details>
 
-<summary>To set them in a design: which settings go with them? (6)</summary>
+<summary>To set them in a design: which settings go with them? (7)</summary>
 
 * [Design system](../design-system.md): when its font changes, or another copy of the font is used, the small caps may be imitated, and that is easy to miss
+* [Design token](../design-token.md): a named design decision that tools and code share. If small caps are on in English and off in Arabic, the decision needs a value for each language
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. In a script without capitals, a heavier weight can show what small caps show in English, if the font for that script has one
 * [Text style](../design-systems/text-style.md): saves the font, the size and the other settings of a text together. Give small caps a text style of their own, because they usually need more tracking than the text around them
