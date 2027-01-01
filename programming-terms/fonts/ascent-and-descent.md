@@ -18,7 +18,7 @@ related:
   - line-height
   - fallback-font
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -65,7 +65,7 @@ Say your team changes the [typeface](typeface.md) of its buttons from Open Sans 
 
 One page can also use two fonts. A [fallback font](fallback-font.md), the one software uses when your main font has no glyph for a character or is not available, has its own ascent and descent, so the text can jump at the moment when one font replaces the other. A line can also get taller when only one word of it is in the fallback font. In our test, a line in Inter grew from 20 to 34 pixels when an Arabic word came into it. That happened with the line height left to the font, and not with a line height of 24 pixels.<sup>17</sup> But a fixed line height makes no room for the marks, and they can reach past the line.
 
-A new language can show that the two numbers do not leave enough room for its marks. So check each font with real text in every language you support. If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it. Then try another font.
+A new language can show that the two numbers do not leave enough room for its marks. So check each font with real text in every language you support. If marks are cut off in one app and not in another, the font may be the cause, and a higher line height alone may not fix it. Then try another font for that language. That is a signal that the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language.
 
 ***
 
@@ -97,12 +97,14 @@ A new language can show that the two numbers do not leave enough room for its ma
 
 <details>
 
-<summary>To add a language: do its marks fit in the room that the font leaves? (4)</summary>
+<summary>To add a language: do its marks fit in the room that the font leaves? (6)</summary>
 
+* [Design token](../../design-terms/design-token.md): a named design decision that tools and code share. The token for a typeface can hold another one for a language, so test the text of that language in its own typeface
 * [Language](../../language-terms/linguistics/language.md): a new language can have taller or deeper marks than the font leaves room for, so test the font with real text
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A mark can reach past the ascent or the descent
 * [Noto fonts](noto-fonts.md): a collection of free fonts for many scripts. Two Noto fonts for one script can leave different room, so test the one you use
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has marks above and below its consonants. In some fonts a lower mark goes below the descent, so test for marks that are cut off
+* [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
 
 </details>
 
