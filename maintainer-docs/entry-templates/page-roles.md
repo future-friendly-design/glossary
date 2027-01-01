@@ -29,5 +29,5 @@ The pages differ from this in one place, which is not part of that decision: whe
 | | |
 | --- | --- |
 | State | Proposed |
-| Counted on 2026-12-26 | `child_of` is on 224 of the 236 entries. The 12 without it are nine written terms, such as Language and Typography, the two topic pages and the placeholder |
+| Counted on 2027-01-01 | `child_of` is on 225 of the 238 entries. The 13 without it are ten written terms, such as Language and Typography, the two topic pages and the placeholder |
 | Before you edit | In Writing systems & scripts, the Definition is Sam's own writing, so suggest a change to her when it does not name its parent |

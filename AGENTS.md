@@ -103,8 +103,8 @@ Both are optional, so never hold an entry back because it has none.
   When no term is clearly the parent, use the main term of the section, such as `design-token` or `design-system`.
 - `contrasts_with: [theme]` lists terms that people easily mix up with this one.
   Add it to both entries, and only when at least one of the pages says how the two differ. Both pages should say it (proposed): see [every-page.md, "Definition"](maintainer-docs/entry-templates/every-page.md#definition).
-  Two names that always mean the same are not in it: they go in `related` when both have a page, and otherwise in `aliases`.
-  Pages with the same name, such as Script and Script (typeface), also have a box under the title: see [the same file](maintainer-docs/entry-templates/every-page.md#pages-with-the-same-name).
+  Two names that always mean the same are not in it: they go in `related` when both have a page (proposed), and otherwise in `aliases`.
+  Pages with the same name, such as Script and Script (typeface), also have a box under the title (proposed): see [the same file](maintainer-docs/entry-templates/every-page.md#pages-with-the-same-name).
 - Put the parent and every contrasted term in `related` too, so a tool that reads only `related` misses nothing; the check does not look for this.
 - Do not type `content_type` on an entry, because a script can fill it in: a page here is a term unless its `entry_type` says otherwise.
   Do not use `covers` either; it is for guides and articles in other repos, to say which terms they teach.

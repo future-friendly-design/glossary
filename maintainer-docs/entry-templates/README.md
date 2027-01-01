@@ -61,6 +61,7 @@ Proposed by Claude, after a draft that was too long and repeated itself. Sam app
 - [ ] A fresh reader gets the opening of "Why it matters" first, and can finish "So my team has to decide ...". Then they get the whole section, say in their own words why the term matters, and draw the map ([the test](every-page.md#test-it)).
 - [ ] "Why it matters" starts with [the template](every-page.md#why-it-matters-in-design-systems), or the page is one that keeps its own opening. Each blank is true. The section brings no new fact about the term, and somebody in its case uses the term.
 - [ ] A fresh reader has read every changed sentence [literally](every-page.md#every-sentence).
+- [ ] Somebody who did not write the page has answered ["Could somebody do it tomorrow?"](every-page.md#could-somebody-do-it-tomorrow) for each row, step and piece of advice.
 - [ ] It is no longer than the page it replaces, unless she asked for more.
 - [ ] No section is there only because the template has it. Leave a section out when it would only repeat something.
 - [ ] The pull request lists everything that came off the page, each with one of three outcomes:
