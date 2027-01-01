@@ -8,7 +8,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | Page | Copy it for | What Sam said yes to |
 | --- | --- | --- |
 | [Tracking](../../design-terms/typography/tracking.md) | The opening of "Why it matters in design systems" | That its first paragraph says why one setting may not suit every language, and what that means for the tokens ("Yes, all four pages", 2027-01-01). No yes to its exact words is recorded |
-| [Line height](../../design-terms/typography/line-height.md) | The table in "Why it matters in design systems", after the opening; "Do and don't"; everything below the `***` | The layout below the `***` ("agree on the layout", 2026-12-26), the table ([record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)), and the form of "Do and don't" (see below). Not the opening |
+| [Line height](../../design-terms/typography/line-height.md) | The table in "Why it matters in design systems", after the opening; "Do and don't"; everything below the `***` | The layout below the `***` ("agree on the layout", 2026-12-26), the table ("Where the how it matters in design systems gets long, we can use a table for optimal scanning, like we did in line heights", 2026-12-26; [record 0039](../../adr-decisions/0039-a-page-does-not-say-that-something-is-advice.md)), and the form of "Do and don't" (see below). Not the opening |
 | [Ascender](../../design-terms/typography/ascender.md) | The Definition, and the length of a page with few connections | How its Definition starts ("Yes, use it", 2026-12-29) |
 | [Letter spacing](../../design-terms/typography/letter-spacing.md) | A term that is also the name of a setting: what the term is first, and then what the setting does | Nothing recorded about this |
 
@@ -57,7 +57,7 @@ Other typography pages get the section too, where she has a way of her own to sh
 The points below are Claude's, apart from the words in quotation marks.
 
 - **Not yet.** Wait for that pass, and do not add the section to a page before it. On 2026-12-26 she said "not right now" for Letter spacing and Measure, and that holds until then. Her reason: "Its all very specific to the font choices so I wouldn't want to be suggestive here where there is less of a proven approach (compared to line height)."
-- **What never goes in it:** anything about a client, a project or an internal tool, and any value that belongs to one brand.
+- **What never goes in it:** anything about a client, a project or an internal tool, and a value that suits one brand or one typeface, given as a value for everybody. A value from Future Friendly UI, Sam's design system, can stand there as an example, with its name, where she has said so. [Line height](../../design-terms/typography/line-height.md) does that: it names the system, and says which text its values do not cover.
 - Write it from her newest accepted decision records, and from the tips and rules of thumb in her own working notes on typography, which are private. A note marked "to confirm" is not a decision, and where two differ, the newer one wins.
 - Never write it from one moment in a workshop. The first draft on Line height did that, and it said the opposite of how she works.
 - A reviewer compares every piece of advice on the page, not only this section, with those records and notes.
