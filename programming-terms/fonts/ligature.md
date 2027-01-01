@@ -14,7 +14,7 @@ related:
   - conjunct
 child_of: glyph
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,11 +52,11 @@ These are the kinds that you meet most often. The short names are [OpenType feat
 | Kind | Example | Before you change anything | Can you change it? |
 | --- | --- | --- | --- |
 | Required, `rlig` | The letters ل and ا become لا | On | Leave it on. Tools are told not to offer a switch<sup>6</sup> |
-| Standard, `liga` | f and i become one "fi" | On, in a font that has it | You can switch it off<sup>7</sup> |
-| Discretionary, `dlig`, which means that you choose | c and t become one "ct" | Off | You can switch it on<sup>8</sup> |
+| Standard, `liga` | "f" and "i" become one "fi" | On, in a font that has it | You can switch it off<sup>7</sup> |
+| Discretionary, `dlig`, which means that you choose | "c" and "t" become one "ct" | Off | You can switch it on<sup>8</sup> |
 | Code signs, in fonts for code | `!=` becomes one sign | On in some fonts, off in others<sup>9</sup> | You can switch it off. It can be in `liga`, or in `calt`, contextual alternates: shapes that change because of their neighbours |
 
-The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) uses only a few ligatures today, and other [scripts](../../language-terms/writing-systems-and-scripts/script.md) use many.<sup>10</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, the consonants क and ष can merge into क्ष. This kind is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md).<sup>11</sup>
+The [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) uses only a few ligatures today, and some other [scripts](../../language-terms/writing-systems-and-scripts/script.md) can use many, depending on the font and the style.<sup>10</sup> A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, the consonants क and ष can merge into क्ष. This kind is called a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md).<sup>11</sup>
 
 Three details are easy to miss:
 
@@ -75,9 +75,9 @@ This is a plan to start from:
 | Text | Ligatures | Who does what |
 | --- | --- | --- |
 | Paragraphs and headings | Keep what the font does | Nobody has to do anything |
-| A heading in English with added letter spacing | Off | The designer switches off Ligatures in Figma: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
+| A heading in English with added letter spacing | Off | The designer switches off Ligatures in the Figma [text style](../../design-terms/design-systems/text-style.md), the saved settings for this heading: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
 | Code samples | Off | In the [CSS](../css.md), the code that styles web pages, the developer writes `font-variant-ligatures: none;` in the rule that sets the font of the code, below the font. A part inside with a `font` of its own needs the line too.<sup>17</sup> The designer switches off Ligatures and Contextual Alternates in Figma |
-| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, which Persian and Urdu use too, also not in a heading.<sup>18</sup> For Hindi, the page on letter spacing has the one exception. The CSS line above does not touch required ligatures<sup>19</sup> |
+| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, not even in a heading.<sup>18</sup> Persian and Urdu use this script too. For Hindi, the page on letter spacing has the one exception. The CSS line above does not touch required ligatures<sup>19</sup> |
 | Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, the developer finds the cause. Often the icon font did not load, or a rule for text has reached the icon<sup>20</sup> |
 
 **Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so a reader can take one for the other. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
@@ -90,7 +90,12 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 ### In practice
 
-* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes. In a few modern fonts, the shape is drawn like this on purpose, or left out on purpose.<sup>24</sup> Another font lacks it by mistake. Or a line of CSS has switched it off. If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find out which, and, if your page loads a font file, how to see that the word comes from it. Somebody who reads the language says whether the word is right.
+* **Test a required ligature with a real word.** Set the letter spacing to zero, and type سلام in each tool and each font that you use. The designer compares it with the picture at the top, and somebody who reads the language says whether the word is right. If ل and ا are two upright strokes that connect at the bottom, there are three usual causes:
+  * The shape is drawn like this on purpose, or left out on purpose, as in a few modern fonts.<sup>24</sup>
+  * The font lacks the shape by mistake.
+  * A line of CSS has switched it off.
+
+  If they do not connect at all, the font or the tool does not join the letters. The page on GSUB shows how to find the cause, and, if your page loads a font file, how to see that the word comes from it.
 
 ***
 
@@ -140,10 +145,11 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 
 <details>
 
-<summary>To plan your text styles: which text keeps its ligatures? (3)</summary>
+<summary>To plan your text styles: which text keeps its ligatures? (4)</summary>
 
 * [Design system](../../design-terms/design-system.md): write one rule for each kind of text, such as headings, code and Arabic, and not one switch for all
 * [Language](../../language-terms/linguistics/language.md): a ligature can be a detail in one language and needed in another, so ask somebody who reads it
+* [Text style](../../design-terms/design-systems/text-style.md): text settings with one name. Switch ligatures off in the style and not in one heading, so the next heading has them off too
 * [Typography](../../terms/typography.md): the work of deciding how written text looks. Ligatures can help a paragraph and get in the way in code
 
 </details>

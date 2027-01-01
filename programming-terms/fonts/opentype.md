@@ -56,7 +56,7 @@ This is what an OpenType font can hold:
 | --- | --- |
 | [Glyphs](glyph.md) | The shapes that software shows on the screen<sup>6</sup> |
 | A list that matches characters to glyphs | Text is stored as [characters](../text-in-software/character.md), such as letters and digits. The list says which glyph belongs to each character<sup>7</sup> |
-| [GSUB](gsub.md) | A list of glyphs to swap for other glyphs. For example, an [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letter changes its shape inside a word<sup>8</sup> |
+| [GSUB](gsub.md) | A list of glyphs to swap for other glyphs. For example, most [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters change their shape inside a word<sup>8</sup> |
 | [GPOS](gpos.md) | Measurements that say where to place glyphs, such as a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above a letter<sup>9</sup> |
 | A range of [weights](font-weight.md) or widths | A font with such a range is called a [variable font](variable-font.md)<sup>10</sup> |
 
@@ -73,13 +73,13 @@ A font is a file, so it does nothing by itself. A [shaping engine](../text-shapi
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), OpenType is part of the font files that your product loads, and is related to the fonts you choose and to the scripts of your languages. It matters because most fonts are OpenType fonts, and the name does not say what a font can do. So your team has to decide which questions to ask about a font before you choose it. Then people can read their language in the font that your team chose.
 
-Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would usually show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. That font may need more room for each line than Open Sans. With a set [line height](../../design-terms/typography/line-height.md), the line usually does not grow, and a mark above or below an Arabic letter can be cut off. The designer can find out what a font lacks before anybody builds the page, with these questions:
+Say your product is in English, in Open Sans, and it adds Arabic. Somebody on the team says: "Open Sans is an OpenType font, and OpenType works for Arabic. So Open Sans works for Arabic." The first sentence is true. The second is wrong, because Open Sans has no Arabic letters. The browser would usually show the Arabic text in another font, a [fallback font](fallback-font.md) that nobody chose. That font may need taller lines than Open Sans. With a set [line height](../../design-terms/typography/line-height.md), the line usually does not grow, and a mark above or below an Arabic letter can be cut off. The designer can find out what a font lacks before anybody builds the page, with these questions:
 
 | Question | Who finds out, and how | Read more |
 | --- | --- | --- |
 | Does the font have a glyph for every character that our languages need? | The designer opens the font in a checker, such as the website Hyperglot | [Font coverage](font-coverage.md) |
-| Does it swap the shapes that our scripts need? | The designer types test words, and somebody who reads the language looks at them | GSUB, which has words to start with |
-| Does it put marks in the right place? | The same two people, with words that have marks | GPOS, which has words too |
+| Does it have the swaps that our scripts need? | The designer types test words, and somebody who reads the language looks at them | GSUB, which has words to start with |
+| Does it have the right places for our marks? | The same two people, with words that have marks | GPOS, which has words too |
 | Does it have the extra shapes that our design uses, such as digits of equal width? | The designer looks at the type settings in Figma, and tests the digits | OpenType features |
 | Does it have the weights that we use? | The designer compares the font with the text styles | Font weight |
 | May we use it in our design tool, on our website and in our app? | The person who gets the font reads its licence | Font |
@@ -88,7 +88,7 @@ Ask all six. A font can have every Arabic letter, for example, and still show th
 
 Then the designer and the developer put the test words into each place that shows your text, such as the design tool, the website and the app. A good font is not enough when the software does not follow its instructions. The page on GSUB shows how to find the cause of a wrong word.
 
-**Do not forget images, PDF files and charts.** Say your product makes a certificate with a person's name on it. A server often draws it, and that computer has its own fonts and its own software. So the developer makes certificates with the test words and a few real names, in the same way as the product does. Somebody who reads the language looks at the finished certificate, and asks: do the letters connect, is every mark in its place, are the words in the right order, and is there an empty box ([tofu](tofu.md)) in place of a letter? The designer compares the letters with the design, because a server that does not have your font can use another one.
+**Do not forget images, PDF files and charts.** Say your product makes a certificate with a person's name on it. A server often draws it, and that computer has its own fonts and its own software. So the developer makes certificates with the test words and a few real names, in the same way as the product does. Somebody who reads the language looks at the finished certificate, and asks: do the letters connect where the script needs it, is every mark in its place, are the words in the right order, and is there an empty box ([tofu](tofu.md)) in place of a character? The designer compares the letters with the design, because a server that does not have your font can use another one.
 
 ***
 
@@ -102,7 +102,7 @@ Then the designer and the developer put the test words into each place that show
 
 <summary>To check a font that is "OpenType": does it have what your text needs? (8)</summary>
 
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters change shape inside a word. An OpenType font can hold the instructions for that, and it can also leave them out
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most of its letters change shape inside a word. An OpenType font can hold the instructions for that, and it can also leave them out
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The font has a list that matches characters to glyphs, and it lists only the ones the font covers
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): a font for it needs instructions for merging consonants, so test a real word and not only single characters
 * [Font coverage](font-coverage.md): the characters a font has shapes for. The format does not tell you this, so check the font for each language

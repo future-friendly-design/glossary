@@ -19,7 +19,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,7 +66,14 @@ Now your team can choose between three things:
 
 * **Change to a font that covers Vietnamese.** The name is then in one font, and the look of the whole product changes.
 * **Use a second font, one that covers Vietnamese, only in the places that show names.** The name is then in one font, and it looks different from the text around it.
-* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But only the ễ comes from the second font,<sup>16</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less. Poppins has no separate tilde that can go on top of a letter.<sup>17</sup> If your font has one, Chrome can ignore the second font and build the ễ itself, with the marks in the wrong place. If your font has a letter such as ẹ but no separate accent, Firefox can keep that ẹ and take only the accent of the Yoruba letter ẹ́ from the second font, also in the wrong place.<sup>17</sup> So look at the name in Chrome and in Firefox, and if it looks wrong, take one of the first two choices.
+* **Keep Poppins, and put a second font that covers Vietnamese after it in the list of fonts.** This changes the least. But only the ễ comes from the second font,<sup>16</sup> so the name is still in two fonts. Choose one that looks close to Poppins, so that people notice the second font less.
+
+With the third choice, look at the name in Chrome and in Firefox. Each of them can put a letter together from parts, with the marks in the wrong place:
+
+* **Chrome** can do it when your font has a separate tilde that can go on top of a letter. It then ignores the second font, and builds the ễ itself. Poppins has no such tilde.<sup>17</sup>
+* **Firefox** can do it when your font has a letter such as ẹ but no separate accent. It keeps that ẹ, and takes only the accent of the Yoruba letter ẹ́ from the second font.<sup>17</sup>
+
+If the name looks wrong, take one of the first two choices.
 
 With each choice, check the [line height](../../design-terms/typography/line-height.md) too, because an ễ has two marks above the letter. With too little room, they can touch the line above or be cut off.
 
@@ -79,7 +86,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * **Make a list of languages first.** Write down the languages your product shows, and the ones people use for names, addresses and messages.
 * **Check the font for each language on the list.** The checker in the case above does this. It looks for shapes, so it does not tell you whether a word comes out right. It may leave out digits, punctuation and currency symbols such as €, so check those yourself.<sup>20</sup> It still listed Arabic as supported for a font from which we had taken the instructions.<sup>21</sup>
 * **Test real words with a real reader.** Type several words in each language, in each tool your text passes through, and ask someone who reads the language whether the words look right.
-* **Look for two characters with one shape.** A font can draw two characters alike. In our test on a Mac, the font Menlo drew [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) capitals with the shapes of the small letters, so a title in capitals looked like ordinary text (December 2026).
+* **Look for two characters with one shape.** A font can have the same shape for two characters. In our test on a Mac, the font Menlo had [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) capitals with the shapes of the small letters, so a title in capitals looked like ordinary text (December 2026).
 * **Choose a font for each script that these languages use, and ask a developer to load it.** Otherwise the device chooses one. Japanese, Korean, Simplified Chinese and Traditional Chinese ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) usually need a font each. They share characters, and readers of each language expect small differences in the shapes.<sup>22</sup> The [Noto fonts](noto-fonts.md) are a free collection built to fill gaps.
 * **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>23</sup> The page on [shaping engines](../text-shaping-and-layout/shaping-engine.md) shows how to find out which.
 * **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. When a [typeface](typeface.md) covers several scripts, its italic sometimes leaves one out, such as Arabic.<sup>24</sup> The Arial on our Mac does this (December 2026). So check each file.
@@ -133,7 +140,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): a font can cover every letter and still not connect them, so test a word and not single letters
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that combine, with no vowel between them. Test a word that has one, because a font can cover each consonant and not have the instruction to combine them
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): some consonants combine, as न and द do. A font can cover both of those and not have the instruction to combine them
-* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and draw them as small letters, so compare the two and do not trust the list
+* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): a font can list the Georgian capitals and have the shapes of small letters for them, so compare the two and do not trust the list
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes symbols connect and change shape in a word. Test a whole word, because single letters do not show whether they connect
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): the script of English, Vietnamese and many other languages. Test a name such as Nguyễn, because a font made for English may not have the ễ
 * [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md): one part of the range of Unicode's numbers. A font for Chinese can have the common characters and lack 𨋢, a word that people in Hong Kong use, because its number is outside the first part. That page compares three fonts for it
