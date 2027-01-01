@@ -19,7 +19,7 @@ related:
   - conjunct
 child_of: abugida
 status: voice-passed
-updated: 2026-07-04T00:00:00.000Z
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -59,7 +59,7 @@ These properties of the Tamil script apply to any [language](../linguistics/lang
 | Languages                            | Tamil, Badaga, and others                                                                                                                                      |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                              |
 | [Marks](mark.md)                     | Dependent vowels ([matra](matra.md), some written to the left of the consonant) and the pulli, the visible [virama](virama.md) that cancels the inherent vowel |
-| Numerals                             | Common ASCII digits; traditional Tamil digits ௦ to ௯ and number symbols exist but are largely archaic                                                          |
+| Numerals                             | Common ASCII digits; Tamil digits ௦ to ௯ and traditional number symbols exist but are largely archaic                                                          |
 | Script type                          | [Abugida](abugida.md)                                                                                                                                          |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel, plus independent vowels                                                                                                 |
 
