@@ -108,7 +108,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 * [Font](font.md): the file that carries the typeface into software. A licence is for the font files, and the look of a product comes from the typeface
 * [Glyph](glyph.md): the shape a font holds for a character. The typeface is the design that these shapes share
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A typeface can have every letter of English and still lack a letter with two marks, such as the ễ
-* [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, so say which of the two you mean
+* [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. "Script" also means a set of symbols, such as Latin, or instructions for a computer, so say which one you mean
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as the letter "e". In this glossary, the word does not mean an icon or a logo. A typeface gives each symbol its look
 
 </details>
