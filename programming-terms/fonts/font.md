@@ -17,7 +17,7 @@ related:
   - variable-font
 child_of: typeface
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,13 +52,13 @@ A font has glyphs for some [characters](../text-in-software/character.md) and no
 
 <figure><img src="../../.gitbook/assets/tofu-selam.png" alt="The Amharic word ሰላም shown twice: correctly on the left, and as three empty rectangles on the right."><figcaption><p>Left: the Amharic word ሰላም in Kefa, a font that has Ethiopic shapes. Right: the same three characters in Arial, a font that has none, with no other font to use, so each one appears as an empty box, which is called tofu.</p></figcaption></figure>
 
-Fun fact: a single font can hold at most 65,535 shapes,<sup>6</sup> and [Unicode](../text-in-software/unicode.md), the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>7</sup> So no single font has a shape for every character, and a product in many [languages](../../language-terms/linguistics/language.md) may need several fonts.
+Fun fact: a single font can hold at most 65,535 shapes,<sup>6</sup> and [Unicode](../text-in-software/unicode.md), the standard list of the world's characters, lists 172,808 characters as of version 18.0.<sup>7</sup> So no single font has a separate shape for every character, and a product in many [languages](../../language-terms/linguistics/language.md) may need several fonts.
 
 ### Why it matters in design systems
 
 If we zoom out to look at a design system, a font is part of the code that shows your text, and is related to [typography](../../terms/typography.md) and to the languages you support. It matters because software can only show text with the fonts that it has. So your team has to decide which font files the product loads: which weights, which styles, and for which [scripts](../../language-terms/writing-systems-and-scripts/script.md). Then people see your words in the shapes that your team chose.
 
-Say your design uses Noto Sans in regular and bold. The designer lists the two fonts, and a developer loads both files. Then the product adds Arabic. Noto Sans has no Arabic letters,<sup>2</sup> so the designer chooses Noto Sans Arabic, in the same two weights. Now the list has four files, and one more weight can mean two more. So before adding a weight, the designer asks whether one on the list can do the job.
+Say your design uses Noto Sans in regular and bold. The designer lists the two fonts, and a developer loads both files. Then the product adds Arabic. Noto Sans has no Arabic letters,<sup>2</sup> so the designer chooses Noto Sans Arabic, in the same two weights. Now the list has four files, and one more weight can mean two more. People download the files that their page uses, so more weights can make a page slower to load. So before adding a weight, the designer asks whether one on the list can do the job.
 
 The person who gets the new files reads their licence: does it allow use in your design tool, and on your website or in your app?<sup>8</sup> Many free fonts have the SIL Open Font License, and the page on [SIL fonts](sil.md) has a table for it.
 

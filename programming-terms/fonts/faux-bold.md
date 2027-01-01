@@ -18,7 +18,7 @@ related:
   - variable-font
 child_of: font-weight
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -63,11 +63,11 @@ The web's font specification says that a faked style may be better than nothing,
 
 Figma, a design tool, does not make a faux bold, its support team said in January 2025.<sup>11</sup> Browsers do. So the design can look right, and the product can still have a fake in it.
 
-A bold from a [variable font](variable-font.md), one file with a range of weights, is real when 700 is in its range, unless the CSS rules that load the font name only weights below 600.<sup>12</sup> [Faux italic](faux-italic.md) is the same kind of imitation. There, the software slants the shapes.
+A bold from a [variable font](variable-font.md), one file with a range of weights, is real when 700 is in its range. One mistake in the code can still cause a fake, and the page on variable fonts shows it.<sup>12</sup> [Faux italic](faux-italic.md) is the same kind of imitation. There, the software slants the shapes.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), faux bold is part of the code that shows your text, and is related to font weight and to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out. It matters because the browser fakes a bold without telling anybody, and in some [scripts](../../language-terms/writing-systems-and-scripts/script.md) the fake can be hard to read. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). So your team has to decide whether the browser may fake a bold, and what shows importance when it may not. Then people can read the words that matter most.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), faux bold is part of the code that shows your text, and is related to font weight and to [emphasis](../../design-terms/design-tokens/emphasis.md), what makes one part stand out. It matters because the browser fakes a bold without telling anybody, and in some [scripts](../../language-terms/writing-systems-and-scripts/script.md) the fake can be hard to read. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). Bold may not suit every language, so the weight may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). So your team has to decide for each language whether the browser may fake a bold, and what shows importance when it may not. Then people can read the words that matter most.
 
 Say your product shows a warning in bold, and it adds Arabic. The developer loads only the regular font for Arabic. So the browser fakes the bold, and the dots in the warning run together. The team works in English, where the bold is real, so nobody sees it.
 
@@ -96,12 +96,14 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
      * **It changes.** The bold word is thinner on the second page, or the leaning word stands upright there. The test works for this style.
      * **It is plain on both pages:** not bold, or not leaning. The developer looks in your CSS for a rule with `!important` that forbids this fake. If there is one, the browser does not fake this style where the rule works. If the rule is only for the language of the check word, put the word in another language, and look again. If there is no such rule, the developer repairs the test page.
      * **It is bold or leans on both pages.** Either the line from step 2 does not work, for example because a rule with `!important` in your CSS is stronger, or the word is in a font that has a real bold or italic. The developer repairs the test.
-  5. If a rule forbids both fakes for all text, there is nothing to find, and the test ends here. Otherwise the designer compares the other text, for each style whose check word changed. Bold that is thinner on the second page was faked. Text that leans on the first page and stands upright on the second was faked too.<sup>19</sup> Text that is bold or leans on both pages is real if the product loads this style for the font of that text, the one under Rendered Fonts. An italic for English does not count for Arabic. If the product does not load it, and the text is not in a local file, it was faked. Then a rule with `!important` in your CSS, often for one language, keeps the fake on the second page.
+  5. If a rule forbids both fakes for all text, there is nothing to find, and the test ends here. Otherwise the designer compares the other text, for each style whose check word changed:
+      * **It changes.** Bold text is thinner on the second page, or leaning text stands upright there. It was faked.<sup>19</sup>
+      * **It is bold or leans on both pages.** The developer looks whether the product loads this style for the font of that text, the one under Rendered Fonts. An italic for English does not count for Arabic. If the product loads it, the style is real. If it does not, and the text is not in a local file, the style was faked. Then a rule with `!important` in your CSS, often for one language, keeps the fake on the second page.
 
   If nothing else changes, the test found no fake in these texts on this computer. Text in a font that the device chose can still be faked on another device. The test also does not show a medium that became regular. The page on font weight has a test for that.
 * **Then look for a real bold.** The designer looks for a bold in the font family of each script, and the developer loads that file. If the family has no bold, the designer looks for another font, with somebody who reads the language.
 * **If there is no good bold, switch faking off for that language.** For Arabic, the developer writes `:lang(ar) { font-synthesis-weight: none; }`.<sup>20</sup> The rule works only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ar`, and where no stronger rule sets `font-synthesis`.
-* **Then show importance in another way.** With faking off, the warning looks like ordinary text. So the designer chooses something else for that language, such as a colour, a larger size or an icon, together with somebody who reads it. Keep the name of the style, such as `strong`, because it says what the text is for. In a [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) for Arabic, its [tokens](../../design-terms/design-token.md) for weight and colour can hold other values.
+* **Then show importance in another way.** With faking off, the warning looks like ordinary text. So the designer chooses something else for that language, such as a colour, a larger size or an icon, together with somebody who reads it. Keep the name of the style, such as `strong`, because it says what the text is for. In the language theme, its [tokens](../../design-terms/design-token.md) (named design decisions) for weight and colour can hold other values for Arabic.
 * **Look at the finished screen,** in Chrome and in Firefox, with somebody who reads the language. The designer asks two questions: can you read every word, and can you see which words matter most?
 
 ***

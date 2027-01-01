@@ -16,7 +16,7 @@ related:
   - font-coverage
 child_of: glyph
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,12 +48,12 @@ The text is not damaged, so nobody has to type it again. The software received t
 
 The box appears when a longer search has failed. Before showing a box, a web browser tries the font you chose, then any other fonts you listed, called [fallback fonts](fallback-font.md), and then usually other fonts on the device.<sup>3</sup> So the same page can show boxes on one device and readable text on another. An old phone may have no font for a script that is new in Unicode. The page on the [Unicode Standard](../text-in-software/unicode-standard.md) says how to plan for that. Icons can come from a font too. A box in place of an icon can mean that the icon font did not load, or that it has no shape for the icon.<sup>4</sup>
 
-The box is put there on purpose. A font keeps one special glyph to show when a character is missing, which font makers call `.notdef`.<sup>5</sup> The nickname is for the box, but the sign of a missing character does not look the same everywhere:<sup>6</sup>
+The box is put there on purpose. A font keeps one special glyph to show when a character is missing, which font makers call `.notdef`.<sup>5</sup> A missing character does not look the same everywhere:<sup>6</sup>
 
 | What you see | Where it comes from |
 | --- | --- |
 | An empty box, or a box with a question mark or an X inside | The `.notdef` of a font. The guide for font makers recommends these shapes<sup>7</sup> |
-| A box with small digits and letters inside | Some software shows the number of the character that no font has.<sup>8</sup> Firefox did this in our test. A box with four digits from D800 to DFFF means something else: half of a character that code cut in two (a [surrogate pair](../text-in-software/surrogate-pair.md)). No font repairs that<sup>9</sup> |
+| A box with small digits and letters inside | Some software shows the number of the character that no font has.<sup>8</sup> Firefox did this in our test. A number from D800 to DFFF, such as D83D, means that code cut a character in two (a [surrogate pair](../text-in-software/surrogate-pair.md)). No font repairs that<sup>9</sup> |
 | An empty space | Some fonts have nothing drawn in their `.notdef`. Chrome can then show only a gap, as it did in our test,<sup>10</sup> and a reader may not know that something is missing<sup>11</sup> |
 
 Tofu is often confused with another failure:
@@ -61,9 +61,9 @@ Tofu is often confused with another failure:
 | What you see  | Example                  | What went wrong                                                                                                                                                          | What fixes it                                       |
 | ------------- | ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------- |
 | Empty boxes   | □□□                      | No available font has a shape for these characters. This is tofu.                                                                                                        | A font that has glyphs for these characters.                      |
-| Wrong characters | `Ã©` where `é` should be | Software stores text as numbers. Here, it used the wrong list to turn them back into characters. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>12</sup> | A developer makes the software read the text with the encoding it was saved in. If the wrong characters were saved, the stored text needs repair. |
+| Wrong characters | Ã© where é should be | Software stores text as numbers. Here, it used the wrong list to turn them back into characters. This is a [character encoding](../text-in-software/character-encoding.md) failure.<sup>12</sup> | A developer makes the software read the text with the encoding it was saved in. If the wrong characters were saved, the stored text needs repair. |
 
-A plain `?` inside a word, with no box around it, is usually not tofu. Nor is a `�`. The page on character encoding explains both.
+A plain question mark (?) inside a word, with no box around it, is usually not tofu. Nor is a �. The page on character encoding explains both.
 
 ### Why it matters in design systems
 
@@ -98,7 +98,7 @@ When your team looks for boxes:
 <summary>To find out what went wrong: is it the font or the text? (7)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. Each box stands for one that was stored correctly, so nobody has to type it again
-* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as `Ã©` for `é`, point to this, and empty boxes point to a font
+* [Character encoding](../text-in-software/character-encoding.md): the way characters are turned into numbers. Wrong characters, such as Ã© for é, point to this, and empty boxes point to a font
 * [Fallback font](fallback-font.md): the next font that software tries. For text, a box means that software found no font it could use, in your list or on the device
 * [Font](font.md): the file that holds the shapes. The same page can show boxes on one device and text on another, because devices have different fonts
 * [Font coverage](font-coverage.md): the characters a font has shapes for. Check it in the font you want to add, before you ship it

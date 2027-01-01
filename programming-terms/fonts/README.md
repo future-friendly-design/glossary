@@ -21,7 +21,7 @@ Set a page in a font made only for the [Latin script](../../language-terms/writi
 | What you see, or what you want to do | Page to open |
 | --- | --- |
 | Empty boxes in place of text | [Tofu](tofu.md). If the boxes are only on old phones, open [Unicode Standard](../text-in-software/unicode-standard.md) too |
-| Some letters, or one language, in another style than the rest | [Fallback font](fallback-font.md) |
+| Some characters, or one language, in another style than the rest | [Fallback font](fallback-font.md) |
 | A bold that looks smeared, or dots that run together | [Faux bold](faux-bold.md) |
 | Slanted text in a script that has no italic | [Faux italic](faux-italic.md) |
 | Medium, the weight between regular and bold, that looks like regular | [Font weight](font-weight.md) |
@@ -40,7 +40,7 @@ Set a page in a font made only for the [Latin script](../../language-terms/writi
 
 #### When you add a language
 
-First find somebody who reads the language, such as your translator, because most steps need this person. Ask which script their readers use, and which kind of it, such as Simplified or Traditional Chinese. Then follow these steps. If you add several languages, do step 1 for all of them together, steps 2 to 7 for one language at a time, and steps 8 and 9 for all of them at the end. If two languages use the same font, you read its licence only once.
+First find somebody who reads the language, such as your translator, because most steps need this person. Ask which script their readers use, and which kind of it, such as Simplified or Traditional Chinese. Then follow these steps.
 
 1. **[Font coverage](font-coverage.md).** The designer checks whether your font has the characters of each language.
 2. **[Typeface](typeface.md).** The designer shows your font to the reader. If it lacks characters, or its shapes look wrong to the reader, they choose another typeface together. A new typeface needs step 1 again. The designer also lists the weights that it has ([Font weight](font-weight.md)).
@@ -51,6 +51,8 @@ First find somebody who reads the language, such as your translator, because mos
 7. **[Faux bold](faux-bold.md) and [Faux italic](faux-italic.md).** The designer and the developer look for faked styles. Then they decide with the reader how this language shows titles and emphasis, and look for faked styles again.
 8. **[Font subsetting](font-subsetting.md).** The developer makes the files smaller, if the pages load slowly. Fonts for Chinese, Japanese and Korean are often too large. Then the reader looks at the words of step 5 again.
 9. **[Ascent and descent](ascent-and-descent.md) and [Tofu](tofu.md).** The designer looks at the finished screens with the reader. Does the text fit its line and its button, and is there no empty box?
+
+If you add several languages, do step 1 for all of them together, steps 2 to 7 for one language at a time, and steps 8 and 9 for all of them at the end. If two languages use the same font, you read its licence only once.
 
 Fonts are only one part of the work. [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements) goes through the other parts, such as the direction of the text and the way dates are written.
 
@@ -96,7 +98,7 @@ Font weight is how thick the strokes of a font are, from very thin to very heavy
 
 A variable font is a kind of font file that holds a range of styles of a typeface, such as its weights, in a single file.
 
-One more term shares the word "script" without sharing the meaning. A script typeface is a style of typeface that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write a [language](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
+One more term shares the word "script" without sharing the meaning. A script typeface is a style of typeface that imitates handwriting; a [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). The category comes from Latin type; other scripts have handwriting-based styles of their own.
 
 [**Script (typeface)**](../../design-terms/typography/script-typeface.md)
 
