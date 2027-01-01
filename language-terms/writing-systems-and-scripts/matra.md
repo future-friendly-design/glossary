@@ -40,7 +40,7 @@ tags:
 
 A matra is a mark added to a consonant in a [Brahmic script](brahmic-scripts.md) to write the vowel that goes with it.
 
-For example, the i-matra in [Devanagari](devanagari.md) `कि` (ki) is typed after `क` but displays to its left.
+For example, the i-matra in [Devanagari](devanagari.md) कि (ki) is typed after क but displays to its left.
 
 ### Why it matters in design systems
 
@@ -79,7 +79,7 @@ For software, the key point is order. A matra is typed after its consonant but m
 
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. If a left-side matra appears on the right, a tool skipped this work, and a new font will not help
 * [Conjunct](conjunct.md): a joined form of two or more consonants. To test a font and a tool, type a Devanagari word that has both a conjunct and a left-side matra, such as हिन्दी
-* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Some matras are typed after the consonant but appear before it, as in `कि`
+* [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Some matras are typed after the consonant but appear before it, as in कि
 * [Reph](reph.md): a small hook that the consonant ra can become in some Indic scripts. A reph moves too, so test one word with a left-side matra and one with a reph
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. In Unicode, a matra is called a dependent vowel
 

@@ -36,7 +36,7 @@ tags:
 
 A nukta is a dot-shaped mark added below a consonant in many Indic scripts to extend the script to sounds the base letters do not cover.
 
-For example, in [Devanagari](devanagari.md) `क` (ka) plus a nukta becomes `क़` (qa), a sound that mainly came in through loanwords.
+For example, in [Devanagari](devanagari.md) क (ka) plus a nukta becomes क़ (qa), a sound that mainly came in through loanwords.
 
 ### Why it matters in design systems
 
@@ -57,7 +57,7 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 * [Diacritic](diacritic.md): a small mark that changes the sound or meaning of a symbol. A nukta does this too, because it changes the sound of a consonant
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A nukta is a dot-shaped mark that sits below a consonant
 * [Matra](matra.md): a mark that writes a vowel. Like a nukta, a matra attaches to a consonant, but a nukta changes the consonant's own sound
-* [Virama](virama.md): a mark that cancels the vowel built into a consonant. A nukta does not do that: `क़` is "qa", and still has its vowel
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant. A nukta does not do that: क़ is "qa", and still has its vowel
 
 </details>
 
@@ -67,7 +67,7 @@ A nukta (the word means "dot") is a small [combining mark](../../programming-ter
 
 * [Abugida](abugida.md): a type of script where each consonant comes with a built-in vowel. A nukta lets an abugida such as Devanagari write extra sounds
 * [Brahmic scripts](brahmic-scripts.md): a family of related scripts of South and Southeast Asia. Many of the scripts of India use a nukta, but not every script in the family does, so check each one
-* [Devanagari script](devanagari.md): one of the scripts that use a nukta, as in `क़` (qa). Its font needs instructions for the nukta as well as shapes for the letters
+* [Devanagari script](devanagari.md): one of the scripts that use a nukta, as in क़ (qa). Its font needs instructions for the nukta as well as shapes for the letters
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Many of the sounds written with a nukta were borrowed from other languages
 
 </details>

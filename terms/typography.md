@@ -32,7 +32,7 @@ tags:
 
 Typography is the work of deciding how written text looks.<sup>1</sup>
 
-The same text can be shown in many ways, and typography is every choice about how it looks.<sup>2</sup> For example, take the word `Save` on a button. Somebody chooses its [typeface](../programming-terms/fonts/typeface.md), which is the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), and also its size, its colour<sup>3</sup> and its spacing. So a [font](../programming-terms/fonts/font.md), a file that holds the typeface's shapes, is only one part of typography.<sup>4</sup>
+The same text can be shown in many ways, and typography is every choice about how it looks.<sup>2</sup> For example, take the word "Save" on a button. Somebody chooses its [typeface](../programming-terms/fonts/typeface.md), which is the design of the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../language-terms/writing-systems-and-scripts/mark.md), and also its size, its colour<sup>3</sup> and its spacing. So a [font](../programming-terms/fonts/font.md), a file that holds the typeface's shapes, is only one part of typography.<sup>4</sup>
 
 These choices have two main goals. [Legibility](../design-terms/typography/legibility.md) is whether a reader can see and recognise [characters](../programming-terms/text-in-software/character.md), and tell one from another. [Readability](../design-terms/typography/readability.md) is whether they can move through the text comfortably.
 

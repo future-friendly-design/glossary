@@ -125,8 +125,8 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To support a language that uses the script: what is different for each language? (9)</summary>
 
-* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, use names such as `Deutsch` and `français`, not "German" and "French"
-* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language, so the capital of `i` is `İ` in Turkish and `I` in English
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, use names such as "Deutsch" and "français", not "German" and "French"
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language, so the capital of "i" is İ in Turkish and "I" in English
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Latin script
 * [Language](../linguistics/language.md): the Latin script is used to write hundreds, such as English, Spanish, French, Vietnamese, Turkish and Yoruba
 * [Language family](../linguistics/language-family.md): languages that share an origin. English and Spanish may be able to share a Latin font, but Russian and Hindi, in the same family, each need a font for another script
@@ -141,10 +141,10 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <summary>To choose a font: does it have everything the script needs? (8)</summary>
 
-* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. If yours has no `ế`, one letter of a Vietnamese word can appear in another font
+* [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that software uses when yours has no shape for a character. If yours has no ế, one letter of a Vietnamese word can appear in another font
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. One that works for English may not have the letters and marks Vietnamese needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A label such as "supports Latin" is not enough, so check each language, and the names that people type
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for `é`, software may borrow it from another font, and one letter looks different from the rest
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for é, software may borrow it from another font, and one letter looks different from the rest
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Latin, but a script such as Devanagari has a Noto font of its own
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. An OpenType font can hold instructions for Latin text, such as kerning and where to place marks
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. In Latin text, standard ligatures are normally on to begin with, and small caps are off until you choose them
@@ -157,9 +157,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To store and show the text: how is it saved, and what happens before it appears? (8)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. A Latin letter with an accent can be saved as one character, or as a letter and a separate mark
-* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In Latin text, `n` followed by a combining tilde appears as `ñ`
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In Latin text, "n" followed by a combining tilde appears as ñ
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Latin is not one of them, but its accents still have to be placed
-* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean, such as Chinese ones. Latin text can be unfinished for a moment too. On some keyboards, people press `^` and then `e` to write `ê`, so a field should wait for the finished letter before it shows an error
+* [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean, such as Chinese ones. Latin text can be unfinished for a moment too. On some keyboards, people press ^ and then "e" to write ê, so a field should wait for the finished letter before it shows an error
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Latin vowels are letters of their own, so they appear in the order they are stored
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. It is built into each browser and design tool, so test a word such as Tiếng Việt in every one your team uses
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. In Latin text, it can join "fi" into one shape or put an accent on its letter

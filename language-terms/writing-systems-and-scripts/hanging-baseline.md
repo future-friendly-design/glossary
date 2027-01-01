@@ -99,8 +99,8 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 
 <summary>To space the text well: will one value work for every language? (5)</summary>
 
-* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of `b`. Marks in a script that hangs can go higher, so a Latin ascender is a poor guide to the space needed
-* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the bottom baseline, such as the tail of `g`. The marks below a script that hangs can drop further
+* [Ascender](../../design-terms/typography/ascender.md): the part of a letter that reaches up, such as the top of "b". Marks in a script that hangs can go higher, so a Latin ascender is a poor guide to the space needed
+* [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the bottom baseline, such as the tail of "g". The marks below a script that hangs can drop further
 * [Design token](../../design-terms/design-token.md): saves one design decision, such as a line height. A single value for all scripts may not fit, so let it change for each script
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Scripts that hang usually need more than Latin, so test with words that have marks above and below
 * [Mark](mark.md): a symbol that is added to another symbol. Marks can sit above the top line, so the hanging baseline is not the highest point of the text

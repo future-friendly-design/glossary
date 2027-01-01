@@ -49,21 +49,21 @@ The goal is to understand how the concept of a symbol, regardless of its script-
 
 From a linguistics perspective, the [symbol](symbol.md) sits inside a larger structure: a [script](script.md) is the set of symbols a language is written with, and that script is one part of the language's [writing system](writing-system.md).
 
-When a written language is read, the smallest symbol, or combination of symbols, that distinguishes one meaning from another is a [grapheme](../../programming-terms/text-in-software/grapheme.md). For example, `e` is one symbol and one grapheme; `é` is two symbols, a letter plus an [accent mark](diacritic.md), but still one grapheme.
+When a written language is read, the smallest symbol, or combination of symbols, that distinguishes one meaning from another is a [grapheme](../../programming-terms/text-in-software/grapheme.md). For example, "e" is one symbol and one grapheme; é is two symbols, a letter plus an [accent mark](diacritic.md), but still one grapheme.
 
-When a written language is to be printed or shown on a screen, [typography](../../terms/typography.md) refers to the specific shape a [font](../../programming-terms/fonts/font.md) draws for a symbol as a [glyph](../../programming-terms/fonts/glyph.md). For example, the `e` and `é` you see on this page are glyphs. The same symbol in the same font family can have more than one glyph. For example `e`, _`e`_, **`e`**, _**`e`**_, are the same symbol represented as four different glyphs.
+When a written language is to be printed or shown on a screen, [typography](../../terms/typography.md) refers to the specific shape a [font](../../programming-terms/fonts/font.md) draws for a symbol as a [glyph](../../programming-terms/fonts/glyph.md). For example, the "e" and é you see on this page are glyphs. The same symbol in the same font family can have more than one glyph. For example "e", "_e_", "**e**", "_**e**_", are the same symbol represented as four different glyphs.
 
-In computer programming, there is a universal coding standard called [Unicode](../../programming-terms/text-in-software/unicode.md). What this glossary calls a symbol, Unicode refers to as a [character](../../programming-terms/text-in-software/character.md). Each character is given a unique ID number called a [code point](../../programming-terms/text-in-software/code-point.md). In its character categories, Unicode uses the term `symbol` for math symbols like `+`, currency symbols like `$`, modifier symbols, and other symbols such as `©` and emoji `🔠`.<sup>1</sup>
+In computer programming, there is a universal coding standard called [Unicode](../../programming-terms/text-in-software/unicode.md). What this glossary calls a symbol, Unicode refers to as a [character](../../programming-terms/text-in-software/character.md). Each character is given a unique ID number called a [code point](../../programming-terms/text-in-software/code-point.md). In its character categories, Unicode uses the term "symbol" for math symbols like +, currency symbols like $, modifier symbols, and other symbols such as © and emoji 🔠.<sup>1</sup>
 
-In design systems, the designers and developers working on software, websites, and other user interfaces use `character` as the abstract unit used to measure a single piece of text. For example, if a form had a limit of how much text could be entered into the input, both `e` and `é` would usually be measured as one character of the allowed text (an `é` stored as a letter plus a separate accent can count as two).
+In design systems, the designers and developers working on software, websites, and other user interfaces use "character" as the abstract unit used to measure a single piece of text. For example, if a form had a limit of how much text could be entered into the input, both "e" and é would usually be measured as one character of the allowed text (an é stored as a letter plus a separate accent can count as two).
 
-_In case you missed it, `character` is also the name for the symbols within a logographic script._
+_In case you missed it, "character" is also the name for the symbols within a logographic script._
 
 ### Common mistake
 
 A common mistake is assuming that all languages that have the same script in their writing system use the same symbols for the same purpose. It's important to look at the [orthography](orthography.md) of each language alongside the symbols.\
 \
-For example, English and French both use the [Latin script](latin-script.md). However, the English orthography requires speech wrapped in the curly quote symbol, `“like this”`, while French requires guillemets with a space sitting inside each one, `« like this »`.<sup>2</sup>
+For example, English and French both use the [Latin script](latin-script.md). However, the English orthography requires speech wrapped in the curly quote symbol, “like this”, while French requires guillemets with a space sitting inside each one, « like this ».<sup>2</sup>
 
 Another common mistake is assuming that a symbol means the same thing in every discipline. A designer names a hero image export `hero image (16:9)` in their design tool, where the colon is just an aspect ratio. They push the file to a shared repository and email a copy to the client, and both break. Why?
 
@@ -92,9 +92,9 @@ The colon never changed. What it meant changed in every system it crossed: an as
 <summary>To see where it fits: what is it part of, and what kinds are there? (9)</summary>
 
 * [Abjad](abjad.md): a type of script that usually leaves short vowels out. Its symbols are called consonant letters, such as ب and ت
-* [Alphabet](alphabet.md): a type of script with letters for consonants and vowels. Its symbols are called letters, such as `A` and `b`
-* [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning. The accent in `é` is one, added to the symbol `e`
-* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that can tell one meaning from another. `é` is two symbols, a letter and an accent, but one grapheme
+* [Alphabet](alphabet.md): a type of script with letters for consonants and vowels. Its symbols are called letters, such as "A" and "b"
+* [Diacritic](diacritic.md): a small mark added to a symbol to change its sound or meaning. The accent in é is one, added to the symbol "e"
+* [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that can tell one meaning from another. é is two symbols, a letter and an accent, but one grapheme
 * [Logographic](logographic.md): a type of script where each symbol stands for a word or a meaningful unit. Its symbols are called characters, such as 山 and 川
 * [Mark](mark.md): a kind of symbol that changes or goes with another symbol. When you list the symbols a language needs, count its marks as well as its letters
 * [Script](script.md): a set of symbols, marks and rules for writing. Every symbol belongs to a script, and each script has its own name for its symbols
@@ -110,7 +110,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things, such as its quotation marks. If a language is missing, people who read and write it can propose its data
 * [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md): the work that makes a product ready for other languages and places. Its code libraries can choose the right quotation marks for a language
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Two languages can share a script and still use its symbols differently
-* [Latin script](latin-script.md): shared by English and French, but they use different symbols for speech: `“like this”` and `« like this »`
+* [Latin script](latin-script.md): shared by English and French, but they use different symbols for speech: “like this” and « like this »
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US`. Software uses it to look up symbols such as quotation marks, so do not fix one language's choice in the code
 * [Orthography](orthography.md): the rules one language has for using a script. They decide which symbols are used and how, such as the quotation marks in French
 * [Writing system](writing-system.md): a script together with the orthography of one language. The script brings the symbols, and the orthography says how to use them
@@ -122,7 +122,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 <summary>To show it on screen: what does it need to look right? (3)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Each language has different requirements for the symbols a font needs to have
-* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same symbol can have more than one, such as `e` in regular and in bold
+* [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same symbol can have more than one, such as "e" in regular and in bold
 * [Typography](../../terms/typography.md): the work of deciding how text looks. In typography, the shape that a font draws for a symbol is called a glyph
 
 </details>
@@ -133,7 +133,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 * [Character](../../programming-terms/text-in-software/character.md): the word Unicode uses for what this glossary calls a symbol. In design tools and code, it is a unit for measuring text
 * [Code point](../../programming-terms/text-in-software/code-point.md): the number that Unicode gives to a character. An accented symbol can be stored as one code point or as two
-* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It uses the word "symbol" for a smaller group, such as `+`, `$` and `©`
+* [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It uses the word "symbol" for a smaller group, such as +, $ and ©
 
 </details>
 

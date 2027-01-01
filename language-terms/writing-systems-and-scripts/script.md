@@ -117,11 +117,11 @@ When the new language uses a different script, the scope of work is larger. The 
 * [Brahmic scripts](brahmic-scripts.md): a family of related scripts from South and Southeast Asia. They share a structure, but plan and test each script on its own
 * [CJK](cjk.md): a group name for the writing systems of China, Japan and Korea. It is not one script, so "a CJK font" does not tell you which language it is for
 * [Featural script](featural-alphabet.md): a type of script where related sounds have related shapes. Hangul, the Korean script, is the best-known example, and it is laid out in square blocks
-* [Ideographic](ideographic.md): describes a symbol that stands for an idea, such as `♻`. People often use the word for Chinese characters, but "logographic" is more accurate
+* [Ideographic](ideographic.md): describes a symbol that stands for an idea, such as ♻. People often use the word for Chinese characters, but "logographic" is more accurate
 * [Logographic](logographic.md): a type of script whose symbols stand for words or units of meaning. It needs thousands of symbols, which makes fonts large and changes how people type
 * [Logosyllabary](logosyllabary.md): a more exact name for a logographic script like Chinese, where each character also stands for a syllable
 * [Mark](mark.md): a symbol that is added to another symbol. The rules of a script say how marks stack, so check that they are not cut off
-* [Pictographic](pictographic.md): describes a symbol that is a picture of a thing, such as `✈`. This is how icons work, and they are not a full script
+* [Pictographic](pictographic.md): describes a symbol that is a picture of a thing, such as ✈. This is how icons work, and they are not a full script
 * [Script (typeface)](../../design-terms/typography/script-typeface.md): a typeface drawn to look like handwriting. When someone asks if a font "has a script", check which meaning of the word they use
 * [Script rules](script-rules.md): say how the symbols of a script behave. Learn them first, because they stay the same for every language that uses the script
 * [Syllabary](syllabary.md): a type of script where each symbol stands for a whole syllable. Japanese uses two of them, mixed with Han characters
@@ -135,7 +135,7 @@ When the new language uses a different script, the scope of work is larger. The 
 <summary>To support more languages and scripts: what changes when you add one? (9)</summary>
 
 * [Arabic script](arabic-script.md): used to write Arabic, Persian, Urdu and other languages. A font made for Arabic may not have every letter that Urdu needs
-* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language menu, write each language this way, such as `日本語` for Japanese
+* [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language menu, write each language this way, such as 日本語 for Japanese
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. Quotation marks in French and English are different characters, so a translation can be right and still look wrong
 * [Design system](../../design-terms/design-system.md): where teams share design decisions. Plan for each script before you build components, because changing them later costs much more
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. A script being in Unicode is only the start for its language, because fonts and keyboards still have to follow
