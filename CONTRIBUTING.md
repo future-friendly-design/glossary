@@ -195,6 +195,7 @@ Cite verifiable primary sources (Unicode, W3C, MDN, type foundries, recognized t
 * **Script-neutral.** Do not treat English, or the Latin script, as the normal case that others differ from. Say which script or language a statement is true for.
 * **Symbol, not sign.** A script is made of symbols, marks and rules, so we do not call a symbol a "sign".
 * **Canadian spelling** in sentences (colour, behaviour, centre). Code keeps its own spelling (`color`).
+* **Inline code is only for code:** what somebody types or reads as code, such as `1.5rem`. A word or a letter that the reader is meant to see is plain text. In a sentence, put quotation marks around it when it is English: the "b" in "bold".
 * **Link each glossary term** the first time you mention it.
 * **No em dashes.** Use commas, semicolons, colons, or periods.
 * **Flag what you are unsure of.** Say so in your pull request, not in the entry. This matters most for numbers of speakers, whether a language is endangered, and how a script is classified.
