@@ -63,11 +63,11 @@ Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.m
 
 The names can differ between families: 400 can also be called Book or Roman.<sup>6</sup>
 
-Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So compare the weights at the real size, in each script.
+Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Do this for each script.
 
-When a web page asks for a weight that the family does not have, the browser uses a nearby one.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
+When a web page asks for a weight that the family does not have, the browser uses one that the family has.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
 
-1. **It picks a real weight.** For 500, medium, it goes down, usually to 400. For a number above 500, such as 550 or 600, it goes up to the next heavier weight. If there is none, it takes the heaviest weight that the family has.
+1. **It picks a weight that the family has.** When 500, medium, is missing, it goes down, usually to 400. When a number above 500 is missing, such as 550 or 600, it goes up to the next heavier weight. If there is none, it takes the heaviest weight that the family has.
 2. **It thickens that weight, if it is too light for a bold.** This happens when the page asks for 600 or more, and the weight from step 1 is below 600. The result is an imitation, called [faux bold](faux-bold.md).
 
 Here is the result for four weights in three font families:<sup>10</sup>
@@ -83,9 +83,9 @@ This picture shows the first two families with a Thai word:
 
 <figure><img src="../../.gitbook/assets/font-weight-missing-medium.png" alt="The Thai word ข้อความ in regular, medium and bold, in two rows. In the first row, each word is heavier than the one before it. In the second row, regular and medium look the same, and only bold is heavier."><figcaption><p>The word ข้อความ ("message") in Noto Sans Thai. Above, the page has 400, 500 and 700. Below, it has only 400 and 700. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-A developer can forbid the faux bold in CSS. But then a missing medium still looks like regular, because the browser did not fake the medium.
+A developer can forbid the faux bold in CSS, as the page on [faux bold](faux-bold.md#in-practice) shows. That does not help with a missing medium. It looks like regular with or without that line, because the browser does not fake a medium.
 
-Figma, a design tool, works in another way. Its menu shows the weights that the font family has,<sup>11</sup> and it does not make a faux bold, its support team said in January 2025.<sup>12</sup> When a file uses a font style that is not on your computer, Figma shows a missing font error.<sup>13</sup>
+Figma, a design tool, works in another way. Its menu shows the weights that the font family has,<sup>11</sup> and it does not make a faux bold, its support team said in January 2025.<sup>12</sup> When a file uses a font style that is not on your computer, Figma shows a missing font error, until you install the font.<sup>13</sup>
 
 A [variable font](variable-font.md) is one file that can hold a whole range of weights. Then the page can use any number in that range, such as 550.<sup>14</sup>
 
@@ -103,8 +103,8 @@ Your team can find this before the people who read Thai do:
    * Choose another Thai font, one that has medium. Ask somebody who reads Thai whether the font is easy to read.
    * Use fewer steps in the whole system, such as only regular and bold.
    * Show the difference in a second way too, such as with a dot beside the message.
-   * Give the token another number for Thai, in the language theme. In the case above, medium becomes 700. Do this only if medium and bold may look the same in Thai.
-4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on faux bold has a test for that.
+   * Give the token another number for Thai, in the language theme. In the case above, medium becomes 700. Then medium and bold look the same in Thai, so do this only if nobody has to tell them apart.
+4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many Noto fonts of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [Noto fonts](noto-fonts.md) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on [faux bold](faux-bold.md#in-practice) has a test for that.
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>15</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, the developer first checks that the page loads this weight of the Thai font, and that both texts have the same size. If so, look for a Thai font with strokes about as thick as those of your English font.
 
@@ -142,7 +142,7 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 <summary>To check a font before you use a weight: does the font have it? (6)</summary>
 
-* [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. It is not the same as a nearby weight, which is real
+* [Faux bold](faux-bold.md): bold that software imitates when a family has no bold font. It is not the same as a nearby weight, which the family has
 * [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. Many of its families have only one weight, so look at the family before you plan your steps
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters. Arabic, Hindi and Thai have no capitals, so a heading there can need a bold instead. Check that the font for that script has one
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Its lines are the strokes that get thicker, so one with many lines can fill up in a heavy weight
