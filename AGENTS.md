@@ -27,6 +27,7 @@ What the page sections hold, for a reader (a page has only the ones it needs, an
 | --- | --- |
 | Definition | What the term is; `summary` in the frontmatter is a short version |
 | Why it matters in design systems | Where the term belongs in a design system, what it is related to, and why that matters, with a real case |
+| In your tools and code | Where a setting is in design tools, CSS or an operating system, and the lines to write |
 | Example | A concrete case |
 | How teams do it | Published design systems side by side, each linked to its source |
 | Do and don't | What to do about it, and what to avoid |

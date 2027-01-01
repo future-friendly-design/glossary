@@ -13,13 +13,13 @@ Asked "May tests and tool tables move out of the Definition, under two headings 
 One heading was tried, on [OpenType features](../programming-terms/fonts/opentype-features.md).
 Then she was asked "Should other pages get the heading 'In your tools and code' too?", for "only the pages with real tool settings", and with the Typography pages after she has read them.
 She said: "Yes, where it helps".
+With it, she relayed two checks from another agent, for after a move: every term is still explained where it first appears, and the source numbers are in order.
 
 **What Claude proposed:**
 
 - The name of the heading and its place, which she saw on that page before she said yes.
 - The limits: only a real list of settings moves. A few words that the reader needs stay in the Definition, with a link down to the section. "Why it matters" still tells its whole story without it.
 - What is no case for it: a table of what something looks like, the explanation of a picture, and a setting that is one step of a plan or of the guidance.
-- Two checks after a move: every term is still explained where it first appears, and the source numbers are in order.
 - Using it in Sam's own subjects, such as design tokens, when one of those pages has a list like this.
 
 **What was turned down:** keeping every list of settings in the Definition.
