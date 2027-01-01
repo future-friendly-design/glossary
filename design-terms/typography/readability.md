@@ -9,6 +9,7 @@ related:
   - legibility
   - leading
   - line-height
+  - line-length
   - measure
   - tracking
   - typography
@@ -44,11 +45,11 @@ Readability is a different question from [legibility](legibility.md), which is h
 Readability also depends on the person, on the words, and on how the block is set. Here are four things that a designer can change:
 
 * **The size of the type.**<sup>4</sup>
-* **The length of each line,** called the [measure](measure.md).<sup>5</sup>
+* **The length of each line,** called the [line length](line-length.md), or the [measure](measure.md).<sup>5</sup>
 * **The space between the lines,** set with [line height](line-height.md). [Leading](leading.md) is an older word for it.
 * **The space between the characters,** called [letter spacing](letter-spacing.md). Changing it evenly is called [tracking](tracking.md). In a paragraph, start with the spacing that the [font](../../programming-terms/fonts/font.md) already has.
 
-The pages Line height and Measure have numbers to start with.
+The pages Line height and Line length have numbers to start with.
 
 Some people change the spacing of text themselves. WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, has many requirements, called success criteria. Two are about space in text. When a reader adds space, up to the values in the standard, the page must still show everything and still work (1.4.12, Level AA).<sup>6</sup> At the strictest level, AAA, there must be a way for the reader to get shorter lines, with more space between them (1.4.8).<sup>7</sup>
 
@@ -64,7 +65,7 @@ These are the parts to look at:
 
 | Connected to | How they are connected |
 | --- | --- |
-| [Measure](measure.md), the length of a line | When a column gets wider, its lines get longer. The text then may need a maximum width, or more space between its lines. |
+| [Line length](line-length.md) | When a column gets wider, its lines get longer. The text then may need a maximum width, or more space between its lines. |
 | [Line height](line-height.md) | When lines move closer together, the text can get harder to follow. When they move too far apart, they no longer look like a paragraph.<sup>11</sup> |
 | Typeface | At the same font size, one typeface can look much bigger than another,<sup>12</sup> so check all three settings when it changes. |
 | [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better line spacing does not fix that. |
@@ -101,13 +102,14 @@ Space-and-a-half is between single and double spacing. The W3C's explanation cou
 
 <details>
 
-<summary>To make a paragraph comfortable to read: which settings work together? (8)</summary>
+<summary>To make a paragraph comfortable to read: which settings work together? (9)</summary>
 
 * [Design token](../design-token.md): a named design decision that tools and code share. When a token holds the line height, one change makes text easier or harder to read in every component that uses it
 * [Leading](leading.md): an older word for line height. It can also mean only the extra space between lines, so ask which one a piece of advice is about
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
 * [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
-* [Measure](measure.md): the length of a line. When a line is too long, the start of the next one is hard to find
+* [Line length](line-length.md): how far a line runs. When a line is too long, the start of the next one is hard to find
+* [Measure](measure.md): the typographer's word for line length. Its page has a sentence that helps you turn a number of characters into a width
 * [Text style](../design-systems/text-style.md): saves the size and the line height together. In Figma it does not save the line length, so save that beside it
 * [Tracking](tracking.md): an even change to the space between characters. Very small lowercase text often gets a little more space, to keep the letters apart
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. A new one can look bigger or smaller, so check the size, the line height and the measure again
@@ -153,9 +155,9 @@ Space-and-a-half is between single and double spacing. The W3C's explanation cou
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Readability</summary>
+<summary>Backlinks: 9 pages that link to Readability</summary>
 
-**Typography (5):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Measure](measure.md) · [Tracking](tracking.md)
+**Typography (6):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Line length](line-length.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
 **Language & linguistic terms (1):** [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md)
 

@@ -40,7 +40,7 @@ These terms name more choices, and what people measure:
 
 * **Styles a typeface can include.** [Small caps](../design-terms/typography/small-caps.md) and [figure styles](../design-terms/typography/figure-styles.md) are extra designs inside a typeface. A [script typeface](../design-terms/typography/script-typeface.md) is a whole typeface that looks like handwriting.
 * **The space between characters.** [Letter spacing](../design-terms/typography/letter-spacing.md) is the space itself, and the name of the setting in Figma and in [CSS](../programming-terms/css.md), the code that styles web pages. [Tracking](../design-terms/typography/tracking.md) is changing that space by the same amount in a whole piece of text, with the same setting. [Kerning](../design-terms/typography/kerning.md) changes it only between specific [glyphs](../programming-terms/fonts/glyph.md), the shapes in a font, usually one pair.
-* **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Measure](../design-terms/typography/measure.md) is the length of a line.
+* **The space between lines, and how long a line runs.** [Line height](../design-terms/typography/line-height.md) is how much space each line takes up, including the text. [Leading](../design-terms/typography/leading.md) is an older word for it. [Vertical trim](../design-terms/typography/vertical-trim.md) removes the extra space above and below the text in a text box. [Line length](../design-terms/typography/line-length.md) is how far a line runs, and [measure](../design-terms/typography/measure.md) is the typographer's word for it.
 * **Lines and heights.** The [baseline](../design-terms/typography/baseline.md) is the line that heights are measured from. [Cap height](../design-terms/typography/cap-height.md) and [x-height](../design-terms/typography/x-height.md) are two measurements of a typeface. An [ascender](../design-terms/typography/ascender.md) is the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x, and a [descender](../design-terms/typography/descender.md) is the part that drops below the baseline.
 
 Typography works with type, which is a set of ready-made shapes that can be used again and again. A word that somebody draws by hand for one logo or one poster is called lettering, and that is a different craft.<sup>5</sup>
@@ -78,13 +78,14 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>To set the space around text: which setting do you need? (7)</summary>
+<summary>To set the space around text: which setting do you need? (8)</summary>
 
 * [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
 * [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font or script
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It may have to change when you add a language
-* [Measure](../design-terms/typography/measure.md): the length of a line. Lines that are too long make the next one hard to find
+* [Line length](../design-terms/typography/line-length.md): how far a line runs. Lines that are too long make the next one hard to find, so set a maximum
+* [Measure](../design-terms/typography/measure.md): the typographer's word for line length. You may meet it in a guideline
 * [Tracking](../design-terms/typography/tracking.md): a change to the space between all the characters of a text, by the same amount. In a script with connected letters, some software may pull them apart
 * [Vertical trim](../design-terms/typography/vertical-trim.md): removes the extra space above and below the text, so that a label can look centred in a button
 
@@ -153,11 +154,11 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>Backlinks: 47 pages that link to Typography</summary>
+<summary>Backlinks: 48 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 
-**Typography (17):** [Ascender](../design-terms/typography/ascender.md) · [Baseline](../design-terms/typography/baseline.md) · [Cap height](../design-terms/typography/cap-height.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Script (typeface)](../design-terms/typography/script-typeface.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
+**Typography (18):** [Ascender](../design-terms/typography/ascender.md) · [Baseline](../design-terms/typography/baseline.md) · [Cap height](../design-terms/typography/cap-height.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Script (typeface)](../design-terms/typography/script-typeface.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
 
 **Design tokens (6):** [Brand](../design-terms/design-tokens/brand.md) · [Composite token](../design-terms/design-tokens/composite-token.md) · [Density](../design-terms/design-tokens/density.md) · [Scale](../design-terms/design-tokens/scale.md) · [Token type](../design-terms/design-tokens/token-type.md) · [White-label](../design-terms/design-tokens/white-label.md)
 

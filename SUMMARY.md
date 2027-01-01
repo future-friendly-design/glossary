@@ -105,6 +105,7 @@
   * [x-height](design-terms/typography/x-height.md)
   * [Vertical trim](design-terms/typography/vertical-trim.md)
   * [Small caps](design-terms/typography/small-caps.md)
+  * [Line length](design-terms/typography/line-length.md)
   * [Measure](design-terms/typography/measure.md)
   * [Ascender](design-terms/typography/ascender.md)
   * [Line height](design-terms/typography/line-height.md)
