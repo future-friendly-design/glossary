@@ -22,7 +22,7 @@ related:
   - unicode
 child_of: mark
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,7 +40,7 @@ tags:
 
 A combining mark is a [character](character.md) that attaches to a character before it, such as an accent.
 
-For example, the letter `n` followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is a combining mark too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
+For example, the letter "n" followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is a combining mark too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
 
 A combining mark is not meant to stand on its own. The character that it attaches to is called the base, and one base can carry several marks. A base and its combining marks usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>1</sup>
 
@@ -48,7 +48,7 @@ A combining mark is not meant to stand on its own. The character that it attache
 
 | Kind | Where it goes | Does it have a width of its own? | Example |
 | --- | --- | --- | --- |
-| Nonspacing mark | Above, below or through the base<sup>3</sup> | No | The tilde of ñ, when it is stored separately |
+| Nonspacing mark | Usually above, below or through the base<sup>3</sup> | No | The tilde of ñ, when it is stored separately |
 | [Spacing combining mark](spacing-combining-mark.md) | Often beside the base | Yes | The vowel mark of का, used in Hindi |
 | [Enclosing mark](enclosing-mark.md) | Around the base | No, but its shape can need room | The box of 1️⃣ |
 
@@ -56,7 +56,7 @@ A combining mark is not meant to stand on its own. The character that it attache
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a combining mark is part of the text that your product shows, and is related to the [font](../fonts/font.md) and to [line height](../../design-terms/typography/line-height.md), the space that one line of text takes up. It matters because a font can have the letter and lack the mark, or have both and put the mark in the wrong place. So your team has to decide which letters with combining marks it tests a font with, before you choose the font. Then people see their words with every mark where it belongs.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a combining mark is part of content, the text that your product shows, and is related to the [font](../fonts/font.md) and to [line height](../../design-terms/typography/line-height.md), the space that one line of text takes up. It matters because a font can have a character and lack its mark, or have both, and the mark can still stand in the wrong place. A font that suits English may lack a mark of Yoruba, so the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide, for each language, which characters with combining marks it tests a font with, before you choose the font. Then people see their words with every mark where it belongs.
 
 Say your product adds Yoruba, and ẹ́ is one of its letters. A designer compares three fonts, and types ẹ́ in each one, in a browser. This is what we saw in Chrome 159 on a Mac (December 2026):
 
@@ -68,9 +68,9 @@ Say your product adds Yoruba, and ẹ́ is one of its letters. A designer compar
 
 So a list of the characters in a font, its [font coverage](../fonts/font-coverage.md), is not enough. The team takes five steps:
 
-1. **List the letters.** Somebody who reads Yoruba writes down every letter with a mark, small and capital, because a font can pass with ẹ́ and fail with ṣ or Ẹ́.<sup>9</sup> A developer turns the list into the form NFC, in which more fonts fail.
+1. **List the letters.** Somebody who reads Yoruba writes down every letter with a mark, small and capital, because a font can pass with ẹ́ and fail with ṣ or Ẹ́.<sup>9</sup> A developer turns the list into NFC, one of the forms of normalization, so that the test finds more of the fonts that fail.
 2. **Test each font with the whole list,** in Chrome and in Firefox, in regular, bold and italic if the product uses them. For a font that is not on the computer, the developer loads its files on a test page. The developer checks that every letter comes whole from that font, in the browser's developer tools: under Rendered Fonts in Chrome<sup>10</sup> and in the Fonts tab in Firefox.<sup>11</sup> The designer looks at the letters, large, and checks that every mark stands in the right place. A font passes when both are true. Of the three fonts in the table, only Noto Sans passes.
-3. **Use a font that passes.** Superclarendon can stay for English. For Yoruba text and for people's names, the developer makes another list of fonts, which starts with the font that passed, and loads that font on the page in every style that the product uses. In an English sentence, only the name uses that list.
+3. **Use a font that passes.** Superclarendon can stay for English. For Yoruba text and for people's names, the developer makes another list of fonts, which starts with the font that passed, and loads that font on the page in every style that the product uses. In an English sentence, only the name uses that list. A list of fonts for one language is a signal that your tokens may need a language theme.
 4. **Repeat step 2 on the finished screen,** on a computer that does not have the font installed. Type the whole list into a place that shows Yoruba text, and into one that shows a name. If a letter fails only here, the font may not have loaded, or its files may not have the whole letter. Then the developer loads one file that has the whole list. The designer also checks the line height with Ẹ́, because it has one mark above and one below. A button that was made for English may have to grow.
 5. **Ask somebody who reads Yoruba** to look at whole words on that screen, and to say whether every letter is right.
 
@@ -88,14 +88,16 @@ So a list of the characters in a font, its [font coverage](../fonts/font-coverag
 
 <details>
 
-<summary>To add a language: can the font draw the letter with its marks? (6)</summary>
+<summary>To add a language: can the font draw the letter with its marks? (8)</summary>
 
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Keep the list of letters that you test a font with there. Somebody who reads each language makes it, and your team uses it again for the next font
+* [Design token](../../design-terms/design-token.md): a design decision saved under a name. A token for the typeface can hold a list of fonts, so Yoruba can get a list that starts with the font that passed your test
 * [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. It can take over the letter together with its mark, or only the mark, which can then stand in the wrong place. So for a language with such letters, start the list of fonts with one that passes your test
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Test it with whole words, because it can have a letter and its mark, and still put the mark in the wrong place
 * [Font coverage](../fonts/font-coverage.md): the set of characters that a font has glyphs for. That page has three choices for names. Its third one, a second font after the main font, can break a letter such as ẹ́ in Firefox, so test the letter there before you make that choice
 * [Line height](../../design-terms/typography/line-height.md): how much space each line of text takes up. A letter with a mark above and one below needs room on both sides, so test with real words in the new language
 * [Noto fonts](../fonts/noto-fonts.md): a free collection that aims to have a font for every script. Noto Sans passed our test with ẹ́, and each letter of your own languages still needs a test
+* [Theme](../../design-terms/theme.md): the values of your tokens in one context. A theme for a language can switch the typeface there, and it does not reach a Yoruba name inside an English sentence
 
 </details>
 
@@ -103,11 +105,11 @@ So a list of the characters in a font, its [font coverage](../fonts/font-coverag
 
 <summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. A combining mark is a character too, so `ñ` can use up two places of a limit
+* [Character](character.md): the basic unit of text that software stores. A combining mark is a character too, so ñ can use up two places of a limit
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
-* [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character that can also be stored as several. An `é` stored this way looks the same as an `e` with a combining mark, so one name can be in a list twice
+* [Normalization](normalization.md): rewriting text into one consistent form. It makes a ñ in one piece match a ñ in two, so that a search finds both
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. An é stored this way looks the same as an "e" with a combining mark, so one name can be in a list twice
 
 </details>
 

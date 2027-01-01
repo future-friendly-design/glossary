@@ -15,7 +15,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -33,23 +33,23 @@ tags:
 
 Unicode is the standard that aims to give every [character](character.md) in the world's scripts a unique number.<sup>1</sup> A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). Unicode is developed and maintained by the [Unicode Consortium](https://home.unicode.org/),<sup>2</sup> a nonprofit organization.
 
-For example, the number of the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) symbol `न` is 2344. A computer can only store numbers, so somewhere there has to be a list saying which number means which character.
+For example, the number of the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) symbol न is 2344. A computer can only store numbers, so somewhere there has to be a list saying which number means which character.
 
 Before Unicode, different organizations made different lists, and one list could cover only a few languages.<sup>3</sup> When text moved between systems, software could open it with the wrong list, and the wrong characters could appear. Unicode's contribution is a single agreement: one number per character, the same number everywhere. So software can store, search and exchange text in different languages with one list.<sup>4</sup>
 
-Unicode writes the number 2344 as `U+0928`, which is the same number in hexadecimal, a way of counting with sixteen digits. A number like this is called a [code point](code-point.md), and there is room for about 1.1 million of them.<sup>5</sup> What a reader sees as one letter can have two numbers, because `é` can be stored as one character or two. The published specification is the [Unicode Standard](unicode-standard.md), and new versions still add characters. Two capital letters of Haíɫzaqvḷa, an [endangered language](../../language-terms/linguistics/endangered-language.md) in Canada, were added only in September 2024.<sup>6</sup>
+Unicode writes the number 2344 as `U+0928`, which is the same number in hexadecimal, a way of counting with sixteen digits. A number like this is called a [code point](code-point.md), and there is room for about 1.1 million of them.<sup>5</sup> What a reader sees as one letter can have two numbers, because é can be stored as one character or two. The published specification is the [Unicode Standard](unicode-standard.md), and new versions still add characters. Two capital letters of Haíɫzaqvḷa, an [endangered language](../../language-terms/linguistics/endangered-language.md) in Canada, were added only in September 2024.<sup>6</sup>
 
 What Unicode does not do is just as important. Before somebody's name appears on a screen, three more things have to happen, and none of them is done by the list of numbers:
 
 | What has to happen | What does it | What you may see when it goes wrong |
 | --- | --- | --- |
-| Each number is stored as bytes, the small numbers that a computer can store | A [character encoding](character-encoding.md) such as [UTF-8](utf-8.md). Unicode defines three of these encodings,<sup>7</sup> so the word "Unicode" does not tell you which one a file or a database uses | Odd characters, such as `Ã©` where `é` should be<sup>8</sup> |
+| Each number is stored as bytes, the small numbers that a computer can store | A [character encoding](character-encoding.md) such as [UTF-8](utf-8.md). Unicode defines three of these encodings,<sup>7</sup> so the word "Unicode" does not tell you which one a file or a database uses | Odd characters, such as Ã© where é should be<sup>8</sup> |
 | Software finds a shape for each character | The browser or the app, which looks for the shape in a [font](../fonts/font.md). A font covers only the characters it was drawn for | Empty boxes, called [tofu](../fonts/tofu.md), or a font that you did not choose<sup>9</sup> |
 | Software picks the right shapes and puts each one in its place, which is called [text shaping](../text-shaping-and-layout/text-shaping.md) | A [shaping engine](../text-shaping-and-layout/shaping-engine.md), with instructions from the font<sup>10</sup> | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters that stand apart when they should connect |
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), Unicode is part of the code that stores and shows text, and is related to the [components](../../design-terms/component.md) that show what people write, to the fonts, and to the scripts that your product supports. It matters because a product that uses Unicode can store a person's name and still not be able to show it. So your team has to decide what a component has to pass before its specification may say that it supports a language. Start with three checks: the text is saved, a font that your team chose shows every character that the language uses, and the shapes are the right ones, in the right places. Then people see their own words on the screen, and not a row of empty boxes.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), Unicode is part of the code that stores and shows text, and is related to the [components](../../design-terms/component.md) that show what people write, to the fonts, and to the scripts that your product supports. It matters because a product that uses Unicode can store a person's name and still not be able to show it. So your team has to decide which checks a component has to pass before you say that it supports a language. Start with three checks: the text is saved, a font that your team chose shows every character that the language uses, and the shapes are the right ones, in the right places. Then people see their own words on the screen, and not a row of empty boxes.
 
 Say your product already supports Amharic, which is written in the [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md). The specification of your comment component says "supports Unicode". Somebody writes the Amharic greeting ሰላም ("selam", "peace"), and it is saved correctly. But your font has no shapes for Ethiopic. If a reader's device has another font for it, the browser can use that one, which nobody on your team chose. If not, three empty boxes may appear. So "supports Unicode" says how a product stores text, and not whether people can read it.
 
@@ -82,7 +82,7 @@ These checks are about characters and shapes. The spelling and punctuation rules
 
 <summary>To store a name: what do you still have to choose, so that it does not come back as odd characters? (3)</summary>
 
-* [Character encoding](character-encoding.md): the way the numbers are written into a file. A tool that reads a UTF-8 file with an older encoding turns `é` into `Ã©`, so ask every tool which encoding it uses
+* [Character encoding](character-encoding.md): the way the numbers are written into a file. A tool that reads a UTF-8 file with an older encoding turns é into Ã©, so ask every tool which encoding it uses
 * [Code point](code-point.md): the number itself, written like `U+00E9`. When a character is wrong, ask a developer for the numbers of the stored text, because the screen does not show them
 * [UTF-8](utf-8.md): the encoding to ask for in files and on the web. "We use Unicode" does not say that a tool uses it, so name UTF-8 in your specification
 
@@ -108,7 +108,7 @@ These checks are about characters and shapes. The spelling and punctuation rules
 <summary>To support a language: what does Unicode leave to you? (8)</summary>
 
 * [CLDR](../internationalization-and-localization/cldr.md): a shared collection of data about languages. Unicode has the characters of a date, and CLDR says whether the day or the month comes first in each place
-* [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order. A list sorted by Unicode numbers puts `Zorn` before `anna`, so ask for the rules of the reader's language
+* [Collation](../internationalization-and-localization/collation.md): the rules for putting text in order. A list sorted by Unicode numbers puts "Zorn" before "anna", so ask for the rules of the reader's language
 * [Design system](../../design-terms/design-system.md): a set of related systems for the design decisions that teams, tools and technologies share. Decide there which font shows which script, because storing text as Unicode does not settle it
 * [Endangered language](../../language-terms/linguistics/endangered-language.md): a language at risk of falling out of use. Check that Unicode has every character it needs, because two capital letters of Haíɫzaqvḷa were missing until 2024. A letter with a mark can be stored as two characters, and is then not missing
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Its characters can all be in Unicode while people still have no keyboard to type them

@@ -19,7 +19,7 @@ related:
   - grapheme-cluster
 child_of: internationalization
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ tags:
 
 Segmentation is the process of dividing text into meaningful units, such as sentences, words, or the units that a reader counts as one character.
 
-For example, the Thai text `คนไทย` ("Thai people") is two words, `คน` ("people") and `ไทย` ("Thai"), with no space between them.<sup>1</sup> A person who reads Thai sees two words. Software that looks for spaces sees one.
+For example, the Thai text คนไทย ("Thai people") is two words, คน ("people") and ไทย ("Thai"), with no space between them.<sup>1</sup> A person who reads Thai sees two words. Software that looks for spaces sees one.
 
 Each unit has its own use:
 
@@ -55,11 +55,11 @@ Words are the hard part. [Thai](../../language-terms/writing-systems-and-scripts
 
 [Unicode](unicode.md), the standard that aims to give every character a number, also publishes general rules for finding all three units.<sup>3</sup> For words, those rules are not enough in [languages](../../language-terms/linguistics/language.md) such as these four. There, software also needs a dictionary or another method.<sup>4</sup> So two programs can divide the same text in two ways. In our test, Chrome 159 found three words in รองเท้าผู้หญิง ("women's shoes"), and Firefox 162 found four, because it cut รองเท้า ("shoes") in two (December 2026).<sup>5</sup>
 
-Segmentation is the work, and a grapheme cluster is one of the units that it finds. It does not change the text.
+Segmentation is the work, and a grapheme cluster is one of the units that it finds. Segmentation does not change the text.
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), segmentation is part of the code behind your components, and is related to the [components](../../design-terms/component.md) that search text, such as a search field, and to the languages you support. It matters because, in a language without spaces, a search cannot see where a word ends. It can then find one word inside another. So your team has to decide how a search finds a word in each language: anywhere inside a longer text, or only as a whole word. Then people find what they typed, and fewer things that they did not mean.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), segmentation is part of the code behind your components, and is related to the [components](../../design-terms/component.md) that search text, such as a search field, and to the languages you support. It matters because, in a language written without spaces between words, a search cannot see where a word ends. It can then find one word inside another. So your team has to decide how a search finds a word in each language: anywhere inside a longer text, or only as a whole word. Then people find what they typed, and fewer things that they did not mean.
 
 Say your product lists museums in Japan, and somebody types 京都 (Kyoto) into the search. The simplest search looks for these two characters anywhere in a title. That needs no spaces, and it finds the museums in Kyoto. It also finds the wrong city:<sup>6</sup>
 
@@ -70,12 +70,12 @@ Say your product lists museums in Japan, and somebody types 京都 (Kyoto) into 
 
 東京都 is the full name of Tokyo, and its last two characters are the same as the name of Kyoto. A tool that divides text into words, called a segmenter, finds 東京 and 都 there, so 京都 is not one of the words.
 
-But whole words have a cost too. Somebody who types 美術 ("art") no longer finds 美術館 ("art museum"), because that is one word. A search anywhere in the text finds more that nobody asked for, and a search for whole words misses more.<sup>7</sup> So a team can use both: the titles with the whole word come first, and the other titles come below them.
+But whole words have a cost too. Somebody who types 美術 ("art") no longer finds 美術館 ("art museum"), because that is one word. A search anywhere in the text finds more things that nobody asked for, and a search for whole words misses more.<sup>7</sup> So a team can use both: the titles with the whole word come first, and the other titles come below them.
 
 The team takes these steps:
 
 1. **Write the order in the specification of the search.** The designer does this. Also say that a space, the wide Japanese one too, divides the typed text, so that each part is searched by itself. A title comes first only when every part is a whole word in it.
-2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there.
+2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there, and [normalization](normalization.md), because the same word can be stored in two ways.
 3. **Put four titles in a test list, in this order:** the Tokyo title, the Kyoto title, the Tokyo title again, and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
 4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
 
@@ -129,7 +129,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 * [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
 * [Component](../../design-terms/component.md): a reusable piece of an interface. The specification of a search field has to say whether it finds whole words only, because in Japanese the two ways give different results
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component uses, such as grapheme clusters for a limit
-* [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make `Ａ` and `A` the same, so a search also has to normalize the text
+* [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make Ａ and "A" the same, so a search also has to normalize the text
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use this unit to limit or cut text. A search needs words, and the typed text anywhere as well
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes two ways of storing a word match, and segmentation finds the word, so a search can need both
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first
@@ -147,9 +147,9 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 
 <details>
 
-<summary>Backlinks: 15 pages that link to Segmentation</summary>
+<summary>Backlinks: 16 pages that link to Segmentation</summary>
 
-**Text encoding & character terms (3):** [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Unicode Standard](unicode-standard.md)
+**Text encoding & character terms (4):** [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Unicode Standard](unicode-standard.md)
 
 **Writing systems & script terms (7):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tsheg](../../language-terms/writing-systems-and-scripts/tsheg.md)
 

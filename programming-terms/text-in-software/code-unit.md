@@ -18,7 +18,7 @@ related:
   - character-encoding
 child_of: character-encoding
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,7 +40,7 @@ tags:
 
 A code unit is the smallest unit of storage an encoding uses to represent text.<sup>1</sup>
 
-For example, `न`, used to write Hindi, is one [character](character.md). A file in [UTF-8](utf-8.md) holds it as three code units. JavaScript, the programming language of web pages, holds it as one.
+For example, न, used to write Hindi, is one [character](character.md). A file in [UTF-8](utf-8.md) holds it as three code units. JavaScript, the programming language of web pages, holds it as one.
 
 An encoding is the rule that turns characters into numbers that a computer can store. It saves the text in pieces of one size, and each piece is a code unit:
 
@@ -51,15 +51,15 @@ So one text can have a different count in each encoding, and the count is often 
 
 | Text | [Grapheme clusters](grapheme-cluster.md), roughly what a reader counts | Characters | Code units in UTF-8 | Code units in UTF-16 |
 | --- | --- | --- | --- | --- |
-| `A` | 1 | 1 | 1 | 1 |
-| `न` | 1 | 1 | 3 | 1 |
+| A | 1 | 1 | 1 | 1 |
+| न | 1 | 1 | 3 | 1 |
 | 👍 | 1 | 1 | 4 | 2 |
 | दीपिका (Deepika), a Hindi name | 3 | 6 | 18 | 6 |
 | The word 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam [script](../../language-terms/writing-systems-and-scripts/script.md)<sup>3</sup> | 5 | 5 | 20 | 10 |
 
 If you see boxes in the last row, your device has no font for Adlam ([tofu](../fonts/tofu.md)). The numbers stay the same.
 
-Three terms are easy to mix up. In short, a [code point](code-point.md) says which character it is, and code units are the room that it takes.
+Three terms are easy to mix up. In short, a [code point](code-point.md) says which character it is, and code units are the room that the character takes.
 
 * **Code point:** the number that [Unicode](unicode.md), the standard for text in software, gives a character. It is the same in every encoding.
 * **Code unit:** a piece of storage. How many a character needs depends on the character and on the encoding.
@@ -73,9 +73,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say the specification of a text field says "at most 8 characters". A developer builds that with a `maxlength` of 8. Somebody who writes English can type eight letters. Somebody who writes Fulani in Adlam types 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of their language. It has only five letters, and the last one does not fit, because each letter takes two code units. In our test, Chrome 159 and Firefox 162 both stopped after four letters (December 2026).<sup>6</sup>
 
-So the designer changes the specification to "at most 8 grapheme clusters, and a message when a text is too long". The developer makes the component count those, as the page on [grapheme clusters](grapheme-cluster.md) explains, and takes the `maxlength` away. A larger one is no answer: in our test, a `maxlength` of 80 still cut eight of the emoji 🧑🏽‍🤝‍🧑🏻, without a message.<sup>6</sup> The database, the place where a product keeps its saved data, gets a limit of its own. Ten bytes for each cluster is a place to start, and the page on [UTF-8](utf-8.md) shows how to test it.
+So the designer changes the specification to "at most 8 grapheme clusters, and a message when a text is too long". The developer makes the component count those, as the page on [grapheme clusters](grapheme-cluster.md) explains, and takes the `maxlength` away. A larger `maxlength` is no answer: in our test, one of 80 still had no room for eight of the emoji 🧑🏽‍🤝‍🧑🏻, and no message came.<sup>6</sup> The database, the place where a product keeps its saved data, gets a limit of its own. Ten bytes for each cluster is a place to start, and the page on [UTF-8](utf-8.md) shows how to test it.
 
-These texts show whether the counter counts clusters, and whether one of them is cut without a message. A designer pastes each one into the field, saves it and opens it again. If your counter shows the room that is left, take these numbers from your limit, here 8. For another limit, paste the emoji as many times as the limit, and then once more:
+These texts show whether the counter counts clusters, and whether one of them is cut without a message. A designer pastes each one into the field, saves it and opens it again. If your counter shows the room that is left, subtract these numbers from your limit, here 8. For another limit, paste the emoji as many times as the limit, and then once more:
 
 | Paste this | What has to happen |
 | --- | --- |
