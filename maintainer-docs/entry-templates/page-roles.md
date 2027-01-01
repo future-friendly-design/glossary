@@ -19,8 +19,9 @@ For example, Line height is a typography page, a child of Typography, and half o
 ## What is decided
 
 Decided on 2026-10-14: a parent names its pieces in its Definition, a child's second sentence names its parent, and the landing page lists every term.
-When the parent is Typography, the child's first sentence names it instead, except on Typeface.
 [every-page.md, "Definition"](every-page.md#definition) has the wording.
+
+The pages differ from this in one place, which is not part of that decision: when the parent is Typography, the child's first sentence names it instead, except on Typeface.
 
 ## State
 
