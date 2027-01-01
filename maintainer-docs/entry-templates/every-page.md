@@ -118,7 +118,7 @@ How we do it is Claude's proposal ([record 0044](../../adr-decisions/0044-pages-
   {% endhint %}
   ```
 
-  A meaning has the same few words in every box, and they need no source number, because its page has the source. A box that Sam wrote keeps her words.
+  A meaning has the same few words in every box, and they need no source number, because its page has the source. A box that Sam wrote keeps her words, apart from two things: a new page gets its sentence there, and a sentence that the new page makes false is corrected. She sees the words first.
 - **The page is clear without the box.** Search shows only the title and the summary, and an AI agent may read one section. So the title has the field in brackets, "Script (typeface)", and the first sentence says which meaning it is. Only the page with the meaning used most in the glossary can have the bare word as its title.
 - **Everywhere else, the words say which one.** In the sidebar, a card and a group, the link text is the full title. In a sentence, write "script typeface". Read the sentence around each link, because no check sees that it leads to the wrong meaning.
 - **The pages name each other in `contrasts_with`.** The box is where they say how they differ, so the Definition does not say it again.

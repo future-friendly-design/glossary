@@ -96,6 +96,7 @@ class Templates(unittest.TestCase):
             self.assertEqual(len(c.samples(text)), 1, text)
         self.assertEqual(c.samples("`é`, `e` and `é`, then ``क``"), ["é", "क"], "each one once")
         self.assertEqual(c.samples("## Cited sources\n\n1. Our own test: `é`"), ["é"])
+        self.assertEqual(c.samples("Text\n\n    `é`"), [], "an indented code block")
         line = list(c.samples_in_code({"x.md": "`é` and `क`", "y.md": "`1.5rem`"}))
         self.assertEqual(len(line), 1)
         self.assertIn("x.md has 2 in inline code", line[0])
@@ -107,25 +108,27 @@ class Display(unittest.TestCase):
     def test_a_source_number_after_right_to_left_letters(self):
         for text in ("they can come apart: ك ت ب.<sup>12</sup>", "one shape, لا.<sup>3</sup>", "| Joined | appear as كتب<sup>5</sup> |", "In Hebrew: שלום<sup>5</sup>",
                      "He writes “سلام”, <sup>5</sup>", "See [كتب](a_(b).md)<sup>5</sup>", "Type `كتب`<sup>5</sup>", "Written كَتَبَ<sup>5</sup> <sup>6</sup> here", "(in Arabic, كتب<sup>5</sup>)",
-                     "From كتب (دار)<sup>5</sup>", "* In Adlam, 𞤆𞤵𞤤𞤢𞤪<sup>3</sup>", "A line\nthat ends in كتب\n<sup>5</sup>", "كتب, one<br>two كتب<sup>5</sup>", "The word **كتب** ![a book](b.png)<sup>5</sup>"):
+                     "From كتب (دار)<sup>5</sup>", "A word, كتب<!-- a note --><sup>5</sup>", "1. One\n\n    More: كتب<sup>5</sup>", "Text\n    goes on, كتب<sup>5</sup>",
+                     "Type `<!--` and كتب<sup>5</sup> and `-->`", "* In Adlam, 𞤆𞤵𞤤𞤢𞤪<sup>3</sup>", "A line\nthat ends in كتب\n<sup>5</sup>", "كتب, one<br>two كتب<sup>5</sup>", "The word **كتب** ![a book](b.png)<sup>5</sup>"):
             self.assertEqual(len(list(d.misplaced_numbers(text))), 1, text)
         for text in ("apart and look like ك ت ب instead.<sup>12</sup>", "Readers see كتب. After it", "They write كتب.", "a word (كتب).<sup>5</sup>", "the word (book, كتب)<sup>5</sup>",
                      "| كتب | It means book<sup>5</sup> |", "| كتب<sup>5</sup> | book |", "Arabic digits ٣<sup>5</sup>", "नमस्ते<sup>5</sup>", "日本語<sup>5</sup>", "See [the page](كتب.md)<sup>5</sup>", "In كتب 3 letters join",
-                     "```\nكتب<sup>5</sup>\n```", "Write `كتب<sup>5</sup>`", "Type `<b>كتب</b>`<sup>5</sup>", "---\nsummary: كتب<sup>5</sup>\n---\n\ntext", "Ends in كتب\n\n<sup>5</sup>", "Is كتب<br><sup>5</sup>"):
+                     "```\nكتب<sup>5</sup>\n```", "Write `كتب<sup>5</sup>`", "Type `<b>كتب</b>`<sup>5</sup>", "Text\n\n    Code كتب<sup>5</sup>\n\n    More كتب<sup>6</sup>", "1. One\n\n       Code كتب<sup>5</sup>", "\tCode كتب<sup>5</sup>",
+                     "<!-- A note: كتب<sup>5</sup> -->", "Text\n\n<!--\nA note: كتب<sup>5</sup>\n-->", "---\nsummary: كتب<sup>5</sup>\n---\n\ntext", "Ends in كتب\n\n<sup>5</sup>", "Is كتب<br><sup>5</sup>"):
             self.assertEqual(list(d.misplaced_numbers(text)), [], text)
 
     def test_a_cell_that_starts_right_to_left(self):
         for cell in ("ل and ا become لا", "𞤆𞤵𞤤𞤢𞤪 (Pular)", "[سلام](a.md), in the [Arabic script](b.md)", "**“كتب”** means book", "1. שלום, hello", "`كتب` in code", "English<br>كتب means book"):
             self.assertEqual(len(list(d.english_in_cells(f"| a | b |\n| --- | --- |\n| one | {cell} |"))), 1, cell)
         for text in ("| The word سلام | a |", "| ب, ت | two |", "| ٣ أبريل ٢٠٢٦ | a date |", "| [كتب](arabic.md) | book |", "| كتب<sup>5</sup> | book |", "| नमस्ते means hello | a |", "| ![كتب](a.png) book | a |",
-                     "سلام means peace", "```\n| سلام means peace | a |\n```", "| `<b>` سلام | a |"):
+                     "سلام means peace", "```\n| سلام means peace | a |\n```", "| `<b>` سلام | a |", "Text\n\n    | سلام means peace | a |", "<!--\n| سلام means peace | a |\n-->"):
             self.assertEqual(list(d.english_in_cells(text)), [], text)
 
     def test_a_step_that_is_drawn_as_text(self):
         for text in ("1. One.\n\nLook at the order.\n3. **Three.** Ask.", "Text\n2) Two", "1. One\n\n   More on one\n   2. Two", "* A bullet\n  2. Two", "**Bold**\n  12. Twelve", "Text\nmore text\n2. Two\n3. Three"):
             self.assertEqual(len(list(d.lost_steps(text))), 1, text)
         for text in ("Text\n1. One\n2. Two\n3. Three", "Text\n\n2. Two", "1. One\n\n   More on one\n2. Two", "1. One\n   * a bullet\n2. Two", "1. One\nwraps\n2. Two", "## Heading\n2. Two", "***\n2. Two",
-                     "| a | b |\n2. Two", "```\ntext\n2. Two\n```", "```\ncode\n```\n2. Two", "{% endhint %}\n2. Two", "</details>\n2. Two", "It was made in\n2026. Then it grew", "Version\n2.5 is out", "Text\n2\\. Two",
+                     "| a | b |\n2. Two", "```\ntext\n2. Two\n```", "```\ncode\n```\n2. Two", "{% endhint %}\n2. Two", "</details>\n2. Two", "It was made in\n2026. Then it grew", "Version\n2.5 is out", "Text\n2\\. Two", "Text\n\n    code\n    2. Two", "<!--\nText\n2. Two\n-->", "Text\n<!-- a note -->\n2. Two",
                      "---\nsummary: text\n2. Two\n---\n\ntext"):
             self.assertEqual(list(d.lost_steps(text)), [], text)
 

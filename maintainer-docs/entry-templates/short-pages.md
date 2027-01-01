@@ -8,12 +8,14 @@ Three small kinds of page, and what to do with a second name. Read [every-page.m
 
 > we should match the approach between tracking, leading and letter spacing for example. Letter spacing got an entry. As a designer with 10 years experience I have no idea what measure is and I wouldn't think to look for it. I would look for line length to understand what the token name in my system means.
 
-So Line length gets a page of its own. What follows for other pairs is proposed ([record 0045](../../adr-decisions/0045-the-word-that-people-look-up-has-the-detail.md)):
+So two things are decided: Line length gets an entry, and the word that people look up counts. All of the points below are proposed, for Line length and Measure too ([record 0045](../../adr-decisions/0045-the-word-that-people-look-up-counts.md)):
 
 - **Each name that people look up has a full page.**
 - **The word that people look up has the detail:** the numbers, the tables and the steps. Look for it in design tools, code and token names, and not only in books.
 - **The word of the field has a shorter page that leads there.** Its Definition says what the word means, links the other page early, and says where somebody may meet the word. The case in "Why it matters" starts with somebody who meets it. It does not give the detail again.
 - **Pages to copy:** [Line height](../../design-terms/typography/line-height.md) has the detail. [Leading](../../design-terms/typography/leading.md) names line height in its first sentence, and its case starts with a guideline that says "leading".
+- **The page that is there already changes in the same pull request.** The other name leaves its `aliases`, and `keywords.py` updates its `keywords`. The detail moves to the new page, with its sources. What explains the word stays. Links that mean the other name go to the new page. Sam sees the new words first when she wrote or has read the page.
+- **Two names for the same thing** are in each other's `related`, and not in `contrasts_with`. Line height and Leading are in both, because leading can also mean only the extra space between lines.
 - **When the two names do not mean quite the same,** both pages say how they differ. Letter spacing is the space between the characters, and [tracking](../../design-terms/typography/tracking.md) is adding or removing some.
 - **A name that nobody looks up by itself** has no page. It goes in `aliases`, and under "Also called" in the References.
 
@@ -51,6 +53,6 @@ Add its path to `UNFINISHED` in `scripts/check_glossary.py`, and take it out whe
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2027-01-01: the word that people look up has the detail, and both names can have a full page; see record 0045. This replaces the rule of 2026-12-26 that the term of the field has the main page. 2026-12-25: records 0009 and 0021 were checked against the pages |
+| Last changed | 2027-01-01: the word that people look up counts (Sam). It has the detail, and both names have a full page (proposed); see record 0045. This replaces the proposal of 2026-12-26 that the term of the field has the main page. 2026-12-25: records 0009 and 0021 were checked against the pages |
 | Pages | Two pointers, one placeholder, and no page for a word with several meanings |
 | Open | Whether to keep the kind for a word with several meanings. No page has used it since Mark was rewritten on 2026-06-24 |

@@ -14,7 +14,18 @@ def without_frontmatter(text):
 def text_blocks(body):
     """The paragraphs, list items, table rows and headings, without the code blocks. Backticks pair only inside one of them."""
     blocks, fence = [""], None
+    items, after_blank = [], True  # how far in the text of each open list item starts, and whether a paragraph can not go on here
     for line in body.split("\n"):
+        if not fence and line.strip():
+            far = len(re.match(r"[ \t]*", line)[0].expandtabs(4))
+            marker = re.match(r"[ \t]*(?:[*+-]|\d+[.)])[ \t]+", line)
+            while items and far < items[-1] and (after_blank or marker):
+                items.pop()
+            if after_blank and far >= (items[-1] if items else 0) + 4:
+                continue  # code, because it is indented
+            if marker:
+                items.append(len(marker[0].expandtabs(4)))
+        after_blank = bool(re.match(r"[ \t]*(?:$|#{1,6}[ \t]|([-*_])(?:[ \t]*\1){2,}[ \t]*$)", line))  # or after a heading or a rule
         mark = re.match(r"[ \t]*(`{3,}(?=[^`]*$)|~{3,})(.*)", line)
         if fence:  # it ends at a fence of the same kind that is at least as long, with nothing after it
             if mark and mark[1].startswith(fence) and not mark[2].strip():
@@ -30,7 +41,9 @@ def text_blocks(body):
 
 
 def without_tags(text):
-    """The page without its frontmatter and GitBook's own tags, such as {% hint %}."""
+    """The page without its frontmatter, HTML comments and GitBook's own tags, such as {% hint %}."""
+    code = r"^[ \t]*(`{3,}|~{3,}).*?^[ \t]*\1|(?<!`)(`+)(?!`).*?(?<!`)\2(?!`)"
+    text = re.sub(code + "|<!--.*?-->", lambda m: "" if m[0].startswith("<!--") else m[0], text, flags=re.S | re.M)
     return re.sub(r"^[ \t]*\{%.*?%\}", "\n", without_frontmatter(text), flags=re.M)
 
 

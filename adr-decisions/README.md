@@ -79,4 +79,4 @@ Prose in these records uses semantic line breaks (one sentence per line); see
 - [0042. Settings in tools and code have a section of their own](0042-settings-in-tools-and-code-have-their-own-section.md)
 - [0043. Inline code is for code, and samples are plain text](0043-inline-code-is-for-code-and-samples-are-plain-text.md)
 - [0044. Pages with the same name say which one they are](0044-pages-with-the-same-name-say-which-one-they-are.md)
-- [0045. The word that people look up has the detail](0045-the-word-that-people-look-up-has-the-detail.md)
+- [0045. The word that people look up counts](0045-the-word-that-people-look-up-counts.md)

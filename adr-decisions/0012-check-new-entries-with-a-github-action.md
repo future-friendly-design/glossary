@@ -24,7 +24,7 @@ Two lists in the script hold known gaps: topic tags and one `related` slug with 
 Remove an item when its entry is written.
 On 2026-12-25 the script also began to check the `child_of` and `contrasts_with` fields; see [0027](0027-fields-say-how-terms-connect.md).
 
-**Added 2027-01-01 (Claude's choice):** the script fails a pull request when a source number comes right after Arabic or Hebrew letters, because a browser always draws it in front of them. On `main` it is a reminder, like a missing link-back.
+**Added 2027-01-01 (Claude's choice):** the script fails a pull request when a source number comes right after Arabic or Hebrew letters, because a browser draws it in front of them in ordinary text. A `<bdi>` tag around the letters prevents that in a browser. We have not tested if GitBook keeps the tag, so the check does not allow for it. On `main` it is a reminder, like a missing link-back.
 Two more display mistakes are reminders in `scripts/check_templates.py`, because they can be right: a table cell that starts with a right-to-left letter and also holds English can be a sample, and a number that starts a line can be part of the sentence.
 
 ### Documented in:

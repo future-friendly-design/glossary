@@ -33,7 +33,9 @@ A designer and a developer can say the same word and mean different things.
 A reader on the wrong page finds the right one before they read on.
 
 ### Implementation notes:
-Script had a box before this record, in Sam's words, and it keeps them.
+Script had a box before this record, in Sam's words, and it keeps them where they are still true.
+It said that the computing sense "is out of scope in this glossary", which is false once that sense has a page.
+So a new page gets its sentence in such a box, a sentence that it makes false is corrected, and Sam sees the words first (Claude's proposal).
 No check looks for a link to the wrong meaning. A script can compare the words of a link with the titles, and it cannot see the meaning when the word fits, so a person reads the sentence.
 
 ### Documented in:
