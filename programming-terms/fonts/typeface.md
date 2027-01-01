@@ -148,7 +148,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 * [Ascent and descent](ascent-and-descent.md): how much room to leave above and below the baseline. The new font has numbers of its own, so a label that looked centred may not
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. The typeface decides whether "l", "I" and 1 look alike, so check codes and passwords
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. The old value may be too tight for the new typeface
-* [Measure](../../design-terms/typography/measure.md): the length of a line. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters
+* [Line length](../../design-terms/typography/line-length.md): how far a line runs. The shapes can be wider or narrower in the new typeface, so the same column holds a different number of characters
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of scripts such as Arabic. When the new typeface is for one of them, most of the layout is mirrored too
 * [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. A typeface with a large one looks bigger at the same font size
 

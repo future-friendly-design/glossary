@@ -74,11 +74,11 @@ Vietnamese can stack a tone mark on a vowel letter that already carries a diacri
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Tone mark</summary>
+<summary>Backlinks: 15 pages that link to Tone mark</summary>
 
 **Writing systems & script terms (11):** [Armenian script](armenian-script.md) · [Cyrillic script](cyrillic.md) · [Diacritic](diacritic.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Thai script](thai-script.md) · [Wancho script](wancho-script.md)
 
-**Typography (2):** [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md)
+**Typography (1):** [Line height](../../design-terms/typography/line-height.md)
 
 **Font terms (2):** [Font](../../programming-terms/fonts/font.md) · [GPOS](../../programming-terms/fonts/gpos.md)
 
