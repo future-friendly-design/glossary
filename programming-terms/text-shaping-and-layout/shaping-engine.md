@@ -19,7 +19,7 @@ related:
   - complex-text-layout
 child_of: text-shaping
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,8 +43,8 @@ For example, here is the same job in three [scripts](../../language-terms/writin
 
 | What is stored | What the reader should see | What the shaping engine did |
 | --- | --- | --- |
-| `c`, `a`, `t` | `cat` | Chose one shape for each letter, and placed them from left to right |
-| The [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters ك, ت and ب | كتب | Chose the [joined](../../language-terms/writing-systems-and-scripts/joining.md) form of each letter. An Arabic letter changes shape with its place in the word<sup>3</sup> |
+| "c", "a", "t" | cat | Chose one shape for each letter, and placed them from left to right |
+| The [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters ك, ت and ب | كتب | Chose the [joined](../../language-terms/writing-systems-and-scripts/joining.md) form of each letter. Most Arabic letters change shape with their place in the word<sup>3</sup> |
 | The consonant क (k) in [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, then a [mark](../../language-terms/writing-systems-and-scripts/mark.md) for the vowel "i" | कि | Moved the vowel mark to the left of the consonant<sup>4</sup> |
 
 The engine needs four things: the stored [characters](../text-in-software/character.md), the [font](../fonts/font.md), the script and the language.<sup>5</sup> The font holds the shapes, called [glyphs](../fonts/glyph.md). An [OpenType](../fonts/opentype.md) font, the most common kind, also holds instructions: [GSUB](../fonts/gsub.md) says which glyphs to swap, and [GPOS](../fonts/gpos.md) says where to place them. The engine follows these, and brings rules of its own for many scripts.<sup>6</sup> Moving the vowel mark, which is called [reordering](reordering.md), is one of its own rules. People who make fonts for Devanagari are told to leave it to the engine.<sup>7</sup>
@@ -56,7 +56,7 @@ So a wrong word has different causes, and what you see is a first sign:
 | What you see | What it usually means |
 | --- | --- |
 | Empty boxes | No font that the software tried has a shape for the character.<sup>9</sup> The page on [font coverage](../fonts/font-coverage.md) says what to do |
-| Arabic letters that stand apart, in the right order | Extra [letter spacing](../../design-terms/typography/letter-spacing.md), a style on only some of the letters, a font without the instructions,<sup>10</sup> or software without shaping. First set the letter spacing to zero, and give the whole word one style. If that does not help, the three questions in step 4 on the page about GSUB find the cause |
+| Arabic letters that stand apart, in the right order | Extra [letter spacing](../../design-terms/typography/letter-spacing.md), or a style on only some of the letters: set the spacing to zero, and give the whole word one style. If the letters still stand apart, it is usually a font without the instructions,<sup>10</sup> or software without shaping. The three questions in step 4 on the page about GSUB find out which |
 | The letters of one Arabic word in the wrong order, from left to right | If they stand apart: the software. The part that works out the direction is missing, and an engine such as HarfBuzz does not do that job.<sup>11</sup> If they connect: somebody may have typed the word backwards<sup>12</sup> |
 | A vowel mark in Devanagari on the wrong side of its consonant | The software, because the font is not meant to move it. Or somebody typed the mark in the wrong place. The page on reordering has a test that tells the two apart |
 
@@ -64,7 +64,7 @@ So a wrong word has different causes, and what you see is a first sign:
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a shaping engine is part of the tools that show your text, and is related to your fonts and to the scripts of your languages. It matters because the best font cannot help in a tool that does not shape the text. So your team has to decide what a tool has to show before you buy it or build on it. Then people can read their language in everything that you make with it.
 
-Say your product is in English, Arabic and Hindi, and your team wants to buy a tool that makes images for social media, with a headline on each one. The seller says: "We support all languages." The designer asks for a trial, types the Hindi word हिन्दी, and saves the image. The tall mark at the start stands after the first consonant. The font is not the cause, so another font does not repair it.
+Say your product is in English, Arabic and Hindi, and your team wants to buy a tool that makes images for social media, with a headline on each one. The seller says: "We support all languages." The designer asks for a trial, types the Hindi word हिन्दी, and saves the image. The tall mark belongs at the very start, and in the image it stands after the first consonant. The font is not the cause, so another font does not repair it.
 
 Before you buy, take four steps:
 
@@ -83,14 +83,14 @@ Before you buy, take four steps:
 | --- | --- |
 | Arabic: سلام ("peace") | The letters connect, except the last one |
 | Arabic: العَرَبِيَّة ("Arabic") | Each small mark is clear of the letters and of the other marks. Some tools connect the letters and still fail here<sup>17</sup> |
-| Hindi: हिन्दी ("Hindi") | A tall mark stands at the very start, and there is no small slanted stroke under the word, as in the ring |
+| Hindi: हिन्दी ("Hindi") | A tall mark stands at the very start. The small slanted stroke under the word, in a ring on the right side of the picture, is not there |
 | Hindi: मार्च ("March") | A small hook stands on top, at the end |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md): மே ("May") | The mark with two loops stands on the left |
 | [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ ("here") | Two marks stand above each letter, one over the other |
 | [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད ("Tibetan") | The curved mark is on the first letter, and the small letter below is under the third. The dot in the middle is not a letter |
 
 3. **Ask somebody who reads the language.** You can compare shapes, and only a reader can say that a word is right. They add words of their own, because no list tests everything. For a script that is not in the table, this person writes the list.
-4. **Decide for each script.** The tool passes when every word is right in the finished file. This tests the tool, and not your own font: the pages on GSUB and GPOS have words for that. If a word is wrong, tell the seller, with a picture of the wrong word, a picture of the right one, and the name of the font. Until it is repaired, do not use the tool for this language.
+4. **Decide for each script.** The tool passes when every word is right in the finished file. This tests the tool, and not your own font: the pages on GSUB and GPOS have words for that. If a word is wrong, tell the seller, with a picture of the wrong word, a picture of the right one, and the name of the font. Until it is repaired, use another tool for this language, and write that in the guidelines of the design system.
 
 If your own team builds the tool, the developer adds a shaping engine, such as HarfBuzz, and tries the same words on the server too, the computer that makes the finished images. As with Pillow, the engine can be there on one computer and missing on another.
 
