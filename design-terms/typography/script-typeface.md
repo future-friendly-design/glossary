@@ -140,11 +140,13 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Script (typeface)</summary>
+<summary>Backlinks: 8 pages that link to Script (typeface)</summary>
 
 **Typography (4):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (1):** [Script](../../language-terms/writing-systems-and-scripts/script.md)
+
+**Programming Terms (1):** [Script (programming)](../../programming-terms/script-programming.md)
 
 **Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 

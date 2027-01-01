@@ -106,9 +106,11 @@ Because the browser does not flip the drawing of an icon, your team decides icon
 
 **Language & linguistic terms (2):** [Ethnologue](../linguistics/ethnologue.md) · [Language](../linguistics/language.md)
 
-**Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md)
+**Typography (1):** [Baseline](../../design-terms/typography/baseline.md)
 
 **Design systems (1):** [Component property](../../design-terms/design-systems/component-property.md)
+
+**Programming Terms (1):** [Script (programming)](../../programming-terms/script-programming.md)
 
 **Font terms (2):** [OpenType](../../programming-terms/fonts/opentype.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

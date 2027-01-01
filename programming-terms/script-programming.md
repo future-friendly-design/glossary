@@ -119,6 +119,16 @@ A plugin in Figma can change many layers, and get some of them wrong. Before you
 
 </details>
 
+<details>
+
+<summary>Backlinks: 2 pages that link to Script (programming)</summary>
+
+**Writing systems & script terms (1):** [Script](../language-terms/writing-systems-and-scripts/script.md)
+
+**Typography (1):** [Script (typeface)](../design-terms/typography/script-typeface.md)
+
+</details>
+
 ### Further learning
 
 * Code & specs: [Command line crash course (MDN)](https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Environment_setup/Command_line)
