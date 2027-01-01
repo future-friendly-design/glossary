@@ -114,6 +114,9 @@ person can then do or notices}.
 Then one real case, told plainly, in which somebody uses the term, and what to check,
 if there is something. No new facts about the term here.
 
+### In your tools and code   (only for a real list of settings)
+Where the setting is in design tools, in CSS or in an operating system, and the lines to write.
+
 ### Example              (a single short example can go in the Definition instead)
 Concrete and specific. Briefly gloss any jargon you name.
 

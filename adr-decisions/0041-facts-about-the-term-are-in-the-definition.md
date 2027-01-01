@@ -1,7 +1,7 @@
 # 0041. Facts about the term are in the Definition, and "Why it matters" only connects
 
 **Status:** Accepted, with the parts under "What Claude proposed" still proposed
-**Last updated:** 2026-12-28
+**Last updated:** 2027-01-01
 
 ### What we learned:
 "Why it matters in design systems" brings no new fact about the page's term.
@@ -31,6 +31,8 @@ Somebody who opens a page only for its Definition missed the fact.
 A few words that explain the term again are not a new fact, because some readers see only one section.
 When a case needs a fact about the term, put the fact in the Definition first, with its source.
 Older pages are checked when they are next reviewed.
+
+2027-01-01: [0042](0042-settings-in-tools-and-code-have-their-own-section.md) adds that where a setting is in a tool is no fact about the term, so a list of settings can have a section of its own.
 
 ### Documented in:
 `maintainer-docs/entry-templates/every-page.md` ("Definition" and "Why it matters in design systems"); `maintainer-docs/entry-templates/README.md`; `CONTRIBUTING.md` ("Entry format"); [0040](0040-why-it-matters-starts-with-sams-template.md).

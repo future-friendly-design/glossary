@@ -13,6 +13,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | --- | --- |
 | `## Definition` | Every one |
 | `### Why it matters in design systems` | Every one |
+| `### In your tools and code` | Only for a real list of settings; see [every-page.md](every-page.md#in-your-tools-and-code). No page has it yet |
 | `### How teams do it` | Leave out when teams do not really differ |
 | `### Common mistake` | Only when there is one that has been seen first-hand |
 | `### Future friendly approach to ...` | Every one. The title ends with the topic |
@@ -40,7 +41,7 @@ There is no Example and no In practice. Her examples and her advice go in the ap
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: "Why it matters" starts with Sam's template here too, because she said that the mental model applies "across all the clusters of docs we have in the system so far"; see [record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md). 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
+| Last changed | 2027-01-01: "In your tools and code" can be used here too (Claude's proposal); see record 0042. 2026-12-28: "Why it matters" starts with Sam's template here too, because she said that the mental model applies "across all the clusters of docs we have in the system so far"; see [record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md). 2026-12-25: "How teams do it" and "Future friendly approach to ..." replaced Example and In practice, so that readers can tell the definition from one team's way of working |
 | Older shape | The opening of "Why it matters", on every page. Otherwise none. All 77 written entries have the approach section. The 78th page, [Pure alias](../../design-terms/design-tokens/pure-alias.md), is a placeholder. All 77 have the References layout |
 | Without "How teams do it" | [Extended collection](../../design-terms/design-systems/extended-collection.md), [Relationship](../../design-terms/systems-thinking/relationship.md) and [System](../../design-terms/systems-thinking/system.md) |
 | Open | Whether the case in "Why it matters" keeps showing what goes wrong without the term, or whether that goes under Common mistake, as on other pages |

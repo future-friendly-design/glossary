@@ -13,6 +13,7 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | --- | --- |
 | `## Definition` | Every one |
 | `### Why it matters in design systems` | Every one |
+| `### In your tools and code` | Only for a real list of settings; see [every-page.md](every-page.md#in-your-tools-and-code) |
 | `### Example` or `### Examples` | Only when the Definition does not already show it |
 | `### Common mistake` | `deep` only |
 | `### In practice` | `deep` only |
@@ -33,7 +34,7 @@ This file adds what each section is for here. Read [every-page.md](every-page.md
 | | |
 | --- | --- |
 | State | Settled |
-| Last changed | 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: "Why it matters" and guidance follow every-page.md. Earlier the same day: Example became optional when the Definition already shows the case, because most pages show it there |
+| Last changed | 2027-01-01: "In your tools and code"; see record 0042. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: "Why it matters" and guidance follow every-page.md. Earlier the same day: Example became optional when the Definition already shows the case, because most pages show it there |
 | Older shape | The opening of "Why it matters" on [Vertical text](../../terms/vertical-text.md), counted on 2027-01-01. The 33 pages of this kind in Writing systems & scripts [keep their own](every-page.md#why-it-matters-in-design-systems), and the other 57 start with the template. Otherwise none |
 | Differs | [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) has In practice without a Common mistake. Sam wrote it, so it stays as it is |
 | Open | Whether "In practice" becomes "Do and don't" here too; see [typography-term.md](typography-term.md) |

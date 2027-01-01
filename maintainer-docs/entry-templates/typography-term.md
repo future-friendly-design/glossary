@@ -18,6 +18,7 @@ Read [every-page.md](every-page.md) for the parts that all pages share.
 | --- | --- |
 | `## Definition` | Every one. Opens with "In typography, ..." |
 | `### Why it matters in design systems` | Every one |
+| `### In your tools and code` | Only for a real list of settings; see [every-page.md](every-page.md#in-your-tools-and-code). Not yet: these pages wait until Sam has read them |
 | `### Example` or `### Examples` | Only when it adds something the Definition does not show |
 | `### Do and don't` | Only when there is guidance to give |
 | `### Common mistake` | Only when there is a real one |
@@ -68,7 +69,7 @@ The points below are Claude's, apart from the words in quotation marks.
 | | |
 | --- | --- |
 | State | Still changing. The opening of the Definition, and what "Why it matters" holds, are settled |
-| Last changed | 2027-01-01: a page to copy for each part, in place of Line height for the whole page. Only Baseline keeps its own opening. Sam's reason for "not right now", and what never goes in "Future friendly approach to ...". 2026-12-29: "Future friendly approach to ..." is for other pages too, in a later pass. Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
+| Last changed | 2027-01-01: "In your tools and code", for later; see record 0042. A page to copy for each part, in place of Line height for the whole page. Only Baseline keeps its own opening. Sam's reason for "not right now", and what never goes in "Future friendly approach to ...". 2026-12-29: "Future friendly approach to ..." is for other pages too, in a later pass. Letter spacing is a full page. How script is explained, in words that Sam agreed to. 2026-12-28: "Why it matters" starts with Sam's template; see record 0040. 2026-12-26: all pages follow this template. The reasons for each part are above, and in records 0037 to 0039 |
 | In the current shape, apart from the new opening of "Why it matters" | All 17 pages, Letter spacing included, and [Typography](../../terms/typography.md), which is a [standard term](standard-term.md) |
 | Open | Which pages get "Future friendly approach to ...", and what each one says, in the later pass. Sam plans to edit the pages by hand when she reads the whole group |
 | Decided by | Sam asked for the opening and the example at the top on Ascender, and said where problems go. Claude proposed the rest and using it on every entry, and Sam decided ("Agree to your plan", 2026-12-26) |
