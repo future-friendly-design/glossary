@@ -197,7 +197,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>Backlinks: 82 pages that link to Theme</summary>
+<summary>Backlinks: 83 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -205,7 +205,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 **Language & linguistic terms (2):** [ISO 639](../language-terms/linguistics/iso-639.md) · [Language](../language-terms/linguistics/language.md)
 
-**Typography (10):** [Baseline](typography/baseline.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
+**Typography (11):** [Baseline](typography/baseline.md) · [Kerning](typography/kerning.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
 
 **Design tokens (18):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
 

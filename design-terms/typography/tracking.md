@@ -14,7 +14,7 @@ related:
   - letter-spacing
   - typography
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,15 +58,13 @@ In some [scripts](../../language-terms/writing-systems-and-scripts/script.md), a
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), tracking is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the scripts your languages are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make a small label easier to read in English, and break up the words in a script whose characters are meant to touch. So your team has to decide which languages keep the tracking of a text style, and which ones need another value. Then a small label is easier to read, and the words in every language stay whole.
+If we zoom out to look at a [design system](../design-system.md), tracking is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the scripts your languages are written in. It matters because the tracking in a text style reaches every label with that style, in every language. The same space can make a small label easier to read in English, and break up the words in a script whose characters are meant to touch. One setting does not work for all languages, so tracking may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which languages keep the tracking of a text style, and which ones need another value. Then a small label is easier to read, and the words in every language stay whole.
 
 Take a small label in capitals, such as SETTINGS on a button. Some fonts, especially at different sizes and when the [weights](../../programming-terms/fonts/font-weight.md) are a little bit thicker, start to look very smushy, and you may be tempted to add some spacing between those letters so that it's easier to read. So your team adds a tracking of 50 to the text style, and every button gets it. That may work if you're only working in English.
 
 Then your product adds Hindi, which is written in the Devanagari script. With the same tracking, the line along the top of a word such as नमस्ते (namaste) breaks into pieces in some fonts, and stays whole in others. So a test in one font does not tell your team that the next font is safe.
 
-So your team sets the tracking to zero for Hindi, and the line stays whole. That is a signal. One setting does not work for all languages, so tracking may need to live in the part of your [design tokens](../design-token.md) that changes with the active language, the language [theme](../theme.md#when-one-setting-does-not-suit-every-language).
-
-English keeps the tracking of your brand, and the theme for Hindi overrides it with zero. That works in the code. In Figma, a percentage that you type does not change with a theme, so each label style needs a second one for Hindi, with a tracking of zero. A team without tokens can make that second text style too, and a developer sets the zero for Hindi in the CSS.
+So your team sets the tracking to zero for Hindi, and the line stays whole. That is a signal that your tokens may need a language theme, with values for each language. In the code, English keeps the tracking of 50, and Hindi overrides it with zero. In Figma, a percentage that you type does not change with a theme, so each text style with tracking needs a second style for Hindi, at zero. A team without tokens can make that second text style too, and a developer sets the zero for Hindi in the CSS.
 
 ### Do and don't
 
