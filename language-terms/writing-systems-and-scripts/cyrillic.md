@@ -60,7 +60,7 @@ These properties of Cyrillic apply to any [language](../linguistics/language.md)
 | Languages                            | Russian, Ukrainian, Bulgarian, Serbian, Mongolian, and many others                                                        |
 | Letter case                          | Bicameral (uppercase and lowercase)<sup>5</sup>                                                                           |
 | [Marks](mark.md)                     | No combining vowel or [tone marks](tone-mark.md); an optional stress [accent](diacritic.md) (acute) appears mainly in dictionaries and learning materials |
-| Numerals                             | Common ASCII digits (an archaic Cyrillic numeral system also exists)                                                      |
+| Numerals                             | Common ASCII [digits](digit.md) (an archaic Cyrillic numeral system also exists)                                                      |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                   |
 | [Symbols](symbol.md)                 | Separate letters for consonants and vowels, in uppercase and lowercase                                                    |
 
@@ -112,10 +112,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, Serbian can appear twice, once for Cyrillic and once for Latin
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Cyrillic
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Cyrillic text uses 0 to 9, as Latin text does, so a second language in Cyrillic brings no new digits. How they are grouped can still change
 * [Language](../linguistics/language.md): Cyrillic is used to write many, such as Russian, Ukrainian, Bulgarian, Serbian and Mongolian
 * [Language family](../linguistics/language-family.md): languages that share an origin. English and Russian are in one family, but Russian needs a font for Cyrillic, so do not choose fonts by language family
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Languages that share Cyrillic need different codes

@@ -63,7 +63,7 @@ These properties of the Latin script apply to any language that uses it in its [
 | Languages                            | English, Spanish, French, Vietnamese, Turkish, Yoruba, and hundreds of others                                                        |
 | Letter case                          | Bicameral: uppercase and lowercase pairs ([case conversion](../../programming-terms/internationalization-and-localization/case-mapping.md) is locale-sensitive, for example Turkish dotted and dotless i)             |
 | [Marks](mark.md)                     | [Diacritics](diacritic.md) (acute, grave, circumflex, tilde, cedilla, and others), available both precomposed and as [combining marks](../../programming-terms/text-in-software/combining-mark.md) |
-| Numerals                             | European digits 0 to 9 (shared "common" digits, not unique to the Latin script)                                                      |
+| Numerals                             | European [digits](digit.md) 0 to 9 (shared "common" digits, not unique to the Latin script)                                                      |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                              |
 | [Symbols](symbol.md)                 | Letters for consonants and vowels (the basic 26), extended per language with accented and additional letters                         |
 
@@ -123,11 +123,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In a language picker, use names such as "Deutsch" and "français", not "German" and "French"
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language, so the capital of "i" is İ in Turkish and "I" in English
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Latin script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. The digits 0 to 9 are used with many other scripts too, so your Latin font may draw the numbers in Hindi or Russian text
 * [Language](../linguistics/language.md): the Latin script is used to write hundreds, such as English, Spanish, French, Vietnamese, Turkish and Yoruba
 * [Language family](../linguistics/language-family.md): languages that share an origin. English and Spanish may be able to share a Latin font, but Russian and Hindi, in the same family, each need a font for another script
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `en-US` for English in the United States, so that software can look up what is usual there

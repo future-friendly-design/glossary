@@ -46,7 +46,7 @@ tags:
 
 Bidirectional text refers to both [left-to-right (LTR)](left-to-right.md) and [right-to-left (RTL)](right-to-left.md) text appearing in the same line. This happens when content following one [text direction](text-direction.md) [script rule](script-rules.md), such as right-to-left Arabic, shares a line with content running the opposite direction, such as a Latin-script brand name or a number.
 
-For example, a line like "مرحبا iPhone 2026" mixes an Arabic greeting (right to left) with a Latin-script brand name and digits (left to right).
+For example, a line like "مرحبا iPhone 2026" mixes an Arabic greeting (right to left) with a Latin-script brand name and [digits](digit.md) (left to right).
 
 ### Why it matters in design systems
 
@@ -73,7 +73,7 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 ### In practice
 
 * **Set base direction; do not fight the algorithm:** use the HTML `dir` attribute (or `dir="auto"` for data whose direction you do not know), not the CSS `direction` property, to set the text direction.<sup>5</sup> Avoid manually overriding `unicode-bidi`, which MDN flags as not intended for web authors.
-* **Isolate embedded runs:** wrap inserted opposite- or unknown-direction content (user names, brands, paths) in a `<bdi>` element<sup>6</sup> or `unicode-bidi: isolate`<sup>7</sup> so it cannot disturb the surrounding text.
+* **Isolate embedded runs:** wrap inserted opposite- or unknown-direction content (user names, brands, paths) in a `<bdi>` element<sup>6</sup> or `unicode-bidi: isolate`<sup>7</sup> so it cannot disturb the surrounding text. A phone number in the digits ٠ to ٩ needs `<bdo dir="ltr">` instead. See [Digit](digit.md).
 * **Use logical CSS properties:** `margin-inline`, `text-align: start`, and the like let a layout flip correctly between left-to-right and right-to-left instead of being pinned to physical sides. This is part of complex text layout. Confirm right-to-left behaviour with readers of those [languages](../linguistics/language.md).
 
 ***
@@ -90,9 +90,10 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 
 <details>
 
-<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+<summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Arabic script](arabic-script.md): Arabic digits run left to right inside right-to-left text, so an Arabic line with a price or a date in it is bidirectional even with no English
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Digits run left to right inside Arabic and Hebrew text, and the page shows how to keep the parts of an Arabic phone number in their places
 * [Hebrew script](hebrew-script.md): a line of Hebrew often holds a web address or a brand name. Test with real ones, because Hebrew words alone will not show a problem with the order
 * [Latin script](latin-script.md): an English product can have bidirectional text too. One Arabic or Hebrew name in a list is enough, so test for it before you add a new language
 * [Left-to-right](left-to-right.md): what a web page uses when no direction is set. A right-to-left line with English in it can then come out in the wrong order
@@ -134,9 +135,9 @@ Assuming that marking the block right to left is enough, and the algorithm will 
 
 <details>
 
-<summary>Backlinks: 39 pages that link to Bidirectional text</summary>
+<summary>Backlinks: 40 pages that link to Bidirectional text</summary>
 
-**Writing systems & script terms (29):** [Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Punctuation mark](punctuation-mark.md) · [Right-to-left](right-to-left.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+**Writing systems & script terms (30):** [Abjad](abjad.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Digit](digit.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Punctuation mark](punctuation-mark.md) · [Right-to-left](right-to-left.md) · [Script rules](script-rules.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

@@ -40,7 +40,7 @@ tags:
 
 A full-width character fills one full square cell, the same width as a typical Chinese, Japanese, or Korean character, while a half-width character takes about half of it.<sup>1</sup>
 
-For example, the digit ０ is full-width, and 0 is the ordinary digit. They look like one digit in two widths. For software they are two different [characters](character.md), with two numbers: `U+FF10` and `U+0030`. The same is true of letters, such as Ａ and "A", and of [punctuation marks](../../language-terms/writing-systems-and-scripts/punctuation-mark.md), such as the Chinese comma ， and the ordinary comma (,).
+For example, the [digit](../../language-terms/writing-systems-and-scripts/digit.md) ０ is full-width, and 0 is the ordinary digit. They look like one digit in two widths. For software they are two different [characters](character.md), with two numbers: `U+FF10` and `U+0030`. The same is true of letters, such as Ａ and "A", and of [punctuation marks](../../language-terms/writing-systems-and-scripts/punctuation-mark.md), such as the Chinese comma ， and the ordinary comma (,).
 
 Chinese<sup>2</sup> and Japanese<sup>3</sup> text is traditionally set on a grid. Each character sits in its own square, and a full-width character fills that square. The square is usually as wide as the size of the [font](../fonts/font.md).<sup>4</sup>
 
@@ -112,12 +112,13 @@ Typing full-width letters because they look wide. If a writer types ＳＡＬＥ
 
 <details>
 
-<summary>To accept a number that people type: why does a form refuse the right digits? (6)</summary>
+<summary>To accept a number that people type: why does a form refuse the right digits? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages. It has two sets of digits, one for Arabic and one for Persian and Urdu, so test a number field with both
 * [Component](../../design-terms/component.md): a reusable piece of an interface. If the text field turns wide digits into ordinary ones before it checks them, each form that uses it does not have to solve this again
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there what each kind of field accepts and saves, so that a postcode is saved in one way in every product
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi, Marathi and other languages. It has digits of its own, and a common tool for phone numbers on web pages does not change them, so a developer has to add that step
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Wide digits are only one of the sets that people can type, so look at the others too
 * [Input method editor (IME)](../internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. The digits it gives can be wide, so test phone and card number fields with one
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): used to write Thai and other languages. It has digits of its own beside the ordinary ones, so a field that keeps only 0 to 9 can delete a whole number
 
@@ -162,11 +163,11 @@ Typing full-width letters because they look wide. If a writer types ＳＡＬＥ
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Full-width</summary>
+<summary>Backlinks: 8 pages that link to Full-width</summary>
 
 **Text encoding & character terms (2):** [Normalization](normalization.md) · [Segmentation](segmentation.md)
 
-**Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md)
+**Writing systems & script terms (4):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Digit](../../language-terms/writing-systems-and-scripts/digit.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md)
 
 **Typography (1):** [Figure styles](../../design-terms/typography/figure-styles.md)
 

@@ -57,7 +57,7 @@ These properties of Warang Citi apply to any language that uses it in its [writi
 | Languages                            | Ho                                                                        |
 | Letter case                          | Bicameral (capital and small letters), unusual among the region's scripts |
 | [Marks](mark.md)                     | Vowels are written as full letters, not dependent marks                   |
-| Numerals                             | Warang Citi digits (U+118E0 to U+118E9), alongside common ASCII digits    |
+| Numerals                             | Warang Citi [digits](digit.md) (U+118E0 to U+118E9), alongside common ASCII digits    |
 | Script type                          | [Alphabet](alphabet.md)                                                   |
 | [Symbols](symbol.md)                 | Full letters for consonants and vowels                                    |
 
@@ -113,11 +113,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. If a language menu offers a choice of scripts, show this one as 𑢹𑣗𑣁𑣜𑣊 𑣏𑣂𑣕𑣂
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Ho early, because your team has to write any format that is missing
 * [Devanagari script](devanagari.md): another script that Ho is written in, in some places. A Devanagari font does not show Warang Citi, so a product with both needs shapes for both
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Warang Citi has ten of its own beside 0 to 9, so check that your font has them before you choose them
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Poor support on devices is a different problem, so a missing font for Warang Citi does not show that a language is at risk
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Check that people can type both the capital and the small letters of Warang Citi with it
 * [Language](../linguistics/language.md): Warang Citi is a script, and Ho is the language. Ho is written in several scripts, so "supports Ho" does not say which one

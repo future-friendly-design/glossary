@@ -30,7 +30,7 @@ tags:
 
 ## Definition
 
-A symbol is an individual visual element that makes up a [script](script.md). A [mark](mark.md) is a kind of symbol that modifies or accompanies another symbol, changing how it is pronounced, what it means, or how it functions. The [script rules](script-rules.md) define how symbols can be combined and determine the layout and direction for any [language](../linguistics/language.md) that uses the script in its [writing system](writing-system.md).
+A symbol is an individual visual element that makes up a [script](script.md). A [mark](mark.md) is a kind of symbol that modifies or accompanies another symbol, changing how it is pronounced, what it means, or how it functions. A [digit](digit.md) is a symbol for a whole number from zero to nine. The [script rules](script-rules.md) define how symbols can be combined and determine the layout and direction for any [language](../linguistics/language.md) that uses the script in its [writing system](writing-system.md).
 
 The term symbol is used to describe the visual elements of any script in general, because each script has its own name for them.
 
@@ -105,9 +105,10 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (7)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (8)</summary>
 
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things, such as its quotation marks. If a language is missing, people who read and write it can propose its data
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Many scripts have digits of their own, and 0 to 9 are used with many scripts
 * [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md): the work that makes a product ready for other languages and places. Its code libraries can choose the right quotation marks for a language
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Two languages can share a script and still use its symbols differently
 * [Latin script](latin-script.md): shared by English and French, but they use different symbols for speech: “like this” and « like this »
@@ -149,9 +150,9 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <details>
 
-<summary>Backlinks: 97 pages that link to Symbol</summary>
+<summary>Backlinks: 98 pages that link to Symbol</summary>
 
-**Writing systems & script terms (41):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
+**Writing systems & script terms (42):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Digit](digit.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (6):** [Creole](../linguistics/creole.md) · [Endangered language](../linguistics/endangered-language.md) · [Glottolog](../linguistics/glottolog.md) · [ISO 639](../linguistics/iso-639.md) · [Language](../linguistics/language.md) · [SILICON](../linguistics/silicon.md)
 

@@ -189,9 +189,11 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Figure styles</summary>
+<summary>Backlinks: 11 pages that link to Figure styles</summary>
 
 **Typography (5):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Kerning](kerning.md) · [Small caps](small-caps.md)
+
+**Writing systems & script terms (1):** [Digit](../../language-terms/writing-systems-and-scripts/digit.md)
 
 **Font terms (4):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
