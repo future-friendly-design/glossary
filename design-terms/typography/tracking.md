@@ -41,7 +41,7 @@ In [typography](../../terms/typography.md), tracking is the adjustment of the sp
 
 The change can make text wider or tighter.<sup>2</sup> A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter. Tracking is not [kerning](kerning.md), which changes the space between one pair of [glyphs](../../programming-terms/fonts/glyph.md), the shapes in a [font](../../programming-terms/fonts/font.md).<sup>3</sup>
 
-For example, take the word SETTINGS on a button. With a little tracking, every gap opens by the same amount, a little like `S E T T I N G S`, but with smaller gaps. This helps capitals, which are designed to sit beside lowercase letters and can look tight together.<sup>4</sup>
+For example, take the word SETTINGS on a button. With a little tracking, every gap opens by the same amount, a little like S E T T I N G S, but with smaller gaps. This helps capitals, which are designed to sit beside lowercase letters and can look tight together.<sup>4</sup>
 
 Figma<sup>5</sup> and [CSS](../../programming-terms/css.md), the code that styles web pages,<sup>6</sup> call this setting [letter spacing](letter-spacing.md). Letter spacing is also the name for the space that a font has before anybody changes it.<sup>7</sup>
 

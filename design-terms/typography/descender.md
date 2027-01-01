@@ -40,7 +40,7 @@ tags:
 
 In [typography](../../terms/typography.md), a descender is the part of a [glyph](../../programming-terms/fonts/glyph.md) that drops below the baseline, which is the invisible line that symbols such as x sit on.<sup>1</sup> A glyph is a shape in a [font](../../programming-terms/fonts/font.md), such as the shape of the letter p.
 
-Look at the word `page`. The `a` and the `e` sit on the [baseline](baseline.md). The `p` and the `g` each have a tail that hangs lower. The part of the tail below the baseline is the descender.
+Look at the word "page". The "a" and the "e" sit on the [baseline](baseline.md). The "p" and the "g" each have a tail that hangs lower. The part of the tail below the baseline is the descender.
 
 In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French, the lowercase letters g, j, p, q and y are the most common ones with descenders.<sup>2</sup> In italic styles, the letter f often has one too.<sup>3</sup>
 
@@ -58,11 +58,11 @@ A descender is easy to mix up with the [descent](../../programming-terms/fonts/a
 
 If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the padding in [components](../component.md), such as buttons, and to vertical trim. They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
 
-Put the word `page` in a button, and `HELLO` in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the `p` and the `g` hang below. The padding is the same number in both buttons, and it looks tighter under `page`. Without a trim, both boxes keep room for descenders, so there is more space under both words, and still less under `page` than under `HELLO`. We tested this in Chrome in December 2026. So look at both words before you choose the padding.
+Put the word "page" in a button, and HELLO in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the "p" and the "g" hang below. The padding is the same number in both buttons, and it looks tighter under "page". Without a trim, both boxes keep room for descenders, so there is more space under both words, and still less under "page" than under HELLO. We tested this in Chrome in December 2026. So look at both words before you choose the padding.
 
 In a paragraph, the tails of letters such as p and g reach towards the next line, and the line height keeps them apart from it. If you change to a [typeface](../../programming-terms/fonts/typeface.md) with longer descenders, they can touch the ascenders below them. Then the line height is too tight,<sup>12</sup> and your team raises it in the [text style](../design-systems/text-style.md), so the cards and rows that hold this text may need to grow.
 
-A new language can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type `page` above `ÀÉÀÉ` to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too. A higher value for Arabic does not have to change the other languages. The page on line height says where to save it.
+A new language can also use up the space between the lines. In French, a capital can carry an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), which reaches up towards the line above, so type "page" above ÀÉÀÉ to test it. In the Arabic script, the descenders themselves can reach further down, so test the line height with real Arabic text too. A higher value for Arabic does not have to change the other languages. The page on line height says where to save it.
 
 ***
 
@@ -92,7 +92,7 @@ A new language can also use up the space between the lines. In French, a capital
 <summary>To add a language: what changes below the line? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its descenders tend to reach further from the baseline than Latin ones, so the line height may have to go up
-* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test `page` above `ÀÉÀÉ`
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as the accent on É. A descender can touch an accent on a capital in the next line, so test "page" above ÀÉÀÉ
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese. They have no descenders, but the bottom edge of the square they are designed in is usually a little lower than the line that Latin letters sit on. So look at both scripts side by side
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. It decides which letters and accents meet between two lines, so test the line height with real text in each language
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): g, j, p, q and y are the most common letters with descenders

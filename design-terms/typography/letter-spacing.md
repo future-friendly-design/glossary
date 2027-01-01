@@ -46,7 +46,7 @@ tags:
 
 In [typography](../../terms/typography.md), letter spacing is the space between the characters in a piece of text.<sup>1</sup> A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter.
 
-For example, in some [fonts](../../programming-terms/fonts/font.md), too little space can make the word `turn` look like `tum`.<sup>2</sup>
+For example, in some [fonts](../../programming-terms/fonts/font.md), too little space can make the word "turn" look like "tum".<sup>2</sup>
 
 Letter spacing affects [legibility](legibility.md), how easily a reader can recognise characters. In a study, letters closer together than normal made words slower to recognise.<sup>3</sup> In other studies, a little more space helped skilled adult readers with single words,<sup>4</sup> but not reliably with whole stories.<sup>5</sup>
 
