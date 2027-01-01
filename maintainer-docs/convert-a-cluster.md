@@ -10,7 +10,7 @@ When you are also rewriting the text above it, finish and check that first, beca
 ## Before you start
 
 - A cluster is one section of `SUMMARY.md`. Check that no open pull request edits the same pages.
-- **The text on the Writing systems & scripts pages is Sam's own writing.** Agents add only the part below the `***`.
+- **The text on the Writing systems & scripts pages is Sam's own writing.** Agents add only the part below the `***`. They may also put a link on a word that already stands above it, with no word changed (Sam, 2027-01-01: "of course! Always").
 - **A fact above the `***` that a primary source shows to be wrong** may be corrected on any page, in a pull request of its own with the old words, the new words and the source. Look for the old words in the source too: when it also supports them, ask, and do not change them. Tell Sam afterwards.
 - Work in your own worktree, on a new branch from the newest `origin/main`. Run every command from its root.
 - The scripts need the packages in `scripts/requirements.txt`. [CONTRIBUTING.md, "Check your work"](../CONTRIBUTING.md#check-your-work) has the two lines to run.

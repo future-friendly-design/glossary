@@ -57,4 +57,4 @@ What does not carry over is in the Definition, in the last column of Members, an
 | State | Settled |
 | Last changed | 2026-07-07: the first version, made from the template for one script |
 | Older shape | None. Both pages match, and both have the References layout |
-| Before you edit | The text on these pages is Sam's own writing. Agents add only the part below the `***`. They may correct a fact that a primary source shows to be wrong, with the source, and tell her afterwards. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start). Suggest any other change to her |
+| Before you edit | The text on these pages is Sam's own writing. Agents add only the part below the `***`. They may link a word that already stands above it, and correct a fact that a primary source shows to be wrong, with the source, and tell her about the fact afterwards. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start). Suggest any other change to her |

@@ -3,7 +3,7 @@
 The parts that are the same for every kind of entry.
 The template for each kind says which sections it has and in what order; [the list is in the README](README.md).
 
-On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
+On the pages in Writing systems & scripts, the text above the `***` is Sam's own writing, and agents add only the part below it. They may also link a word that already stands there. The full rule is in [How to convert a cluster, "Before you start"](../convert-a-cluster.md#before-you-start).
 
 ## Two principles for the whole page
 
