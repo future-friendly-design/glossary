@@ -198,6 +198,7 @@
 ## Programming Terms
 
 * [CSS](programming-terms/css.md)
+* [Script (programming)](programming-terms/script-programming.md)
 * [Font terms](programming-terms/fonts/README.md)
   * [Ascent and descent](programming-terms/fonts/ascent-and-descent.md)
   * [Fallback font](programming-terms/fonts/fallback-font.md)

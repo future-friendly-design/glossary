@@ -184,7 +184,7 @@ When you set up your own brands, try this.
 
 <details>
 
-<summary>Backlinks: 40 pages that link to Brand</summary>
+<summary>Backlinks: 41 pages that link to Brand</summary>
 
 **Design tokens (15):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
@@ -192,7 +192,7 @@ When you set up your own brands, try this.
 
 **Design systems (11):** [Accessibility](../design-systems/accessibility.md) · [Breaking change](../breaking-change.md) · [Component](../component.md) · [Design system](../design-system.md) · [Extended collection](../design-systems/extended-collection.md) · [Figma variable](../figma-variable.md) · [Platform](../design-systems/platform.md) · [Source of truth](../source-of-truth.md) · [Style](../design-systems/style.md) · [Theme](../theme.md) · [Variable collection](../design-systems/variable-collection.md)
 
-**Programming Terms (1):** [CSS](../../programming-terms/css.md)
+**Programming Terms (2):** [CSS](../../programming-terms/css.md) · [Script (programming)](../../programming-terms/script-programming.md)
 
 **Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

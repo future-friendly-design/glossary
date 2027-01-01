@@ -12,7 +12,7 @@ If there is a term you would like to see added, head to the [contributing page](
 
 #### Design systems and what they are made of
 
-Design system is the parent of every term in this section except CSS, the code that styles web pages. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
+Design system is the parent of every term in this section except CSS, the code that styles web pages, and Script (programming), a set of instructions that a computer follows. Components are one of the systems inside it, and design tokens, another one, have [a section of their own](../design-tokens/).
 
 [**Design system**](../design-system.md)
 
@@ -149,6 +149,10 @@ Handoff is when a design goes from the people who designed it to the people who 
 [**CSS**](../../programming-terms/css.md)
 
 CSS, short for Cascading Style Sheets, is the code that styles web pages, such as their colours, text, spacing and layout.
+
+[**Script (programming)**](../../programming-terms/script-programming.md)
+
+In programming, a script is a set of written instructions that a computer follows to do a task, such as turning a file of design tokens into CSS.
 
 [**Versioning**](versioning.md)
 
