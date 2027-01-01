@@ -83,7 +83,7 @@ This is a plan to start from:
 
 **Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so a reader can take one for the other. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
 
-Then the designer looks at the finished page. In the spaced heading, the gaps are even. If "ffi" is still one shape, the developer looks for a line that asks for `liga`, and takes it out. In the code, `!` and `=` are two signs. In an Arabic word such as سلام, ل and ا are still one shape. This look does not show letter spacing in Arabic, because Chrome and Firefox added none in our test. So the developer checks in the code that Arabic text has no letter spacing.
+Then the designer looks at the finished page. In the spaced heading, the gaps are even. If "ffi" is still one shape, the developer looks for a line that asks for `liga`, and takes it out. In the heading that had a curve between two letters, the curve is gone. In the code, `!` and `=` are two signs. In an Arabic word such as سلام, ل and ا are still one shape. This look does not show letter spacing in Arabic, because Chrome and Firefox added none in our test. So the developer checks in the code that Arabic text has no letter spacing.
 
 ### Common mistake
 
@@ -107,7 +107,7 @@ Then the designer looks at the finished page. In the spaced heading, the gaps ar
 3. Under "Tester", select the text, and type The act in its place. The "T" and the "h" are one shape already.
 4. Select the button beside `dlig`, and a curve connects the "c" and the "t". Then select the button beside `liga` twice, so that it says "Off", and the "T" and the "h" come apart.
 
-Test your own font file in the same way. If the text looks the same with a button on "On" and on "Off", while all the other buttons say "Default", the font has nothing for that feature in your text.
+Test your own font file in the same way. The first click on a button gives "On", the second "Off", and the third "Default" again. If the text looks the same with a button on "On" and on "Off", while all the other buttons say "Default", the font has nothing for that feature in your text.
 
 ***
 

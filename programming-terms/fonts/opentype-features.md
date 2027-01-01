@@ -104,7 +104,7 @@ If a feature works in Figma and not on the website, there are three usual causes
 3. Under "Tester", select the text, and type The Settings 1867 in its place.
 4. Select the button beside `smcp`. The lowercase letters become small capitals. Each button is one feature of the font. Select the one beside `lnum` too, and the digits become equally tall.
 
-Test your own font file in the same way. If the text looks the same with a button on "On" and on "Off", while all the other buttons say "Default", the font has nothing for that feature in your text.
+Test your own font file in the same way. The first click on a button gives "On", the second "Off", and the third "Default" again. If the text looks the same with a button on "On" and on "Off", while all the other buttons say "Default", the font has nothing for that feature in your text.
 
 ### Common mistake
 

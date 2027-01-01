@@ -99,7 +99,7 @@ A weight that a designer sets with the slider in Figma, a design tool, reaches y
 1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
 2. Drag `Inter-VariableFont_opsz,wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
 3. Under "Variable", find the row `wght`. The numbers 100 and 900 are its lightest and its heaviest weight.
-4. In the box at the end of the row, type 500, then 550, then 600. The text gets a little heavier each time. You can also move the slider.
+4. Double-click the number in the box at the end of the row, and type 500 in its place. Do the same with 550, and then with 600. The text gets a little heavier each time. You can also move the slider.
 
 Test your own font file in the same way. If there is no slider, that file is not a variable font. Its family can still have one, in another file.
 
