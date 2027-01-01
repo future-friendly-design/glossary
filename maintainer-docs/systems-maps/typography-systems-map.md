@@ -105,7 +105,8 @@ On nearly every page the change starts in one of two places, and this is what ma
 | [Line height](../../design-terms/typography/line-height.md) | Text setting | How much room each line gets |
 | [Leading](../../design-terms/typography/leading.md) | A word for a text setting | One word, two amounts > the design and the code differ |
 | [Vertical trim](../../design-terms/typography/vertical-trim.md) | Text setting | Cuts the box to the letters > now the font sets the height of the button |
-| [Measure](../../design-terms/typography/measure.md) | Text setting | Characters in a line > the width has to follow the typeface and the script |
+| [Line length](../../design-terms/typography/line-length.md) | Text setting | Characters in a line > the maximum width has to follow the typeface and the script |
+| [Measure](../../design-terms/typography/measure.md) | A word for a text setting | A number of characters in a guideline > somebody turns it into a width |
 | [Small caps](../../design-terms/typography/small-caps.md) | Typeface's design | Asked for but not in the font > the browser fakes them, and nobody is told |
 | [Figure styles](../../design-terms/typography/figure-styles.md) | Typeface's design | Digits of different widths > prices do not line up |
 | [Script typeface](../../design-terms/typography/script-typeface.md) | Typeface's design | The handwriting look covers few scripts > the next language loses it |
@@ -341,7 +342,7 @@ The other pages may still say the connection from their own side; see [the READM
 | The number in the font file | [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) | Ascender, Descender: last paragraph |
 | Telling one character from another; slashed zero | [Legibility](../../design-terms/typography/legibility.md) | Figure styles: link |
 | Moving through a paragraph; WCAG 1.4.12 as a whole | [Readability](../../design-terms/typography/readability.md) | Tracking, Line height: their own value only |
-| Characters in a line; `ch` | [Measure](../../design-terms/typography/measure.md) | Readability: one row |
+| Characters in a line; the maximum width; `ch` | [Line length](../../design-terms/typography/line-length.md) | Readability: one row. Measure: the word, and the ruler sentence |
 | Capitals that blend in; faked small caps | [Small caps](../../design-terms/typography/small-caps.md) | [Faux bold](../../programming-terms/fonts/faux-bold.md): the same idea for weight |
 | Digits that line up | [Figure styles](../../design-terms/typography/figure-styles.md) | [OpenType features](../../programming-terms/fonts/opentype-features.md): one row |
 | A brand's handwriting style in another script | [Script typeface](../../design-terms/typography/script-typeface.md) | Legibility: labels and fields |

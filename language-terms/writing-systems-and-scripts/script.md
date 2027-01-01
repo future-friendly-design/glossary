@@ -18,6 +18,7 @@ related:
   - font-coverage
   - writing-system
   - script-typeface
+  - script-programming
 child_of: writing-system
 status: voice-passed
 updated: 2026-06-18T00:00:00.000Z
@@ -32,6 +33,7 @@ further_reading:
     type: resource
 contrasts_with:
   - script-typeface
+  - script-programming
 license: CC-BY-4.0
 tags:
   - writing-systems-scripts
@@ -40,7 +42,7 @@ tags:
 # Script
 
 {% hint style="info" %}
-This is the writing-systems sense of "script." For the type-design classification, see [Script (typeface)](../../design-terms/typography/script-typeface.md); the computing sense (a program) is out of scope in this glossary. A script applied to one [language](../linguistics/language.md) with its spelling and punctuation rules is a [writing system](writing-system.md).
+This is the writing-systems sense of "script." For the type-design classification, see [Script (typeface)](../../design-terms/typography/script-typeface.md); for the computing sense (a program), see [Script (programming)](../../programming-terms/script-programming.md). A script applied to one [language](../linguistics/language.md) with its spelling and punctuation rules is a [writing system](writing-system.md).
 {% endhint %}
 
 ## Definition
@@ -169,17 +171,19 @@ When the new language uses a different script, the scope of work is larger. The 
 
 <details>
 
-<summary>Backlinks: 129 pages that link to Script</summary>
+<summary>Backlinks: 131 pages that link to Script</summary>
 
 **Writing systems & script terms (54):** [Abjad](abjad.md) · [Abugida](abugida.md) · [Alphabet](alphabet.md) · [Alphasyllabary](alphasyllabary.md) · [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Conjunct](conjunct.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Left-to-right](left-to-right.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Right-to-left](right-to-left.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Stacking script](stacking-script.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Tone mark](tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
 
 **Language & linguistic terms (10):** [Autonym](../linguistics/autonym.md) · [Endangered language](../linguistics/endangered-language.md) · [Ethnologue](../linguistics/ethnologue.md) · [Glottolog](../linguistics/glottolog.md) · [ISO 639](../linguistics/iso-639.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [Macrolanguage](../linguistics/macrolanguage.md) · [Sign language](../linguistics/sign-language.md) · [SILICON](../linguistics/silicon.md)
 
-**Typography (16):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
+**Typography (17):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Line length](../../design-terms/typography/line-length.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 
 **Design tokens (1):** [Emphasis](../../design-terms/design-tokens/emphasis.md)
 
 **Design systems (2):** [Design system](../../design-terms/design-system.md) · [Text style](../../design-terms/design-systems/text-style.md)
+
+**Programming Terms (1):** [Script (programming)](../../programming-terms/script-programming.md)
 
 **Font terms (17):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable font](../../programming-terms/fonts/variable-font.md)
 

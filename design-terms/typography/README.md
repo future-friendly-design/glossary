@@ -70,7 +70,7 @@ In typography, letter spacing is the space between the characters in a piece of 
 
 #### Space between lines, and how long a line runs
 
-Line height is how much space each line takes up, including the text. Leading is an older word, and it can mean only the extra space between the lines. Vertical trim removes the extra space above and below the text in a text box. Measure is the length of the line.
+Line height is how much space each line takes up, including the text. Leading is an older word, and it can mean only the extra space between the lines. Vertical trim removes the extra space above and below the text in a text box. Line length is how far a line runs from one end to the other. Measure is the typographer's word for it.
 
 [**Leading**](leading.md)
 
@@ -83,6 +83,10 @@ In typography, line height is how much space each line of text takes up, includi
 [**Vertical trim**](vertical-trim.md)
 
 In typography, vertical trim is the setting that removes the extra space above and below the text in a text box, so the box ends at chosen edges, such as the cap height at the top and the baseline at the bottom.
+
+[**Line length**](line-length.md)
+
+In typography, line length is the distance from one end of a line of text to the other, usually counted in characters.
 
 [**Measure**](measure.md)
 
@@ -106,7 +110,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with something else. A script typeface looks like handwriting, and a script is also a set of symbols used to write one or more languages.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with two other things. A script typeface looks like handwriting, and a script is also a set of symbols used to write one or more languages. In programming, a [script](../../programming-terms/script-programming.md) is a set of instructions that a computer follows.
 
 [**Small caps**](small-caps.md)
 

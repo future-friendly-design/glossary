@@ -11,7 +11,7 @@ summary: In typography, line height is how much space each line of text takes up
 tool_names:
   figma: Line height
   css: line-height
-related: [leading, vertical-trim, measure, typography, ascent-and-descent, design-token]
+related: [leading, vertical-trim, line-length, typography, ascent-and-descent, design-token]
 status: voice-passed
 updated: 2027-01-01
 contributors: [sam-gordashko]
@@ -59,7 +59,7 @@ Line height is also connected to:
 | Other scripts | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters tend to reach further than Latin ones.<sup>10</sup> In 16px Noto Sans Arabic, our test words fit at `1.5`, or `2` with vowel marks, which most Arabic text leaves out.<sup>11</sup> |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font has its own [ascenders](ascender.md) and [descenders](descender.md), and stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md), so a new one may not fit the old value. At 20px, `1.5` fits our Thai words in Noto Sans Thai, but not in Noto Sans Thai Looped.<sup>12</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, with other text spacing (Level AA).<sup>13</sup> |
-| [Measure](measure.md), the length of a line | Longer lines usually need more space between them,<sup>14</sup> so check the line height when a column gets wider. |
+| [Line length](line-length.md), how far a line runs | Longer lines usually need more space between them,<sup>14</sup> so check the line height when a column gets wider. |
 
 ### Do and don't
 
@@ -187,16 +187,16 @@ If another way suits your team, use it.
 <summary>To space text well: which other spacing words will you meet? (3)</summary>
 
 * [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
-* [Measure](measure.md): how long a line runs, and longer lines usually need more space between them
+* [Line length](line-length.md): how long a line runs, and longer lines usually need more space between them
 * [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 
 </details>
 
 <details>
 
-<summary>Backlinks: 58 pages that link to Line height</summary>
+<summary>Backlinks: 59 pages that link to Line height</summary>
 
-**Typography (10):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+**Typography (11):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Line length](line-length.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 

@@ -212,7 +212,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Language & linguistic terms (2):** [L1 speakers (first language)](../linguistics/l1-speakers.md) · [Language](../linguistics/language.md)
 
-**Typography (9):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+**Typography (9):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line height](../../design-terms/typography/line-height.md) · [Line length](../../design-terms/typography/line-length.md) · [Readability](../../design-terms/typography/readability.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 **Font terms (6):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

@@ -93,7 +93,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 * [Kerning](../design-terms/typography/kerning.md): changes the space between specific glyphs. For upright symbols, such as Japanese ones, a font keeps any kerning for columns in a separate feature, so good spacing in a horizontal line does not tell you how a column will look
 * [Leading](../design-terms/typography/leading.md): an older word for line height. Some people mean the whole step from one column to the next, and some mean only the empty space between them, so ask which one a number stands for
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. In vertical text each line is a column, so a larger value moves the columns further apart and does not make them taller. Check a value chosen for horizontal lines again
-* [Measure](../design-terms/typography/measure.md): the length of a line, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so do not reuse the horizontal number
+* [Line length](../design-terms/typography/line-length.md): how far a line runs, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so do not reuse the horizontal number
 
 </details>
 
@@ -113,7 +113,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 
 **Writing systems & script terms (10):** [CJK](../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../language-terms/writing-systems-and-scripts/hangul.md) · [Hiragana script](../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../language-terms/writing-systems-and-scripts/katakana.md) · [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md)
 
-**Typography (4):** [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Line height](../design-terms/typography/line-height.md) · [Measure](../design-terms/typography/measure.md)
+**Typography (4):** [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md)
 
 **Font terms (1):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md)
 
