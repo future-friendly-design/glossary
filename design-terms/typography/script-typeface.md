@@ -16,7 +16,7 @@ related:
   - font
   - script
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,15 +53,15 @@ In the Latin script, connected letters are a sign of handwriting, because printe
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), a script typeface is part of typography, and is related to your [brand](../design-tokens/brand.md) and the languages your product supports. It matters because it can make a heading feel like a wedding invitation, and that feeling does not come along by itself into Arabic or Hindi. So your team has to decide which text gets a script typeface, and which typeface brings the same feeling in each language you support. Then people can feel welcome in every language, and not only in English.
+If we zoom out to look at a [design system](../design-system.md), a script typeface is part of typography, and is related to your [brand](../design-tokens/brand.md) and the languages your product supports. It matters because it can make a heading feel like a wedding invitation, and that feeling does not come along by itself into Arabic or Hindi. One typeface may not work for all your languages, so the typeface may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text gets a script typeface, and which typeface brings the same feeling in each language you support. Then people can feel welcome in every language.
 
 Pacifico is a [font](../../programming-terms/fonts/font.md) that looks like handwriting, and it covers the Latin and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) scripts.<sup>9</sup> Say your team uses it for headings, and `Welcome` looks as if somebody wrote it with a brush. Then the heading is translated into Arabic and Hindi. Pacifico has no shapes for مرحبا or नमस्ते, so the browser goes on to another font,<sup>10</sup> called a [fallback font](../../programming-terms/fonts/fallback-font.md). In our test, both words appeared in a plain font from the computer.<sup>11</sup> The words are there, and the feeling is gone.
 
-Another font with connected letters may not bring that feeling back, because printed Arabic letters normally connect. So for each new script, ask a designer who reads it which typeface carries the same feeling. It may not look like handwriting at all. Then a developer loads that font and names it in the code, so that the browser does not have to pick one.
+An Arabic font with connected letters may not bring that feeling back, because printed Arabic letters normally connect. So for each new script, ask a designer who reads it which typeface carries the same feeling. It may not look like handwriting at all. Then a developer loads that font. The typeface now changes with the language. That is a signal that your tokens may need a language theme, which can switch it in the code and in Figma. Without tokens, a designer makes a [text style](../design-systems/text-style.md) for each script, and a developer sets its font in code.
 
 Keep a script typeface for text that sets a mood, such as a heading. Choose a plainer one for labels, form fields and passwords, because people have to read those exactly.
 
-People can misunderstand the word "script" when you talk about this. So in your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A [design token](../design-token.md) called `script` can be read both ways, so choose a name that says what the text is for, such as `display-expressive`. That name can stay the same when a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language, gives it another typeface in Arabic.
+In your guidelines, write "script typeface" in full, and keep "script" for the symbols a language is written with. A token called `script` can be read both ways, so choose a name that says what the text is for, such as `display-expressive`.
 
 ***
 
@@ -91,13 +91,14 @@ People can misunderstand the word "script" when you talk about this. So in your 
 
 <details>
 
-<summary>To use one for a brand: where does it work, and where does it not? (7)</summary>
+<summary>To use one for a brand: where does it work, and where does it not? (8)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand uses a handwriting style, choose again for each new script
 * [Design system](../design-system.md): when it adds a script that the handwriting font does not cover, headings in that script lose the look, so choose a typeface for it too
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that is used when yours has no shape for a character. It can replace a handwriting font with a plain one, and nothing looks broken
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Check which languages a handwriting font can show before a brand depends on it
 * [Legibility](legibility.md): how easily a reader can tell characters apart. Handwriting styles are usually less legible, so use another typeface for labels and passwords
+* [Text style](../design-systems/text-style.md): saves the typeface and the other settings of a text together. Without tokens, a language with another typeface needs a text style of its own
 * [Theme](../theme.md): the styling decisions for one context, such as a language. Under one token name, it can hold a typeface with the same feeling for each language
 * [Tracking](tracking.md): an even change to the space between characters. When the letters of a handwriting style connect, tracking can pull them apart, so keep it at zero
 

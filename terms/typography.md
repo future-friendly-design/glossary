@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -47,17 +47,17 @@ Typography works with type, which is a set of ready-made shapes that can be used
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-terms/design-system.md), typography is part of every [component](../design-terms/component.md) that holds text, and is related to the [languages](../language-terms/linguistics/language.md) you support and the code that shows the text. It matters because it helps decide how easily people can read your product. So your team has to decide which choices about text to make once, for every screen, such as which [text styles](../design-terms/design-systems/text-style.md) the product has, and which ones to make again for another language, such as the line height. Then the same kind of text looks the same on every page, and people can read it in each language.
+If we zoom out to look at a [design system](../design-terms/design-system.md), typography is part of every [component](../design-terms/component.md) that holds text, and is related to the [languages](../language-terms/linguistics/language.md) you support and the code that shows the text. It matters because it helps decide how easily people can read your product. One setting may not suit every language, so a setting such as the typeface or the line height may need to live in the language [theme](../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide which [text styles](../design-terms/design-systems/text-style.md) the product has, and which of their settings need another value in another language. Then the same kind of text looks the same on every page, and people can read it in each language.
 
 Open almost any screen of a product and a lot of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them.
 
 In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text [style](../design-terms/design-systems/style.md) is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
 
-Those decisions are made once and then used on every screen, which is why they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design.
+Those decisions are used on every screen, so they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design.
 
 But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
 
-Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up, and the buttons and rows that hold the text may need to grow. That is a signal: line height may need to live in the part of your [design tokens](../design-terms/design-token.md) that changes with the active language, the language [theme](../design-terms/theme.md#when-one-setting-does-not-suit-every-language). Then the theme gives Vietnamese another value in the code. In Figma, a typed percentage does not switch, so Vietnamese needs another text style.
+Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So the line height goes up for Vietnamese, and the buttons and rows that hold the text may need to grow. That is a signal that your tokens may need a language theme, which gives Vietnamese another value in the code. In Figma, a line height typed as a percentage ignores the theme, so Vietnamese needs a second text style. A team without tokens makes that style too, and sets the value in code.
 
 ***
 

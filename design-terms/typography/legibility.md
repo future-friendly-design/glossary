@@ -13,7 +13,7 @@ related:
   - symbol
   - typography
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,13 +48,13 @@ Legibility is a different question from [readability](readability.md), which is 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), legibility is part of typography, and is related to your typefaces and to the [components](../component.md) that hold functional text, such as buttons and form fields. It matters because a typeface that suits a large heading can make two characters look alike in a small label. So your team has to decide which typeface each kind of text gets, and test it at the smallest size that the text will have. Then people can read a password or a booking reference, and type it somewhere else without a mistake.
+If we zoom out to look at a [design system](../design-system.md), legibility is part of typography, and is related to your typefaces, to the languages you support, and to the [components](../component.md) that hold functional text, such as buttons and form fields. It matters because a typeface that suits a large heading can make two characters look alike in a small label. One typeface may not work for all your languages, so the typeface may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which typeface each kind of text gets, in each language, and test it at the smallest size that the text will have. Then people can read a password or a booking reference, and type it somewhere else without a mistake.
 
 Think of the last time you copied a parcel number from a screen and had to guess whether one shape was a letter or a digit. That is a legibility problem.
 
 Not all text needs the same care. Decorative fonts and big sizes of fonts don't have to be so particular. But when you're getting into instructions, reports, paragraphs, medical text, buttons and other functional text, we really want to make sure that we can see. We want that text to be easy to see, easy to read, and easy to distinguish between all the different glyphs and characters that are in there.
 
-So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields.
+So the job of the text decides which typeface can do it. A handwritten display font can be really okay for the welcome screen of an app. But we definitely don't want that on a label, or where somebody is entering a password. When a [brand](../design-tokens/brand.md) changes to a [typeface that looks like handwriting](script-typeface.md), the design system needs a second typeface for its labels and form fields. A language can need its own typeface too. The font Poppins has no ễ for Vietnamese, so a browser takes it from another font. That is a signal that your tokens may need a language theme.
 
 Sometimes the font can help. Maybe you want all of your zeros to have a line through them, so it's easier to tell 0 from an o. Some fonts hold such a zero. The steps are under "When two characters look alike".
 
@@ -72,7 +72,7 @@ Set the string in the real font, at the smallest size your text will appear. We 
 
 In the second line, `esa` and `eco` show whether small round letters still look different. In the last line, compare the "rn" in "turn" with the "m" in "tum". The groups do not have to be real words.
 
-Test real names too, such as Illia and Nguyễn. The font Poppins has no ễ, so a browser takes it from another font. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
+Test real names too, such as Illia and Nguyễn, because a font can lack a letter. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
 
 Other scripts have other shapes that are easy to confuse. In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), many letters share one base form and are told apart by the number and position of their dots.<sup>16</sup> Beh ب has a single dot below the shared shape. Teh ت has two dots above it,<sup>17</sup> so the dots must stay clear when the text is small.
 
@@ -80,7 +80,7 @@ Write a test string for each script in your product, with somebody who reads it.
 
 #### When two characters look alike
 
-**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there. That is a signal: letter spacing may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language. The page on letter spacing says what to do in Figma.
+**If r and n look like an m,** a little more letter spacing can keep them apart. Letter spacing can break words whose symbols connect, as in Arabic and Hindi, so do not add it there.
 
 **If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
 
@@ -132,10 +132,11 @@ When the typeface changes, start again.
 
 <details>
 
-<summary>To test it in every script: which shapes are easy to mix up? (7)</summary>
+<summary>To test it in every script: which shapes are easy to mix up? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show all the Cyrillic letters that look alike
+* [Design token](../design-token.md): a named design decision that tools and code share. The token for a typeface can hold another one for a language, so test the text of that language in its own typeface
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A new language can bring another script, and then the old test string does not test its text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters is not a test of another script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test

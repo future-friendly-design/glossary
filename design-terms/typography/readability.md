@@ -13,7 +13,7 @@ related:
   - tracking
   - typography
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,9 +56,9 @@ The word also has a second meaning, used in writing and content work. There, rea
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), readability is part of typography, and is related to your [text styles](../design-systems/text-style.md) and to the [components](../component.md) that hold longer text, such as a card or a dialog. It matters because several settings work together, so a change to one of them can make a page tiring to read, even when every [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) is clear. So your team has to decide which size, line height and line length belong together for each kind of text, and check all three when the [typeface](../../programming-terms/fonts/typeface.md) changes or the product adds a [language](../../language-terms/linguistics/language.md). Then people can read a long page in comfort.
+If we zoom out to look at a [design system](../design-system.md), readability is part of typography, and is related to your [text styles](../design-systems/text-style.md), to the [components](../component.md) that hold longer text, such as a card, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because the size, the line height and the line length work together, so a change to one can make a page tiring to read, even when every [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) is clear. One line height may not suit every language, so it may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide these three settings for each kind of text, and check them again for a new [typeface](../../programming-terms/fonts/typeface.md) or language. Then people can read a long page in comfort.
 
-Say your help pages use Open Sans at `1rem` (16px), and your team changes the typeface to EB Garamond. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The lowercase letters are now shorter, and each line holds more characters, although nobody changed a setting. So the team raises the size to `1.25rem` (20px). A line then holds about as many characters as before, and the letters are almost as tall. The line height is saved as 1.5 times the font size, so it grows from 24 to 30 pixels, and the page gets longer.<sup>10</sup> One new typeface, and three settings to look at.
+Say your help pages use Open Sans at `1rem` (16px), and your team changes the typeface to EB Garamond. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The lowercase letters are now shorter, and each line holds more characters, although the size is still `1rem`. So the team raises the size to `1.25rem` (20px). A line then holds about as many characters as before, and the letters are almost as tall. The line height is saved as 1.5 times the font size, so it grows from 24 to 30 pixels, and the page gets longer.<sup>10</sup> One new typeface, and three settings to look at.
 
 These are the parts to look at:
 
@@ -66,11 +66,11 @@ These are the parts to look at:
 | --- | --- |
 | [Measure](measure.md), the length of a line | When a column gets wider, its lines get longer. The text then may need a maximum width, or more space between its lines. |
 | [Line height](line-height.md) | When lines move closer together, the text can get harder to follow. When they move too far apart, they no longer look like a paragraph.<sup>11</sup> |
-| Typeface | At the same font size, one typeface can look much bigger than another.<sup>12</sup> So when the typeface changes, the size, the line height and the measure have to be checked again. |
+| Typeface | At the same font size, one typeface can look much bigger than another,<sup>12</sup> so check all three settings when it changes. |
 | [Legibility](legibility.md) | Symbols that are hard to tell apart make the whole text harder to read. Better line spacing does not fix that. |
-| Languages and scripts | A new language can bring a new [script](../../language-terms/writing-systems-and-scripts/script.md), which is a set of symbols used to write one or more languages. The comfortable length of a line can change with it, and so can the space between lines. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>13</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>14</sup> |
+| Languages and scripts | A new language can bring a new [script](../../language-terms/writing-systems-and-scripts/script.md), which is a set of symbols used to write one or more languages. Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) characters are about twice as wide as others, so a line holds about half as many.<sup>13</sup> [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more space between lines, because its consonants and [marks](../../language-terms/writing-systems-and-scripts/mark.md) reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>14</sup> |
 | Accessibility | A box that holds text needs room to grow, because a reader can add space. |
-| Components and [design tokens](../design-token.md) | A token is a named design decision that tools and code share. When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. When a new language needs another value, that is a signal: the token may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. |
+| Components and design tokens | When these settings are saved as tokens, one change makes text easier or harder to read in every component that uses them. The line height may need a second value, for Thai. That is a signal that your tokens may need a language theme, which switches the value in the code. In Figma, a typed percentage ignores the theme, so Thai needs a second text style. A team without tokens makes that style too, and sets the value in code. |
 
 ### Do and don't
 
