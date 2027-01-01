@@ -5,7 +5,7 @@
 
 ### What we learned:
 Inline code is for what somebody types or reads as code, such as `1.5rem`, `line-height` or `fr-CA`.
-A word, a letter, a number or a mark that the reader is meant to see is plain text.
+A word or a letter that the reader is meant to see is plain text.
 Many pages had both in inline code, so the same look meant two things.
 
 **What Sam decided,** on 2027-01-01, about those two sentences:
@@ -18,6 +18,7 @@ So the quotation marks are decided too, with none around words in other scripts,
 
 **What Claude proposed:**
 
+- What else is plain: a number, a mark, text that is wrong on screen (Ã©), a word on a button, and ordinary text that somebody types into a field or a test.
 - Where else the quotation marks stay out: a table cell that holds only the sample, a letter with a mark, a name, words in capitals, and numbers.
 - A meaning goes in brackets after the word: "evlerim" ("my houses").
 - A punctuation mark has its name first: a question mark (?).

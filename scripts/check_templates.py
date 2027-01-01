@@ -119,15 +119,34 @@ LOOKS_LIKE_CODE = re.compile(r"""[{}<>;=\\]|&\#|://|["'] *[:,)]|["']\.|\w\(|\w\.
 def is_sample(string):
     """Whether it has a letter of a script other than Latin, or a mark, and does not look like code."""
     def foreign(c):
-        return unicodedata.category(c).startswith("M") or c.isalpha() and not unicodedata.name(c, "").startswith("LATIN ")
+        name = unicodedata.name(c, "")
+        # A letter such as ø or ł has its stroke in its name, and no separate mark
+        return unicodedata.category(c).startswith("M") or c.isalpha() and (not name.startswith("LATIN ") or " WITH " in name)
     return any(map(foreign, unicodedata.normalize("NFD", string))) and not LOOKS_LIKE_CODE.search(string)
+
+
+def text_blocks(body):
+    """The paragraphs, list items, table rows and headings, without the code blocks. Backticks pair only inside one of them."""
+    blocks, fence = [""], None
+    for line in body.split("\n"):
+        mark = re.match(r"[ \t]*(`{3,}(?=[^`]*$)|~{3,})(.*)", line)
+        if fence:  # it ends at a fence of the same kind that is at least as long, with nothing after it
+            if mark and mark[1].startswith(fence) and not mark[2].strip():
+                fence = None
+        elif mark:
+            fence = mark[1]
+            blocks.append("")
+        elif re.match(r"[ \t]*(?:$|[|>]|#{1,6}[ \t]|[*+-][ \t]|\d+[.)][ \t])", line):
+            blocks += [line, ""] if re.match(r"[ \t]*[|#]", line) else [line]
+        else:
+            blocks[-1] += "\n" + line
+    return blocks
 
 
 def samples(text):
     """The strings in inline code that a reader is probably meant to see, each once. Cited sources count, because our own tests and notes are there."""
     body = re.sub(r"\A---\n.*?\n---(?:\n|$)", "", text, flags=re.S)
-    body = re.sub(r"^[ \t]*(```|~~~).*?^[ \t]*\1[ \t]*$", "", body, flags=re.S | re.M)
-    found = (m[2].strip() for m in re.finditer(r"(?<!`)(`+)(?!`)(.*?)(?<!`)\1(?!`)", body, re.S))
+    found = (m[2].strip() for b in text_blocks(body) for m in re.finditer(r"(?<![`\\])(`+)(?!`)(.*?)(?<!`)\1(?!`)", b, re.S))
     return list(dict.fromkeys(s for s in found if is_sample(s)))
 
 

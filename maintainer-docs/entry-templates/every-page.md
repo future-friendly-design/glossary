@@ -79,10 +79,14 @@ A writer reads what they meant, so give the changed sentences to a fresh reader,
 Sam decided these three on 2027-01-01 ([record 0043](../../adr-decisions/0043-inline-code-is-for-code-and-samples-are-plain-text.md)):
 
 - **Inline code is for what somebody types or reads as code:** a value (`1.5rem`), a CSS property (`line-height`), a token or layer name (`button-neutral`), a language tag (`fr-CA`), a code point (`U+00E9`), a file name (`OFL.txt`).
-- **What the reader is meant to see is plain text:** a word, a letter, a number or a mark, also when it is wrong on screen (Ã©). A Canadian reads "colour", and the CSS property is `color`.
-- **An English sample word, or a single letter of one, has quotation marks in a sentence:** the "b" in "bold". Leave them out in a table cell that holds only the sample, and for another script (नमस्ते), a letter with a mark (é), a name (José), words in capitals and numbers.
+- **A word or a letter that the reader is meant to see is plain text.** A Canadian reads "colour", and the CSS property is `color`.
+- **An English sample word, or a single letter of one, has quotation marks in a sentence:** the "b" in "bold". A word in another script has none (नमस्ते).
 
-Claude proposes two more, and not for pages that Sam wrote, because they add words: a meaning goes in brackets after the word, "evlerim" ("my houses"), and a punctuation mark has its name first, a question mark (?).
+The rest is Claude's proposal:
+
+- Also plain: a number, a mark, text that is wrong on screen (Ã©), and ordinary text that somebody types into a field or a test. A word on a button too: "Save".
+- Also without quotation marks: a table cell that holds only the sample, a letter with a mark (é), a name (José), words in capitals, and numbers.
+- A meaning goes in brackets after the word, "evlerim" ("my houses"), and a punctuation mark has its name first, a question mark (?). Not on pages that Sam wrote, because these add words.
 
 GitBook's highlight is allowed where it helps (Sam), and is no rule. Today `check_safety.py` refuses its tag, `<mark>`.
 
@@ -158,7 +162,7 @@ Then compare the drawing with the sources, or with the systems map if there is o
 ## In your tools and code
 
 For somebody who has the tool open: where the setting is, and the lines to write. It comes straight after "Why it matters in design systems". The page to copy is [OpenType features](../../programming-terms/fonts/opentype-features.md#in-your-tools-and-code).
-Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). She was offered it for "only the pages with real tool settings", and she passed on the two checks at the end. The rest is Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
+Asked if other pages should get this heading too, Sam said: "Yes, where it helps" (2027-01-01). She was offered it for "only the pages with real tool settings", and the two checks at the end are ones that she relayed from another agent. The rest is Claude's proposal ([record 0042](../../adr-decisions/0042-settings-in-tools-and-code-have-their-own-section.md)).
 
 - **Only for a real list of settings.** A table of what something looks like, or the explanation of a picture, stays where it is. So does a setting that is one step of a plan or of the guidance.
 - **The Definition keeps the few words that a reader needs there,** with a link down to this section.

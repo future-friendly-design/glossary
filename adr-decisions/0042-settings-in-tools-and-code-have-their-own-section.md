@@ -13,7 +13,7 @@ Asked "May tests and tool tables move out of the Definition, under two headings 
 One heading was tried, on [OpenType features](../programming-terms/fonts/opentype-features.md).
 Then she was asked "Should other pages get the heading 'In your tools and code' too?", for "only the pages with real tool settings", and with the Typography pages after she has read them.
 She said: "Yes, where it helps".
-With it, she passed on two checks after a move: every term is still explained where it first appears, and the source numbers are in order.
+With it, she relayed two checks from another agent, for after a move: every term is still explained where it first appears, and the source numbers are in order.
 
 **What Claude proposed:**
 
