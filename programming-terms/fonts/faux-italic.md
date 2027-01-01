@@ -47,7 +47,7 @@ For example, here are an English word, in the [Latin script](../../language-term
 
 <figure><img src="../../.gitbook/assets/faux-italic-latin-cyrillic.png" alt="The words fan and тигр, three times each. Upright, then faux italic, where the same shapes lean to the right, then the real italic, where f, a, т, и and г have other shapes."><figcaption><p>Upright, faux italic and real italic, in Noto Serif. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-In the faux italic, the upright shapes lean over.<sup>3</sup> In the real italic, a type designer drew new shapes, usually closer to handwriting.<sup>4</sup> In Russian, the т of the real italic looks like an m. So slanting may not suit Cyrillic.<sup>5</sup>
+In the faux italic, the upright shapes lean over.<sup>3</sup> In the real italic, a type designer drew new shapes, usually closer to handwriting.<sup>4</sup> In Russian, the т of the real italic looks like an "m". So slanting may not suit Cyrillic.<sup>5</sup>
 
 "Faux" is French for false, and the same thing is called fake italic or synthetic oblique. An oblique is a style whose shapes are only slanted. A type designer can make a real oblique. When the browser slants the shapes, the result is a faux italic.
 
