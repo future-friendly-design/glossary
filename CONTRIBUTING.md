@@ -90,7 +90,7 @@ license: CC-BY-4.0
 **Two fields say how terms connect.** `related` says that two terms are connected; these say in what way. Both are optional, and an entry can be published without them.
 
 * `child_of` is the one term this one is nested under, because it is a kind of it, a part of it, or belongs under it. It is a single slug, not a list. The parent needs an entry of its own, so the four topic tags without one cannot be a parent yet. If two terms could be the parent, choose one and put the other in `related`.
-* `contrasts_with` lists terms that people easily mix up with this one, but that mean something different, or can. Leading is an older word for line height, and it can also mean only the extra space between lines. It goes both ways: when Line height lists Leading, Leading lists Line height. A name that always means the same goes in `aliases`, or in `related` when it has a page of its own. When two entries have the same name, such as Script and Script (typeface), each has a box under its title that says which meaning it is about and links the other; see [the shared template](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/entry-templates/every-page.md#pages-with-the-same-name).
+* `contrasts_with` lists terms that people easily mix up with this one, but that mean something different, or can. Leading is an older word for line height, and it can also mean only the extra space between lines. It goes both ways: when Line height lists Leading, Leading lists Line height. A name that always means the same goes in `aliases`, or in `related` when it has a page of its own (proposed). When two entries have the same name, such as Script and Script (typeface), each has a box under its title that says which meaning it is about and links the other (proposed); see [the shared template](https://github.com/future-friendly-design/glossary/blob/main/maintainer-docs/entry-templates/every-page.md#pages-with-the-same-name).
 
 Put the parent and the contrasted terms in `related` as well.
 
@@ -125,8 +125,8 @@ The pitfall practitioners actually hit.
 
 ### In practice          (deep entries only)
 What this means for the reader's work: connections to design tools, design tokens,
-accessibility, and language or script support. Link a source that shows it, not just
-tells it.
+accessibility, and language or script support. Somebody could do each point tomorrow, from
+its own words or a link in them (proposed). Link a source that shows it, not just tells it.
 
 ***
 
