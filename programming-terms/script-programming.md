@@ -48,7 +48,7 @@ This page is about "script" in programming: a set of instructions that a compute
 
 In programming, a script is a set of written instructions that a computer follows to do a task, such as turning a file of design tokens into CSS.<sup>1</sup> [Design tokens](../design-terms/design-token.md) are design decisions saved under a name, and [CSS](css.md) is the code that styles web pages.
 
-For example, this script renames layers in Figma. It is part of a plugin, a tool that somebody adds to Figma. In every layer that you have selected, it looks for "btn" in the name, and writes "button" in its place:
+For example, this script renames layers in Figma. It is part of a plugin, a tool that somebody adds to Figma. In every layer that you have selected, it looks for `btn` in the name, and writes `button` in its place:
 
 ```js
 for (const layer of figma.currentPage.selection) {
@@ -64,7 +64,7 @@ Scripts run in many places. You can meet them in these three:
 | --- | --- | --- |
 | On a web page | Usually the browser, when somebody opens the page | A menu that opens when you press it. The code is often JavaScript, a programming language, and `<script>` adds it to the HTML, the language that web pages are written in<sup>2</sup> |
 | In the files of a project | A developer, who types a command in the terminal, a window for typed commands. Or a service that does it after each change<sup>3</sup> | `npm run build` runs the script that the team has named `build`<sup>4</sup> |
-| In a design tool | You, from a menu | Photoshop has File > Scripts.<sup>5</sup> Figma has plugins, which it describes as "scripts or applications"<sup>6</sup> |
+| In a design tool | Usually you, from a menu | Photoshop has File > Scripts.<sup>5</sup> Figma has plugins, which it describes as "scripts or applications"<sup>6</sup> |
 
 A script is a kind of program. People often say "script" when the code is short, or when it works inside software that is already there, such as a browser or a design tool.<sup>7</sup> There is no exact line between a script and other programs. JavaScript was first made for scripts, and is now used for programs of many kinds.<sup>8</sup>
 
@@ -81,7 +81,7 @@ A script can go wrong in two ways, and only the first one shows an error:
 
 A script in a Figma plugin can change many layers, and get some of them wrong. Before you run the plugin, select Save to Version History in Figma's menu, so that you can go back.<sup>12</sup>
 
-**When you write "script", say which one you mean.** A ticket, a written task for the team, that says "add a script" can ask for code, for the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) of another [language](../language-terms/linguistics/language.md), or for a [typeface](fonts/typeface.md). "Support three scripts" is probably about symbols, and a developer or an AI agent could look for code. So write "the build script", "the [Arabic](../language-terms/writing-systems-and-scripts/arabic-script.md) script" or "a script typeface".
+**When you write "script", say which one you mean.** A ticket, a written task for the team, that says "add a script" can ask for code, for the [symbols](../language-terms/writing-systems-and-scripts/symbol.md) that another [language](../language-terms/linguistics/language.md) is written with, or for a [typeface](fonts/typeface.md). "Support three scripts" is probably about symbols, and a developer or an AI agent could look for code. So write "the build script", "the [Arabic](../language-terms/writing-systems-and-scripts/arabic-script.md) script" or "a script typeface".
 
 ***
 
@@ -143,4 +143,4 @@ A script in a Figma plugin can change many layers, and get some of them wrong. B
 9. "In your package.json file you can add an NPM script that runs Style Dictionary" - Using the CLI, Style Dictionary [https://styledictionary.com/getting-started/using_the_cli/](https://styledictionary.com/getting-started/using_the_cli/)
 10. Our own test, January 2027, with a script of four lines in Node.js 26, started with `npm run build`, and not with Style Dictionary. It reads the whole token file before it writes the CSS.
 11. Our own test, January 2027, with the same script, and a button in Chrome 159 whose rule was `background-color: var(--brand-signature)`. With the wrong name in the CSS, its background was `rgba(0, 0, 0, 0)`, which is transparent. With the right name, it was the new blue
-12. "Open the menu and select Save to Version History" and "Restore a previous version" - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754](https://help.figma.com/hc/en-us/articles/360038006754)
+12. "Open the menu and select Save to Version History" and "Restore a previous version" - View a file's version history, Figma Learn [https://help.figma.com/hc/en-us/articles/360038006754](https://help.figma.com/hc/en-us/articles/360038006754). We have not tried it ourselves

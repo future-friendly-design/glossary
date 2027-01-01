@@ -57,7 +57,7 @@ Each script typeface covers only some [languages](../../language-terms/linguisti
 | Pacifico | Writing with a brush<sup>8</sup> | [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters, for Russian |
 | Kalam | Quick, everyday writing with a pen<sup>9</sup> | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) letters and marks, for Hindi |
 | Aref Ruqaa | Ruqʻah,<sup>10</sup> a style that people still use for everyday writing in part of the Middle East<sup>11</sup> | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters. Its English letters look plainer |
-| Ma Shan Zheng | The short poems and blessings beside the door of a home or a temple<sup>12</sup> | [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md), for Simplified Chinese |
+| Ma Shan Zheng | The writing on the short poems and blessings beside the door of a home or a temple<sup>12</sup> | [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md), for Simplified Chinese |
 
 A script typeface does not look special in every language. Connected letters can make an English heading look handwritten. In Arabic they do not, because the letters [connect](../../language-terms/writing-systems-and-scripts/joining.md) in plain typefaces too.<sup>13</sup> In Chinese, typefaces in a style called Kai have clear features of handwriting, and they are common in official documents and textbooks.<sup>14</sup>
 
@@ -95,7 +95,7 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 <summary>To say which "script" you mean: a typeface, a set of symbols, or a program? (5)</summary>
 
 * [Design token](../design-token.md): a named design decision that tools and code share. A token called `script` can be read in more than one way, so choose a clearer name
-* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A language that is written uses a script, in the other meaning of the word
+* [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A language that is written uses a script, and there the word means a set of symbols
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write languages, such as Latin or Arabic. This is what the word means almost everywhere else in the glossary
 * [Script (programming)](../../programming-terms/script-programming.md): a set of instructions that a computer follows. A developer may think of this first when a token or a file is called `script`
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. A script typeface is one way to draw a set of symbols
@@ -179,4 +179,4 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 14. "A major typeface, which provides calligraphic styles for Chinese text. It shows notable handwriting features. Kai is commonly used in official documents and textbooks" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.1.5 Generic font families: generic(kai) [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai)
 15. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 5.2 Matching font styles [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-style-matching](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-style-matching)
 16. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: one line with "Welcome", مرحبا and नमस्ते, set in Pacifico from Google Fonts, with only Pacifico in the list of fonts. Seven other handwriting fonts from Google Fonts had no shapes for the two words either: Allura, Caveat, Dancing Script, Great Vibes, Kaushan Script, Parisienne and Sacramento
-17. "WhatTheFont works by searching through its database and comparing its fonts to the one in your image" - WhatTheFont, MyFonts [https://www.myfonts.com/pages/whatthefont](https://www.myfonts.com/pages/whatthefont)
+17. "WhatTheFont works by searching through its database and comparing its fonts to the one in your image" - WhatTheFont, MyFonts [https://www.myfonts.com/pages/whatthefont](https://www.myfonts.com/pages/whatthefont). We have not tried it with a photo ourselves
