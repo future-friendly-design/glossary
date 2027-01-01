@@ -116,7 +116,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 * [Alphabet](../../language-terms/writing-systems-and-scripts/alphabet.md): a type of script with separate letters for consonants and vowels. Alphabetical order is only one way to sort, and two languages with the same alphabet can order it differently
 * [CLDR](cldr.md): a shared collection of data about languages. It has the sorting rules for many of them. Read those before you trust what you remember: the standard rules for Spanish do not give "ch" a place of its own
 * [ICU](icu.md): ready-made code that sorts by the rules in CLDR, and can make the letters down the side. A browser sorts with such rules too, but Chrome 159 and Firefox 162 did not offer these letters
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts ä after "z" and German can put it with "a", so the same names can come in another order
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Swedish puts "ä" after "z" and German can put it with "a", so the same names can come in another order
 * [Locale](locale.md): a code for a language, and often a place. The software uses it to choose the rules, so check that it gets the reader's locale and not the developer's. Give the region too: `fr-CA` sorts accents in another order than `fr`
 * [Unicode Standard](../text-in-software/unicode-standard.md): the published specification of Unicode. The shared rules for sorting are not in it. A developer finds them in a separate one, Unicode Technical Standard #10
 
@@ -140,11 +140,11 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
 <summary>To build the list: what happens when nobody chooses the rules? (6)</summary>
 
-* [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts de Vries after Zlatan, which is not the order of any language
+* [Character](../text-in-software/character.md): the basic unit of text that software stores, as a number. Code that sorts by those numbers puts "de Vries" after "Zlatan", which is not the order of any language
 * [Component](../../design-terms/component.md): a reusable piece of an interface. In the specification of each one that sorts, such as a table, say whose order it follows, and if it sorts like a dictionary or like a phone book
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for sorted lists there, because somebody who does not see a name in its usual place may think that it is missing
 * [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. The headings of a list go by it: Slovak has a heading CH after H, and code that takes the first character gives C
-* [Normalization](../text-in-software/normalization.md): turning text that is stored in two ways into one form. A search that ignores accents is a separate step, and the rules of the language say whether Asa may find Åsa
+* [Normalization](../text-in-software/normalization.md): turning text that is stored in two ways into one form. A search that ignores accents is a separate step, and the rules of the language say whether "Asa" may find "Åsa"
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way a script runs. When the page runs from right to left, the index moves to the other side, so place it by start and end
 
 </details>

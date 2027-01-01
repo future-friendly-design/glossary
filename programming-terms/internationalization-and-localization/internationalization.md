@@ -62,7 +62,7 @@ This is one [component](../../design-terms/component.md), and some of its parts 
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. A side or a width that cannot change is then wrong on all of them. One [line height](../../design-terms/typography/line-height.md) may not suit every language either, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), internationalization (making a product able to be adapted to other languages and places) is part of your components and of content, the words in your product, and is related to text direction and to localization. It matters because a component is made once and used on many screens. A side or a width that cannot change is then wrong on all of them. One [line height](../../design-terms/typography/line-height.md) may not suit every language, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide which words, sizes and sides in a component are fixed, and which can change with the language. Then people can read and use the whole component in their own language.
 
 Say your product has this card, only in English. The team takes these steps before anybody translates it:
 
@@ -71,12 +71,12 @@ Say your product has this card, only in English. The team takes these steps befo
    | Part | What is fixed | What can change |
    | --- | --- | --- |
    | Picture | Its size and the drawing: the handle of the cup stays on the right | Its side, and the file. It has no words in it, because a translator cannot reach them |
-   | Title | All of it can be read | The number of lines, and the line height. The card gets taller |
+   | Title | All of it can be read | The number of lines, the line height, and the card's height |
    | Price | The amount and the currency | The digits, the comma, the side of the €. Software writes them |
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
-2. **Build it.** The developer takes each text from the list, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction that the code sets, and not the language.
+2. **Build it.** The developer takes each text from the list and the line height from a token, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction in the code, and not the language.
 3. **Test the room.** The developer puts fake text into the card ([pseudolocalization](pseudolocalization.md)). The designer looks: can you read all of the title and the label, do both stay inside the button and the card, and does the arrow keep its size? After a repair, look at the English card again.
 4. **Test the sides.** The developer switches the test version to right to left, in the same way as the product will do it for Arabic. The words can stay in English. The designer compares the card with the Arabic one:
    * The picture stands on the right, and the handle of the cup is still on its right side.
@@ -84,7 +84,7 @@ Say your product has this card, only in English. The team takes these steps befo
 
    Some parts can still stand as in English, because the code gives them a direction of their own, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
 
-5. **Test the price.** On the test page, the developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. In euros, the price has to show €.
+5. **Test the price.** The developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale. In euros, the price has to show €.
 
 The designer reports what is different, and the developer finds the cause. For the sides, it is often a left or right in the code, in place of start or end.
 
@@ -175,9 +175,9 @@ The component is ready when it passes these three tests, and all its texts are i
 
 <summary>To follow the rules of each language and place: what should software look up, so that nobody types it in? (5)</summary>
 
-* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of "i" is İ in Turkish, so software needs to know the language of the text, and not the language of the reader
+* [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of "i" is "İ" in Turkish, so software needs to know the language of the text, and not the language of the reader
 * [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written in many of them, so check that yours is there before you collect it yourself
-* [Collation](collation.md): the rules for putting text in order. Swedish puts ä after "z" and German can put it with "a", so software needs to know whose rules to use
+* [Collation](collation.md): the rules for putting text in order. Swedish puts "ä" after "z" and German can put it with "a", so software needs to know whose rules to use
 * [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also choose the right version of a message for the number in it, when somebody has written all the versions that the language needs
 * [Locale](locale.md): a code for a language, and often a place, such as `en-GB`. Software uses it to decide whether the day or the month comes first, so treat a date in a component as a value that changes
 

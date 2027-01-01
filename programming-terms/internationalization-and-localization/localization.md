@@ -93,7 +93,7 @@ Say your shop in English adds Arabic. The components have passed the tests of in
    | A wrong date, price or order | The developer |
    | A sentence in pieces | The writer and the developer make it one message |
 
-The language is ready when the reader can do every task, and no problem is left that stops the release. A new text later goes through steps 3 to 6.
+The language is ready when the reader can do every task, and your team sees no reason to stop the release. New text later goes through steps 3 to 6.
 
 ### Common mistake
 

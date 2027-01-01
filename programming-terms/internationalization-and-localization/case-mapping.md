@@ -47,7 +47,7 @@ tags:
 
 Case mapping is the process software uses to change text from one letter case to another, such as from lowercase to uppercase.<sup>1</sup>
 
-For example, a button has the word "save", and people see SAVE. Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: "S" is not a different look of "s", but a character of its own.
+For example, a button has the word "save", and people see "SAVE". Nobody typed the capitals. The software shows another [character](../text-in-software/character.md) in the place of each letter: "S" is not a different look of "s", but a character of its own.
 
 Letter case is the pairing of two forms of the same letter, a capital one and a small one, such as A and a.<sup>2</sup> Only some [scripts](../../language-terms/writing-systems-and-scripts/script.md), sets of symbols used to write one or more languages, have it. [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Armenian](../../language-terms/writing-systems-and-scripts/armenian-script.md) do, and so do Cherokee<sup>3</sup> and Adlam.<sup>4</sup> Many have no case at all, among them [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md) and [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md).<sup>5</sup>
 
@@ -71,7 +71,7 @@ Case mapping is one of the things [internationalization (i18n)](internationaliza
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), case mapping is part of your [text styles](../../design-terms/design-systems/text-style.md), and is related to the languages you support and to their language tags. It matters because one setting for capitals in a style changes the letters in every language that has capitals, and can spell a word wrongly. One setting does not suit every language, so capitals may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide in which languages a text style may change words to capitals. Then people read their words as they would write them.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), case mapping is part of your [text styles](../../design-terms/design-systems/text-style.md), and is related to the languages you support and to their language tags. It matters because a style with capitals changes the letters in every language that has them, and can spell a word wrongly. One setting does not suit every language, so capitals may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide in which languages a text style may change words to capitals. Then people read their words as they would write them.
 
 Say your buttons are in capitals, and the product adds Turkish, Greek, German, Georgian and Hindi. The first question is whether you need the capitals. Without them, you have none of the problems below. If you keep them, start from this table. Show somebody who reads each language, such as your translator, a label in capitals, and ask: would you write it like this?
 
@@ -91,7 +91,7 @@ The team then takes these steps:
 1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
 2. **Turn the setting off where the table says no.**
    * In Figma, a text style holds the letter case, so the designer makes a second style without capitals.
-   * In the code, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian.
+   * In the code, a language theme can do it. Without one, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian.
    * A name inside a label in capitals, as in "Message to Weiß", needs an element of its own, with `text-transform: none`.
 3. **Test the style.** The developer puts these words into it, each with its tag: "istanbul" (`tr`), άσπρος (`el`), "straße" (`de`), ადამიანი (`ka`) and नमस्ते (`hi`), and the label "Message to Weiß", with an element of its own for the name. The designer looks at them in each browser that you support:
    * İSTANBUL has a dot on the first letter, and ΑΣΠΡΟΣ has no accent.
@@ -106,11 +106,9 @@ The team then takes these steps:
 
 The two words have to look different. If not, the cause is often a font like Menlo, or an old browser.<sup>19</sup> Try Noto Sans Georgian. If the capitals appear, the designer chooses that font, or tests another one.
 
-Only a reader can say whether capitals suit the text.
-
 ### Common mistake
 
-**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>20</sup> STRASSE comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>21</sup> Keep the text the way the person typed it, and let the style change only what people see.
+**Saving the text in capitals.** Somebody turns a list of customers into capitals, and later wants to change it back. That cannot be done.<sup>20</sup> "STRASSE" comes back as "strasse", and nothing in the data says that there was a ß. A Greek name does not get its accent back.<sup>21</sup> Keep the text the way the person typed it, and let the style change only what people see.
 
 ***
 
@@ -130,7 +128,7 @@ Only a reader can say whether capitals suit the text.
 
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. A capital is a different character and not another look of the same one, and German ß becomes two, so a label can get longer
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark added to a symbol, such as an accent. Greek vowels usually lose it in capitals, and software cannot put it back later, so keep the original text
-* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of "i" is İ in Turkish and "I" in English, so one rule for capitals cannot serve both
+* [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The capital of "i" is "İ" in Turkish and "I" in English, so one rule for capitals cannot serve both
 * [Language tag](language-tag.md): a short code that says which language a text is in. Without `tr` on it, a Turkish word gets English capitals, so each text in another language needs its own tag, and not only the page
 * [Locale](locale.md): a code for a language, and often a place. A reader's locale can be English while a city on the page has a Turkish name, so choose the capitals by the language of the text
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Only some have capitals, so check this for each one you support
@@ -213,7 +211,7 @@ Only a reader can say whether capitals suit the text.
 3. "Starting with Version 8.0, the Unicode Standard includes a set of lowercase Cherokee syllables to accommodate the need to represent casing distinctions in Cherokee text" - The Unicode Standard, Version 18.0, Chapter 20, section 20.1 Cherokee [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-20/)
 4. "Adlam is a casing script with right-to-left directionality" - The Unicode Standard, Version 18.0, Chapter 19, section 19.9 Adlam [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-19/)
 5. No character assigned to the Arabic, Devanagari, Hangul, or Han script has an uppercase, lowercase, or titlecase mapping in the Unicode Character Database, checked by script against the 18.0 data files - UnicodeData.txt, Unicode Character Database 18.0 [https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt](https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt)
-6. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac: each word with `text-transform: uppercase`, with its language tag and on an English page without one. Both browsers gave the same results. The label "Message to Weiß" became MESSAGE TO WEISS, and "MESSAGE TO Weiß" with an element of its own for the name
+6. Our test, December 2026, in Chrome 159 and Firefox 162 on a Mac: each word with `text-transform: uppercase`, with its language tag and on an English page without one. Both browsers gave the same results. The label "Message to Weiß" became "MESSAGE TO WEISS", and "MESSAGE TO Weiß" with an element of its own for the name
 7. "The principal example of a case mapping that depends on the locale is Turkish, where U+0131 “ı” LATIN SMALL LETTER DOTLESS I maps to U+0049 “I” LATIN CAPITAL LETTER I and U+0069 “i” LATIN SMALL LETTER I maps to U+0130 “İ” LATIN CAPITAL LETTER I WITH DOT ABOVE" - The Unicode Standard, Version 18.0, Chapter 5, section 5.18.2 Complications for Case Mapping [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-5/)
 8. "I and i-dotless; I-dot and i are case pairs in Turkish and Azeri" - SpecialCasing.txt, Unicode Character Database 18.0 [https://www.unicode.org/Public/18.0.0/ucd/SpecialCasing.txt](https://www.unicode.org/Public/18.0.0/ucd/SpecialCasing.txt)
 9. In German: beside the capital ẞ, "auch die Schreibung SS möglich: Straße – STRAẞE – STRASSE" - Amtliches Regelwerk der deutschen Rechtschreibung, 2024, § 25 E3, Rat für deutsche Rechtschreibung [https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf](https://www.rechtschreibrat.com/media/dummy_files/rfdr_amtliches-regelwerk_2024.pdf)

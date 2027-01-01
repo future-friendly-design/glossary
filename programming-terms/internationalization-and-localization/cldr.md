@@ -69,7 +69,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    new Intl.DisplayNames(tag, { type: "language" }).of(tag) + " / " + new Intl.DateTimeFormat(tag, { dateStyle: "full" }).format() + " / " + new Intl.RelativeTimeFormat(tag).format(-2, "hour")
    ```
 
-   The name, the date and "2 hours ago" have to be in the language. A code such as M04 or "-2 h" means that the words are missing. If one part is wrong, check the language code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
+   The name, the date and "2 hours ago" have to be in the language. A code such as "M04" or "-2 h" means that the words are missing. If one part is wrong, check the language code in the first line. If that is right, the browser has no data for that part. In Firefox set to English, `crk` gave "Plains Cree", and the rest in English.
 
 3. **Take the name from the community,** and not from the browser. Ask how they write the name of their language ([autonym](../../language-terms/linguistics/autonym.md)). The developer saves it with the translations of your product.
 4. **If a date or a time was wrong in any browser, choose together with the community.** Each way works in every browser, whatever is missing:
@@ -78,7 +78,7 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
    | --- | --- |
    | The month as a word, in their language | Saves the names of the months and the days, the order of day, month and year, and the words for times such as "2 hours ago", with your translations. The community supplies them all |
    | Only digits, as in 2026-04-03 | Writes this form for every reader of the language. W3C says that it cannot be misread, and that it is less friendly.<sup>18</sup> The words for times such as "2 hours ago" still come from your translations |
-   | The date in another language that they read, such as French | Asks the software only for that language, `fr-CA`, and first tests it as in step 2. The date then needs the [language tag](language-tag.md) `fr-CA`. A list of two languages can fail: with `["pa", "hi"]`, Punjabi and then Hindi, Chrome wrote M04, and no Hindi.<sup>19</sup> |
+   | The date in another language that they read, such as French | Asks the software only for that language, `fr-CA`, and first tests it as in step 2. The date then needs the [language tag](language-tag.md) `fr-CA`. A list of two languages can fail: with `["pa", "hi"]`, Punjabi and then Hindi, Chrome wrote "M04", and no Hindi.<sup>19</sup> |
 
    The developer uses the saved words only for this language.
 
