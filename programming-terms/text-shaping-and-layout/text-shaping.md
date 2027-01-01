@@ -18,7 +18,7 @@ related:
   - gpos
   - opentype
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,14 +52,14 @@ A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a symbol t
 | [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ | Placed the upper mark on top of the lower one<sup>5</sup> |
 | [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད | Set one consonant under another, which is called [stacking](../../language-terms/writing-systems-and-scripts/stacking-script.md).<sup>6</sup> It also put the curved mark on the first letter |
 
-A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). Text in every script is shaped, English too.<sup>7</sup> But in English there is often little to do.
+A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). Text in every script is shaped, English too.<sup>7</sup> But in English or French there is often little to do.
 
 Shaping starts from the stored text: [Unicode](../text-in-software/unicode.md) [characters](../text-in-software/character.md), each saved as a number.<sup>8</sup> Shaping does not change the stored text. So a word can be stored correctly and still look wrong.
 
 The software that does the job is called a [shaping engine](shaping-engine.md). It gets its instructions from two places:
 
 * **From the font.** An [OpenType](../fonts/opentype.md) font, the most common kind, has two lists. [GSUB](../fonts/gsub.md) says which glyphs to swap,<sup>9</sup> and [GPOS](../fonts/gpos.md) says where to place them.<sup>10</sup>
-* **From its own rules.** Reordering is one of these rules. People who make fonts for Hindi are told to leave it to the engine.<sup>11</sup>
+* **From its own rules.** Reordering is one of these rules. People who make fonts for Devanagari are told to leave it to the engine.<sup>11</sup>
 
 Text shaping is easy to mix up with [complex text layout](complex-text-layout.md).<sup>12</sup> Text shaping is the job, in every script. Complex text layout is a name for the same job in some scripts, and in some tools it is also the name of a setting.
 
@@ -78,7 +78,7 @@ Your team can find this before the video goes out:
 1. **List the tools.** The designer writes down every tool that turns your text into shapes: the design tool, the website, the app, and the tools that make videos, PDF files, images and slides. Ask the developer and the people who make videos and documents, because each of them knows other tools.
 2. **Put test words through each tool.** The person who uses the tool does this. The page on shaping engines has the words, and says what you should see. Look at the finished file, and not only at the window where you type.
 3. **Ask somebody who reads the language,** such as your translator: is each word written the way you expect?
-4. **Write the answers beside each script.** For example: "Arabic: the design tool, the website and the app. Not for subtitles." For each "not", the person who uses the tool reports the wrong word to its makers.
+4. **Write the answers beside each script,** in the guidelines of the design system. For example: "Arabic: the design tool, the website and the app. Not for subtitles." For each "not", the person who uses the tool reports the wrong word to its makers.
 5. **Test again after a big update of a tool.** The same person does this, because a new version can shape text in another way.
 
 **What can you do for the video today?** Here are three ways:
@@ -89,14 +89,14 @@ Your team can find this before the video goes out:
 
 ### Common mistake
 
-**Working out how much room text needs by counting its characters.** Characters and glyphs do not match one to one.<sup>17</sup> The Thai word ที่นี่ is stored as six characters, and only two of them take up room along the line. The other four are marks above, with no width of their own.<sup>18</sup> So the designer sets the size of a [component](../../design-terms/component.md) with real words, in the real font, in each language. If a field needs a limit, count [grapheme clusters](../text-in-software/grapheme-cluster.md), roughly what a reader counts as one character.
+**Working out how much room text needs by counting its characters.** Characters and glyphs do not match one to one.<sup>17</sup> The Thai word ที่นี่ is stored as six characters, and only two of them take up room along the line. The other four are marks above, with no width of their own.<sup>18</sup> Two of them stand above each letter, one over the other, so the word can need a taller [line height](../../design-terms/typography/line-height.md). So the designer sets the size of a [component](../../design-terms/component.md) with real words, in the real font, in each language. If a field needs a limit, count [grapheme clusters](../text-in-software/grapheme-cluster.md), roughly what a reader counts as one character.
 
 ### In practice
 
-* **In Hindi and Arabic, style whole words, and not parts of a word.** In our test, bold, a larger size, a border, and padding (space inside a box) on some of the letters broke a Hindi word in Chrome and in Firefox. In an Arabic word, each of the four took the letters apart in Firefox. In Chrome this depended on the font: in Geeza Pro, which comes with a Mac, the letters came apart too. In Noto Sans Arabic they kept their connected shapes, and padding left gaps between them.<sup>19</sup> The rules for web pages allow this at a border or at padding.<sup>20</sup> A full colour, a background colour and an underline changed no shape. A see-through colour can show dark spots where Arabic letters overlap.<sup>21</sup> In one Chinese and one Thai word that we tried, bold on a part of the word broke nothing.<sup>22</sup>
-* **A large first letter is an exception, in some scripts.** In English it is fine. In Hindi, make the whole first syllable large, and not one letter: in हिन्दी, that is हि.<sup>23</sup> The CSS for a first letter, `::first-letter`, did this in both browsers.<sup>24</sup> In Arabic, a large first letter is rare,<sup>25</sup> and browsers can take it off the word: Firefox did so in every font that we tried, and Chrome in some. Use a colour there, or nothing.
-* **Let an Arabic heading appear as a whole.** An animation that moves letters one by one can take a word apart too. The page on [surrogate pairs](../text-in-software/surrogate-pair.md) says which headings may appear in pieces, and how to test them.
-* **Set the language of the text.** The developer does this with a [language tag](../internationalization-and-localization/language-tag.md), a short code for the language. Browsers use it to choose glyphs.<sup>26</sup> For example, some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters have one shape in Russian and another in Bulgarian,<sup>27</sup> if the font has both.
+* **In Hindi and Arabic, style whole words, and not parts of a word.** Bold, a larger size, a border, or padding (space inside a box) on only some of the letters can break the word. In our test, each of the four broke a Hindi word in Chrome and in Firefox. Firefox also took an Arabic word apart each time. Chrome did so only in some fonts.<sup>19</sup> The rules for web pages allow this at a border or at padding.<sup>20</sup> A full colour, a background colour and an underline changed no shape. A see-through colour can show dark spots where Arabic letters overlap.<sup>21</sup> In one Chinese and one Thai word that we tried, bold on a part of the word broke nothing.<sup>22</sup>
+* **You can still make the first letter large, in some scripts.** In English it is fine. In Hindi, make the whole first written syllable large, and not one letter: a consonant, or all the consonants that merge, with the marks. In हिन्दी, that is हि.<sup>23</sup> In [CSS](../css.md), the code that styles web pages, `::first-letter` did this in both browsers.<sup>24</sup> In Arabic, a large first letter is rare,<sup>25</sup> and browsers can take it off the word: Firefox did so in every font that we tried, and Chrome in some. Use a colour there, or nothing.
+* **Let an Arabic heading appear as a whole.** An animation that moves letters one by one can take a word apart too. In some other scripts, the letters may move. The page on [surrogate pairs](../text-in-software/surrogate-pair.md) has a rule for this to copy into your specification, and headings to test it with.
+* **Set the language of the text.** The developer does this with a [language tag](../internationalization-and-localization/language-tag.md), a short code for the language. Browsers use it to choose glyphs.<sup>26</sup> For example, some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters have one shape in Russian and another in Bulgarian,<sup>27</sup> if the font has both. Without the tag, a reader of Bulgarian may get the Russian ones.
 
 ***
 
@@ -178,24 +178,28 @@ Your team can find this before the video goes out:
 
 <details>
 
-<summary>To design with shaped text: what do you have to check yourself? (4)</summary>
+<summary>To design with shaped text: what do you have to check yourself? (6)</summary>
 
 * [Component](../../design-terms/component.md): a reusable part of an interface, such as a button. Size it with real words in the real font, because the number of characters does not tell you how wide a word is
+* [CSS](../css.md): the code that styles web pages. Bold or padding on a part of an Arabic or Hindi word can break it, so style the whole word
 * [Design system](../../design-terms/design-system.md): can name a font for each script. It cannot supply the shaping, so write down in which tools a reader has checked each script
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Shaping can show several stored characters as one shape, and a limit on characters can still split them
+* [Line height](../../design-terms/typography/line-height.md): the space that one line takes up. Shaping can put one mark on top of another, as in Thai, so test with words that have both
 * [Surrogate pair](../text-in-software/surrogate-pair.md): two pieces that store one character. Its page says which headings may appear letter by letter, and has texts to test them with
 
 </details>
 
 <details>
 
-<summary>Backlinks: 53 pages that link to Text shaping</summary>
+<summary>Backlinks: 54 pages that link to Text shaping</summary>
 
 **Text shaping & layout terms (3):** [Complex text layout](complex-text-layout.md) · [Reordering](reordering.md) · [Shaping engine](shaping-engine.md)
 
 **Writing systems & script terms (34):** [Abugida](../../language-terms/writing-systems-and-scripts/abugida.md) · [Alphasyllabary](../../language-terms/writing-systems-and-scripts/alphasyllabary.md) · [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Hiragana script](../../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Script](../../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Syloti Nagri script](../../language-terms/writing-systems-and-scripts/syloti-nagri.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Virama](../../language-terms/writing-systems-and-scripts/virama.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
 **Language & linguistic terms (6):** [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md)
+
+**Programming Terms (1):** [CSS](../css.md)
 
 **Font terms (9):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md) · [Tofu](../fonts/tofu.md)
 
@@ -232,7 +236,7 @@ Your team can find this before the video goes out:
 20. "Text shaping must be broken at inline box boundaries when any of the following are true", the first of which is "Any of margin/border/padding separating the two typographic character units in the inline axis is non-zero" - CSS Text Module Level 3, section 7.3 (W3C) [https://www.w3.org/TR/css-text-3/#boundary-shaping](https://www.w3.org/TR/css-text-3/#boundary-shaping)
 21. "Making each letter transparent can expose these overlapping joinings, which should be avoided" - Arabic & Persian Layout Requirements, 4.3.7.2 Transparency (W3C) [https://www.w3.org/TR/alreq/](https://www.w3.org/TR/alreq/)
 22. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: 迎 in 欢迎光临 in PingFang SC, and the marks of ที่นี่ in Noto Sans Thai
-23. "Instead of enlarging just the first letter in the word, it is normal to enlarge the first syllable" - Hindi, Devanagari orthography notes, Styling initials (Richard Ishida) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+23. "Instead of enlarging just the first letter in the word, it is normal to enlarge the first syllable. If the first character is the beginning of a conjunct, the whole conjunct should be included in the styling" - Hindi, Devanagari orthography notes, Styling initials (Richard Ishida) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
 24. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with हिन्दी, किताब, स्वागत and मार्च, larger, bold and both. In سلام and كتب, in Noto Sans Arabic, Firefox showed the first letter in its separate form. Chrome kept it connected, except when the letter was a box of its own (`float`). With a larger first letter in كتب, Firefox did the same in Geeza Pro, Damascus, Al Nile, Arial and Tahoma, and Chrome took the letter off in the first three
 25. "It is possible to find cases where Arabic enlarges and styles the first character at the beginning of a paragraph, but it is quite rare" - Modern Standard Arabic orthography notes, Styling initials (Richard Ishida) [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
 26. "user agents are required to infer the OpenType language system from the content language and use that when selecting and positioning glyphs using an OpenType font" - CSS Fonts Module Level 3, section 6.2 (W3C) [https://www.w3.org/TR/css-fonts-3/#language-specific-support](https://www.w3.org/TR/css-fonts-3/#language-specific-support)

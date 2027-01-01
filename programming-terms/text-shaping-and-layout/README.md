@@ -10,11 +10,11 @@ Computers store text as numbers. [Unicode](../text-in-software/unicode.md) is th
 
 Before that text appears on a screen, software has to pick the right shapes from a font and decide where each one goes. That step is called text shaping. When a [design system](../../design-terms/design-system.md) supports multiple languages, writing systems, and scripts, the text shaping process becomes more important.
 
-For example, in English and many other languages that use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), text shaping looks like it does nothing: one character comes in, one [glyph](../fonts/glyph.md) goes out, placed to the right of the last one.
+For example, in English and many other languages that use the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), text shaping looks like it does nothing: one character comes in, one [glyph](../fonts/glyph.md) goes out, placed to the right of the last one. French is one of these languages, so a team that adds it usually has nothing to set here. It does have to plan for longer text ([text expansion](../internationalization-and-localization/text-expansion.md)), and for accents on capitals, such as É, which need room in the [line height](../../design-terms/typography/line-height.md).
 
-For many other scripts it has much more to work out. [Symbols](../../language-terms/writing-systems-and-scripts/symbol.md) change shape depending on their neighbours, [marks](../../language-terms/writing-systems-and-scripts/mark.md) are positioned over or under a base, pairs merge into a single form, and some vowel marks appear in a different order from the one they were typed in.
+For many other scripts it has much more to work out, and each script has its own mix. In [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), most [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) change shape depending on their neighbours. In [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), one [mark](../../language-terms/writing-systems-and-scripts/mark.md) can stand on top of another. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script of Hindi, some consonants merge into a single form, and one vowel mark appears before the consonant it was typed after.
 
-A tool that places glyphs without shaping them will show [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) as separate letters and Devanagari with its vowel marks in the wrong place, using a font that is perfectly capable of doing better.
+A tool that places glyphs without shaping them will show Arabic as separate letters and Devanagari with its vowel marks in the wrong place, using a font that is perfectly capable of doing better.
 
 So the people who use each tool test it with real words. It is not enough that the font has the characters. The page on [shaping engines](shaping-engine.md) has words to start with, and shows what is right and what is wrong.
 
@@ -86,7 +86,7 @@ Reordering is a step in displaying text in which software shows some symbols in 
 
 #### Laying out the lines
 
-Layout here means fitting the shapes into lines: which way each line runs, where a line may break, and what happens when the text does not fit. In a language such as Thai, which has no spaces between words, software first has to find the words before it can break a line. That is a job for segmentation. The five pages below are in other sections of the glossary.
+Layout here means fitting the shapes into lines: which way each line runs, where a line may break, and what happens when the text does not fit. In a language such as Thai, which has no spaces between words, software first has to find the words before it can break a line. That is a job for segmentation, and its page says what to ask a developer for. The five pages below are in other sections of the glossary.
 
 [**Bidirectional text**](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)
 

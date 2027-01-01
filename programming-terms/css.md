@@ -67,7 +67,7 @@ CSS belongs to the web. Other [platforms](../design-terms/design-systems/platfor
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-terms/design-system.md), CSS is part of the code, and is related to your [design tokens](../design-terms/design-token.md) and to your [themes](../design-terms/theme.md), such as light and dark. It matters because a browser takes the colours and sizes of a button from the CSS, and not from your design file. A token is a design decision saved under a name. So your team has to decide which values in the CSS have to come from a token, and who compares the finished page with the design. Then people can see the right blue on every button, in each theme.
+If we zoom out to look at a [design system](../design-terms/design-system.md), CSS is part of the code, and is related to your [design tokens](../design-terms/design-token.md) and to your [themes](../design-terms/theme.md), such as light and dark. It matters because a browser takes the colours and sizes of a [component](../design-terms/component.md), a reusable part such as a button, from the CSS, and not from your design file. A token is a design decision saved under a name. So your team has to decide which values in the CSS have to come from a token, and who compares the finished page with the design. Then people can see the right blue on every button, in each theme.
 
 Say your team has decided that brand colours always come from a token. At [handoff](../design-terms/design-systems/handoff.md), the designer gives the developer the name of the token, and not only a colour code. The developer uses this name in the rule for the button. Later the [brand](../design-terms/design-tokens/brand.md) gets a new blue, and somebody changes the token in the token file, where the team stores its tokens. Then a tool, such as [Style Dictionary](../design-terms/design-tokens/style-dictionary.md), writes the new value into a CSS file, as the variable `--brand-signature`.<sup>7</sup> When the site is published again, the parts that use the name turn the new blue.
 
@@ -77,16 +77,22 @@ The change can also stop on the way. The new CSS may not be published yet. A dev
 
 1. **Open the page again.** Close all private windows, which Chrome calls Incognito, and open the page in a new one, so that the browser uses no old copy.<sup>9</sup> Use the same theme as before. If the button matches now, you may have seen an old copy. If not, go on.
 2. **Select the button.** Right-click it, and select Inspect. A panel opens, with one line of the HTML marked. If that line is only the label, point at the lines above it until the whole button is highlighted on the page, and select that line.<sup>10</sup> If the button disappears with its menu, ask a developer to look.<sup>11</sup>
-3. **Read the colour.** Open the tab Computed, and type `background-color` in the search field below this tab. You see the background colour that the browser uses,<sup>12</sup> such as `rgb(0, 0, 255)`, the `blue` of the example. Figma's colour picker can show RGB too.<sup>13</sup> If you see no colour, or `rgba(0, 0, 0, 0)`, you may have selected only the label.
-4. **Take a picture of the rules.** In Chrome, open the tab Styles. In Firefox, the rules are in a column beside the tab Computed, or in the tab Rules.<sup>14</sup> Type `background` in the search field above the rules. A name, such as `var(--brand-signature)`, or a colour, such as `#0000ff`, is only a hint: another rule may win, or a tool may have replaced a name with its value.<sup>15</sup>
+3. **Read the colour.** Open the tab Computed, and type `background-color` in the search field there, which says Filter. You see the background colour that the browser uses,<sup>12</sup> such as `rgb(0, 0, 255)`, the `blue` of the example. Figma's colour picker can show RGB too.<sup>13</sup> If you see no colour, or `rgba(0, 0, 0, 0)`, you may have selected only the label.
+4. **Take a picture of the rules.** It helps the developer to find the rule that gives the colour. In Chrome, open the tab Styles. In Firefox, the rules are in a column with no heading, beside the tab Computed, or in the tab Rules.<sup>14</sup> Type `background` in the search field above the rules. A name, such as `var(--brand-signature)`, or a colour, such as `#0000ff`, is only a hint: another rule may win, or a tool may have replaced a name with its value.<sup>15</sup>
 
-The designer sends the developer the colour, the picture and the name of the token, and asks three questions. Has the new value reached the CSS on the site? Which rule gives the button its colour? Does that rule get the colour from the token?
+The designer sends the developer the colour, the picture and the name of the token, and asks three questions:
+
+* Has the new value reached the CSS on the site?
+* Which rule gives the button its colour?
+* Does that rule get the colour from the token?
+
+On a page in another language, something else can differ, such as the height of the lines in Arabic. The [table below](#examples) has the CSS name of each setting, to type in the same search fields.
 
 **When the developer has repaired it,** the new blue can look right although somebody typed it. So try other colours on a test copy of the site:
 
 1. In the token file, the developer gives the token a colour that nobody can miss for each theme, such as pink for light and orange for dark, and rebuilds the test copy.
-2. The designer closes all private windows, and opens the test copy in a new one. Look at the button and other parts with this blue, and point at them. A press can still send or delete something real, so ask the developer what is safe to press, and press only that. Do all of this in each theme, first with the setting of your computer, then with the site's own switch, if it has one.
-3. What stays blue does not get its colour from this token. Ask the developer about it, and about a part in the colour of the other theme.
+2. The designer closes all private windows, and opens the test copy in a new one. Look at the button and other parts with this blue, and point at them. A press can still send or delete something real, so ask the developer what is safe to press, and press only that. Do all of this in each theme, first with the setting of your computer, then with the site's own switch, if it has one. If you have chosen a light or dark theme for Firefox itself, the site follows that one, and not the computer.<sup>16</sup>
+3. If a part stays blue, its colour comes from somewhere else, and not from this token. Ask the developer about it, and about a part in the colour of the other theme.
 4. The developer enters the new blue in the token file for each theme, and publishes the site. The designer again closes all private windows, opens the site in a new one, and reads the colour in each theme.
 
 This finds mistakes only where somebody looks, and never shows that there are none.
@@ -97,12 +103,13 @@ These are easy to mix up when a designer and a developer talk.
 
 | What you decide | In CSS | Easy to miss |
 | --- | --- | --- |
-| The colour of the words | `color`<sup>16</sup> | "The button colour" can mean this, or the colour behind the words, which is `background-color`,<sup>17</sup> so say which |
-| [Line height](../design-terms/typography/line-height.md) | `line-height` | `150%` in Figma is `1.5` in CSS, with no unit. Text in Arabic, Hindi, Thai or Vietnamese can need more<sup>18</sup> |
-| [Letter spacing](../design-terms/typography/letter-spacing.md) | `letter-spacing` | `2%` in Figma is `0.02em` in CSS, because `1em` is the font size. A label in Arabic<sup>19</sup> or Hindi<sup>20</sup> needs `0`, in Figma and in CSS |
-| [Font weight](fonts/font-weight.md) | `font-weight` | Semi Bold in Figma is usually `600` in CSS. When the font does not have it, the browser takes a heavier weight, such as bold, so a heading can look bolder than its design. If there is no heavier one, the browser can make a [faux bold](fonts/faux-bold.md), an imitation. In Chrome, Rendered Fonts, at the end of the tab Computed, names the font that was really used.<sup>21</sup> "Local file" means that it came from your own computer, so other people may see another font |
-| The [spacing](../design-terms/design-tokens/spacing.md) inside a button, before its content | `padding-inline-start` | "Start" follows the [text direction](../language-terms/writing-systems-and-scripts/text-direction.md):<sup>22</sup> on the left in English, and on the right in Arabic, once a developer sets the direction of the page |
-| How a button looks when somebody points at it, an [interaction state](../design-terms/design-systems/interaction-state.md) | `:hover`, added to the first word of a rule, as in `button:hover` | On a touchscreen, this look may never show, or may stay after the tap,<sup>23</sup> so nothing important should appear only on hover |
+| The colour of the words | `color`<sup>17</sup> | "The button colour" can mean this, or the colour behind the words, which is `background-color`,<sup>18</sup> so say which |
+| The [typeface](fonts/typeface.md) | `font-family` | In CSS, this is a list. When the first font has no shape for a character, the browser usually takes the next one, a [fallback font](fonts/fallback-font.md).<sup>19</sup> A Figma text style holds only one,<sup>20</sup> so decide the others too |
+| [Line height](../design-terms/typography/line-height.md) | `line-height` | `150%` in Figma is `1.5` in CSS, with no unit. Text in Arabic, Hindi, Thai or Vietnamese can need more,<sup>21</sup> so the value may need to live in the language [theme](../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. In the CSS, a developer writes that value under a condition, such as `:lang(th)` for text that is marked as Thai<sup>22</sup> |
+| [Letter spacing](../design-terms/typography/letter-spacing.md) | `letter-spacing` | `2%` in Figma is `0.02em` in CSS, because `1em` is the font size. A label in Arabic<sup>23</sup> or Hindi<sup>24</sup> needs `0`, in Figma and in CSS, because added space can break its words apart. The language theme can hold this value too |
+| [Font weight](fonts/font-weight.md) | `font-weight` | Semi Bold in Figma is usually `600` in CSS. When the font does not have it, the browser takes a heavier weight, such as bold, so a heading can look bolder than its design. If there is no heavier one, the browser can make a [faux bold](fonts/faux-bold.md), an imitation. In Chrome, Rendered Fonts, at the end of the tab Computed, names the font that was really used<sup>25</sup> |
+| The [spacing](../design-terms/design-tokens/spacing.md) inside a button, before its content | `padding-inline-start` | "Start" follows the [text direction](../language-terms/writing-systems-and-scripts/text-direction.md):<sup>26</sup> on the left in English, and on the right in Arabic, once a developer sets the direction of the page |
+| How a button looks when somebody points at it, an [interaction state](../design-terms/design-systems/interaction-state.md) | `:hover`, added to the first word of a rule, as in `button:hover` | On a touchscreen, this look may never show, or may stay after the tap,<sup>27</sup> so nothing important should appear only on hover |
 
 ***
 
@@ -117,8 +124,9 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>To take a design decision to a web page: how does it get into the CSS? (7)</summary>
+<summary>To take a design decision to a web page: how does it get into the CSS? (8)</summary>
 
+* [Component](../design-terms/component.md): a reusable part, such as a button. On a website its look comes from the CSS, so compare the finished page with the design
 * [Design system](../design-terms/design-system.md): holds the decisions that many pages share, and on a website CSS is where they become visible
 * [Design token](../design-terms/design-token.md): one decision with a name. When a CSS rule uses the name, a new value can reach the page after a tool or a person writes it into the CSS and the site is published
 * [Figma variable](../design-terms/figma-variable.md): can share a name and a value with a CSS variable, but changing it in Figma does not change the CSS by itself
@@ -156,19 +164,21 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>To plan for every reader and screen: what else can change how a page looks? (5)</summary>
+<summary>To plan for every reader and screen: what else can change how a page looks? (7)</summary>
 
 * [Breakpoint](../design-terms/design-tokens/breakpoint.md): the width where the layout changes. The design and the code need the same number
 * [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser usually tries the next one when the first is not available or has no shape for a character in the text
 * [Faux bold](fonts/faux-bold.md): when the font has no bold, the browser can make one by itself, and nobody is told
 * [Interaction state](../design-terms/design-systems/interaction-state.md): if nobody designs a state, the page may show whatever the browser does by itself
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. A developer sets it in the HTML, although CSS has a property for it too
+* [Text shaping](text-shaping-and-layout/text-shaping.md): choosing and placing the shapes of a text. Bold or padding on only some letters can break an Arabic or Hindi word, so style the whole word
+* [Typeface](fonts/typeface.md): CSS calls it a font family. A language can need another one, so the CSS may need a list of fonts for that language
 
 </details>
 
 <details>
 
-<summary>Backlinks: 53 pages that link to CSS</summary>
+<summary>Backlinks: 54 pages that link to CSS</summary>
 
 **Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
@@ -181,6 +191,8 @@ These are easy to mix up when a designer and a developer talk.
 **Font terms (13):** [Ascent and descent](fonts/ascent-and-descent.md) · [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font](fonts/font.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [Noto fonts](fonts/noto-fonts.md) · [OpenType features](fonts/opentype-features.md) · [SIL fonts](fonts/sil.md) · [Typeface](fonts/typeface.md) · [Variable font](fonts/variable-font.md)
 
 **Internationalization & localization terms (5):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Language tag](internationalization-and-localization/language-tag.md) · [Text expansion](internationalization-and-localization/text-expansion.md) · [Truncation](internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (1):** [Text shaping](text-shaping-and-layout/text-shaping.md)
 
 **Text encoding & character terms (1):** [Full-width](text-in-software/full-width.md)
 
@@ -211,11 +223,15 @@ These are easy to mix up when a designer and a developer talk.
 13. "Use the dropdown menu to choose between RGB, HEX, CSS, HSL, or HSB" - Update fills using the color picker, Figma Learn [https://help.figma.com/hc/en-us/articles/360041003774](https://help.figma.com/hc/en-us/articles/360041003774)
 14. "The CSS Rules in the middle in their own separate pane, rather than as a tab" - Page inspector 3-pane mode, Firefox Source Docs [https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/3-pane_mode/index.html](https://firefox-source-docs.mozilla.org/devtools-user/page_inspector/3-pane_mode/index.html). That page says that this mode is off by default. In our test in Firefox 162, January 2027, it was on in a new profile, and with the mode off there was a tab named Rules
 15. "Sass variables are all compiled away by Sass" - Variables, Sass documentation [https://sass-lang.com/documentation/variables/](https://sass-lang.com/documentation/variables/). Sass is a tool that writes CSS
-16. "sets the foreground color value of an element's text and text decorations" - color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color)
-17. "sets the background color of an element" - background-color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color)
-18. Material Design 3 gives these four languages a line height of 27 for a font size of 16. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
-19. "languages that use the Arabic script expect connected letters to remain visually connected" - letter-spacing, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
-20. "When spacing is applied, the top bar appears broken" - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
-21. "open Elements > Computed, scroll all the way down, and, under Rendered Fonts, discover that Chrome found Courier New in local files" - Apply other effects, Chrome DevTools documentation [https://developer.chrome.com/docs/devtools/rendering/apply-effects](https://developer.chrome.com/docs/devtools/rendering/apply-effects). In our test, December 2026, a heading in Verdana asked for 600. In Chrome 159, Computed said 600, and the font under Rendered Fonts was Verdana-Bold. A font from our own computer had the label "Local file"
-22. "defines the logical inline start padding of an element, which maps to a physical padding depending on the element's writing mode, directionality, and text orientation" - padding-inline-start, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline-start](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline-start)
-23. "might never match, match only for a moment after touching an element, or continue to match even after the user has stopped touching" - :hover, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover)
+16. Our own test, January 2027, in Firefox 162 on a Mac: with the dark theme of Firefox, a page that checks the setting was dark although the system was set to light, and with the light theme it was the other way round
+17. "sets the foreground color value of an element's text and text decorations" - color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/color)
+18. "sets the background color of an element" - background-color, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/background-color)
+19. "font selection is done one character at a time, so that if an available font does not have a glyph for a needed character, the latter fonts are tried" - font-family, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-family)
+20. "fontName: FontName" - TextStyle, Figma Plugin API [https://developers.figma.com/docs/plugins/api/TextStyle/](https://developers.figma.com/docs/plugins/api/TextStyle/) ; "readonly family: string" - FontName, Figma Plugin API [https://developers.figma.com/docs/plugins/api/FontName/](https://developers.figma.com/docs/plugins/api/FontName/)
+21. Material Design 3 gives these four languages a line height of 27 for a font size of 16. The token `md.ref.typeface.body-large.line-height` is 27, with the language height set to medium - Typography, Material Design 3, language height tokens, read 26 December 2026 [https://m3.material.io/styles/typography/type-scale-tokens](https://m3.material.io/styles/typography/type-scale-tokens)
+22. "represents an element whose content language is one of the languages listed in its argument" - Selectors Level 4, W3C Working Draft [https://www.w3.org/TR/selectors-4/](https://www.w3.org/TR/selectors-4/)
+23. "languages that use the Arabic script expect connected letters to remain visually connected" - letter-spacing, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/letter-spacing)
+24. "When spacing is applied, the top bar appears broken" - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
+25. "open Elements > Computed, scroll all the way down, and, under Rendered Fonts, discover that Chrome found Courier New in local files" - Apply other effects, Chrome DevTools documentation [https://developer.chrome.com/docs/devtools/rendering/apply-effects](https://developer.chrome.com/docs/devtools/rendering/apply-effects). In our test, December 2026, a heading in Verdana asked for 600. In Chrome 159, Computed said 600, and the font under Rendered Fonts was Verdana-Bold
+26. "defines the logical inline start padding of an element, which maps to a physical padding depending on the element's writing mode, directionality, and text orientation" - padding-inline-start, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline-start](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/padding-inline-start)
+27. "might never match, match only for a moment after touching an element, or continue to match even after the user has stopped touching" - :hover, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:hover)
