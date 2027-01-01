@@ -64,7 +64,7 @@ Take a small label in capitals, such as SETTINGS on a button. Some fonts, especi
 
 Then your product adds Hindi, which is written in the Devanagari script. With the same tracking, the line along the top of a word such as नमस्ते (namaste) breaks into pieces in some fonts, and stays whole in others. So a test in one font does not tell your team that the next font is safe.
 
-So your team sets the tracking to zero for Hindi, and the line stays whole. That is a signal that your tokens may need a language theme, with values for each language. In the code, English keeps your brand's tracking of 50, and Hindi overrides it with zero. In Figma, a percentage that you type does not change with a theme, so each text style with tracking needs a second style for Hindi, at zero. A team without tokens can make that second text style too, and a developer sets the zero for Hindi in the CSS.
+So your team sets the tracking to zero for Hindi, and the line stays whole. That is a signal that your tokens may need a language theme, with values for each language. In the code, English keeps the tracking of 50, and Hindi overrides it with zero. In Figma, a percentage that you type does not change with a theme, so each text style with tracking needs a second style for Hindi, at zero. A team without tokens can make that second text style too, and a developer sets the zero for Hindi in the CSS.
 
 ### Do and don't
 

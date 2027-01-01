@@ -69,7 +69,7 @@ If we zoom out to look at a [design system](../design-system.md), letter spacing
 
 Say your small form labels look crowded, so a designer adds a little letter spacing to their text style. Later the font changes, so the designer looks at the labels again.
 
-Then the product adds Arabic, where the value has to be zero. That is a signal that your tokens may need a language theme. In the code, English keeps your brand's space, and Arabic overrides it with zero. In Figma, each text style with its own spacing needs a second style for Arabic.
+Then the product adds Arabic, where the value has to be zero. That is a signal that your tokens may need a language theme. In the code, English keeps the added space, and Arabic overrides it with zero. In Figma, each text style that changes the space needs a second style for Arabic.
 
 ### Do and don't
 
