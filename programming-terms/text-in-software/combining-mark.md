@@ -40,7 +40,7 @@ tags:
 
 A combining mark is a [character](character.md) that attaches to a character before it, such as an accent.
 
-For example, the letter `n` followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is a combining mark too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
+For example, the letter "n" followed by a combining tilde, the wavy line on top, displays as ñ. Not every combining mark is an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md). The vowel mark of कि, used in Hindi, is a combining mark too, and so is the box of the keycap 1️⃣, an emoji that looks like a key.
 
 A combining mark is not meant to stand on its own. The character that it attaches to is called the base, and one base can carry several marks. A base and its combining marks usually count as one [grapheme cluster](grapheme-cluster.md), roughly what a reader counts as one character.<sup>1</sup>
 
@@ -105,11 +105,11 @@ So a list of the characters in a font, its [font coverage](../fonts/font-coverag
 
 <summary>To count, cut or search text: what can go wrong with an accent? (5)</summary>
 
-* [Character](character.md): the basic unit of text that software stores. A combining mark is a character too, so `ñ` can use up two places of a limit
+* [Character](character.md): the basic unit of text that software stores. A combining mark is a character too, so ñ can use up two places of a limit
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): the accent that a reader sees. It is a combining mark only when software stores it separately from its letter, and you cannot see that on the screen
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. It usually holds a base character and its marks, so cut text only between clusters, or a letter can lose its accent
-* [Normalization](normalization.md): rewriting text into one consistent form. It makes a `ñ` in one piece match a `ñ` in two, so that a search finds both
-* [Precomposed character](precomposed-character.md): one character that can also be stored as several. An `é` stored this way looks the same as an `e` with a combining mark, so one name can be in a list twice
+* [Normalization](normalization.md): rewriting text into one consistent form. It makes a ñ in one piece match a ñ in two, so that a search finds both
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. An é stored this way looks the same as an "e" with a combining mark, so one name can be in a list twice
 
 </details>
 

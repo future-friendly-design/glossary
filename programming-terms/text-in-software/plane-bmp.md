@@ -40,20 +40,20 @@ tags:
 
 A plane is one slice of [Unicode](unicode.md)'s numbering range, 65,536 numbers long;<sup>1</sup> the Basic Multilingual Plane is the first slice, and it holds most of the characters in everyday use.<sup>2</sup>
 
-For example, the letter `A` and न, used to write Hindi, are in the first plane, and 👍 is in the next one. The planes are numbered from 0, so these are Plane 0 and Plane 1.
+For example, the letter "A" and न, used to write Hindi, are in the first plane, and 👍 is in the next one. The planes are numbered from 0, so these are Plane 0 and Plane 1.
 
 Unicode is the standard that aims to give every [character](character.md) a number, called its [code point](code-point.md). There are about 1.1 million numbers, in 17 planes:<sup>3</sup>
 
 | Plane | What it holds | For example |
 | --- | --- | --- |
-| 0, the Basic Multilingual Plane (BMP) | Most characters in everyday use | `A`, `न`, 王 |
+| 0, the Basic Multilingual Plane (BMP) | Most characters in everyday use | A, न, 王 |
 | 1 | Most emoji. Many historic [scripts](../../language-terms/writing-systems-and-scripts/script.md), and some that people use today, such as Adlam | 👍 |
 | 2 and 3 | More [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md), used to write Chinese and, in part, Japanese and Korean. Most are rare, and a few are common in Cantonese. Also Seal, the old script that Han characters come from | 𨋢, a word for a lift (an elevator)<sup>4</sup> |
 | 4 to 13 | No characters yet<sup>5</sup> | |
 | 14 | A few special characters that people do not see | |
 | 15 and 16 | Numbers that a company or a group can give a meaning of its own | |
 
-You can see the plane in the way that a number is written. After `U+` comes the number in hexadecimal, a way of counting in which the letters A to F are digits too. Four digits mean the first plane: `न` is `U+0928`, and the last number there is `U+FFFF`. Five or six digits mean another plane: 👍 is `U+1F44D`.
+You can see the plane in the way that a number is written. After `U+` comes the number in hexadecimal, a way of counting in which the letters A to F are digits too. Four digits mean the first plane: न is `U+0928`, and the last number there is `U+FFFF`. Five or six digits mean another plane: 👍 is `U+1F44D`.
 
 Characters outside the first plane also take more room. In [UTF-8](utf-8.md), the usual way to store files, each one takes four bytes. In [UTF-16](utf-16.md), which JavaScript uses inside, each one takes two units, called a [surrogate pair](surrogate-pair.md).
 

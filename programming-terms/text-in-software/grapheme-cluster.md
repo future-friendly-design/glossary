@@ -47,7 +47,7 @@ This is what we got for six texts in Chrome 159 and Firefox 162 (December 2026):
 
 | Text | Grapheme clusters | Characters that are stored | `length` in JavaScript |
 | --- | --- | --- | --- |
-| `é`, stored as `e` and a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) | 1 | 2 | 2 |
+| é, stored as "e" and a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) | 1 | 2 | 2 |
 | दीपिका (Deepika), a Hindi name | 3 | 6 | 6 |
 | กัญญา (Kanya), a Thai name | 4 | 5 | 5 |
 | 김민지 (Kim Min-ji), a Korean name | 3 | 3 | 3 |
@@ -63,7 +63,7 @@ The count can differ by [script](../../language-terms/writing-systems-and-script
 * क्ष is [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), the script that Hindi is written in. It normally appears as one shape,<sup>3</sup> and counts as one cluster. Software with rules from before 2023 can count two.<sup>4</sup>
 * க்ஷ is [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md). It is traditionally one shape too, and today people also write it as two consonants, with a dot over the first.<sup>5</sup> Written in either way, it counts as two clusters, because the rule from 2023 does not cover Tamil.<sup>6</sup>
 
-A grapheme cluster is easy to mix up with a [grapheme](grapheme.md). A grapheme is a unit that the people who write a language treat as different from any other. Unicode says "cluster" to show that its unit is not the same thing.<sup>7</sup> In Slovak, `ch` can count as one letter, and the rules find two clusters. The step in which software finds the clusters is called [segmentation](segmentation.md).
+A grapheme cluster is easy to mix up with a [grapheme](grapheme.md). A grapheme is a unit that the people who write a language treat as different from any other. Unicode says "cluster" to show that its unit is not the same thing.<sup>7</sup> In Slovak, "ch" can count as one letter, and the rules find two clusters. The step in which software finds the clusters is called [segmentation](segmentation.md).
 
 ### Why it matters in design systems
 
@@ -121,7 +121,7 @@ Taking the `length` that a programming language gives for the number of characte
 * [Code unit](code-unit.md): the smallest piece of storage an encoding uses. The length that code reports is usually a count of these, so ask a developer which unit your limit uses
 * [Component](../../design-terms/component.md): a reusable piece of an interface. An avatar that shows the start of a name needs a second choice, such as a picture of a person, for a script that no reader has checked
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write there which scripts a reader has checked, so that a team that adds a language knows what is still open
-* [Normalization](normalization.md): rewriting text into one consistent form. It can change how many characters `é` has, and a reader still counts one, so count clusters in both cases
+* [Normalization](normalization.md): rewriting text into one consistent form. It can change how many characters é has, and a reader still counts one, so count clusters in both cases
 * [Segmentation](segmentation.md): dividing text into characters, words or sentences. This is the step in which software finds the clusters, so a developer can use a tool that exists
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. Cut only between clusters, so that a name does not lose its accent and an emoji does not fall apart
 * [UTF-16](utf-16.md): an encoding that JavaScript uses inside. One emoji can have a length of two or more there, and is still one cluster
@@ -147,7 +147,7 @@ Taking the `length` that a programming language gives for the number of characte
 
 <summary>To write it in a specification: which word is exact? (8)</summary>
 
-* [Case mapping](../internationalization-and-localization/case-mapping.md): changing small letters into capitals. The capital of `ß` is two letters by the usual rules, so an avatar that makes capitals can show two clusters
+* [Case mapping](../internationalization-and-localization/case-mapping.md): changing small letters into capitals. The capital of ß is two letters by the usual rules, so an avatar that makes capitals can show two clusters
 * [Grapheme](grapheme.md): the unit that a writing system treats as different from any other. A cluster is what software can find, so write "grapheme cluster" for a limit in code
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. The script it is written in can change how much room a limit gives: counted in UTF-16 code units, Fulani in the Adlam script gets half as many letters as English
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script. One with a mark, such as का, is one cluster and two characters, so a counter that shows two is not counting clusters

@@ -16,7 +16,7 @@ related:
   - characters-encoding
 child_of: characters-encoding
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -32,13 +32,13 @@ tags:
 
 ## Definition
 
-A character is the basic unit of text that software encodes and numbers.<sup>1</sup> For example, the English letter `A`, the numeral digit `7`, and the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) `न` are each one character.
+A character is the basic unit of text that software encodes and numbers.<sup>1</sup> For example, the English letter "A", the numeral digit `7`, and the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) `न` are each one character.
 
 [Unicode](unicode.md), the standard for representing the world's [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) in software, gives each character a unique identification number, known as a [code point](code-point.md). A [character encoding](character-encoding.md) is the rule for storing that number.
 
 A character is not one particular shape.<sup>2</sup> A shape in a [font](../fonts/font.md) is called a [glyph](../fonts/glyph.md). In software, when you change the font used to visualize text in a particular [language](../../language-terms/linguistics/language.md), the glyphs will change but the characters they represent remain the same.
 
-A character is also not always what a reader counts as one. For example, `é` can be one character or two. A reader sees one either way, but stored as a single [precomposed character](precomposed-character.md) it is one, and stored as the letter `e` followed by a [combining acute accent mark](combining-mark.md) it is technically two.
+A character is also not always what a reader counts as one. For example, `é` can be one character or two. A reader sees one either way, but stored as a single [precomposed character](precomposed-character.md) it is one, and stored as the letter "e" followed by a [combining acute accent mark](combining-mark.md) it is technically two.
 
 A [grapheme cluster](grapheme-cluster.md) is roughly what a reader counts as one character on screen. For languages with a writing system that combines [marks](../../language-terms/writing-systems-and-scripts/mark.md) and symbols, one cluster is often several characters combined.
 
@@ -54,7 +54,7 @@ When a Unicode specification or this glossary says "character" without qualifica
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a character is part of content, the words that people read and type in your product, and is related to the [components](../../design-terms/component.md) that count what people type, such as a text field, and to grapheme clusters. It matters because people count what they see, and software can count something else. So your team has to decide what the character counter in a form counts. When it counts grapheme clusters, its number comes close to what the person counts.
 
-This matters in search indexing and when your design system has form inputs with character counters. You need to be sure the software is counting the grapheme cluster as a single character `é` to match the mental model of the person filling in the form. In search it's important to use [normalization](normalization.md) to ensure search results are accurate regardless of whether the same name was typed as a precomposed `é` or as `e` plus an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>4</sup>
+This matters in search indexing and when your design system has form inputs with character counters. You need to be sure the software is counting the grapheme cluster as a single character `é` to match the mental model of the person filling in the form. In search it's important to use [normalization](normalization.md) to ensure search results are accurate regardless of whether the same name was typed as a precomposed `é` or as "e" plus an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>4</sup>
 
 Say somebody types the name दीपिका (Deepika) into a text field with a counter. The name is written in Devanagari, and a reader sees three units: दी, पि and का. Each one is a consonant with a vowel mark, and each vowel mark is a character of its own. So a counter that counts characters shows 6, and one that counts grapheme clusters shows 3.<sup>5</sup>
 
@@ -84,7 +84,7 @@ Other limits can still stop a name. On a web page, a text field can have one of 
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use it for a limit or a counter that people see, so that `é` never counts as two
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Names can be longer in one than in another, so try a limit with real names in each
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a kind of symbol that changes another one. In a script that uses many, such as Devanagari, a word can have twice as many characters as a reader counts
-* [Precomposed character](precomposed-character.md): one character that can also be stored as several. `é` stored this way counts as one, and `é` stored as `e` and an accent counts as two
+* [Precomposed character](precomposed-character.md): one character that can also be stored as several. `é` stored this way counts as one, and `é` stored as "e" and an accent counts as two
 
 </details>
 

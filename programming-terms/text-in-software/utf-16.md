@@ -36,7 +36,7 @@ tags:
 
 UTF-16 stores Unicode text in 16-bit units, using one or two units for each character.<sup>1</sup>
 
-For example, `A`, `é` and `न`, used to write Hindi, take one unit each, and 👍 takes two. A bit is a 0 or a 1, the smallest thing that a computer stores. Sixteen bits are one unit: two bytes, which hold one number. Such a unit is called a [code unit](code-unit.md).
+For example, "A", é and न, used to write Hindi, take one unit each, and 👍 takes two. A bit is a 0 or a 1, the smallest thing that a computer stores. Sixteen bits are one unit: two bytes, which hold one number. Such a unit is called a [code unit](code-unit.md).
 
 [Unicode](unicode.md), the standard that aims to give every [character](character.md) a number, decides which characters get two. One unit can hold a number up to 65,535. Those numbers are the first [plane](plane-bmp.md) of Unicode, and most characters in everyday use are there.<sup>2</sup> A character with a higher number gets two units, called a [surrogate pair](surrogate-pair.md). Most emoji get a pair, and so do some [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md), and all letters of some [scripts](../../language-terms/writing-systems-and-scripts/script.md) that people use today, such as Adlam.<sup>3</sup>
 

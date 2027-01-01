@@ -41,7 +41,7 @@ tags:
 
 Segmentation is the process of dividing text into meaningful units, such as sentences, words, or the units that a reader counts as one character.
 
-For example, the Thai text `คนไทย` ("Thai people") is two words, `คน` ("people") and `ไทย` ("Thai"), with no space between them.<sup>1</sup> A person who reads Thai sees two words. Software that looks for spaces sees one.
+For example, the Thai text คนไทย ("Thai people") is two words, คน ("people") and ไทย ("Thai"), with no space between them.<sup>1</sup> A person who reads Thai sees two words. Software that looks for spaces sees one.
 
 Each unit has its own use:
 
@@ -129,7 +129,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 * [Character](character.md): the basic unit of text that software stores. Several can make up what a reader counts as one, so do not use them as the unit for a limit
 * [Component](../../design-terms/component.md): a reusable piece of an interface. The specification of a search field has to say whether it finds whole words only, because in Japanese the two ways give different results
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there which unit each component uses, such as grapheme clusters for a limit
-* [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make `Ａ` and `A` the same, so a search also has to normalize the text
+* [Full-width](full-width.md): a wide form of a letter or a digit, common in Japanese text. A segmenter does not make Ａ and "A" the same, so a search also has to normalize the text
 * [Grapheme cluster](grapheme-cluster.md): roughly what a reader counts as one character. Use this unit to limit or cut text. A search needs words, and the typed text anywhere as well
 * [Normalization](normalization.md): rewriting text into one consistent form. It makes two ways of storing a word match, and segmentation finds the word, so a search can need both
 * [Truncation](../internationalization-and-localization/truncation.md): cutting text short to fit. To cut after a whole word, software has to find the end of that word first

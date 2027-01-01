@@ -34,7 +34,7 @@ tags:
 
 The Unicode Standard is the published specification that defines [Unicode](unicode.md), maintained by the Unicode Consortium.
 
-Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that `é` has the number `U+00E9`, shows an example of its shape, and says that `e` followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
+Unicode gives [characters](character.md) their numbers, and the standard is where those numbers and their rules are written down. For example, it says that é has the number `U+00E9`, shows an example of its shape, and says that "e" followed by a separate [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) is another way to store it. The Consortium is a nonprofit organization, and [the current version](https://www.unicode.org/versions/latest/) is free to read on its website.
 
 It has four parts,<sup>1</sup> and each one answers another kind of question:
 

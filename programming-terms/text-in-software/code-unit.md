@@ -40,7 +40,7 @@ tags:
 
 A code unit is the smallest unit of storage an encoding uses to represent text.<sup>1</sup>
 
-For example, `न`, used to write Hindi, is one [character](character.md). A file in [UTF-8](utf-8.md) holds it as three code units. JavaScript, the programming language of web pages, holds it as one.
+For example, न, used to write Hindi, is one [character](character.md). A file in [UTF-8](utf-8.md) holds it as three code units. JavaScript, the programming language of web pages, holds it as one.
 
 An encoding is the rule that turns characters into numbers that a computer can store. It saves the text in pieces of one size, and each piece is a code unit:
 
@@ -51,8 +51,8 @@ So one text can have a different count in each encoding, and the count is often 
 
 | Text | [Grapheme clusters](grapheme-cluster.md), roughly what a reader counts | Characters | Code units in UTF-8 | Code units in UTF-16 |
 | --- | --- | --- | --- | --- |
-| `A` | 1 | 1 | 1 | 1 |
-| `न` | 1 | 1 | 3 | 1 |
+| A | 1 | 1 | 1 | 1 |
+| न | 1 | 1 | 3 | 1 |
 | 👍 | 1 | 1 | 4 | 2 |
 | दीपिका (Deepika), a Hindi name | 3 | 6 | 18 | 6 |
 | The word 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam [script](../../language-terms/writing-systems-and-scripts/script.md)<sup>3</sup> | 5 | 5 | 20 | 10 |
