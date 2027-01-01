@@ -42,7 +42,7 @@ tags:
 
 The shirorekha is a horizontal stroke at the top of a series of symbols in Devanagari and related scripts that joins the letters of a word into one connected line. It's considered part of the shape of the letterform, not a separate mark.
 
-For example, in Devanagari `नमस्ते`, the unbroken line across the top of the word is the shirorekha.
+For example, in Devanagari नमस्ते, the unbroken line across the top of the word is the shirorekha.
 
 While this glossary doesn't cover every [script](script.md), here are some of the scripts that use a shirorekha. The linked ones have a page in the glossary.
 
@@ -95,7 +95,7 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 * [Bengali-Assamese script](bengali-assamese.md): a script with a shirorekha. It joins the letters along the top, and the hanging baseline is based on it
 * [Conjunct](conjunct.md): a joined form of two or more consonants. The shirorekha has to continue across a conjunct, or the word looks broken
-* [Devanagari script](devanagari.md): a script with a shirorekha. In `नमस्ते`, it is the line across the top of the word
+* [Devanagari script](devanagari.md): a script with a shirorekha. In नमस्ते, it is the line across the top of the word
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A shirorekha is not a mark, because it is part of the shape of each letter
 * [Matra](matra.md): a vowel mark added to a consonant. A matra writes a vowel, while the shirorekha is part of the shape of the letters
 * [Script](script.md): a set of symbols, marks and rules for writing. Some scripts have a shirorekha, such as Devanagari, Bengali-Assamese and Gurmukhi

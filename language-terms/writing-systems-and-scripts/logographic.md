@@ -38,7 +38,7 @@ tags:
 
 Logographic is a type of script whose symbols stand for whole words or meaningful units (morphemes) rather than for sounds alone.<sup>1</sup> [Han characters](han-characters.md) are the most widely used example; the [Unicode Standard](../../programming-terms/text-in-software/unicode-standard.md) quotes a Japanese dictionary, Kōjien, which calls them "logographic (each character represents a word, not just a sound)".<sup>2</sup> Because each [symbol](symbol.md) also maps to a spoken syllable, a system like Chinese is more precisely a [logosyllabary](logosyllabary.md).
 
-For example, the Chinese character `山` writes the whole word "mountain", not the separate sounds in it.
+For example, the Chinese character 山 writes the whole word "mountain", not the separate sounds in it.
 
 The logographic [scripts](script.md) the glossary has an entry for are listed below, alongside a few other notable ones not yet covered; logographic systems are rare, and Han characters are the main one in modern use. Select a linked term to navigate to its glossary page.
 

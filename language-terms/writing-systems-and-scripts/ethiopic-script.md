@@ -139,7 +139,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. In Ethiopic, a consonant and its vowel are one character, so plan typing and search around syllables, not letters
 * [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md): a name for text shaping in the scripts that need the most of it. Ethiopic is not one of them, so spend the time on finding a font with all its characters
-* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with an accent already built in, such as `é`. An Ethiopic syllable is one character too, but it has no vowel mark that could be stored beside it
+* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with an accent already built in, such as é. An Ethiopic syllable is one character too, but it has no vowel mark that could be stored beside it
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. In Ethiopic, the vowel is part of the shape of the consonant, so there is no separate vowel to move
 * [Shaping engine](../../programming-terms/text-shaping-and-layout/shaping-engine.md): the software that does text shaping. If Ethiopic text shows as empty boxes, look at the font first, because this software cannot add a missing shape
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): the step that picks shapes from the font and places them. Ethiopic needs no special shaping, because its symbols do not join or move

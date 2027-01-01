@@ -40,7 +40,7 @@ tags:
 
 A diacritic is a small mark added to a symbol to change its pronunciation or meaning.<sup>1</sup>
 
-For example, the cedilla mark under the `c` in `façade` is a diacritic.
+For example, the cedilla mark under the "c" in "façade" is a diacritic.
 
 ### Why it matters in design systems
 
@@ -50,7 +50,7 @@ Like all marks, when a diacritic is added to a symbol, the individual piece of t
 
 For software, there are known issues with the way accented text is stored. [Unicode](../../programming-terms/text-in-software/unicode.md), the standard that gives every [character](../../programming-terms/text-in-software/character.md) (their term for a symbol) a unique number, describes accented text as being stored as a [precomposed character](../../programming-terms/text-in-software/precomposed-character.md), or as the plain letter plus a separate [combining mark](../../programming-terms/text-in-software/combining-mark.md).
 
-So `café` can be stored two different ways that look identical on screen. Getting accented text to match comes back to [normalization](../../programming-terms/text-in-software/normalization.md), where the computer rewrites the text into one standard form.<sup>2</sup>
+So "café" can be stored two different ways that look identical on screen. Getting accented text to match comes back to [normalization](../../programming-terms/text-in-software/normalization.md), where the computer rewrites the text into one standard form.<sup>2</sup>
 
 ***
 
@@ -60,7 +60,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 **Also called:**
 
-* Accent: an everyday word, for marks such as the one in `é`. The [Unicode glossary](https://www.unicode.org/glossary/#accent_mark) has it as "accent mark"
+* Accent: an everyday word, for marks such as the one in é. The [Unicode glossary](https://www.unicode.org/glossary/#accent_mark) has it as "accent mark"
 * Diacritical mark: the longer name, also given in the [Unicode glossary](https://www.unicode.org/glossary/#diacritic)
 
 ### Related terms and mentions
@@ -71,7 +71,7 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 * [Mark](mark.md): a symbol that changes or goes with another symbol. A diacritic is one kind of mark
 * [Script](script.md): a set of symbols, marks and rules for writing. Languages that share a script can need different diacritics: Vietnamese can put two on the same vowel, where French puts one
-* [Symbol](symbol.md): one visual element of a script. A diacritic is added to one, such as the `c` in `façade`
+* [Symbol](symbol.md): one visual element of a script. A diacritic is added to one, such as the "c" in "façade"
 * [Tone mark](tone-mark.md): a diacritic that shows the tone of a syllable. In some languages, a different tone makes a different word
 
 </details>
@@ -89,10 +89,10 @@ So `café` can be stored two different ways that look identical on screen. Getti
 
 <summary>To store and search text: how is it saved, and will it match? (5)</summary>
 
-* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software counts. The `é` in `café` can count as one or as two, which matters when a field has a length limit
-* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In `é`, the accent can be saved as a character of its own, after a plain `e`
-* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Without it, a search for `café` can miss a `café` that was saved in a different way
-* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with the accent already built in, so `é` counts as one. It looks the same on screen as an `e` with a separate accent
+* [Character](../../programming-terms/text-in-software/character.md): the unit of text that software counts. The é in "café" can count as one or as two, which matters when a field has a length limit
+* [Combining mark](../../programming-terms/text-in-software/combining-mark.md): a character that attaches to the one before it. In é, the accent can be saved as a character of its own, after a plain "e"
+* [Normalization](../../programming-terms/text-in-software/normalization.md): rewrites text into one form. Without it, a search for "café" can miss a "café" that was saved in a different way
+* [Precomposed character](../../programming-terms/text-in-software/precomposed-character.md): one character with the accent already built in, so é counts as one. It looks the same on screen as an "e" with a separate accent
 * [Unicode](../../programming-terms/text-in-software/unicode.md): the standard that gives every character a number. It allows more than one way to save the same accented letter, so two that look alike may not match
 
 </details>

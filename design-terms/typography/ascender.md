@@ -41,7 +41,7 @@ tags:
 
 In [typography](../../terms/typography.md), an ascender is the part of a [glyph](../../programming-terms/fonts/glyph.md) that reaches higher than short symbols. In the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), for example, compare a lowercase b with the letter x. The top of the b is the ascender. A glyph is a shape in a [font](../../programming-terms/fonts/font.md), such as the shape of the letter b.
 
-Look at the word `bold`. The `o` is short. The `b`, the `l` and the `d` each have a tall stroke, an upright line, that goes up past the `o`. Only the part of the stroke above the `o` is the ascender, and not the whole stroke.
+Look at the word "bold". The "o" is short. The "b", the "l" and the "d" each have a tall stroke, an upright line, that goes up past the "o". Only the part of the stroke above the "o" is the ascender, and not the whole stroke.
 
 In the Latin script, which is used for English and French, an ascender starts at the top of short lowercase letters such as x. The height of those letters is called the [x-height](x-height.md).<sup>1</sup> Letters such as b, d, f, h, k and l have an ascender.<sup>2</sup> In this script, the word ascender is mostly used for lowercase letters,<sup>3</sup> so a capital B is not normally said to have one. The height of the capitals has its own name, the [cap height](cap-height.md). Ascenders usually reach a little higher than the capitals,<sup>4</sup> and how high they reach can differ from one [typeface](../../programming-terms/fonts/typeface.md) to another.
 
@@ -90,7 +90,7 @@ A new language can need even more room. In the Arabic script, a line height that
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its ascenders tend to reach further from the baseline than Latin ones, so a line height that works for English can be too tight
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used for Hindi. It has no lowercase letters, and its ascenders and vowel marks can reach higher than Latin ascenders
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese. They have no ascenders, but they fill most of a square and usually need more space between lines than Latin letters. Test the line height with real Chinese text, and not only with a word such as `bold`
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese. They have no ascenders, but they fill most of a square and usually need more space between lines than Latin letters. Test the line height with real Chinese text, and not only with a word such as "bold"
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A language in another script can have taller ascenders, so test the line height with its own text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): lowercase letters such as b, d and h have ascenders. Do not take their height as the limit for other scripts
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Some scripts have no lowercase letters, and their tall parts can still be called ascenders

@@ -194,7 +194,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 54 pages that link to Line height</summary>
+<summary>Backlinks: 58 pages that link to Line height</summary>
 
 **Typography (10):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Measure](measure.md) · [Readability](readability.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
@@ -212,7 +212,9 @@ If another way suits your team, use it.
 
 **Font terms (8):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
-**Internationalization & localization terms (1):** [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+**Internationalization & localization terms (4):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md) · [Pseudolocalization](../../programming-terms/internationalization-and-localization/pseudolocalization.md) · [Text expansion](../../programming-terms/internationalization-and-localization/text-expansion.md)
+
+**Text shaping & layout terms (1):** [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)
 
 **Text encoding & character terms (2):** [Combining mark](../../programming-terms/text-in-software/combining-mark.md) · [Unicode](../../programming-terms/text-in-software/unicode.md)
 

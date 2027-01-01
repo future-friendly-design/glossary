@@ -70,10 +70,10 @@ So for a [design system](../../design-terms/design-system.md), a font that conta
 * [Devanagari script](devanagari.md): one of the scripts that use conjuncts. In the word हिन्दी ("Hindi"), two consonants join into the conjunct न्द
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Which consonants join into a conjunct can depend on the language, as well as the font
 * [Mark](mark.md): a symbol that changes or goes with another symbol. One mark, the virama, shows that there is no vowel between the consonants of a conjunct
-* [Reph](reph.md): a form the consonant ra can take when it comes first in a group of consonants. In `कर्म`, ra becomes a small hook above म, not a full letter beside it
+* [Reph](reph.md): a form the consonant ra can take when it comes first in a group of consonants. In कर्म, ra becomes a small hook above म, not a full letter beside it
 * [Script](script.md): a set of symbols, marks and rules for writing. Indic scripts do not all use conjuncts in the same way: Tamil has very few, so check each script
 * [Stacking script](stacking-script.md): a script that arranges the consonants of a cluster from top to bottom. Some conjuncts are drawn as a stack too
-* [Virama](virama.md): a mark that cancels the vowel built into a consonant. In Devanagari, `क`, a virama and `ष` make the conjunct `क्ष`
+* [Virama](virama.md): a mark that cancels the vowel built into a consonant. In Devanagari, क, a virama and ष make the conjunct क्ष
 
 </details>
 

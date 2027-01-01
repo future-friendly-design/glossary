@@ -70,7 +70,7 @@ turn tum
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-In the second line, `esa` and `eco` show whether small round letters still look different. In the last line, compare the "rn" in "turn" with the "m" in "tum". The groups do not have to be real words.
+In the second line, "esa" and "eco" show whether small round letters still look different. In the last line, compare the "rn" in "turn" with the "m" in "tum". The groups do not have to be real words.
 
 Test real names too, such as Illia and Nguyễn, because a font can lack a letter. [Font coverage](../../programming-terms/fonts/font-coverage.md) says what to do then.
 
@@ -84,7 +84,7 @@ Write a test string for each script in your product, with somebody who reads it.
 
 **If I, l and 1 look alike, or O and 0,** more space cannot help. Take these steps:
 
-1. **Test the normal shapes first, at your smallest size.** Ask somebody who has not seen the text to read and type `Il1O0`. If they get it right, stop here, because a second shape can be less clear, as in Raleway and Red Hat Mono.
+1. **Test the normal shapes first, at your smallest size.** Ask somebody who has not seen the text to read and type the five characters Il1O0. If they get it right, stop here, because a second shape can be less clear, as in Raleway and Red Hat Mono.
 2. **Look for a second shape in the same font.** In Figma, a designer opens the Details tab of the Type menu.<sup>18</sup> A second I or l is often in a stylistic set, a group of other shapes. The set may also change letters that you want to keep, so look at whole words.
 3. **Ask a developer to turn the second shape on.** For the zero, the CSS is `font-variant-numeric: slashed-zero`. For the I in Open Sans, it is `font-feature-settings: "ss01"`. Other fonts can use another set, up to `ss20`, so look in the font's documentation, or try them. Then repeat step 1 on the finished product, in each of your languages.
 4. **If nothing changed, the font file may have lost the second shapes.** Google Fonts, a service that hosts fonts, leaves them out of the copies it sends to websites, and keeps them in the files that you download.<sup>19</sup> Ask the developer to load the downloaded file instead.<sup>20</sup>
@@ -157,9 +157,9 @@ When the typeface changes, start again.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Legibility</summary>
+<summary>Backlinks: 10 pages that link to Legibility</summary>
 
-**Typography (5):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [x-height](x-height.md)
+**Typography (6):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (3):** [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

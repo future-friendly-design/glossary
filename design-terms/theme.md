@@ -197,7 +197,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>Backlinks: 89 pages that link to Theme</summary>
+<summary>Backlinks: 91 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -215,7 +215,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 **Font terms (13):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../programming-terms/fonts/fallback-font.md) · [Faux bold](../programming-terms/fonts/faux-bold.md) · [Faux italic](../programming-terms/fonts/faux-italic.md) · [Font](../programming-terms/fonts/font.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Glyph](../programming-terms/fonts/glyph.md) · [GPOS](../programming-terms/fonts/gpos.md) · [GSUB](../programming-terms/fonts/gsub.md) · [Noto fonts](../programming-terms/fonts/noto-fonts.md) · [OpenType features](../programming-terms/fonts/opentype-features.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
 
-**Internationalization & localization terms (1):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md)
+**Internationalization & localization terms (3):** [Case mapping](../programming-terms/internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Locale](../programming-terms/internationalization-and-localization/locale.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 
