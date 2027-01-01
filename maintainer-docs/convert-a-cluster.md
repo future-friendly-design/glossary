@@ -4,13 +4,13 @@ For the person or agent who brings one section of the glossary up to date.
 The layout, and what each part is for, is in [every-page.md, "References"](entry-templates/every-page.md#references). This page is only the order of the work.
 The page to copy is [Line height](../design-terms/typography/line-height.md); read the part below its `***` first.
 
-**Only the part below the `***` changes.** The text above it stays exactly as it is, to the character, source numbers included. Step 12 proves it.
+**Only the part below the `***` changes.** The text above it stays exactly as it is, to the character, source numbers included, apart from a [link that is allowed](#before-you-start). Step 12 proves it.
 When you are also rewriting the text above it, finish and check that first, because the reasons come from the text.
 
 ## Before you start
 
 - A cluster is one section of `SUMMARY.md`. Check that no open pull request edits the same pages.
-- **The text on the Writing systems & scripts pages is Sam's own writing.** Agents add only the part below the `***`.
+- **The text on the Writing systems & scripts pages is Sam's own writing.** Agents add only the part below the `***`. They may also put a link on a word that already stands above it, with no word changed. Asked "Can we link Digit on your pages?", Sam said "of course! Always" (2027-01-01). Using it for other words is Claude's reading.
 - **A fact above the `***` that a primary source shows to be wrong** may be corrected on any page, in a pull request of its own with the old words, the new words and the source. Look for the old words in the source too: when it also supports them, ask, and do not change them. Tell Sam afterwards.
 - Work in your own worktree, on a new branch from the newest `origin/main`. Run every command from its root.
 - The scripts need the packages in `scripts/requirements.txt`. [CONTRIBUTING.md, "Check your work"](../CONTRIBUTING.md#check-your-work) has the two lines to run.
@@ -85,7 +85,7 @@ Then run `python3 scripts/references.py --terms PAGE` on every page of the clust
     `references.py` also prints reminders: a term the text links that is in no group. Only a term that the page names to say that it means something else may stay out. Name those in the pull request.
     When a page outside the cluster fails because yours no longer links to it, add it to a group on your page, with a reason. Do not edit the other page.
     `check_glossary.py` may say how many links have no link back yet. Leave those, because converting the other page adds them.
-12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. If you rewrote that text in an earlier step, compare with the commit that finished it. Then read the diff. On entries outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
+12. **Prove that nothing else changed.** `python3 scripts/references.py --above origin/main PAGE PAGE ...` compares the text above the `***` with `main`, and has to say 0 problems. It also reports a link that you added there, and shows only the first change on each page. So if you rewrote that text or linked a word in it, do that in a commit of its own, read its diff, and compare with that commit. Then read the diff. On entries outside the cluster, only Backlinks blocks have changed. Inside it, only the part below the `***` and the fields named here have changed.
 13. **Have the reasons checked** by a fresh reviewer who did not write them. It opens each term's page and says of every reason: is it true, and does the term's page support it? Then it asks the six questions in step 5 again, and reads each reason [literally](entry-templates/every-page.md#every-sentence). Do this for every page: on Thai script and Diacritic, six of 53 reasons had to be corrected.
     **Every reason that is reworded after this,** in any step, is read once by somebody new, beside the term's page. In the first cluster, the two most serious mistakes were late rewordings. The reviewer of the pull request can be that somebody for the last ones.
 14. **Update the state tables** in the [templates](entry-templates/README.md) for your kind of page.

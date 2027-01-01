@@ -4,6 +4,7 @@ import re
 import unicodedata
 
 START, END = "\x02", "\x03"  # these stand for <sup> and </sup>
+TAG = "\x04"  # a line that held one of GitBook's own tags, such as {% hint %}
 LINK_END = r"\]\((?:[^()]|\([^()]*\))*\)"
 
 
@@ -23,6 +24,11 @@ def text_blocks(body):
                 items.pop()
             if after_blank and far >= (items[-1] if items else 0) + 4:
                 continue  # code, because it is indented
+            if line.strip() == TAG:  # the text after it starts anew, and is no code without an empty line
+                items = [i for i in items if far >= i]
+                blocks.append("")
+                after_blank = False
+                continue
             if marker:
                 items.append(len(marker[0].expandtabs(4)))
         after_blank = bool(re.match(r"[ \t]*(?:$|#{1,6}[ \t]|([-*_])(?:[ \t]*\1){2,}[ \t]*$)", line))  # or after a heading or a rule
@@ -40,11 +46,25 @@ def text_blocks(body):
     return blocks
 
 
-def without_tags(text):
-    """The page without its frontmatter, HTML comments and GitBook's own tags, such as {% hint %}."""
+def without_comments(text):
+    """The text without its HTML comments. Code, and a mark after a backslash, such as \\<!--, start none."""
     code = r"^[ \t]*(`{3,}|~{3,}).*?^[ \t]*\1|(?<!`)(`+)(?!`).*?(?<!`)\2(?!`)"
-    text = re.sub(code + "|<!--.*?-->", lambda m: "" if m[0].startswith("<!--") else m[0], text, flags=re.S | re.M)
-    return re.sub(r"^[ \t]*\{%.*?%\}", "\n", without_frontmatter(text), flags=re.M)
+    either = re.compile(code + r"|\\[!-/:-@[-`{-~]|<!--.*?-->", re.S | re.M)
+    kept, at = "", 0
+    while m := either.search(text, at):
+        kept += text[at:m.start()]
+        at = m.end()
+        if not m[0].startswith("<!--"):
+            kept += m[0]
+        elif not any(START in b for b in text_blocks(kept + START)):  # it is in indented code, which text_blocks leaves out
+            kept += "<!--"
+            at = m.start() + 4
+    return kept + text[at:]
+
+
+def without_tags(text):
+    """The page without its frontmatter and HTML comments, and with TAG in place of GitBook's own tags at the start of a line."""
+    return re.sub(r"^([ \t]*)\{%.*?%\}[ \t]*(?:\n|\Z)?", rf"\1{TAG}\n", without_comments(without_frontmatter(text)), flags=re.M)
 
 
 def cells(block):
