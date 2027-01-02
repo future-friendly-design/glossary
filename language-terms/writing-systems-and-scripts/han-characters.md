@@ -210,7 +210,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 29 pages that link to Han characters script</summary>
+<summary>Backlinks: 30 pages that link to Han characters script</summary>
 
 **Writing systems & script terms (8):** [CJK](cjk.md) · [Hiragana script](hiragana.md) · [Ideographic](ideographic.md) · [Katakana script](katakana.md) · [Logographic](logographic.md) · [Logosyllabary](logosyllabary.md) · [Syllabary](syllabary.md) · [Writing system](writing-system.md)
 
@@ -218,7 +218,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Descender](../../design-terms/typography/descender.md) · [Legibility](../../design-terms/typography/legibility.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Tracking](../../design-terms/typography/tracking.md)
 
-**Font terms (2):** [Glyph](../../programming-terms/fonts/glyph.md) · [Tofu](../../programming-terms/fonts/tofu.md)
+**Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [Tofu](../../programming-terms/fonts/tofu.md)
 
 **Internationalization & localization terms (3):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Collation](../../programming-terms/internationalization-and-localization/collation.md) · [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md)
 
