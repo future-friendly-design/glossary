@@ -10,7 +10,7 @@ related:
   - typography
   - letter-spacing
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -63,7 +63,7 @@ To see what kerning does, look at a word with kerning on and off. [Alegreya](htt
 3. Under "Tester", select the text, and type To AVATAR in its place.
 4. Select the button beside `kern` twice, so that it says "Off". Some gaps grow, such as the one between the T and the o.
 
-Then ask a developer for the font file that your website loads, and test it in the same way. Type several words from your product, in each language that the font is for. If a gap changes, the font has kerning for that pair, and maybe not for others: Raleway has it for To, and not for the Vietnamese Tế.<sup>18</sup> So set the button back to "Default", and look at the words with somebody who reads the language, also when no gap changed or there is no button. If they look evenly spaced, you can keep the font. If they do not, try another one. A font can also keep its kerning in another feature, which stays on in this test, as some do for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "[Do and don't](#do-and-dont)").
+Then ask a developer for the font file that your website loads, and test it in the same way. Type several words from your product, in each language that the font is for. If a gap changes, the font has kerning for that pair, and maybe not for others: Raleway has it for To, and not for the Vietnamese Tế.<sup>18</sup> So set the button back to "Default", and look at the words with somebody who reads the language, also when no gap changed or there is no button. If they look evenly spaced, you can keep the font. If they do not, try another one. A font can also keep its kerning in another feature, a named instruction in the font, which stays on in this test, as some do for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "[Do and don't](#do-and-dont)").
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>19</sup>
 

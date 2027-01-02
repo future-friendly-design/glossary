@@ -29,7 +29,7 @@ related:
   - cap-height
   - typeface
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -92,7 +92,7 @@ Two other features are easy to mix up with figure styles. A slashed zero helps t
 
 If we zoom out to look at a [design system](../design-system.md), figure styles are part of typography, and are related to the font files in the code and to [components](../component.md) that show numbers, such as a table of prices or a timer. They matter because people compare amounts by looking down a column, and that is easier when every digit sits right under another digit. So your team has to decide which kinds of text get digits of equal width, and check the font with the digits that each of your languages uses. Then the prices line up, and the numbers of a running timer do not jump from side to side.
 
-Your team can save that choice in the [text style](../design-systems/text-style.md) for tables, prices and timers, or in a [design token](../design-token.md). The style or the token can ask for tabular figures, but the font has to hold them.
+Your team can save that choice in the [text style](../design-systems/text-style.md) for tables, prices and timers, or in a [design token](../design-token.md). The text style or the token can ask for tabular figures, but the font has to hold them.
 
 Say your price table asks for tabular figures, and the font is Open Sans. The amounts 1,111.11 and 8,000.00 are equally wide, so their digits line up. Then your team changes the font to DM Sans. The file on Google Fonts has no tabular figures, and 8,000.00 is now almost twice as wide as 1,111.11.<sup>30</sup> The digits no longer sit under each other, so the prices are harder to compare.
 
@@ -112,7 +112,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 3. Under "Tester", select the text, and type 1,111.11 in its place. Press Enter, and type 8,000.00 on the next line. The first price is much shorter.
 4. Select the button beside `tnum`. Both prices are now equally long. Then select the one beside `lnum` too, and the digits are also equally tall.
 
-Then ask a developer for the font file that your website loads, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the ones beside `tnum` and `lnum` once, if they are there. If you see boxes in place of digits, the font does not have them, so test the font that your product uses for that language. The figures are tabular when all ten | stand under each other. If they do not, select `lnum` again, so that it says "Off". If they do now, and the digits are equally tall, ask for tabular figures alone in the CSS. If not, use another font for that column. Last, look at the finished page, in each set of digits: 1,111.11, 7,777.77 and 8,000.00 have to be equally long.
+Then ask a developer for the font file that your website loads, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the ones beside `tnum` and `lnum` once, if they are there. If you see [boxes](../../programming-terms/fonts/tofu.md) in place of digits, the font does not have them, so test the font that your product uses for that language. The figures are tabular when all ten | stand under each other. If they do not, select `lnum` again, so that it says "Off". If they do now, and the digits are equally tall, ask for tabular figures alone in the CSS. If not, use another font for that column. Last, look at the finished page, in each set of digits: 1,111.11, 7,777.77 and 8,000.00 have to be equally long.
 
 ***
 
@@ -142,13 +142,14 @@ Then ask a developer for the font file that your website loads, and test it with
 
 <details>
 
-<summary>To choose or change a font: does it hold the style you need? (5)</summary>
+<summary>To choose or change a font: does it hold the style you need? (6)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. It may have only one set of digits, and it decides which set is the default
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the figure styles, so ask for them by name
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a collection of free fonts for many scripts. A font for a script does not always have tabular digits for it, so test the digits you use
 * [OpenType](../../programming-terms/fonts/opentype.md): the font file format in which each figure style has a named feature
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named instructions in a font file. `tnum` turns on tabular figures, the ones that line up in columns
+* [Tofu](../../programming-terms/fonts/tofu.md): the empty box people see when no available font has the shape. When you see one in place of a digit, choose another font for that language
 
 </details>
 

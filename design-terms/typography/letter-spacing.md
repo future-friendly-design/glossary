@@ -18,7 +18,7 @@ related:
   - kerning
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 | Do | Don't |
 | --- | --- |
-| Start with zero, and keep it for paragraphs. If lowercase labels of your product look crowded at their own size, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>26</sup> <sup>27</sup> <sup>28</sup> |
+| Start with zero, and keep it for paragraphs. If lowercase labels of your product look crowded at their own size, use the next larger size. If they have to stay small, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>26</sup> <sup>27</sup> <sup>28</sup> |
 | Give a language its own value. In CSS, `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }` sets labels to zero where the page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) for Arabic or Hindi.<sup>29</sup> Add `.label:lang(fa)` for Persian and `.label:lang(ur)` for Urdu, and do the same for every other class that adds space. In Figma, make text styles for these languages, at `0%`. | Use the English value for every language. |
 | In Figma, type a percentage into the text style. | Save it in a [Figma variable](../figma-variable.md), a named value. Figma reads its number as fixed pixels.<sup>30</sup> |
 

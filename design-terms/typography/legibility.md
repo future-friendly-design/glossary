@@ -13,7 +13,7 @@ related:
   - symbol
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -44,7 +44,7 @@ A [character](../../programming-terms/text-in-software/character.md) is one unit
 
 [Typefaces that look like handwriting](script-typeface.md) are usually less legible.<sup>4</sup> In [scripts](../../language-terms/writing-systems-and-scripts/script.md) that have uppercase and lowercase letters, such as [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) and [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md), the height of the lowercase letters, the [x-height](x-height.md), matters more at small sizes than the height of the capitals.<sup>5</sup> <sup>6</sup> A script is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md).
 
-Legibility also depends on how the text is shown. Tiny text is harder to make out,<sup>7</sup> and so is text that does not stand out from its background.<sup>8</sup> The page on [accessibility](../design-systems/accessibility.md) says how much contrast text needs. When a line of text has too little height, a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above or below a letter, such as an accent, can be cut off, and the word can look like another word.<sup>9</sup> With too little [letter spacing](letter-spacing.md), an r and an n can look like an m in some fonts.<sup>10</sup>
+Legibility also depends on how the text is shown. Tiny text is harder to make out,<sup>7</sup> and so is text that does not stand out from its background.<sup>8</sup> The page on [accessibility](../design-systems/accessibility.md) says how much contrast text needs. When a line of text has too little height, a [mark](../../language-terms/writing-systems-and-scripts/mark.md) above or below a letter, such as an [accent](../../language-terms/writing-systems-and-scripts/diacritic.md), can be cut off, and the word can look like another word.<sup>9</sup> With too little [letter spacing](letter-spacing.md), an r and an n can look like an m in some fonts.<sup>10</sup>
 
 Legibility is not the same as [readability](readability.md), which is how comfortably a reader can move through a whole block of text. Every character can be clear, and a paragraph can still be tiring to read.
 
@@ -62,9 +62,9 @@ Sometimes the font can help. Maybe you want all of your zeros to have a line thr
 
 | Do | Don't |
 | --- | --- |
-| Test every language that you support, with words from your product, at their smallest size. Show them as a list of single words to somebody who reads the language, such as your translator, and ask them to type what they see, and to underline each word that they had to guess. Compare that with your list, both in large type. If a word is different, or underlined, use the next larger size of your text styles, or try another typeface. | Test with English only. It has almost no marks, so it cannot show that one is cut off. |
+| Test every language that you support, with words from your product, at their smallest size. Show them as a list of single words to somebody who reads the language, such as your translator, and ask them to type what they see, and to underline each word that they had to guess. Compare that with your list, both in large type. If a word is different, or underlined, use the next larger size of your [text styles](../design-systems/text-style.md), or try another typeface. | Test with English only. It has almost no marks, so it cannot show that one is cut off. |
 | Type people's names too, such as Illia and Nguyễn, because a font can lack a letter. The ễ can then look different from the letters beside it. [Font coverage](../../programming-terms/fonts/font-coverage.md) has a checker for each language, and says what to do then. | Test only the words in your design file. |
-| If r and n look like an m, use the next larger size. If the text has to stay this small, start with a letter spacing of zero, and add `0.01em`, which is 1 percent of the [font size](font-size.md) (`1%` in Figma), at a time, until you see a gap at your smallest size. Stop at `0.04em`, about the most that three design systems on the page about [letter spacing](letter-spacing.md#do-and-dont) add to small labels. If you see no gap then, try another typeface. | Add letter spacing in a script whose letters connect, such as that of Arabic or Hindi. It can break the words, so keep it at zero there. |
+| If r and n look like an m, use the next larger size. If the text has to stay this small, start with a letter spacing of zero, and add `0.01em`, which is 1 percent of the [font size](font-size.md) (`1%` in Figma), at a time, until you see a gap at your smallest size. Stop at `0.04em`, about the most that three design systems on the page about [letter spacing](letter-spacing.md#do-and-dont) add to small labels. If you see no gap then, try another typeface. | Add letter spacing in a script whose letters [connect](../../language-terms/writing-systems-and-scripts/joining.md), such as that of Arabic or Hindi. It can break the words, so keep it at zero there. |
 
 #### What to check in each script
 
@@ -133,7 +133,7 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>To choose a typeface: is it clear enough for what people have to read? (8)</summary>
+<summary>To choose a typeface: is it clear enough for what people have to read? (9)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): whether people with disabilities can use what you make. Even a clear typeface is hard to read when the text has too little contrast with its background
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand picks a typeface that looks like handwriting, labels and form fields need a second one
@@ -141,6 +141,7 @@ If another string suits your text better, use it.
 * [Design system](../design-system.md): may need one typeface for headings and a clearer one for buttons, form fields and other functional text
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Bold does not always make a small label clearer, so compare the weights at the real size
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is usually less legible, so keep it away from labels and passwords
+* [Text style](../design-systems/text-style.md): saves the typeface and the size of a kind of text together. Test the one with the smallest size in each language
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It decides whether l, I and 1 look alike
 * [x-height](x-height.md): the height of the lowercase letters. At small sizes, it matters more for legibility than the height of the capitals
 
@@ -173,12 +174,13 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>To test it in every script: which shapes are easy to mix up? (8)</summary>
+<summary>To test it in every script: which shapes are easy to mix up? (9)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many letters share one base shape and differ only in their dots, so the dots have to stay clear in small text
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has uppercase and lowercase letters. A test string in Latin letters does not show all the Cyrillic letters that look alike
 * [Design token](../design-token.md): a named design decision that tools and code share. The token for a typeface can hold another one for a language, so test the text of that language in its own typeface
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): some characters differ only in the length of one stroke, and some have many strokes, so they may need larger text
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes the letters of a word connect, as in Arabic. Added letter spacing can break the connections, so it is no way to tell letters apart there
 * [Language](../../language-terms/linguistics/language.md): words and grammar that a community uses. A new language can bring another script, and then the old test string does not test its text
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): test l, I and 1, and O and 0. A test string in Latin letters is not a test of another script
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. The shapes that are easy to mix up can be different in each script, so ask somebody who reads it to write the test
@@ -188,9 +190,10 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>To keep every mark whole: what can be cut off? (5)</summary>
+<summary>To keep every mark whole: what can be cut off? (6)</summary>
 
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): its marks stand above and below the letters, so look at them first when the line height is tight
+* [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark, such as an accent. It can be cut off when the line has too little height
 * [Line height](line-height.md): how much space each line takes up. Too little of it can cut off a mark, and the word can look like another word
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a symbol that modifies another symbol. When it is cut off, the meaning can change
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): one mark can stand on top of another above a letter, so test the highest ones

@@ -23,7 +23,7 @@ related:
   - legibility
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -50,7 +50,7 @@ In [typography](../../terms/typography.md), font size is the number that sets ho
 
 For example, a heading at 32 pixels (px) is twice as large as a paragraph at 16.
 
-The number is not the height of the letters that you see. Each [symbol](../../language-terms/writing-systems-and-scripts/symbol.md), such as a letter, is designed inside an invisible box, and the font size is the height of that box.<sup>2</sup> So one [typeface](../../programming-terms/fonts/typeface.md), the design of the symbols, can look larger than another. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>3</sup>
+The number is not the height of the letters that you see. Each [glyph](../../programming-terms/fonts/glyph.md), the shape of a letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) in a font, is designed inside an invisible box, and the font size is the height of that box.<sup>2</sup> So one [typeface](../../programming-terms/fonts/typeface.md), the design of the symbols, can look larger than another. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>3</sup>
 
 Three units are common:
 
@@ -72,7 +72,7 @@ On a phone, a large heading may need a smaller size, as on [Breakpoint](../desig
 
 | Do | Don't |
 | --- | --- |
-| Start paragraphs at `1rem` (16px). The design systems of the U.S. and South Korean governments give that as the least for most text.<sup>8</sup> <sup>9</sup> If it looks smaller than in your old typeface, go up 1px at a time until they look alike, and use the nearest size on your [scale](../design-tokens/scale.md). | Expect one number to look the same in every [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. [x-height](x-height.md#do-and-dont) says how to compare two scripts. |
+| Start paragraphs at `1rem` (16px). The design systems of the U.S. and South Korean governments give that as the least for most text.<sup>8</sup> <sup>9</sup> If it looks smaller than in your old typeface, go up 1px at a time until they look alike, and use the nearest size on your [scale](../design-tokens/scale.md). If none is near, ask your team about a step in between. | Expect one number to look the same in every [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. [x-height](x-height.md#do-and-dont) says how to compare two scripts. |
 | Start headings at `1.25rem`, `1.5rem`, `1.75rem` and `2rem` (20, 24, 28 and 32px), as Atlassian does.<sup>10</sup> On a page with all of them, people have to see which heading belongs under which. | Use two sizes that people cannot tell apart. |
 | Start your smallest labels at `0.75rem` (12px), the smallest size of Atlassian and Carbon.<sup>10</sup> <sup>11</sup> Then test each language, as on [Legibility](legibility.md#what-to-check-in-each-script), with somebody who reads it. In Arabic, use your next larger size until they can count the dots. | Look for a smallest size in WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content. It has none.<sup>12</sup> |
 | In CSS, write `rem`: divide the pixels in Figma by 16, or by 10 if the code sets `html` to `62.5%`. | Write pixels in CSS, for the text or for the whole page (`html`). The text then stays small when a reader sets a larger text size.<sup>6</sup> |

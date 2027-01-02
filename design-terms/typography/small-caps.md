@@ -14,7 +14,7 @@ related:
   - faux-bold
   - typeface
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -95,14 +95,14 @@ Then ask a developer for the font file that your website loads, and test it in t
 
 | Do | Don't |
 | --- | --- |
-| Check that the font on the site holds small caps for every letter that your languages use, with real words, typed as they are in the product, such as Việt in Vietnamese. The font in your design tool can be another copy. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating small caps.<sup>22</sup> A developer can set it for a test, so that the gap is easy to see. | Use the small caps button of a word processor. Butterick's Practical Typography, a style guide, says that it makes imitations, even when the font has real small caps.<sup>23</sup> |
-| Give small caps a [text style](../design-systems/text-style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters. For text in capitals and small caps,<sup>24</sup> the same guide suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>25</sup> | Reuse the spacing of the text around them. |
+| Check that the font on the site holds small caps for [every letter that your languages use](../../programming-terms/fonts/font-coverage.md), with real words, typed as they are in the product, such as Việt in Vietnamese. The font in your design tool can be another copy. In CSS, `font-synthesis-small-caps: none` stops the browser from imitating small caps.<sup>22</sup> A developer can set it for a test, so that the gap is easy to see. | Use the small caps button of a word processor. Butterick's Practical Typography, a style guide, says that it makes imitations, even when the font has real small caps.<sup>23</sup> |
+| Give small caps a [text style](../design-systems/text-style.md) of their own, with extra [tracking](tracking.md), an even change to the space between characters (called letter spacing in Figma and CSS). For text in capitals and small caps,<sup>24</sup> the same guide suggests starting between `0.05em` and `0.12em`, which is 5 to 12 percent of the font size.<sup>25</sup> | Reuse the spacing of the text around them. |
 | Ask for `smcp` and `c2sc` by name when somebody makes a smaller copy of a font file, which is called [font subsetting](../../programming-terms/fonts/font-subsetting.md). | Expect the tool to keep them. One widely used tool keeps a short list of features unless told otherwise, and these two are not on it.<sup>26</sup> |
 | Turn small caps off for a script without letter case, and choose its tracking again. The CSS is [below this table](#turn-small-caps-off-for-a-language). | Leave `all-small-caps` on for every language. In our test, Chrome 159 shrank Arabic, Hindi and Thai words to about 70 percent,<sup>27</sup> although the CSS rules forbid it.<sup>28</sup> Firefox 162 did not. |
 
 #### Turn small caps off for a language
 
-If your labels have the class name `label`, a developer writes `.label:lang(ar), .label:lang(fa), .label:lang(hi), .label:lang(th), .label:lang(ur), .label:lang(zh) { font-variant-caps: normal }`, and adds your other languages without letter case, or without small caps in your font. For the same six languages, also set the tracking to zero, with `.label:lang(ar), .label:lang(fa), .label:lang(hi), .label:lang(th), .label:lang(ur), .label:lang(zh) { letter-spacing: 0 }`. Add other languages whose symbols connect or hang from a line, such as Bengali. The page on tracking says what other scripts expect, such as those of Japanese. Added space can make Arabic text look broken,<sup>29</sup> and it can break the line along the top of a Hindi word.<sup>30</sup> Chinese characters normally get no extra space, and Thai keeps it at zero too. The rules work when the language is set on the label or on an element around it.<sup>31</sup> They have to win over the rules that set the small caps and the tracking, so they come after those, with a selector that is at least as specific.
+If your labels have the class name `label`, a developer writes `.label:lang(ar), .label:lang(fa), .label:lang(hi), .label:lang(th), .label:lang(ur), .label:lang(zh) { font-variant-caps: normal }`, and adds your other languages without letter case, or without small caps in your font. For the same six languages, also set the tracking to zero, with `.label:lang(ar), .label:lang(fa), .label:lang(hi), .label:lang(th), .label:lang(ur), .label:lang(zh) { letter-spacing: 0 }`. Add other languages whose symbols [connect](../../language-terms/writing-systems-and-scripts/joining.md) or [hang from a line](../../language-terms/writing-systems-and-scripts/hanging-baseline.md), such as Bengali. The page on tracking says what other scripts expect, such as those of Japanese. Added space can make Arabic text look broken,<sup>29</sup> and it can break the line along the top of a Hindi word.<sup>30</sup> Chinese characters normally get no extra space, and Thai keeps it at zero too. The rules work when the [language is set](../../programming-terms/internationalization-and-localization/language-tag.md) on the label or on an element around it.<sup>31</sup> They have to win over the rules that set the small caps and the tracking, so they come after those, with a selector that is at least as specific.
 
 ### Common mistake
 
@@ -122,11 +122,12 @@ If your labels have the class name `label`, a developer writes `.label:lang(ar),
 
 <details>
 
-<summary>To use real small caps: does the font hold them? (7)</summary>
+<summary>To use real small caps: does the font hold them? (8)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Decide there whether the browser may imitate small caps when the font holds none
 * [Faux bold](../../programming-terms/fonts/faux-bold.md): bold that software imitates when there is no bold font. Browsers usually imitate small caps too, when the font holds none
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Not every font has small caps, so check before you design with them
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. A font can have every letter of a language, and small caps for only some of them
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. It can remove the small caps, so a font that has them can arrive on the site without them
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Real small caps are glyphs of their own, not capitals made smaller
 * [OpenType](../../programming-terms/fonts/opentype.md): the font file format that can offer small caps through named features
@@ -136,14 +137,17 @@ If your labels have the class name `label`, a developer writes `.label:lang(ar),
 
 <details>
 
-<summary>To translate a label in small caps: does the other script have capitals? (8)</summary>
+<summary>To translate a label in small caps: does the other script have capitals? (11)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capitals, so it has no small caps. Turn the style off, and mark the label in another way
 * [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): has capital and lowercase letters, so a font can hold small caps for Armenian
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): has capital and lowercase letters. Check that the font holds small caps for Cyrillic, and not only for Latin
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has no capitals, so a heading in small caps loses that style when it is translated into Hindi
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): has capital and lowercase letters, so test the small caps with real Greek text
+* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a line near the top that symbols hang from, as in Hindi. Added space can break it, so set the tracking to zero there
 * [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md): has no letter case, so it has no capitals and no small caps
+* [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that makes the letters of a word connect, as in Arabic. Added space can break the connections, so set the tracking to zero there
+* [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. The CSS that turns small caps off for a language works only where the page has it
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): has capital and lowercase letters, and small caps let an acronym such as UNICEF blend in with the words around it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Small caps only work in a script that has capital and lowercase letters
 

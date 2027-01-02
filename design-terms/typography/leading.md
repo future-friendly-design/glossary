@@ -14,7 +14,7 @@ related:
   - baseline
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -57,7 +57,7 @@ So when a number arrives with the word leading, first ask which of the two measu
 
 ### Example
 
-The guideline uses points, and a screen uses pixels. The ratio is the same in both: 24 divided by 16 is 1.5. So save `150%` in the Figma [text style](../design-systems/text-style.md), and `1.5` in the code and the [design token](../design-token.md), a named design decision that tools and code share. Say the text is `1rem` (16px). A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The line height is then 24px.
+The guideline uses points, and a screen uses pixels. The ratio is the same in both: 24 divided by 16 is 1.5. So save `150%` in the Figma [text style](../design-systems/text-style.md), and `1.5` in the code and the [design token](../design-token.md), a named design decision that tools and code share. Say the text is `1rem` (16px). A [`rem`](font-size.md#definition) is a unit based on the reader's base text size, which is usually 16 pixels. The line height is then 24px.
 
 Now suppose the font sets aside 19px for its symbols. In the first meaning of the word, the leading is 24px. As extra space in print, it is 8px. In the CSS meaning it is 5px, with 2.5px placed above those 19px and 2.5px below.<sup>12</sup>
 

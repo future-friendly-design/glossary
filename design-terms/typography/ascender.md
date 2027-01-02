@@ -13,7 +13,7 @@ related:
   - baseline
   - ascent-and-descent
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ The opposite of an ascender is a [descender](descender.md), such as the tail of 
 
 Not every script has lowercase letters. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). The [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>5</sup> and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), which is used for Hindi,<sup>6</sup> have no lowercase letters, so there is no x-height to start from. The word ascender is used there too,<sup>7</sup> for the parts that reach higher than the short symbols. In Arabic, one example is the tall stroke of the letter ل (lam). Arabic ascenders can reach further from the baseline than Latin ones do.<sup>8</sup> Devanagari ascenders can reach higher than Latin ones too.<sup>9</sup> [Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) are designed to fill most of a square, and have no ascenders.<sup>10</sup>
 
-Digits can have ascenders too. In the [figure style](figure-styles.md) called oldstyle, a design for a whole set of digits, the 6 and the 8 usually have them.<sup>11</sup>
+[Digits](../../language-terms/writing-systems-and-scripts/digit.md) can have ascenders too. In the [figure style](figure-styles.md) called oldstyle, a design for a whole set of digits, the 6 and the 8 usually have them.<sup>11</sup>
 
 An ascender is easy to mix up with the [ascent](../../programming-terms/fonts/ascent-and-descent.md), a number that tells software how much room to leave above the baseline.<sup>12</sup> The ascent belongs to the whole font, so it does not have to match the ascender of any one glyph.<sup>13</sup> To make it harder, a font file often calls this number "ascender" too.<sup>14</sup>
 
@@ -101,13 +101,14 @@ A new language can need even more room. In the Arabic script, a line height that
 
 <details>
 
-<summary>To name the parts of a glyph: which word is right? (8)</summary>
+<summary>To name the parts of a glyph: which word is right? (9)</summary>
 
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The ascent is often called "ascender" in a font file, so ask whether somebody means that number or the top of a letter
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. In scripts without lowercase letters, such as Arabic, an ascender is a part that reaches high above it
 * [Cap height](cap-height.md): the height of the capital letters. The word ascender is mostly used for lowercase letters
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase b is a character, and its shape in a font has an ascender
 * [Descender](descender.md): the opposite, the part of a glyph that drops below the baseline
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. In the oldstyle design, the 6 and the 8 usually have ascenders
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 6 and the 8 usually have ascenders
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. An ascender is a part of that shape
 * [x-height](x-height.md): the height of short lowercase letters. In a letter such as b, the part above it is the ascender
