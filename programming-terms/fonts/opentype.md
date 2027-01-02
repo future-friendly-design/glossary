@@ -144,7 +144,7 @@ Then the designer and the developer put the test words into each place that show
 
 <details>
 
-<summary>To add a language: does the font you have already cover its script? (5)</summary>
+<summary>To add a language: does the font you have already cover it? (5)</summary>
 
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used for Russian and other languages. Some fonts made for English have it too, so look before you add a second font
 * [Design system](../../design-terms/design-system.md): it names the fonts for each script. Write down what each font can do, and not only that it is an OpenType font

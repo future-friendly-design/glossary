@@ -63,7 +63,7 @@ Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.m
 
 The names can differ between families: 400 can also be called Book or Roman.<sup>6</sup>
 
-Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for plain small text in that language.
+Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for plain small text in that language and script.
 
 When a web page asks for a weight that the family does not have, the browser uses one that the family has.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
 
