@@ -105,13 +105,14 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 
 <details>
 
-<summary>To use one for a brand: where does it work, and where does it not? (8)</summary>
+<summary>To use one for a brand: where does it work, and where does it not? (9)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand uses a script typeface, choose again for each language that it does not cover
 * [Design system](../design-system.md): when it adds a language that the script typeface does not cover, headings in that language lose the look, so choose a typeface for it too
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that is used when yours has no shape for a character. It can replace a handwriting font with a plain one, and nothing looks broken
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Check which languages a handwriting font can show before a brand depends on it
 * [Legibility](legibility.md): how easily a reader can tell characters apart. Handwriting styles are usually less legible, so use another typeface for labels and passwords
+* [Line height](line-height.md): how much space each line takes up. Handwriting can reach higher than plain type, so test it again with the script typeface
 * [Text style](../design-systems/text-style.md): saves the typeface and the other settings of a text together. Without tokens, a language with another typeface needs a text style of its own
 * [Theme](../theme.md): the styling decisions for one context, such as a language. Under one token name, it can hold a typeface with the same feeling for each language
 * [Tracking](tracking.md): an even change to the space between characters. When the letters of a handwriting style connect, added space can break the connections, so keep it at zero
