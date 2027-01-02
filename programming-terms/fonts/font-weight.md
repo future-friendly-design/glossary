@@ -63,7 +63,7 @@ Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.m
 
 The names can differ between families: 400 can also be called Book or Roman.<sup>6</sup>
 
-Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for small text in that script.
+Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for plain small text in that script.
 
 When a web page asks for a weight that the family does not have, the browser uses one that the family has.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
 
@@ -83,7 +83,7 @@ This picture shows the first two families with a Thai word:
 
 <figure><img src="../../.gitbook/assets/font-weight-missing-medium.png" alt="The Thai word ข้อความ in regular, medium and bold, in two rows. In the first row, each word is heavier than the one before it. In the second row, regular and medium look the same, and only bold is heavier."><figcaption><p>The word ข้อความ ("message") in Noto Sans Thai. Above, the page has 400, 500 and 700. Below, it has only 400 and 700. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-A developer can forbid the faux bold in CSS, as the page on [faux bold](faux-bold.md#in-practice) shows. That does not help with a missing medium, because the browser does not fake one.
+A developer can forbid the faux bold for a language in CSS, as the page on [faux bold](faux-bold.md#in-practice) shows. That does not help with a missing medium, because the browser does not fake one.
 
 Figma, a design tool, works in another way. Its menu shows the weights that the font family has,<sup>11</sup> and it does not make a faux bold, its support team said in January 2025.<sup>12</sup> When a file uses a font style that is not on your computer, Figma shows a missing font error. Install the font, or choose another one.<sup>13</sup>
 
@@ -104,7 +104,7 @@ Your team can find this before the people who read Thai do:
    * Use fewer steps in the whole system, such as only regular and bold.
    * Show the difference in a second way too, such as with a dot beside the message.
    * Give the token another number for Thai, in the language theme. In the case above, medium becomes 700. Then medium and bold look the same in Thai, so do this only if nobody has to tell them apart.
-4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. The designer opens it on a computer that does not have the fonts installed. A Mac comes with many [Noto fonts](noto-fonts.md) of its own, and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that the font is a "Network resource". The page on [fallback fonts](fallback-font.md#in-practice) says how. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on [faux bold](faux-bold.md#in-practice) has a test for that.
+4. **Look at the finished screen.** The developer puts one Thai word on a test page in every step, one under the other, with the lightest at the top. The page uses the fonts and tokens that the product has for Thai. A computer can have the same fonts of its own, as a Mac has many [Noto fonts](noto-fonts.md), and the test must not use those. So the developer checks in Chrome, under Rendered Fonts, that it says "Network resource" beside the font. The page on [fallback fonts](fallback-font.md#in-practice) shows where to look. Then the designer looks at the page. Each word should look heavier than the word above it. If you chose the dot or another number for a step, that step may look the same as its neighbour. The test finds steps that look the same. It does not show whether a bold is real, and the page on [faux bold](faux-bold.md#in-practice) has a test for that.
 
 Two scripts can also stand side by side, such as a Thai name in an English sentence. Both fonts then get the same number, and one can still look darker.<sup>15</sup> The designer looks at such a sentence with somebody who reads Thai, at the size of the product. If the name stands out although it should not, the developer first checks that the page loads this weight of the Thai font, and that both texts have the same size. If so, look for a Thai font with strokes about as thick as those of your English font.
 
