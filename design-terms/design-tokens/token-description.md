@@ -105,7 +105,7 @@ To try this in your own system, start here.
 
 <summary>To write a useful note: what do the other parts of the token say already? (4)</summary>
 
-* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): how software changes text from one letter case to another. If a style uses all capitals, the note can say what to do in languages that have none
+* [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): how software changes text from one letter case to another. If a style uses all capitals, the note can say what to do in a script that has none, such as Arabic
 * [Token name](token-name.md): how people and code ask for the token. A note that repeats the name adds nothing, so use words that people may search for and the name does not have
 * [Token type](token-type.md): says what kind of value the token holds. It does not say when to use the token, and the description can
 * [Token value](token-value.md): the answer itself, such as a colour. Written in the note as well, it can go out of date there when the token changes

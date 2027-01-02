@@ -138,7 +138,7 @@ In typography, a script typeface is a typeface drawn to look like handwriting.
 
 #### Terms from other sections
 
-These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface. The ascent and descent are two measurements in it, and font weight is one of the things that describes it. A text style saves the decisions about a kind of text together. The last two describe how the symbols of a script sit on their lines and which way the lines run.
+These terms live in other sections because of the kind of thing they are, and typography decisions lean on them. A font is the file that carries a typeface. The ascent and descent are two measurements in it, and font weight is one of the things that describes it. A text style saves the decisions about a kind of text together. The last two are about writing: a top line that the symbols of some scripts hang from, and text that runs from top to bottom.
 
 [**Font**](../../programming-terms/fonts/font.md)
 
