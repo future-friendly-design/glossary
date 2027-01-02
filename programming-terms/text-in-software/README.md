@@ -8,11 +8,21 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 ### Why it matters
 
-Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a text field cuts an emoji, or the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as ０１２ or ٠١٢, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md). If that happens in a spreadsheet, or if a database refuses a name that the form accepted, open [UTF-8](utf-8.md).
-
-If an emoji breaks in a preview, or in a heading that appears piece by piece, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a [script](../../language-terms/writing-systems-and-scripts/script.md) that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
-
 If this is new to you, start with [Character](character.md).
+
+Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If you have one of these problems, open the page beside it:
+
+* **A text field cuts an emoji, or the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four:** [Grapheme cluster](grapheme-cluster.md)
+* **A search misses a name because of its accent:** [Normalization](normalization.md)
+* **A search misses words in Thai or Japanese:** [Segmentation](segmentation.md)
+* **A form refuses the digits that somebody types, such as ０１２ or ٠١٢:** [Full-width](full-width.md)
+* **A name shows odd characters, such as Ã©:** [Character encoding](character-encoding.md)
+* **That happens in a spreadsheet, or a database refuses a name that the form accepted:** [UTF-8](utf-8.md)
+* **The preview of a message ends with a broken emoji, or a developer counts text with `length`, the size that JavaScript gives:** [UTF-16](utf-16.md)
+* **An emoji or a word breaks in a heading that appears piece by piece:** [Surrogate pair](surrogate-pair.md)
+* **A specification says "at most 255", and not whether that means characters, bytes or something else:** [Code unit](code-unit.md)
+* **Your product supports a [script](../../language-terms/writing-systems-and-scripts/script.md) that was added to Unicode, the list of characters that software uses, in the last few years:** [Unicode Standard](unicode-standard.md)
+* **You choose a font for a language or a place:** [Font coverage](../fonts/font-coverage.md)
 
 #### The layers, from writing to bytes
 
@@ -57,7 +67,7 @@ A plane is one slice of Unicode's numbering range, 65,536 numbers long; the Basi
 
 [**Surrogate pair**](surrogate-pair.md)
 
-A surrogate pair is two UTF-16 code units used together to store one character that does not fit in a single unit.
+A surrogate pair is two code units, small pieces of stored text, that the encoding UTF-16 uses together to store one character that does not fit in a single unit.
 
 [**Unicode**](unicode.md)
 

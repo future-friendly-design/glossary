@@ -16,7 +16,7 @@ related:
   - writing-system
 child_of: writing-system
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -68,13 +68,13 @@ Say your product has a list of contacts, with a heading for each letter, and it 
 
 Two headings have the same letter. So the team takes these steps:
 
-1. **Take the headings from the language that the person has chosen in your product.** [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I. If the order mixes the names under two headings, keep only the heading that comes first. For Slovak, leave out Ď, Ľ and Ť, which CLDR also has: its Slovak order mixes them with D, L and T.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>8</sup> The same language has to decide the order of the names ([collation](../internationalization-and-localization/collation.md)), and the order decides the heading: Čapek stands under Č in Slovak, and under C in English.
+1. **Take the headings from the language whose order the list follows.**<sup>8</sup> That is the one that the person has chosen in your product, and without a choice, the one of their phone or browser ([collation](../internationalization-and-localization/collation.md)).<sup>9</sup> [CLDR](../internationalization-and-localization/cldr.md), a public collection of data about languages, has the headings for many languages. The Slovak ones have CH between H and I. If the order mixes the names under two headings, keep only the heading that comes first. For Slovak, leave out Ď, Ľ and Ť, which CLDR also has: its Slovak order mixes them with D, L and T.<sup>3</sup> A developer can use [ICU](../internationalization-and-localization/icu.md), ready-made code that can build a list with these headings.<sup>10</sup> The same language has to decide the order of the names, and the order decides the heading: Čapek stands under Č in Slovak, and under C in English.
 2. **Show the headings to somebody who reads Slovak,** and ask which graphemes need a heading of their own. That can be the person who translates your product. If this person does not agree with CLDR, or CLDR does not have the language, the person writes down the headings and their order. A developer then sorts the names in that order too.
 3. **Write the answer in the specification of the list.** The designer also decides where to put a name that fits no heading, such as Андрей in a Slovak list.
 4. **Test it with these names, entered in this order:** Dvorák, Ivanov, Čapek, Chovanec, Ľubomír, Ďuriš, Cibula, Horváth, Lukáč, Dudáš, Андрей. The result is in the table below. Андрей stands where step 3 says.
 5. **Ask the person who reads Slovak** to look for ten names in the finished list.
 
-| Language of the product | The headings, each with its names, in this order<sup>7</sup> |
+| Language whose order the list follows | The headings, each with its names, in this order<sup>7</sup> |
 | --- | --- |
 | Slovak | C: Cibula. Č: Čapek. D: Dudáš, Ďuriš, Dvorák. H: Horváth. CH: Chovanec. I: Ivanov. L: Ľubomír, Lukáč |
 | English | C: Čapek, Chovanec, Cibula. D: Dudáš, Ďuriš, Dvorák. H: Horváth. I: Ivanov. L: Ľubomír, Lukáč |
@@ -157,4 +157,6 @@ For a limit on the length of a name, or a place to cut it ([truncation](../inter
 5. ""grapheme" (default) Split the input into segments at grapheme cluster (user-perceived character) boundaries, as determined by the locale" - Intl.Segmenter() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Segmenter/Segmenter](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Segmenter/Segmenter)
 6. "What a user thinks of as a character" - Unicode Glossary: Grapheme, sense 2 [https://www.unicode.org/glossary/#grapheme](https://www.unicode.org/glossary/#grapheme)
 7. Our own test, December 2026, in Chrome 159 and Firefox 162: the four names sorted with `new Intl.Collator("sk").compare` come out as Cibula, Horváth, Chovanec, Ivanov. With `"en"`, Chovanec comes first. Андрей comes after Ivanov in Slovak and in English. The names of step 4 come out as in the table, with the headings of CLDR without Ď, Ľ and Ť
-8. The class AlphabeticIndex, with "buckets" that each have a label - ICU, API documentation [https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu\_1\_1AlphabeticIndex.html](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu_1_1AlphabeticIndex.html)
+8. "The index characters need to be used in conjunction with a collation for the locale, which will determine the order of the characters" - Unicode Technical Standard #35, version 49, Part 5: Collation, Index Characters [https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html](https://www.unicode.org/reports/tr35/tr35-79/tr35-collation.html)
+9. "the sort order SHOULD be tailored according to the most appropriate locale for the specific user in that application; thus the presentation order may differ from user to user" - Internationalization Best Practices for Spec Developers, W3C, section 6.8.2, best practice for people who write specifications [https://www.w3.org/TR/international-specs/](https://www.w3.org/TR/international-specs/)
+10. The class AlphabeticIndex, with "buckets" that each have a label - ICU, API documentation [https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu\_1\_1AlphabeticIndex.html](https://unicode-org.github.io/icu-docs/apidoc/released/icu4c/classicu_1_1AlphabeticIndex.html)

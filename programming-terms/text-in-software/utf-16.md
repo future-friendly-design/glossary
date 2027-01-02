@@ -14,7 +14,7 @@ related:
   - character-encoding
 child_of: character-encoding
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -61,13 +61,13 @@ Say your team writes the specification of a message field. The designer lists th
 
 | The rule | May the code use `length`? |
 | --- | --- |
-| "Send" is off while the field is empty | Yes. An empty text has a length of 0 |
+| "Send" is off while the field is empty | Yes. An empty text has a length of 0. Three spaces have a length of 3, so the designer also writes whether a message of only spaces counts as empty |
 | The counter shows how much room is left | No. Count grapheme clusters |
 | The preview shows the first 40 grapheme clusters of the message | No. A cut by `length` can fall inside an emoji |
 | The name of the sender fits in its column | No. Measure the width, as the page on [spacing combining marks](spacing-combining-mark.md) shows, because a count does not say how wide a text is |
 | The message fits in the database, where the product keeps its saved data | Only if the database counts UTF-16 units too, as one kind of text in SQL Server does.<sup>6</sup> Others count bytes or characters |
 
-To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to end with the whole emoji, or with the whole emoji and then three dots. A 👍 can hide a mistake here, because it is only one character.
+To see whether the counter counts clusters, the designer types 👨‍👩‍👧 into the field. The number on the counter has to change by one. For दीपिका, it has to change by three, because code can know emoji and still count each vowel mark. A name such as Anna does not show this, because clusters, characters and `length` all give 4. To see whether the preview cuts between clusters, the designer writes a message of 39 plain letters and spaces, then 👨‍👩‍👧, and then a few more words. The preview has to end with the whole emoji, or with the whole emoji and then three dots. Then the designer puts दीपिका in the place of the emoji: the preview has to end with दी, and not with द, which has lost its vowel mark. A 👍 can hide a mistake here, because it is only one character.
 
 The server, the computer that receives the message, can count in another way. 👨‍👩‍👧 is 1 for the counter, 8 for a server that counts UTF-16 units, and 5 for one that counts characters, as Python does.<sup>7</sup> If both have the same limit, a message with such emoji can be too long for the server while the counter still shows room. Then the server can refuse it. So ask a developer to make the server count grapheme clusters too.
 

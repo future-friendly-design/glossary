@@ -8,15 +8,16 @@ keywords:
 level: advanced
 depth: core
 summary: >-
-  A surrogate pair is two UTF-16 code units used together to store one character
-  that does not fit in a single unit.
+  A surrogate pair is two code units, small pieces of stored text, that the
+  encoding UTF-16 uses together to store one character that does not fit in a
+  single unit.
 related:
   - utf-16
   - plane-bmp
   - code-point
 child_of: utf-16
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,7 +37,7 @@ tags:
 
 ## Definition
 
-A surrogate pair is two UTF-16 code units used together to store one character that does not fit in a single unit.<sup>1</sup>
+A surrogate pair is two code units, small pieces of stored text, that the encoding UTF-16 uses together to store one character that does not fit in a single unit.<sup>1</sup>
 
 For example, 👍 is one [character](character.md), and [UTF-16](utf-16.md) stores it in two halves. A surrogate is something that stands in for something else: here, the two halves together stand in for one number that is too big.
 
@@ -68,7 +69,7 @@ The designer adds these texts:
 | --- | --- |
 | Welcome to our shop 👍 | 👍 appears whole, in one step. In a narrow window, no word is cut at the end of a line |
 | स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त |
-| Take the 𨋢 to floor 3 | It appears in one step |
+| Each of these by itself, on a page that runs from left to right: Take the 𨋢 to floor 3; مرحبا ("hello"), in Arabic; and வணக்கம் ("hello"), in Tamil | Each one appears in one step |
 | Google Maps, on a page that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md) | It appears in one step |
 | Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, on the same page | It appears in one step, with Google Maps on the right |
 

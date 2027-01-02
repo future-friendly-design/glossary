@@ -15,7 +15,7 @@ related:
   - plane-bmp
 child_of: unicode
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product shows the name Hawaiʻi. The character between the two letters "i" is the ʻokina, which stands for a sound in Hawaiian. Its code point is `U+02BB`.<sup>8</sup> The ʻokina looks a lot like the opening quotation mark ‘, which is `U+2018`. A writer puts the quotation mark into a label by mistake, and nobody sees the difference. Then somebody types the name with the ʻokina into your search. If the search compares the text character by character, it does not find the label.<sup>9</sup> Even [normalization](normalization.md), which rewrites text so that two ways of storing it match, does not help, because these are two different characters.
 
-So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe or a quotation mark, or leave the ʻokina out, so the writer lists those spellings, and a developer makes the search find the label from each one. Then a designer checks the font together with a developer, in the browser's developer tools, because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then takes the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md), and the name can still look right.
+So the content guideline says: "Write Hawaiʻi with the ʻokina, `U+02BB`." A writer can copy the right character from it, and a developer can check which one is stored. People may also type the name with a straight apostrophe or a quotation mark, or leave the ʻokina out, so the writer lists those spellings, and a developer makes the search find the label from each one. Then a designer checks the font together with a developer, in the browser's developer tools (in Chrome under Elements, Computed, Rendered Fonts, and in Firefox in the Fonts tab), because a font can have the quotation mark and not the ʻokina. In our test on a Mac, that was true of Verdana and Gill Sans.<sup>10</sup> The browser then takes the ʻokina from another font, called a [fallback font](../fonts/fallback-font.md), and the name can still look right.
 
 A code point does not say everything. For a Han character, the guideline names the [language](../../language-terms/linguistics/language.md) of the text as well, and for Chinese also Simplified or Traditional, because the same number can be drawn in different ways.
 

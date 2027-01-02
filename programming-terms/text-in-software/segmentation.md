@@ -19,7 +19,7 @@ related:
   - grapheme-cluster
 child_of: internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,7 +75,7 @@ But whole words have a cost too. Somebody who types 美術 ("art") no longer fin
 The team takes these steps:
 
 1. **Write the order in the specification of the search.** The designer does this. Also say that a space, the wide Japanese one too, divides the typed text, so that each part is searched by itself. A title comes first only when every part is a whole word in it.
-2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there, and [normalization](normalization.md), because the same word can be stored in two ways.
+2. **Build it where the search runs.** That is often the server, the computer that the search field sends the typed text to. The developer adds a segmenter there, and [normalization](normalization.md), because the same word can be stored in two ways. The test below does not show whether normalization works. The page on [full-width characters](full-width.md) has one that does, with カナ and ｶﾅ.
 3. **Put four titles in a test list, in this order:** the Tokyo title, the Kyoto title, the Tokyo title again, and รองเท้าผู้หญิง ("women's shoes"). The table below says what to copy into the search. Nobody has to read or type Japanese or Thai for this.
 4. **Ask somebody who reads each language** to type ten words from your product, and to say what is missing and what should not be there.
 

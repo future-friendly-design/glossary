@@ -14,7 +14,7 @@ related:
   - code-point
 child_of: character-encoding
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -67,7 +67,7 @@ These texts show whether the database has too little room. They are for a limit 
 
 | Save this | What has to happen |
 | --- | --- |
-| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is whole |
+| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is whole. If the form says that it is too long, the form counts with rules from before 2023, and the database is not the cause |
 | The longest names you know in each script, up to 20 clusters | They are whole. If one is not, make the limit larger |
 | 👨‍👩‍👧 20 times | It is whole, or the form says that the text is too long |
 

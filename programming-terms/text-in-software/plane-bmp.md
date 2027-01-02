@@ -22,7 +22,7 @@ related:
   - unicode
 child_of: unicode
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -69,7 +69,7 @@ Say your product opens in Hong Kong. A designer looks for a font, and tests the 
 | Noto Sans TC, for Traditional Chinese | Yes | Yes |
 | Noto Sans SC, for Simplified Chinese | Yes | No |
 
-The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢. It has to be the one that the designer chose. Do this on a computer that does not have the font itself. On a computer that has it, a font that is only named in the code, and not loaded, can look right too. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each weight that the product uses. If your product shows Simplified Chinese in another font, that is a signal: the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) that changes with the active language.
+The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢: in Chrome under Elements, Computed, Rendered Fonts, and in Firefox in the Fonts tab. It has to be the one that the designer chose. Do this on a computer that does not have the font itself. On a computer that has it, a font that is only named in the code, and not loaded, can look right too. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each weight that the product uses. If your product shows Simplified Chinese in another font, that is a signal: the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) that changes with the active language.
 
 Then the developer tests the database, the place where the product keeps its saved data: save 𨋢 in a comment, and open the comment again. This shows whether there is room for characters outside the first plane. If 𨋢 is not the same, and the database is MySQL, it may have an old setting. Ask for `utf8mb4`, as the page on [UTF-8](utf-8.md) explains.
 
