@@ -50,56 +50,56 @@ In [typography](../../terms/typography.md), font size is the number that sets ho
 
 For example, a heading at 32 pixels (`px`) is twice as large as a paragraph at 16.
 
-The number is not the height of the symbols that you see. Each [glyph](../../programming-terms/fonts/glyph.md), the shape of a letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) in a font, is designed inside an invisible box, and the font size is the height of that box.<sup>2</sup> Most shapes do not fill it, and some reach past it,<sup>3</sup> such as many in Nastaliq, the sloping style used for Urdu.
+The number is not the height of the symbols that you see. Each [glyph](../../programming-terms/fonts/glyph.md), the shape of a letter or other [symbol](../../language-terms/writing-systems-and-scripts/symbol.md) in a [font](../../programming-terms/fonts/font.md), is designed inside an invisible box, and the font size is the height of that box.<sup>2</sup> Most shapes do not fill it, and some reach past it,<sup>3</sup> such as many in Nastaliq, the sloping style used for Urdu.
 
 Three units are common:
 
 * **Pixels (`px`)** are what you type in Figma.<sup>4</sup>
 * **`rem`** is what developers write in [CSS](../../programming-terms/css.md), the code that styles web pages. `1rem` is usually 16px, and it grows when a reader sets larger text in the browser.<sup>5</sup> <sup>6</sup>
-* **Points (`pt`)** come from print. On the web, 12 points are 16 pixels.<sup>7</sup> In an iPhone app, 16 pixels in a Figma iPhone frame are 16 points.<sup>8</sup>
+* **Points (`pt`)** come from print. On the web, 12 points are 16 pixels.<sup>7</sup> Apple has another unit with that name: in an iPhone app, 16 pixels in a Figma iPhone frame are 16 points.<sup>8</sup>
 
-Readers can set a size of their own too, called their "text size" on this page. In a browser, it changes websites. On a phone, it changes apps that are built for it,<sup>9</sup> and usually not websites.<sup>10</sup>
+Readers can set a size of their own too, called their "text size" on this page. On a phone, it changes apps that are built for it,<sup>9</sup> and usually not websites.<sup>10</sup>
 
 ### Why it matters in design systems
 
 If we zoom out to look at a [design system](../design-system.md), font size is part of typography, and is related to your [text styles](../design-systems/text-style.md), to the [components](../component.md) that hold text, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because it helps decide whether people can read the text, and how much room the text takes. One font size may not suit every language, so it may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which font sizes the product has, which kind of text gets each one, and which languages need another. Then people can read a long page and a small label.
 
-Say your team saves `0.875rem` (14px) as a token for labels, and every button uses it. Then your product adds [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), and somebody who reads it cannot count the dots that tell some letters apart. In your typeface, they can at `1rem` (16px), so the token gets that value in the language theme. In the code, every Arabic label follows, and the button has to grow. Arabic usually needs a taller line height too. In Figma, that takes a second text style: a [variable](../figma-variable.md) cannot switch a percentage.
+Say your team saves `0.875rem` (14px) as a token for labels, and every button uses it. Then your product adds [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), and somebody who reads it cannot count the dots that tell some letters apart. In your typeface, they can at `1rem` (16px), so the token gets that value in the language theme. In the code, every Arabic label follows, and the button has to grow. Arabic usually needs a taller [line height](line-height.md) too. In Figma, that takes a second text style: a [variable](../figma-variable.md) cannot switch a percentage.
 
-When a font size changes, other settings may not fit any more:
+When a font size changes, check these again:
 
-| Check again | Why |
+| What to check | Why |
 | --- | --- |
-| [Line height](line-height.md) | Write `1.5` in CSS, with no unit, and `150%` in Figma. It is multiplied by the font size,<sup>11</sup> so the lines follow. Pixels, or a percentage in CSS, [can stay fixed](line-height.md#common-mistake), and larger lines can then overlap. |
-| [Line length](line-length.md) | Larger text has fewer characters in a line, so it needs [another maximum width](line-length.md#do-and-dont). |
-| [Letter spacing](letter-spacing.md) | In `em` or percent, it is a share of the font size,<sup>12</sup> so it follows. Small Latin letters [may need a little more](legibility.md#do-and-dont). In Arabic, Hindi and Thai, keep it at zero. |
-| Buttons and icons | A button has to grow with its label, and its icon [can too](../systems-thinking/relationship.md). |
+| [Line height](line-height.md) | Write `1.5` in CSS, with no unit, and `150%` in Figma. It is multiplied by the font size,<sup>11</sup> so the lines follow. Pixels, or a percentage in CSS, [can stay fixed](line-height.md#common-mistake), and larger lines can overlap. |
+| [Line length](line-length.md) | Larger text has fewer [characters](../../programming-terms/text-in-software/character.md) in a line, so it needs [another maximum width](line-length.md#do-and-dont). |
+| [Letter spacing](letter-spacing.md) | In `em` or percent, it is a share of the font size,<sup>12</sup> so it follows. Small Latin letters [may need a little more](legibility.md#do-and-dont). In Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), keep it at zero. |
+| Buttons and form fields | They have to grow with their text. In CSS, that text [has a size of its own](../../programming-terms/css.md#examples) until a developer sets it. |
 | Colour contrast | WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, requires 4.5:1, or 3:1 for text from 24px, or about 18.5px in bold (1.4.3, Level AA).<sup>13</sup> For Chinese, Japanese and Korean, it asks for an equivalent size and gives no number. |
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Make room for text at twice the size. WCAG 2.2 requires it (1.4.4, Level AA).<sup>14</sup> [Test it](#test-a-finished-page-with-larger-text). | Look for a smallest size in WCAG 2.2. It has none.<sup>15</sup> |
-| In CSS, write `rem`, so that text follows the reader's text size (good practice, not a WCAG requirement). Divide the pixels in Figma by 16, or by 10 if your developer says that `html` is set to `62.5%`. | Write pixels in CSS, for the text or for the whole page (`html`). The text then stays small when a reader sets a larger text size.<sup>6</sup> |
-| [Check each size](#check-a-size-with-people-who-read-the-language) with people who read the language. | Copy the sizes of another product, which has its own typeface and pages. |
+| Make room for text at twice the size. WCAG 2.2 requires it, except for captions and text inside images (1.4.4, Level AA).<sup>14</sup> [Test it](#test-a-finished-page-with-larger-text). | Look for a smallest size in WCAG 2.2. It has none.<sup>15</sup> |
+| In CSS, write `rem`, so that text follows the reader's text size (good practice, not a WCAG requirement). Divide the pixels in Figma by 16, or by 10 if your developer says that `html` is set to `62.5%`. | Write pixels in CSS, for the text or for the whole page (`html`). Then it does not follow.<sup>6</sup> |
+| [Check each size](#check-a-size-with-people-who-read-the-language) with people who read the language. | Copy the sizes of another product. It has its own typeface. |
 
 #### Check a size with people who read the language
 
-Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style changes, such as to italic. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
+Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
 1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with a paragraph and single words from your smallest text, each one twice:
    * **After a change,** old and new, at the same size.
    * **For a new language,** at the size of your main language, and one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from. For a new size, that size and one step larger.
-2. **Look at the marks first.** If one is cut off, raise the [line height](line-height.md#do-and-dont), and not the size.
-3. **Ask somebody who reads the language to read it all aloud,** on a phone and a computer, at 100% zoom. Then ask: "Which one is easier to read?" [Legibility](legibility.md#what-to-check-in-each-script) says what to look at.
-4. **Keep the size when no word is guessed or read wrong, and the other one is not easier.** If not, go one step larger and ask again. If that does not help, choose another typeface, weight or style.
+2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), and not the size.
+3. **Ask somebody who reads the language to read it all aloud,** on a phone and a computer, at 100% zoom. After a change, also ask: "Which one is easier to read?" [Legibility](legibility.md#what-to-check-in-each-script) says what to look at.
+4. **Keep the smaller size when no word is guessed or read wrong.** If one is, or if the old text was easier, go one step larger and ask again. If that does not help, choose another typeface, weight or style.
 
 #### Test a finished page with larger text
 
 1. **Open a page in each language in Chrome,** on a computer. Right-click a paragraph and a label, select Inspect, and note the `font-size` in the tab Computed. Do the same in its menus, dialogs and error messages.
-2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>18</sup> <sup>19</sup> Each number has to be 1.5 times as high, such as 24px in place of 16px. A heading can grow less, if it is smaller in narrow windows. If a number is lower, ask a developer for `rem`, and if the lines are not further apart, for a line height with no unit. If text is cut off or covered, and readers cannot get to it in another way, ask for `min-height` and `min-width` in place of `height` and `width`.
-3. **Set it back to "Medium", and zoom to 200%** with Ctrl and + (⌘ and + on a Mac). Paragraphs and labels have to look twice as large, uncut. Text that does not grow may take its size from the width of the window (`vw`),<sup>20</sup> so ask for `rem`. Text in pixels can pass this step, and not step 2.
+2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>18</sup> <sup>19</sup> Each number has to be 1.5 times as high, such as 24px in place of 16px. A heading may grow less. If a number is lower, ask a developer for `rem`, and if the lines are not further apart, for a line height with no unit. If text is cut off or covered, and readers cannot get to it in another way, ask for `min-height` and `min-width`.
+3. **Set it back to "Medium", and zoom to 200%** with Ctrl and + (⌘ and + on a Mac). Paragraphs and labels have to look twice as large, uncut. A menu may now be behind a button. Text that does not grow may take its size from the width of the window (`vw`),<sup>20</sup> so ask for `rem`.
 
 ***
 
@@ -132,9 +132,10 @@ Do this for a new size or language, and when the [typeface](../../programming-te
 
 <details>
 
-<summary>To change a font size: what has to change with it? (7)</summary>
+<summary>To change a font size: what has to change with it? (8)</summary>
 
 * [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes. Large headings can get a smaller font size on a phone there, while paragraphs keep theirs
+* [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Larger text has fewer of them in a line
 * [Component](../component.md): a reusable part of an interface, such as a button. Let it grow with its text, or larger text is cut off
 * [Letter spacing](letter-spacing.md): the space between characters. Saved in `em` or percent, it grows with the font size, and in pixels it does not
 * [Line height](line-height.md): how much space each line takes up. Save it as a number times the font size, so that it grows with the text
@@ -161,16 +162,25 @@ Do this for a new size or language, and when the [typeface](../../programming-te
 
 <details>
 
-<summary>To include more readers and languages: who needs another size? (8)</summary>
+<summary>To include more readers and languages: who needs another size? (4)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): WCAG 2.2 has no smallest font size. It requires that people can make text twice as large, and more colour contrast for text below a certain size (both Level AA)
-* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many of its letters differ only in their dots, so check that people can tell the dots and small marks apart at your smallest font size. Check Urdu by itself when it is in Nastaliq, where words slope down
-* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese and Japanese. Characters with many strokes have to be larger before people can read them, so test those at your smallest font size
 * [Language](../../language-terms/linguistics/language.md): a new one can need a larger font size, so ask somebody who reads it
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Two scripts can look like different sizes at the same font size, also in one line, such as kanji and kana in Japanese. Thai, with marks above marks, needs more detail than Latin
+* [Theme](../theme.md): the styling decisions for one context. A language theme can hold another font size for Arabic, and the English one stays as it is
+
+</details>
+
+<details>
+
+<summary>To check a script: what can go wrong in small text? (6)</summary>
+
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): many of its letters differ only in their dots, so check that people can tell the dots and small marks apart at your smallest font size. Check Urdu by itself when it is in Nastaliq, where words slope down
+* [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese and Japanese. Characters with many strokes have to be larger before people can read them, so test those at your smallest font size
+* [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. If it is cut off, raise the line height, and not the font size
 * [Small caps](small-caps.md): capitals drawn about as tall as lowercase letters. In a script with no capital letters, such as Arabic, Hindi or Korean, a label stands out by its size, weight or colour instead
 * [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md): how software chooses and places the shapes of a text. In Arabic and Hindi, a larger font size on only some letters can break a word
-* [Theme](../theme.md): the styling decisions for one context. A language theme can hold another font size for Arabic, and the English one stays as it is
+* [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): its marks stand above and below the letters, so check at your smallest size that people can tell them apart
 
 </details>
 

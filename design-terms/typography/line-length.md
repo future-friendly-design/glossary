@@ -34,7 +34,7 @@ license: CC-BY-4.0
 
 ## Definition
 
-In [typography](../../terms/typography.md), line length is the distance from one end of a line of text to the other,<sup>1</sup> usually counted in characters.<sup>2</sup> A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter, a digit or a space.
+In [typography](../../terms/typography.md), line length is the distance from one end of a line of text to the other,<sup>1</sup> usually counted in characters.<sup>2</sup> A [character](../../programming-terms/text-in-software/character.md) is one unit of text, such as a letter, a [digit](../../language-terms/writing-systems-and-scripts/digit.md) or a space.
 
 For example, open the same English article on a phone and on a wide screen. On the phone, a line may hold about 40 characters. On the wide screen, it can hold more than 200 when nothing stops it.<sup>3</sup>
 
@@ -65,11 +65,11 @@ Next, your product adds French. It is written in the same script, and at the sam
 
 To get from a number of characters to a width:
 
-1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 32, which stays under the 40 in the table: in our test in five [fonts](../../programming-terms/fonts/font.md), the longest line then held 37.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the [font size](font-size.md), so in Chinese, `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. In Japanese, use `35rem` and `43rem`, because longer lines need a [line height](line-height.md) close to `2`.<sup>19</sup> Each of these is under the maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number. For Arabic, we found none apart from the 80 of WCAG. In Hindi and Thai, software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>20</sup> Start with your English maximum, and ask a reader, as above.
+1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 32, which stays under the 40 in the table: in our test in five [fonts](../../programming-terms/fonts/font.md), the longest line then held 37.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the [font size](font-size.md), so in Chinese, `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. In Japanese, use `35rem` and `43rem`, because above 35 characters, a [line height](line-height.md) close to `2` is more appropriate.<sup>19</sup> Each of these is under the maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number. For Arabic, we found none apart from the 80 of WCAG. In Hindi and Thai, software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>20</sup> Start with your English maximum, and ask a reader, as above.
 2. **Set two paragraphs from your product** in Figma, in the typeface, [weight](../../programming-terms/fonts/font-weight.md) and size of your paragraphs. Each needs at least five lines. Make the text layer 576 pixels wide.
 3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>21</sup> and take the number of characters that includes the spaces.<sup>22</sup> Divide it by the number of lines that you copied, counted in Figma: 920 characters in 10 lines is 92.
 4. **Work out the width.** Multiply the width by the number you want, and divide by the number you counted: 576 × 73 ÷ 92 is about 457. Set the text layer to that width, and count again. Stop when you are 1 character away or less.
-5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your font size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1.
+5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your font size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1. If your developer says that `html` is set to `62.5%`, [divide by 10](font-size.md#do-and-dont). Then every `rem` on this page is another number, and the pixels stay as they are.
 
 To set it:
 
@@ -118,10 +118,11 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To choose a maximum: how long can a line get before reading is hard? (5)</summary>
+<summary>To choose a maximum: how long can a line get before reading is hard? (6)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): at its strictest level, the WCAG 2.2 standard says that readers can get lines of no more than 80 characters, or 40 in Chinese, Japanese and Korean
 * [Character](../../programming-terms/text-in-software/character.md): the unit that line length is usually counted in. A letter, a digit and a space each count as one
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Each one counts as a character in the line
 * [Line height](line-height.md): how much space each line takes up. Limit the length first. A longer line often reads better with a little more line height, because the eye has a longer way back, so check it with a reader
 * [Measure](measure.md): the typographer's word for line length. You may meet it in the guideline of a brand, or in code
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
