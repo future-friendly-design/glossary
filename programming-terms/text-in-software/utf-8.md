@@ -67,8 +67,8 @@ These texts show whether the database has too little room. They are for a limit 
 
 | Save this | What has to happen |
 | --- | --- |
-| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is whole. If the form says that it is too long, the form does not count grapheme clusters, or counts them with rules from before 2023 |
-| The longest names that readers of each script give you, up to 20 clusters | They are whole. If one is not, make the limit larger |
+| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is whole. If it is not, or if the form says that it is too long, look at how many clusters the form counts. If it counts 18, the database has too little room. If it counts more, it does not count grapheme clusters, or counts them with rules from before 2023. Repair that, and save the text again |
+| The longest names that readers of each script give you, up to 20 clusters | They are whole. If one is not, or if the form refuses it after the first text was saved whole, give the database more room |
 | 👨‍👩‍👧 20 times | It is whole, or the form says that the text is too long |
 
 ### Common mistake
