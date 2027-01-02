@@ -19,7 +19,7 @@ related:
   - right-to-left
 child_of: text-direction
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,7 +66,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [CJK](../language-terms/writing-systems-and-scripts/cjk.md): a name for Chinese, Japanese and Korean writing together. Columns are the tradition and horizontal lines are now common, so ask your readers which they expect
-* [Left-to-right](../language-terms/writing-systems-and-scripts/left-to-right.md): runs in horizontal lines, and is the default on the web. Even traditional Mongolian text appears in horizontal lines on a web page until a developer sets `writing-mode`
+* [Left-to-right](../language-terms/writing-systems-and-scripts/left-to-right.md): runs in horizontal lines, and is the default on the web. Even traditional Mongolian text appears in horizontal lines on a web page until a developer sets `writing-mode`. An English heading that stands on its side in a table takes `sideways-lr` or `sideways-rl`, and not a `vertical` value
 * [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md): its first column is on the left. In Chinese, Japanese and Korean it is on the right, so the CSS value for those, `vertical-rl`, puts Mongolian columns in the wrong order. Use `vertical-lr`
 * [Right-to-left](../language-terms/writing-systems-and-scripts/right-to-left.md): runs in horizontal lines, as in Arabic. Japanese columns are ordered from right to left too, but do not set `dir="rtl"` for them, because a line that is shorter than the column then moves to the bottom
 * [Script](../language-terms/writing-systems-and-scripts/script.md): the directions that are possible come from the script, not from the language. Mongolian runs in columns in its traditional script and in horizontal lines in Cyrillic, so find out which script your readers use
@@ -93,7 +93,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 * [Kerning](../design-terms/typography/kerning.md): changes the space between specific glyphs. For upright symbols, such as Japanese ones, a font keeps any kerning for columns in a separate feature, so good spacing in a horizontal line does not tell you how a column will look
 * [Leading](../design-terms/typography/leading.md): an older word for line height. Some people mean the whole step from one column to the next, and some mean only the empty space between them, so ask which one a number stands for
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. In vertical text each line is a column, so a larger value moves the columns further apart and does not make them taller. Check a value chosen for horizontal lines again
-* [Line length](../design-terms/typography/line-length.md): how far a line runs, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so a column can be longer. A maximum of `36rem`, about 36 characters, stays under both
+* [Line length](../design-terms/typography/line-length.md): how far a line runs, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so a column can be longer. A maximum of `35rem`, about 35 characters, stays under both
 
 </details>
 

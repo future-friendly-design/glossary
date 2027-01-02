@@ -14,7 +14,7 @@ related:
   - script
   - locale
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,7 +54,7 @@ These terms sit close to language:
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), a language is part of content, what people read, hear or watch in your product, and is related to the layout of your pages and, when the language is written, to its writing system. Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a design system most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its fonts have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Checking for the glyphs is only the first step. The software also has to pick the right glyphs and place any marks well. The orthography of the new language can also change what the text needs: the stacked marks of Vietnamese need more line height, and French uses other quotation marks than English does. Longer words and different formats can also break a layout. Adding a language with a different direction or script is often a much bigger job.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), a language is part of content, what people read, hear or watch in your product, and is related to the layout of your pages and, when the language is written, to its writing system. Supporting several languages is not as simple as choosing a new [typeface](../../programming-terms/fonts/typeface.md). A language affects a design system most when you add that language, because each new language can change the layout, the length of the text, the formats and the words. When the new language uses the same script, you can often keep the same typeface, if its [fonts](../../programming-terms/fonts/font.md) have the [glyphs](../../programming-terms/fonts/glyph.md), the shapes, for every symbol and mark the new language uses. Checking for the glyphs is only the first step. The software also has to pick the right glyphs and place any marks well. The orthography of the new language can also change what the text needs: the stacked marks of Vietnamese need more [line height](../../design-terms/typography/line-height.md), and French uses other quotation marks than English does. Longer words and different formats can also break a layout. Adding a language with a different direction or script is often a much bigger job.
 
 | What can change | For example | Learn more |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ The dates in this table are what software shows by default, and people in one pl
 | Test each component with real text in every language you support. | Change the font and call the language supported. |
 | Store the language, the script and the region separately, because each can change without the others. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), such as `zh-Hant-HK` for Chinese in Traditional characters as used in Hong Kong, can hold all three. Use codes from [ISO 639-3](iso-639.md) when a language has no two-letter code. | Use a language's name as its ID. The same name is sometimes used for different languages.<sup>22</sup> |
 | Let people choose their language and their region in two separate settings. | Choose a language for them from the country they are in, or use a flag for a language. A flag represents a country.<sup>23</sup> |
-| Say in the code which language each page is in. The accessibility standard WCAG 2.2 requires this at Level A.<sup>24</sup> It also requires it for a passage in another language, at Level AA.<sup>25</sup> | Leave a screen reader, software that reads a page aloud, to guess the language. |
+| Say in the code which language each page is in. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires this at Level A.<sup>24</sup> It also requires it for a passage in another language, at Level AA.<sup>25</sup> | Leave a screen reader, software that reads a page aloud, to guess the language. |
 
 ### Common mistake
 
@@ -109,7 +109,7 @@ Start with one language and follow it through the glossary. Each step adds requi
 | Step | Where to look | What you find for Thai |
 | --- | --- | --- |
 | 1. Find the script. | The table of languages below. If your language is not there, ask people who use it which script they read. | [Thai](../writing-systems-and-scripts/thai-script.md), written left to right |
-| 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the consonants need a larger line height. Words have no spaces between them, so software needs a dictionary to break a line. |
+| 2. Read what the script needs. | On the script page, the table of rules and digital use considerations. Its last column says what each rule means for a design system. | Marks above and below the consonants need a larger [line height](../../design-terms/typography/line-height.md). Words have no spaces between them, so software needs a dictionary to break a line. |
 | 3. Ask what the language needs. | [Orthography](../writing-systems-and-scripts/orthography.md) lists what to ask about: spelling, capital letters, punctuation and numbers. The glossary does not hold these rules for every language. | Several languages use the Thai script. Ask people who read Thai, and look the language up in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data. |
 | 4. Ask what the region needs. | [Locale](../../programming-terms/internationalization-and-localization/locale.md) explains the code for a language and a place, and what it changes: how dates, numbers and prices are written. CLDR has these details for many locales, so check that yours is there. | The code is `th-TH`, for Thai in Thailand. |
 | 5. Take the list to your design system. | The table under "[Why it matters in design systems](#why-it-matters-in-design-systems)" above | A line height for Thai in your tokens, a font with glyphs for every symbol and mark, design tools that place those marks correctly, and components that can grow taller. |

@@ -108,11 +108,13 @@ Respelling a word in a hidden label so that a screen reader says it correctly. A
 
 <details>
 
-<summary>Backlinks: 5 pages that link to Phoneme</summary>
+<summary>Backlinks: 6 pages that link to Phoneme</summary>
 
 **Language & linguistic terms (2):** [Dialect](dialect.md) · [Sign language](sign-language.md)
 
 **Writing systems & script terms (1):** [Orthography](../writing-systems-and-scripts/orthography.md)
+
+**Typography (1):** [Line height](../../design-terms/typography/line-height.md)
 
 **Internationalization & localization terms (1):** [Collation](../../programming-terms/internationalization-and-localization/collation.md)
 

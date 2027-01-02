@@ -14,7 +14,7 @@ related:
   - conjunct
 child_of: glyph
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ This is a plan to start from:
 | A heading in English with added letter spacing | Off | The designer switches off Ligatures in the Figma [text style](../../design-terms/design-systems/text-style.md), the saved settings for this heading: type settings, Details tab, Letterforms.<sup>16</sup> Browsers switch them off by themselves |
 | Code samples | Off | In the [CSS](../css.md), the code that styles web pages, the developer writes `font-variant-ligatures: none;` in the rule that sets the font of the code, below the font. A part inside with a `font` of its own needs the line too.<sup>17</sup> The designer switches off Ligatures and Contextual Alternates in Figma |
 | A heading with a curve that you do not want, such as the one in "ct" | Discretionary ones off | The designer switches off Rare Ligatures, Figma's name for this kind, under Letterforms too.<sup>16</sup> The developer takes out the CSS that asks for them, `discretionary-ligatures` or `"dlig"` |
-| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, not even in a heading.<sup>18</sup> Persian and Urdu use this script too. Nobody adds it to Hindi either, except in a decorative banner, as the page on letter spacing says. `font-variant-ligatures: none` does not touch required ligatures<sup>19</sup> |
+| Arabic, Hindi and other text that needs them | Always on, in headings too | Nobody adds letter spacing to text in the Arabic script, not even in a heading.<sup>18</sup> Persian and Urdu use this script too. Start at zero for Hindi too, as the page on letter spacing says. `font-variant-ligatures: none` does not touch required ligatures<sup>19</sup> |
 | Icons that are made with ligatures | On, with no letter spacing | The developer opens a page with icons after each change to these rules. If people see a word, such as `home`, in place of an icon, the developer finds the cause. Often the icon font did not load, or a rule for text has reached the icon<sup>20</sup> |
 
 **Why off in code?** A person who learns to write code has to see which keys to press. And ≠ is also a character of its own, so a reader can take one for the other. Butterick's Practical Typography, a style guide, says to skip ligatures in code that other people will read.<sup>21</sup> Some people also listen to a page, with a screen reader. In our test, Chrome gave such tools the two signs that were typed.<sup>22</sup> So one person gets `!` and `=`, another sees ≠, and they can misunderstand each other.
@@ -167,13 +167,13 @@ Ask a developer for your own font file, and test it in the same way, with words 
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Ligature</summary>
+<summary>Backlinks: 20 pages that link to Ligature</summary>
 
 **Font terms (3):** [Glyph](glyph.md) · [GSUB](gsub.md) · [OpenType features](opentype-features.md)
 
 **Writing systems & script terms (11):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Canadian Aboriginal Syllabics script](../../language-terms/writing-systems-and-scripts/canadian-aboriginal-syllabics.md) · [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) · [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md) · [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Ol Chiki script](../../language-terms/writing-systems-and-scripts/ol-chiki.md) · [Wancho script](../../language-terms/writing-systems-and-scripts/wancho-script.md) · [Warang Citi script](../../language-terms/writing-systems-and-scripts/warang-citi.md)
 
-**Typography (1):** [Tracking](../../design-terms/typography/tracking.md)
+**Typography (2):** [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Text shaping & layout terms (2):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

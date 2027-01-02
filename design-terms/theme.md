@@ -23,7 +23,7 @@ contrasts_with:
   - extended-collection
   - mode
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -106,7 +106,7 @@ When you learn that one [typography](../terms/typography.md) setting may not sui
 
 It sits between the brand and the [text styles](design-systems/text-style.md). A language keeps the decisions of the brand, and overrides one only where it needs something else. For example, English, French, German and Dutch keep the typefaces of the brand, and Ukrainian overrides them with typefaces from the Noto family.
 
-Of the settings of a text style, the language theme of Future Friendly UI holds the typeface and the weight today. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) come from the brand there. When a language needs another value for one of them, that setting first gets a token in the language theme. For most languages, the token points to the value of the brand. For the language that needs something else, it holds a value of its own.
+Of the settings of a text style, the language theme of Future Friendly UI holds the typeface and the [weight](../programming-terms/fonts/font-weight.md) today. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) come from the brand there. When a language needs another value for one of them, that setting first gets a token in the language theme. For most languages, the token points to the value of the brand. For the language that needs something else, it holds a value of its own.
 
 Which tokens belong in it is different for each project, because it depends on the languages. To find yours:
 
@@ -177,9 +177,10 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>To support another language: which settings may need another value? (5)</summary>
+<summary>To support another language: which settings may need another value? (6)</summary>
 
 * [Font size](typography/font-size.md): the number that sets how large text is. If one language needs larger text, its theme can hold another value
+* [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. In Future Friendly UI, the language theme holds it beside the typeface
 * [Letter spacing](typography/letter-spacing.md): the space between the characters in a piece of text. Arabic needs zero added space, so a small space that helps in English cannot be one setting for every language
 * [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
 * [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own

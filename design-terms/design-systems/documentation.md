@@ -141,13 +141,15 @@ To keep it useful, try this. If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Documentation</summary>
+<summary>Backlinks: 20 pages that link to Documentation</summary>
 
 **Design systems (10):** [Accessibility](accessibility.md) · [Architecture decision record](../architecture-decision-record.md) · [Component](../component.md) · [Component library](component-library.md) · [Design system](../design-system.md) · [Governance](governance.md) · [Handoff](handoff.md) · [Scoping](scoping.md) · [Source of truth](../source-of-truth.md) · [Versioning](versioning.md)
 
 **Language & linguistic terms (7):** [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Exonym](../../language-terms/linguistics/exonym.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [L1 speakers (first language)](../../language-terms/linguistics/l1-speakers.md) · [UNESCO Atlas of the World's Languages in Danger](../../language-terms/linguistics/unesco-atlas-of-the-worlds-languages-in-danger.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
 
 **Design tokens (2):** [Style Dictionary](../design-tokens/style-dictionary.md) · [Token description](../design-tokens/token-description.md)
+
+**Systems thinking (1):** [System](../systems-thinking/system.md)
 
 </details>
 

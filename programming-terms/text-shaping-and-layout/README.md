@@ -28,7 +28,7 @@ So the people who use each tool test it with real words. It is not enough that t
 | A mark that hangs beside its letter, or touches it | [GPOS](../fonts/gpos.md) |
 | Arabic text that starts at the left edge in Figma, Word, InDesign or another tool | [Complex text layout](complex-text-layout.md) |
 | A line with Arabic and English in the wrong order | [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) |
-| Letters that stay stuck together in a heading with letter spacing | [Ligature](../fonts/ligature.md) |
+| Letters that stay stuck together in a heading with [letter spacing](../../design-terms/typography/letter-spacing.md) | [Ligature](../fonts/ligature.md) |
 | Your team wants to buy a tool, and needs to know whether it works for your languages | [Shaping engine](shaping-engine.md) |
 | Empty boxes in place of text | [Tofu](../fonts/tofu.md). This is about a missing font, and not about shaping |
 

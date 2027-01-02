@@ -52,7 +52,7 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 #### How large the text is
 
-The font size is the height of the box that each glyph is designed in, and not of the glyph itself. So two typefaces can look like different sizes at the same font size.
+The font size is the height of the box that each [glyph](../../programming-terms/fonts/glyph.md) is designed in, and not of the glyph itself. So two typefaces can look like different sizes at the same font size.
 
 [**Font size**](font-size.md)
 
@@ -62,7 +62,7 @@ In typography, font size is the number that sets how large text is, such as 16 p
 
 #### Space between characters
 
-Letter spacing is the space between characters, and the name of the setting for it in Figma and CSS. Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount.
+Letter spacing is the space between [characters](../../programming-terms/text-in-software/character.md), and the name of the setting for it in Figma and [CSS](../../programming-terms/css.md). Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount.
 
 [**Kerning**](kerning.md)
 
@@ -120,7 +120,7 @@ In typography, readability is how comfortably a reader can move through a block 
 
 #### Styles a typeface can include
 
-Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with two other things. A script typeface looks like handwriting, and a [script](../../language-terms/writing-systems-and-scripts/script.md) is also a set of symbols used to write one or more languages. In programming, a [script](../../programming-terms/script-programming.md) is a set of instructions that a computer follows.
+Some typefaces come with extra designs for particular jobs, and one kind of typeface shares a word with two other things. A script typeface looks like handwriting, and a [script](../../language-terms/writing-systems-and-scripts/script.md) is also a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). In programming, a [script](../../programming-terms/script-programming.md) is a set of instructions that a computer follows.
 
 [**Small caps**](small-caps.md)
 

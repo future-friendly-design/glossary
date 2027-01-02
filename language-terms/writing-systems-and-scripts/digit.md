@@ -29,7 +29,7 @@ related:
   - font-coverage
 child_of: symbol
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -184,12 +184,13 @@ This works for every set in the table above, and for other sets of ten digits. I
 
 <details>
 
-<summary>To choose a font: does it have the digits, and the right shapes? (8)</summary>
+<summary>To choose a font: does it have the digits, and the right shapes? (9)</summary>
 
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when yours has no shape for a character. The page shows how to see which font a browser really used for your digits
 * [Figure styles](../../design-terms/typography/figure-styles.md): the designs a font can hold for its digits, such as digits of equal width. A font can have them for 0 to 9 and not for the digits of another script
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. The font for English may have only 0 to 9, and then your other set comes from another font
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Some checkers leave out digits, so type all ten yourself
+* [Kerning](../../design-terms/typography/kerning.md): a change to the space between two shapes, such as 1 and 1. Turn it off in a column of numbers, because in some fonts it moves the digits out of line
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Some fonts need it to show the Urdu shapes of 4, 6 and 7
 * [Legibility](../../design-terms/typography/legibility.md): how easily people tell characters apart. Test 0 beside O, and 1 beside l and I, at your smallest size
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. In some of them, the language tag `ur` brings the Urdu shapes of 4, 6 and 7
@@ -219,19 +220,21 @@ This works for every set in the table above, and for other sets of ten digits. I
 
 <details>
 
-<summary>Backlinks: 41 pages that link to Digit</summary>
+<summary>Backlinks: 44 pages that link to Digit</summary>
 
 **Writing systems & script terms (28):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 
-**Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line length](../../design-terms/typography/line-length.md) · [Measure](../../design-terms/typography/measure.md)
+**Typography (8):** [Ascender](../../design-terms/typography/ascender.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line length](../../design-terms/typography/line-length.md) · [Measure](../../design-terms/typography/measure.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
 **Font terms (3):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](../../programming-terms/internationalization-and-localization/internationalization.md) · [Locale](../../programming-terms/internationalization-and-localization/locale.md)
 
 **Text encoding & character terms (1):** [Full-width](../../programming-terms/text-in-software/full-width.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
 
 </details>
 

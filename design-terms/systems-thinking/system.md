@@ -52,7 +52,7 @@ When a team sees all of this as one system, it checks the connections as well as
 
 | Zoom level | The system you are looking at | Some of its parts |
 | --- | --- | --- |
-| Zoomed out | The design system | Naming, typography, components, design tokens, code, documentation |
+| Zoomed out | The design system | Naming, [typography](../../terms/typography.md), [components](../component.md), [design tokens](../design-token.md), code, [documentation](../design-systems/documentation.md) |
 | One step in | Typography | [Font family](../../programming-terms/fonts/typeface.md), [font weight](../../programming-terms/fonts/font-weight.md), [font size](../typography/font-size.md), [line height](../typography/line-height.md), [letter spacing](../typography/letter-spacing.md) |
 
 You can zoom in on naming, or on components, in the same way. Each one opens up into parts of its own.
@@ -78,8 +78,9 @@ To describe a system you work on, try writing down four things, one idea per sti
 
 <details>
 
-<summary>To describe a system: what is inside it, what holds it together, and what can change it? (4)</summary>
+<summary>To describe a system: what is inside it, what holds it together, and what can change it? (5)</summary>
 
+* [Documentation](../design-systems/documentation.md): the part of a design system that shows people how to use it. It can say what the other parts are for
 * [Relationship](relationship.md): how a change to one part influences another. Without relationships, a set of parts is not a system
 * [Scaling](scaling.md): doing more without the same amount of extra work. The number of people is an input, so 500 designers need other decisions than 5
 * [System boundary](system-boundary.md): the line between the system and everything around it. It says what is inside, and it can move when your question changes
@@ -89,7 +90,7 @@ To describe a system you work on, try writing down four things, one idea per sti
 
 <details>
 
-<summary>To zoom in on a design system: what smaller parts do you find? (9)</summary>
+<summary>To zoom in on a design system: what smaller parts do you find? (10)</summary>
 
 * [Component](../component.md): a reusable piece of an interface, and a small system of its own. The container of a button sets rules for the label and the icon inside it
 * [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component and how they are related. It is what you see when you zoom in on one component
@@ -100,6 +101,7 @@ To describe a system you work on, try writing down four things, one idea per sti
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It is one part of typography, and it can depend on the typeface and the size
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one part of typography, and a taller line can mean that a button has to grow
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It is one part of typography, and a new one can change how the other parts fit
+* [Typography](../../terms/typography.md): every choice about how text looks. It is one part of a design system, and has smaller parts of its own, such as the line height
 
 </details>
 

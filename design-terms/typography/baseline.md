@@ -50,7 +50,7 @@ However, not every [script](../../language-terms/writing-systems-and-scripts/scr
 | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md)          | English, French, Vietnamese | Alphabetic baseline                                                                      | Symbols sit on the baseline, and descenders drop below it.<sup>1</sup>                                                                                         | page             |
 | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md)       | Hindi, Marathi, Nepali      | [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) | Most symbols hang from a line near the top, the [shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md).<sup>2</sup> Software still places them on the alphabetic baseline, until somebody changes that.<sup>3</sup>                                    | नमस्ते (namaste) |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md)          | Tamil                       | Alphabetic baseline                                                                      | Related to Devanagari (both are [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md)), but its symbols sit on the baseline instead of hanging.<sup>4</sup> | தமிழ் (tamizh)   |
-| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) ([Han](../../language-terms/writing-systems-and-scripts/han-characters.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md), Kana) | Chinese, Japanese, Korean   | Ideographic baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is usually designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>5</sup>                                                                 | 你好 (nǐ hǎo)      |
+| [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) ([Han](../../language-terms/writing-systems-and-scripts/han-characters.md), [Hangul](../../language-terms/writing-systems-and-scripts/hangul.md), Kana) | Chinese, Japanese, Korean   | [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md) baseline: the bottom edge of the square that each symbol is designed in                                                                     | Each symbol is usually designed in a square of the same size. The bottom edge of that square is usually a little lower than the alphabetic baseline, the line that Latin letters sit on.<sup>5</sup>                                                                 | 你好 (nǐ hǎo)      |
 
 ### Why it matters in design systems
 
@@ -58,7 +58,7 @@ If we zoom out to look at the entire [design system](../design-system.md), the b
 
 The job of the baseline in the design system is to keep a line of text level, even when it mixes sizes or [fonts](../../programming-terms/fonts/font.md). An icon beside the text is often placed in another way: it is centred. So when the baseline moves up or down, the text moves with it, and the icon does not.
 
-Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the font decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>6</sup> So when a team changes the font, and keeps the font size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>7</sup>
+Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the font decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>6</sup> So when a team changes the font, and keeps the [font size](font-size.md) and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>7</sup>
 
 <figure><img src="../../.gitbook/assets/baseline-two-fonts.png" alt="The same button in two fonts, with an icon and the word Save. The icon is at the same height in both. The word is higher in Newsreader than in Open Sans."><figcaption><p>The same button in two fonts, Open Sans and Newsreader, with the same font size, line height and padding. Drawn in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
@@ -105,11 +105,12 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>To set Chinese, Japanese or Korean text: what do the symbols line up on? (3)</summary>
+<summary>To set Chinese, Japanese or Korean text: what do the symbols line up on? (4)</summary>
 
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the symbols are usually designed in a square, and its bottom edge is usually a little lower than the alphabetic baseline
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used to write Chinese and, in part, Japanese and Korean. When a line mixes them with Latin letters, check that the two look level
 * [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md): used to write Korean. Its symbols are usually designed in a square too, so check them beside Latin letters in the same line
+* [Ideographic](../../language-terms/writing-systems-and-scripts/ideographic.md): a symbol that stands for an idea. The ideographic baseline has the word in its name, but most Chinese characters do not stand for ideas directly
 
 </details>
 
@@ -117,7 +118,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <summary>To line text up without a bottom baseline: what do you use instead? (3)</summary>
 
-* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Text in these scripts may look wrong to a reader when it is trimmed at the bottom baseline
+* [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from, such as Devanagari, Bengali-Assamese, Gurmukhi and Tibetan. Beside Latin letters, their tops are often lower than the capitals, and higher than a small x. Text in these scripts may look wrong to a reader when it is trimmed at the bottom baseline
 * [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md): the line along the top of a word in Devanagari and related scripts. Most symbols hang from it, so check that line as well as the bottom baseline
 * [Tategaki](../../language-terms/writing-systems-and-scripts/tategaki.md): vertical Japanese text. The symbols line up along the middle of a column, not on a bottom baseline
 
@@ -168,11 +169,11 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>Backlinks: 19 pages that link to Baseline</summary>
+<summary>Backlinks: 20 pages that link to Baseline</summary>
 
 **Typography (8):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Figure styles](figure-styles.md) · [Leading](leading.md) · [Line height](line-height.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
-**Writing systems & script terms (8):** [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
+**Writing systems & script terms (9):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Brahmic scripts](../../language-terms/writing-systems-and-scripts/brahmic-scripts.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Script rules](../../language-terms/writing-systems-and-scripts/script-rules.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Font terms (2):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md)
 

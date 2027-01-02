@@ -72,7 +72,7 @@ When a font size changes, check these again:
 | --- | --- |
 | [Line height](line-height.md) | Write a number with no unit in CSS, such as `1.5`, and a percentage in Figma, such as `150%`. It is multiplied by the font size,<sup>11</sup> so the lines follow. Pixels, or a percentage in CSS, [can stay fixed](line-height.md#common-mistake), and larger lines can overlap. |
 | [Line length](line-length.md) | Larger text has fewer [characters](../../programming-terms/text-in-software/character.md) in a line, so it needs [another maximum width](line-length.md#do-and-dont). |
-| [Letter spacing](letter-spacing.md) | As a percentage in Figma, or in `em` [on the text itself](letter-spacing.md#common-mistake), it is a share of the font size,<sup>12</sup> so it follows. If small Latin letters look crowded, first try [the next larger size](legibility.md#do-and-dont). In Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), keep it at zero. |
+| [Letter spacing](letter-spacing.md) | As a percentage in Figma, or in `em` [on the text itself](letter-spacing.md#common-mistake), it is a share of the font size,<sup>12</sup> so it follows. If small Latin letters look crowded, first try [the next larger size](legibility.md#do-and-dont). Keep [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) at zero, and start Hindi, [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) and Chinese there. |
 | Buttons and form fields | They have to grow with their text. In CSS, that text [has a size of its own](../../programming-terms/css.md#examples) until a developer sets it. |
 | Colour contrast | WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, requires 4.5:1, or 3:1 for text from 24px, or about 18.5px in bold (1.4.3, Level AA).<sup>13</sup> For Chinese, Japanese and Korean, it asks for an equivalent size and gives no number. |
 
@@ -86,14 +86,14 @@ When a font size changes, check these again:
 
 #### Check a size with people who read the language
 
-Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
+Do this for a new size or language, when text looks too small, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
 1. **For a new typeface or language, first match the size.** Set its text beside the old typeface or your main language, and [change its size until both look equally large](x-height.md#do-and-dont).
 2. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with lists of words from your product, at the size you are checking. If a [mark](../../language-terms/writing-systems-and-scripts/mark.md), a small symbol added to another, is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
-3. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at that size and 100% zoom. Ask more than one reader, also somebody who finds small text hard to read.
+3. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at that size, 100% zoom and text size "Medium". Ask more than one reader, also somebody who finds small text hard to read.
 4. **If anybody gets a word wrong, or guesses one, go one step larger** on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with a new list. If that does not help, choose another typeface, weight or style.
 
-If nobody does, keep the size. That shows that these readers can make out the words, not that everybody can, so [test larger text](#test-a-finished-page-with-larger-text) too.
+If nobody does, keep the size. These readers can make out the words, but not everybody may, so [test larger text](#test-a-finished-page-with-larger-text) too.
 
 #### Test a finished page with larger text
 
@@ -152,7 +152,7 @@ If nobody does, keep the size. That shows that these readers can make out the wo
 * [CSS](../../programming-terms/css.md): the code that styles web pages. A size in `rem` follows the reader's own setting, and a size in pixels does not
 * [Design system](../design-system.md): keeps one list of font sizes, so that the same kind of text is as large on every page
 * [Design token](../design-token.md): a named design decision. When a font size is saved as one, a change reaches all the text that uses it
-* [Figma variable](../figma-variable.md): holds the font size as a number of pixels, and can hold another one for each language or screen. It cannot switch a line height in percent
+* [Figma variable](../figma-variable.md): holds the font size as a number of pixels, and can hold another one for each language or screen. It cannot switch a line height in percent, and an import may take only pixels, and not `rem`
 * [Scale](../design-tokens/scale.md): a range of values in order. Choose a font size from it, in place of a new number each time
 * [Spacing](../design-tokens/spacing.md): the empty space around things. In `rem`, it grows with the text size that a reader has set, and not when only the font size of a label changes
 * [Style](../design-systems/style.md): a set of settings saved under one name in Figma. Save the font size and the line height together there, because they only look right together

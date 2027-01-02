@@ -149,7 +149,7 @@ A full-width character fills one full square cell, the same width as a typical C
 
 ### Where to go next
 
-* To add a language to your product, start with [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements). It goes from the script to the fonts, the line height, and how dates and numbers are written.
+* To add a language to your product, start with [Trace a language's requirements](../../language-terms/linguistics/language.md#trace-a-languages-requirements). It goes from the script to the fonts, the [line height](../../design-terms/typography/line-height.md), and how dates and numbers are written.
 * The shapes that show these characters are covered in [Text shaping & layout terms](../text-shaping-and-layout/) and [Font terms](../fonts/).
 * The [writing systems](../../language-terms/writing-systems-and-scripts/writing-system.md) being represented are covered in [Writing systems & scripts](../../language-terms/writing-systems-and-scripts/).
 * Building a product for more than one [language](../../language-terms/linguistics/language.md) is covered in [Internationalization & localization terms](../internationalization-and-localization/).

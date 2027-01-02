@@ -43,7 +43,7 @@ tags:
 
 OpenType features are named groups of instructions inside a font file, each one telling software how to swap or place the font's glyphs for one purpose.<sup>1</sup>
 
-A [glyph](glyph.md) is a shape that a [font](font.md) holds. Tabular figures are digits that all take the same width. For example, here are the same prices with the feature for tabular figures off and on:
+A [glyph](glyph.md) is a shape that a [font](font.md) holds. [Tabular figures](../../design-terms/typography/figure-styles.md) are digits that all take the same width. For example, here are the same prices with the feature for tabular figures off and on:
 
 <figure><img src="../../.gitbook/assets/opentype-features-tabular.png" alt="Three prices, 1,111.11 and 8,000.00 and 717.17, in two columns. With tabular figures off, the 1s are narrow, so the first price is much shorter than the second and the digits do not stand under each other. With tabular figures on, every digit stands under another digit."><figcaption><p>The same prices in Figtree, with tabular figures off and on. Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 

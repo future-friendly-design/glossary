@@ -56,12 +56,12 @@ Every font comes with its own letter spacing, usually chosen by the type designe
 
 Write the value as a share of the [font size](font-size.md), so the space grows with the text. For example, 1 percent is `1%` in Figma,<sup>13</sup> <sup>14</sup> `0.01em` in CSS, where `1em` is the font size,<sup>15</sup> and "tracking 10" in some [brand](../design-tokens/brand.md) guidelines.<sup>16</sup>
 
-How much space you can add depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
+How much space you can add depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script, so start at zero in one that is not in the table. Select a linked term to read more:
 
 | What to do | Script | Why |
 | --- | --- | --- |
 | Always zero | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), used for Arabic, Persian and Urdu | Most letters of a word connect ([joining](../../language-terms/writing-systems-and-scripts/joining.md)), and added space can break them apart.<sup>17</sup> |
-| Zero, except in a decorative banner | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), used for Hindi, and [Bengali-Assamese](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) | A line along the top joins most symbols of a word, and added space can break it.<sup>18</sup> <sup>19</sup> |
+| Zero for ordinary words | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), used for Hindi and Marathi, and [Bengali-Assamese](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) | A line along the top joins most symbols of a word, and added space can break it.<sup>18</sup> <sup>19</sup> Some text is spaced out on purpose, for example in decorations.<sup>18</sup> First show somebody who reads the language your own words in your font, at zero and with the space, and ask: "Which one would you use here?" Add space only if they choose it. |
 | Normally zero | [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) | Added space can be uneven: the gap before the last part of น้ำ ("water") stayed as it was, while the gaps between other letters grew.<sup>20</sup> |
 | Normally zero | Chinese, Japanese and Korean ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) | The characters normally get no extra space.<sup>21</sup> <sup>22</sup> <sup>23</sup> |
 | Zero, or a little more for crowded small text, up to `0.04em`, and for [words in capitals](tracking.md#do-and-dont), from `0.05em` | [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), used for English | Letters usually stand apart. Use zero in a [typeface that looks like handwriting](script-typeface.md), where they can connect.<sup>24</sup> |
@@ -70,21 +70,23 @@ How much space you can add depends on the [script](../../language-terms/writing-
 
 If we zoom out to look at a [design system](../design-system.md), letter spacing is part of typography, and is related to legibility, readability and the languages you support. It matters because a [text style](../design-systems/text-style.md) sets the spacing of all its text, in every language. One setting does not work for every language, so letter spacing may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text styles keep the font's own spacing, which ones get a little more, and which languages need another value. Then the characters in a small label can be easier to tell apart (legibility), a long text can stay comfortable to read (readability), and words stay whole.
 
-Say the "rn" in a small form label, "Return date", looks like an "m". The label has to stay small, so a designer adds a little letter spacing to its text style, and the letters are easier to tell apart. The paragraphs are comfortable to read, so they keep the font's own spacing. Later the font changes, and the new one has its own spacing, so the designer looks at labels and paragraphs again.
+Say the "rn" in a small form label, "Return date", looks like an "m". The label has to stay small, so a designer adds a little letter spacing to its text style, and the letters are easier to tell apart. The paragraphs are comfortable to read, so they keep the font's own spacing. Later the font changes, or its [weight](../../programming-terms/fonts/font-weight.md), the thickness of the strokes. The new one has its own spacing, so the designer looks at labels and paragraphs again.
 
-Then the product adds Arabic, where most letters of a word connect,<sup>17</sup> so the value has to be zero. That is a signal that your tokens may need a language theme. In the code, English keeps the added space, and Arabic overrides it with zero. In Figma, each text style that changes the space needs a second style for Arabic.
+Then the product adds Arabic, where most letters of a word connect,<sup>17</sup> so the value has to be zero. That is a signal that your tokens may need a language theme.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| Start with zero, and keep it for paragraphs. If lowercase labels of your product look crowded at their own size, use the next larger size. If they have to stay small, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>26</sup> <sup>27</sup> <sup>28</sup> |
-| Give a language its own value. In CSS, `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }` sets labels to zero where the page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) for Arabic or Hindi.<sup>29</sup> Add `.label:lang(fa)` for Persian and `.label:lang(ur)` for Urdu, and do the same for every other class that adds space. In Figma, make text styles for these languages, at `0%`. | Use the English value for every language. |
-| In Figma, type a percentage into the text style. | Save it in a [Figma variable](../figma-variable.md), a named value. Figma reads its number as fixed pixels.<sup>30</sup> |
+| Start with zero, and keep it for paragraphs. If lowercase labels look crowded, use the next larger size. If they have to stay small, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three design systems add 0 to about 4 percent, each for its own [typeface](../../programming-terms/fonts/typeface.md).<sup>26</sup> <sup>27</sup> <sup>28</sup> |
+| Give a language its own value. In CSS, `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }` sets labels to zero where the page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) for [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or Hindi.<sup>29</sup> Add your other languages whose script is at zero in the table above, or is not in it, such as `fa` for Persian and `mr` for Marathi. Do the same for every other class that adds space. In Figma, make [text styles](../design-systems/text-style.md) for these languages, at `0%`. | Use the English value for every language. |
+| Check the finished page: right-click the text, and select Inspect. In Arabic, `letter-spacing` has to be `normal` or `0px` in the tab Computed. | Trust what you see. Chrome and Firefox leave added space out of Arabic words,<sup>30</sup> and another browser may not.<sup>31</sup> |
+| When you add space to English text, switch off [Ligatures](../../programming-terms/fonts/ligature.md#why-it-matters-in-design-systems), letters drawn as one shape, in its Figma text style. The ffi in "office" can stay together there,<sup>32</sup> and a browser usually separates it by itself.<sup>33</sup> | Add space to icons that are made with ligatures. In some fonts, the icon disappears or turns into its name, such as `home`.<sup>34</sup> |
+| In Figma, type a percentage into the text style. For a token, ask a developer whether your tool takes `em`, because the [shared format](../design-tokens/design-tokens-community-group.md) has none.<sup>35</sup> | Save it in a [Figma variable](../figma-variable.md), a named value. Figma reads its number as fixed pixels.<sup>36</sup> |
 
 ### Common mistake
 
-**Setting `em` on a box around the text.** The browser works out the `em` from the font size of the box. Larger text inside gets the same few pixels,<sup>31</sup> <sup>32</sup> which is less than you meant. Set the `em` on the text itself.
+**Setting `em` on a box around the text.** The browser works out the `em` from the font size of the box. Larger text inside gets the same few pixels,<sup>37</sup> <sup>38</sup> which is less than you meant. Set the `em` on the text itself.
 
 ***
 
@@ -102,13 +104,16 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>To decide on more space: does the text need it? (5)</summary>
+<summary>To decide on more space: does the text need it? (8)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): some people add space between characters themselves. The WCAG 2.2 standard requires that nothing gets lost when they do, up to 0.12 times the font size (Level AA). It does not require your team to add space
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter. Letter spacing changes the space between characters, and in some scripts they are meant to touch
-* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Some fonts look crowded at small sizes, so look at the letter spacing again when the font changes
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. It comes with its own letter spacing, and zero keeps that
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. In some fonts, the letters of a bolder label look more crowded
 * [Legibility](legibility.md): how easily a reader can recognise each character. Too little space can make an r and an n look like an m
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a paragraph, start with the space that the font already has
+* [Small caps](small-caps.md): capitals drawn about as tall as lowercase letters. One style guide starts them between `0.05em` and `0.12em`
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Three design systems add different amounts to small labels, each for its own
 
 </details>
 
@@ -117,7 +122,7 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 <summary>To set it for a script: can the symbols stand apart? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): most letters in a word connect. Keep the value at zero, because some software may pull them apart
-* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): a line along the top joins the symbols, as in Devanagari. Keep the value at zero for ordinary words, because space can break that line
+* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): a line along the top joins the symbols, as in Devanagari. Start at zero for ordinary words, because space can break that line. Some Bengali text is spaced out on purpose, so ask somebody who reads it before you add any
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Their characters are normally placed with no extra space, so start with zero
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the symbols of a word hang from a line along the top. It can stay whole in one font and break in another, so keep the value at zero for ordinary words
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the script rule that connects symbols. When a script has this rule, keep the value at zero
@@ -140,16 +145,26 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>To save the value: what does each tool do with the number? (8)</summary>
+<summary>To save the value: what does each tool do with the number? (9)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into `em` or a percentage before you save it
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em` on the text itself, because a value in pixels stays the same when the text gets larger
 * [Design system](../design-system.md): shares one text style across many labels, so one letter spacing value reaches all of them
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
+* [Design Tokens Community Group](../design-tokens/design-tokens-community-group.md): the group that publishes a shared format for token files. A tool that follows it strictly may refuse a share of the font size
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
 * [Font size](font-size.md): the number that sets how large text is. Save letter spacing as a share of it, so that the space grows with the text
 * [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
 * [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, the theme for Arabic can set the space to zero, and English can keep the value of the brand
+
+</details>
+
+<details>
+
+<summary>To repair a word that looks wrong: is it the spacing or the font? (2)</summary>
+
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. Set the letter spacing to zero before you blame the font, because added space can pull connected letters apart
+* [Ligature](../../programming-terms/fonts/ligature.md): two or more letters drawn as one shape. When you add space, switch optional ones off in Figma, so that the design matches the website
 
 </details>
 
@@ -164,9 +179,9 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Letter spacing</summary>
+<summary>Backlinks: 30 pages that link to Letter spacing</summary>
 
-**Typography (5):** [Font size](font-size.md) · [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
+**Typography (7):** [Font size](font-size.md) · [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Small caps](small-caps.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (8):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
@@ -213,8 +228,8 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 15. "Equal to the computed value of the font-size property of the element on which it is used" - CSS Values and Units Module Level 4, W3C Working Draft, 6.1.1 Font-relative lengths: em [https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em](https://www.w3.org/TR/2024/WD-css-values-4-20240312/#em)
 16. "You can use this formula to convert tracking to letter spacing: letter spacing = tracking/1000" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 17. "languages that use the Arabic script expect connected letters to remain visually connected, as in the following example. Applying letter spacing may lead to the text looking broken" - letter-spacing, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing](https://developer.mozilla.org/en-US/docs/Web/CSS/letter-spacing)
-18. "Inter-character spacing is sometimes applied to Hindi text, despite the fact that the top bar is usually joined up. When spacing is applied, the top bar appears broken. Such spacing may appear in decorative text in banners, newspapers, etc." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
-19. Our own test, December 2026: বাংলা in Noto Sans Bengali, Noto Serif Bengali, Hind Siliguri and Tiro Bangla, in Chrome 159 and Firefox 162 on a Mac. With a letter spacing of `0.05em`, a new gap opened in the top line in the first three. With `0.12em`, it opened in all four
+18. "Inter-character spacing is sometimes applied to Hindi text, despite the fact that the top bar is usually joined up. When spacing is applied, the top bar appears broken. Such spacing may appear in decorative text in banners, newspapers, etc." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html). "Letter spacing in Indian Languages is used . In some of the languages like Bengali it is more prevalent" - Indic Layout Requirements, W3C Working Draft, 29 May 2020, 6. Letter Spacing [https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing](https://www.w3.org/TR/2020/WD-ilreq-20200529/#h_letter_spacing)
+19. Our own test, January 2027: কলম ("pen") in Noto Sans Bengali, Bangla MN, Bangla Sangam MN and Kohinoor Bangla, in Chrome 159 and Firefox 162 on a Mac. At `0` the top line had no gaps. With a letter spacing of `0.05em`, it broke in the first three. With `0.12em`, it broke in all four
 20. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: น้ำนา in Noto Sans Thai at 40px. With `letter-spacing: 0.1em`, two of the three gaps grew by 4 pixels, and the gap inside ำ did not. Software for Thai is expected to open that gap as well: "it is necessary to add the space between the circle and the remainder" - Thai orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/thai/th.html](https://r12a.github.io/scripts/thai/th.html)
 21. "When composing a line with characters, in principle, no extra spacing appears between their character frames" - Requirements for Chinese Text Layout, W3C Group Note Draft, 6.3.1 Principles for arranging characters during Chinese composition [https://www.w3.org/TR/2026/DNOTE-clreq-20261104/](https://www.w3.org/TR/2026/DNOTE-clreq-20261104/)
 22. "no extra spacing appears between their character frame. This is called solid setting" - Requirements for Japanese Text Layout, W3C Working Group Note, 2.1.3 Principles of Arrangement of Kanji and Kana Characters [https://www.w3.org/TR/2020/NOTE-jlreq-20200811/#principles_of_arrangement_of_kanji_and_kana_characters](https://www.w3.org/TR/2020/NOTE-jlreq-20200811/#principles_of_arrangement_of_kanji_and_kana_characters)
@@ -224,7 +239,13 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 26. "12", "0", in the table for SF Pro on iOS: size in points, tracking in thousandths of an em - Typography, Apple Human Interface Guidelines, read 29 December 2026 [https://developer.apple.com/design/human-interface-guidelines/typography](https://developer.apple.com/design/human-interface-guidelines/typography)
 27. `label-01`: "Type: IBM Plex Sans", "Size: 12px / .75rem", "Letter spacing: .32px" - Type sets, Carbon Design System, read 29 December 2026 [https://carbondesignsystem.com/elements/typography/type-sets/](https://carbondesignsystem.com/elements/typography/type-sets/)
 28. `label-medium-size` is `0.75rem` and `label-medium-tracking` is `0.03125rem`, for Roboto - the code of Material Web, Google's Material 3 components, tokens version 0.192, read 29 December 2026 [https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-typescale.scss](https://github.com/material-components/material-web/blob/main/tokens/versions/v0_192/_md-sys-typescale.scss)
-29. Our own test, December 2026: labels with a letter spacing of `0.05em` and the rule `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }`, in Chrome 159 and Firefox 162 on a Mac. The spacing was zero in Arabic and Hindi, and stayed in English. For Hindi, it also worked with `lang` on an element around the label. The shorter `:lang(ar, hi)` did nothing in Chrome 159. In January 2027, the same rule with `:lang(fa)` and `:lang(ur)` gave zero in Persian and Urdu in both browsers
-30. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
-31. "Percentages inherit intact, and are resolved against the used font-size of the current element (and thus represent a size relative to the size of the text to which they apply), unlike em units which are resolved against the computed font-size of the element from which they inherit, as an absolute length" - CSS Text Module Level 4, W3C Working Draft, the letter-spacing property [https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property)
-32. Our own test, December 2026: text of 48 pixels inside a box with text of 16 pixels, in Chrome 159 and Firefox 162 on a Mac. With `letter-spacing: 0.05em` on the box, the large text got 0.8 pixels. With `0.05em` on the large text itself, it got 2.4 pixels. With `5%` on the box, the large text was as wide as with 2.4 pixels
+29. Our own test, December 2026: labels with a letter spacing of `0.05em` and the rule `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }`, in Chrome 159 and Firefox 162 on a Mac. The spacing was zero in Arabic and Hindi, and stayed in English. For Hindi, it also worked with `lang` on an element around the label. The shorter `:lang(ar, hi)` did nothing in Chrome 159. In January 2027, the same rule also gave zero in both browsers with `fa`, `ur`, `mr`, `th`, `zh`, `ja` and `ko`, and `zh` worked for `zh-Hans` too
+30. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: سلام and كتب in Noto Sans Arabic and Amiri, with `letter-spacing: 0.1em`. The words were as wide as at zero, and the browsers still gave the added space as the computed value
+31. "Letter spacing shouldn't break Arabic words" - Bug 195745, WebKit Bugzilla, about the part of Safari that shows web pages [https://bugs.webkit.org/show_bug.cgi?id=195745](https://bugs.webkit.org/show_bug.cgi?id=195745)
+32. "when I type the word “Office”, the letter spacing is not showing the way I set after each lowercase “f”", and "Turning the ligatures off fixed the problem!" - two posts in the Figma Forum, 15 April 2025 [https://forum.figma.com/report-a-problem-6/can-t-adjust-letter-spacing-between-2-lowercase-f-39560](https://forum.figma.com/report-a-problem-6/can-t-adjust-letter-spacing-between-2-lowercase-f-39560). We did not try it in Figma ourselves. Ligatures are on there unless somebody switches them off: "CLIG and LIGA are on by default" - openTypeFeatures, Figma Developer Docs [https://developers.figma.com/docs/plugins/api/properties/TextNode-opentypefeatures/](https://developers.figma.com/docs/plugins/api/properties/TextNode-opentypefeatures/)
+33. "user agents should not apply optional ligatures, i.e. those that are not defined as required for fundamentally correct glyph shaping", about text with letter spacing - CSS Text Module Level 3, W3C Candidate Recommendation Draft, 7.2 Tracking: the letter-spacing property [https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/CRD-css-text-3-20260814/#letter-spacing-property). In our test, January 2027, "office" came apart in Newsreader and Alegreya with `0.05em`, in Chrome 159 and Firefox 162 on a Mac. With `font-feature-settings: "liga"` as well, it stayed together
+34. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with "home" and `letter-spacing: 0.05em`. In a copy of Material Icons in which we made the icons standard ligatures (`liga`), the icon disappeared, and it came back with `font-feature-settings: "liga"`. In the real Material Icons, Material Symbols and Phosphor, the icon stayed, with a little space after it. In December 2026, in a font in which we made "home" a standard ligature, the word appeared
+35. "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token", and for a dimension, "$value.unit may only be "px" or "rem"" - Design Tokens Format Module 2025.10, 8.2 Dimension [https://www.designtokens.org/tr/2025.10/format/#dimension](https://www.designtokens.org/tr/2025.10/format/#dimension)
+36. "Letter spacing (interpreted as Px, not %)" - Overview of variables, collections, and modes, Figma Learn [https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes](https://help.figma.com/hc/en-us/articles/14506821864087-Overview-of-variables-collections-and-modes)
+37. "Percentages inherit intact, and are resolved against the used font-size of the current element (and thus represent a size relative to the size of the text to which they apply), unlike em units which are resolved against the computed font-size of the element from which they inherit, as an absolute length" - CSS Text Module Level 4, W3C Working Draft, the letter-spacing property [https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property](https://www.w3.org/TR/2026/WD-css-text-4-20260814/#letter-spacing-property)
+38. Our own test, December 2026: text of 48 pixels inside a box with text of 16 pixels, in Chrome 159 and Firefox 162 on a Mac. With `letter-spacing: 0.05em` on the box, the large text got 0.8 pixels. With `0.05em` on the large text itself, it got 2.4 pixels. With `5%` on the box, the large text was as wide as with 2.4 pixels

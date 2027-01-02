@@ -49,7 +49,7 @@ Together, the two numbers place the text in its line. When you set the [line hei
 
 The ascent and the descent are easy to mix up with an [ascender](../../design-terms/typography/ascender.md) and a [descender](../../design-terms/typography/descender.md). Those are parts of one [glyph](glyph.md), the shape a font holds for a [character](../text-in-software/character.md), such as the top of an "h" or the tail of a "p". The ascent and the descent do not have to match any one glyph.<sup>6</sup> A [mark](../../language-terms/writing-systems-and-scripts/mark.md) can reach past them. In the font [Noto Sans Thai Looped](noto-fonts.md), the [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) vowel mark under the consonant in ฎู goes below the descent, as we measured in Chrome and Firefox in December 2026.
 
-How much room there is depends on who made the font. Google's guide for font makers asks for an ascent as tall as the Vietnamese letter Ắ, except in fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md). It strongly suggests planning for that letter even in a font that does not support Vietnamese yet.<sup>7</sup> Not every font is made this way. In our test, Ắ reached past the ascent in 6 of 12 fonts.<sup>8</sup>
+How much room there is depends on who made the font. Google's guide for font makers asks for an ascent as tall as the Vietnamese letter Ắ, except in fonts for Chinese, Japanese and Korean, known together as [CJK](../../language-terms/writing-systems-and-scripts/cjk.md). It strongly suggests planning for that letter even in a font that does not support Vietnamese yet. The guide is written mainly for the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and says that it may not fully work for [scripts](../../language-terms/writing-systems-and-scripts/script.md) such as Burmese and [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md).<sup>7</sup> Not every font is made this way. In our test, Ắ reached past the ascent in 6 of 12 fonts.<sup>8</sup>
 
 In many font files, one of the three pairs is a top and a bottom limit for Windows, and some Windows software cuts off the parts of a glyph that go past them.<sup>9</sup>
 
@@ -59,7 +59,7 @@ In CSS, a developer can give a font other numbers, with `ascent-override` and `d
 
 1. **Find the numbers of the old font.** They are in its file: drag it onto the website [FontDrop](https://fontdrop.info/), and look under Data. Divide each one by the units per em, the size of the grid that the font was drawn on, and write it as a percentage, without a minus sign. If the line height is left to the font, do the same with the line gap, a number for extra space between lines, also when it is 0.<sup>13</sup>
 2. **Choose a pair.** A file can hold three pairs. If they are the same, copy that pair. If they differ, browsers and computers can use different ones.<sup>14</sup> Then start with the pair called `hhea`, which a Mac often uses.
-3. **Write the pair into the `@font-face` rule of the new font,** such as `ascent-override: 107%; descent-override: 29%;`. If the line height is left to the font, the line gap of the same pair goes there too, as `line-gap-override`. The Windows pair has none, so write `0%`.<sup>13</sup> If each weight or style has a rule of its own, write the numbers into every one.
+3. **Write the pair into the `@font-face` rule of the new font,** such as `ascent-override: 107%; descent-override: 29%;`. If the line height is left to the font, the line gap of the same pair goes there too, as `line-gap-override`. The Windows pair has none, so write `0%`.<sup>13</sup> If each [weight](font-weight.md) or style has a rule of its own, write the numbers into every one.
 4. **Compare the label before and after,** on a Mac and on Windows, and in more than one browser. Lay one screenshot over the other: the letters have to stand at the same height. If the label still moves, try the next pair. Then look at a label with marks, such as MẪU or ปั้น, and raise the line height if the old numbers push a mark out of its line.<sup>15</sup>
 5. **If no pair keeps the label in place in every browser,** use other padding, or a vertical trim for text with capitals, and check the label in each browser.
 
@@ -69,7 +69,7 @@ Safari supports `ascent-override`, `descent-override` and `line-gap-override` on
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), the ascent and the descent are part of [typography](../../terms/typography.md), and are related to the font files in the code and to the [components](../../design-terms/component.md) that hold text, such as a button. They matter because each font has its own two numbers, so the text can move up or down when another font takes its place. So your team has to decide how to keep the label in the middle of its button: with a vertical trim, with the numbers of the old font, or with other padding. Then the button still looks right to people after the font changes.
 
-Say your team changes the [typeface](typeface.md) of its buttons from Open Sans to Vollkorn. The [font size](../../design-terms/typography/font-size.md) and the line height stay the same, and the label still moves up by about 2 pixels, because the new font has another ascent and descent. When a developer gives Vollkorn the numbers of Open Sans, the label stays where it was.<sup>17</sup> With a vertical trim, which ends the text box at the capitals and the baseline, the label is in the middle in both fonts.<sup>12</sup> But the trim goes by the capitals, so it does not fit a [language](../../language-terms/linguistics/language.md) without them, such as Arabic or Hindi. And the button can still change its height, because the capitals of the new font can be taller or shorter. If the line height is left to the font, the space between lines can change too, and the card or the row around the text can get taller or shorter. So look at every [text style](../../design-terms/design-systems/text-style.md) again when the font changes.
+Say your team changes the [typeface](typeface.md) of its buttons from Open Sans to Vollkorn. The [font size](../../design-terms/typography/font-size.md) and the line height stay the same, and the label still moves up by about 2 pixels, because the new font has another ascent and descent. When a developer gives Vollkorn the numbers of Open Sans, the label stays where it was.<sup>17</sup> With a vertical trim, which ends the text box at the capitals and the baseline, the label is in the middle in both fonts.<sup>12</sup> But the trim goes by the capitals, so it does not fit a [language](../../language-terms/linguistics/language.md) without them, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) or Hindi. And the button can still change its height, because the capitals of the new font can be taller or shorter. If the line height is left to the font, the space between lines can change too, and the card or the row around the text can get taller or shorter. So look at every [text style](../../design-terms/design-systems/text-style.md) again when the font changes.
 
 One page can also use two fonts. A [fallback font](fallback-font.md), the one software uses when your main font has no glyph for a character or is not available, has its own ascent and descent, so the text can jump at the moment when one font replaces the other. A line can also get taller when only one word of it is in the fallback font. In our test, a line in Inter grew from 20 to 34 pixels when an Arabic word came into it. That happened with the line height left to the font, and not with a line height of 24 pixels.<sup>18</sup> But a fixed line height makes no room for the marks, and they can reach past the line.
 
@@ -90,11 +90,12 @@ A new language can show that the two numbers do not leave enough room for its ma
 
 <details>
 
-<summary>To change the font: why did the text or the row around it move? (8)</summary>
+<summary>To change the font: why did the text or the row around it move? (9)</summary>
 
 * [Component](../../design-terms/component.md): a part of an interface, such as a button. Its label can move up or down with a new font, although nobody changed the component
 * [Design system](../../design-terms/design-system.md): when it changes its font, labels can move in every component at once, so decide once how to deal with it
 * [Fallback font](fallback-font.md): the font software uses when the main one cannot show the text. It has an ascent and a descent of its own, so the text can jump when one font replaces the other
+* [Font weight](font-weight.md): how thick the strokes of a font are. When each weight has a rule of its own in the CSS, write the numbers into every one
 * [Leading](../../design-terms/typography/leading.md): in CSS, what is left of the line height after the ascent and the descent are taken away. A new font can change it, although the line height is the same
 * [Line height](../../design-terms/typography/line-height.md): when it is set to Auto in Figma or `normal` in CSS, software works it out from the font's own measurements, so a new font can change it
 * [Text style](../../design-terms/design-systems/text-style.md): saves the font, the size and the line height together, and not the ascent and the descent. Those come with the font, so look at the text again after a change
@@ -105,12 +106,16 @@ A new language can show that the two numbers do not leave enough room for its ma
 
 <details>
 
-<summary>To add a language: do its marks fit in the room that the font leaves? (6)</summary>
+<summary>To add a language: do its marks fit in the room that the font leaves? (10)</summary>
 
+* [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): has no capital letters, so a vertical trim that goes by the capitals does not fit it
 * [Design token](../../design-terms/design-token.md): a named design decision that tools and code share. The token for a typeface can hold another one for a language, so test the text of that language in its own typeface
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used for Hindi. Google's guide for font makers may not fully work for it, so look at Hindi words in your font
 * [Language](../../language-terms/linguistics/language.md): a new language can have taller or deeper marks than the font leaves room for, so test the font with real text
+* [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used for English and Vietnamese, for example. Google's guide for font makers is written mainly for it, so a font made that way can still be too tight for another script
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. A mark can reach past the ascent or the descent
 * [Noto fonts](noto-fonts.md): a collection of free fonts for many scripts. Two Noto fonts for one script can leave different room, so test the one you use
+* [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Fonts for two scripts can leave different room, so look at the line again when you add one
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has marks above and below its consonants. In some fonts a lower mark goes below the descent, so test for marks that are cut off
 * [Theme](../../design-terms/theme.md): can give one token another typeface for each language. The product then needs the font files of each typeface
 
@@ -144,11 +149,11 @@ A new language can show that the two numbers do not leave enough room for its ma
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Ascent and descent</summary>
+<summary>Backlinks: 10 pages that link to Ascent and descent</summary>
 
 **Font terms (3):** [Fallback font](fallback-font.md) · [Font](font.md) · [Typeface](typeface.md)
 
-**Typography (6):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md)
+**Typography (7):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Leading](../../design-terms/typography/leading.md) · [Line height](../../design-terms/typography/line-height.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 </details>
 
@@ -165,7 +170,7 @@ A new language can show that the two numbers do not leave enough room for its ma
 4. "Half the leading (its half-leading) is added above A of the first available font, and the other half below D of the first available font", where A is the ascent and D the descent - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024, 5.3 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 5. "Determine the preferred line height automatically based on font metrics" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/); "This is calculated using the font's default line height, which varies between typefaces" - Explore text properties, Figma Learn [https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties)
 6. "these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-7. "we now require that (typo/hhea)Ascender be equal to Abreveacute U+1EAE" and "Even if the font does not support Vietnamese yet", under "Requirements for all fonts (except CJK)" - Vertical metrics, Google Fonts guide [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)
+7. "we now require that (typo/hhea)Ascender be equal to Abreveacute U+1EAE" and "Even if the font does not support Vietnamese yet", under "Requirements for all fonts (except CJK)", and "Latin-focused and probably will not fully work for other complex scripts, such as Burmese or Devanagari", about these rules - Vertical metrics, Google Fonts guide [https://googlefonts.github.io/gf-guide/metrics.html](https://googlefonts.github.io/gf-guide/metrics.html)
 8. Our own test, December 2026: the shape of Ắ and the ascent in 12 font files from Google Fonts. Ắ was higher than the ascent in Inter, Lora, Playfair Display, Raleway, Roboto and Vollkorn, and not in Alegreya, Cormorant Garamond, EB Garamond, Open Sans, Source Sans 3 and Spectral
 9. "Windows GDI will clip any portion of a TrueType glyph outline that appears above the usWinAscent value" and "appears below (-1 × usWinDescent)" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
 10. "For CJK (Chinese, Japanese, and Korean) fonts that are intended to be used for vertical (as well as horizontal) layout, the required value for sTypoAscender is that which describes the top of the ideographic em-box", and the same for sTypoDescender and "the bottom of the ideographic em-box" - OS/2 and Windows metrics table, OpenType specification 1.9.1, Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/os2](https://learn.microsoft.com/en-us/typography/opentype/spec/os2)
