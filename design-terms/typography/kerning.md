@@ -61,9 +61,9 @@ To see what kerning does, look at a word with kerning on and off. [Alegreya](htt
 1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
 2. Drag `Alegreya-VariableFont_wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
 3. Under "Tester", select the text, and type To AVATAR in its place.
-4. Select the button beside `kern` twice, so that it says "Off". The gaps between the letters grow.
+4. Select the button beside `kern` twice, so that it says "Off". Some gaps grow, such as the one between the T and the o.
 
-Then ask a developer for your own font file, and test it in the same way. Type several words from your product, in each language that the font is for. If the gaps change, the font has kerning for these letters. If nothing changes, or there is no button beside `kern`, it has none for them, except in some fonts for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "Do and don't").
+Then ask a developer for your own font file, and test it in the same way. Type several words from your product, in each language that the font is for. If a gap changes, the font has kerning for that pair. If nothing changes, or there is no button beside `kern`, it has none for these words. Only for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer does this prove nothing, because the kerning can be in another feature, which stays on (see "Do and don't"). There, ask somebody who reads the language whether the words look evenly spaced.
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>18</sup>
 

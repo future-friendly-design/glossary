@@ -89,7 +89,7 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 3. Under "Tester", select the text, and type UNICEF Settings settings in its place.
 4. Select the button beside `smcp`. The words look as in the middle column of the table. Then select the one beside `c2sc` too, and they look as in the last column.
 
-Then ask a developer for your own font file, and test it in the same way. Type words from your product, in each language that has capital letters. With `smcp` on, every lowercase letter has to become a small capital, also those with marks, such as the ệ in Việt. If there is no button beside `smcp`, the font has no small caps.
+Then ask a developer for your own font file, and test it in the same way. Type words from your product, in each language that has capital letters. With `smcp` on, every lowercase letter has to become a small capital, also those with marks, such as the ệ in Việt. With `c2sc` on, the capitals have to become small too. If a button is not there, or a letter does not change, use another font, or do without small caps for those words. For Arabic, Hindi and Thai, turn them off, as under "Do and don't".
 
 ### Do and don't
 
