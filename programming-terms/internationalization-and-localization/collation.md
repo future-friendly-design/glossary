@@ -152,7 +152,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Write the rule for sorted lists there, because somebody who does not see a name in its usual place may think that it is missing
 * [Grapheme](../text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. The headings of a list go by it: Slovak has a heading CH after H, and code that takes the first character gives C
 * [Normalization](../text-in-software/normalization.md): turning text that is stored in two ways into one form. A search that ignores accents is a separate step, and the rules of the language say whether "Asa" may find "Åsa"
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way a script runs. When the page runs from right to left, the index moves to the other side, so place it by start and end
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way text runs. When the page runs from right to left, the index moves to the other side, so place it by start and end
 
 </details>
 

@@ -14,7 +14,7 @@ related:
   - iso-639
   - component
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -40,7 +40,7 @@ An exonym is a name that outsiders use for a group of people, a language, a scri
 
 One [language](language.md) can have many exonyms, because other languages each have their own word for it. For example, the language that its speakers call "Deutsch" is "German" in English, "allemand" in French<sup>3</sup> and "saksa" in Finnish.<sup>4</sup> Places have exonyms too. Warsaw is the English exonym for Warszawa.<sup>5</sup>
 
-The name that people use for themselves is the [autonym](autonym.md). An autonym written in another script is still an autonym. Moskva is the official way to write Москва in Latin letters, so it is not an exonym.<sup>6</sup> The English name Moscow is one.
+The name that people use for themselves is the [autonym](autonym.md). An autonym written in another [script](../writing-systems-and-scripts/script.md), a set of symbols used to write languages, is still an autonym. Moskva is the official way to write Москва in Latin letters, so it is not an exonym.<sup>6</sup> The English name Moscow is one.
 
 ### Why it matters in design systems
 
@@ -78,12 +78,13 @@ Ask what the person is choosing. If they are choosing the language they want to 
 
 <details>
 
-<summary>To choose which name to show: which one fits the reader and the community? (4)</summary>
+<summary>To choose which name to show: which one fits the reader and the community? (5)</summary>
 
 * [Autonym](autonym.md): the name people use for their own language. Show it when somebody chooses the language they want to read. In a form that asks about languages, show each name as it is in the language of the form, such as "Japanese" in English
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Its components can show exonyms, and many of these names change with the language of the page
 * [Documentation](../../design-terms/design-systems/documentation.md): the part of a design system that shows people how to use it. Write down which name a community prefers, with the date and who told you
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Exonyms have to be translated for every language of the product, and autonyms do not
+* [Script](../writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Moskva is Москва written in Latin letters, and still an autonym, so the script does not show whether a name is an exonym
 
 </details>
 

@@ -21,7 +21,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -63,7 +63,7 @@ Weight is written as a number in the font file<sup>3</sup> and in [CSS](../css.m
 
 The names can differ between families: 400 can also be called Book or Roman.<sup>6</sup>
 
-Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for plain small text in that script.
+Bold does not always make small text clearer. In a study of Latin letters on screens, thicker strokes helped only where the strokes were the thinnest in the test.<sup>7</sup> It did not test Arabic, Hindi or Chinese. So put one sentence in regular and in bold, at the size of your small text, and ask somebody who reads the language which is easier to read. Use that weight for plain small text in that language.
 
 When a web page asks for a weight that the family does not have, the browser uses one that the family has.<sup>8</sup> It takes two steps, and a variable font follows the same two:<sup>9</sup>
 
@@ -162,13 +162,13 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 <details>
 
-<summary>To add a script: do the weights still work? (8)</summary>
+<summary>To add a language: do the weights still work? (8)</summary>
 
 * [Character](../text-in-software/character.md): software chooses a font for each character, so a name in another script may be shown in a font with fewer weights
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Two or three scripts can share a line there, so their weights have to look even
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Medium and regular can look the same in a font that has no medium, so the difference is lost
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. If it looks too heavy or too light beside the main font, check first that its right weight is loaded, and then try another fallback
-* [Faux italic](faux-italic.md): italic that software imitates by slanting the shapes. A new script may have no italic, so decide how it shows titles and emphasis
+* [Faux italic](faux-italic.md): italic that software imitates by slanting the shapes. The script of a new language may have no italic, so decide how it shows titles and emphasis
 * [Language](../../language-terms/linguistics/language.md): ask people who read it whether they can see each step of weight, because a step that is clear in English can be too small in another font
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Another script is often shown in another font, so list the weights for each script
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): some fonts for Thai have only one or two weights, so look at every step of weight with a Thai word

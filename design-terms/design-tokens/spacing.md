@@ -32,7 +32,7 @@ related:
   - design-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -160,7 +160,7 @@ To set up your own spacing, try this.
 
 * [Breakpoint](breakpoint.md): the width at which a design changes. Some teams change the space there too, so agree with your developers on which amounts change
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Translated text can be longer, shorter or taller, so test the space with it
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
 
 </details>
 

@@ -75,7 +75,7 @@ A new language can need even more room. In the Arabic script, a line height that
 
 * [Component](../component.md): a reusable part of an interface, such as a button or a table row. It may need to grow when taller ascenders need a higher line height
 * [CSS](../../programming-terms/css.md): the code that styles web pages. With `line-height: normal`, the room for ascenders comes from the font, so it can change when the font does
-* [Design system](../design-system.md): saves the line height of each kind of text, and with it the room for the ascenders. Look at it again when the typeface or the script changes
+* [Design system](../design-system.md): saves the line height of each kind of text, and with it the room for the ascenders. Look at it again when the typeface or the language changes
 * [Font](../../programming-terms/fonts/font.md): tells software how much room to leave for ascenders, and often for a few characters that reach further. If more of it stays empty above the letters than below them, a label can look off-centre in a button
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, ascenders can touch the descenders in the line above
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has taller ascenders, check each text style again

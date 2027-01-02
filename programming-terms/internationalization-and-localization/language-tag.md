@@ -149,7 +149,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 * [Character](../text-in-software/character.md): the basic unit of text that software stores. Chinese and Japanese share many. When a name has only shared ones, software cannot tell from them which of the two languages it is in, so give it a tag
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Readers of each expect some shared characters to be drawn differently, and the tag is how you ask for the right shapes
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Some browsers use the tag to choose one, so a wrong tag can bring shapes made for another language
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way a script runs, such as from right to left. A developer sets it with `dir`, and `lang` has no effect on it
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way text runs, such as from right to left. A developer sets it with `dir`, and `lang` has no effect on it
 * [Truncation](truncation.md): cutting text short to fit. The direction decides which end of a name is cut, and the tag does not, so give each name a direction too
 
 </details>
