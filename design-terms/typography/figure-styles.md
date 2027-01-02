@@ -112,7 +112,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 3. Under "Tester", select the text, and type 1,111.11 in its place. Press Enter, and type 8,000.00 on the next line. The first price is much shorter.
 4. Select the button beside `tnum`. Both prices are now equally long. Then select the one beside `lnum` too, and the digits are also equally tall.
 
-Then ask a developer for your own font file, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the one beside `tnum` once, if it is there. The figures are tabular when all ten | stand under each other. If they do not, use another font for that column.
+Then ask a developer for the font file that your website loads, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the one beside `tnum` once, if it is there. The figures are tabular when all ten | stand under each other. If they do not, use another font for that column.
 
 ***
 

@@ -53,14 +53,20 @@ Open almost any screen of a product and a lot of what you see is text. Somebody 
 
 In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text style is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again. The page on [readability](../design-terms/typography/readability.md#do-and-dont) has values to start from.
 
-Those decisions are used on every screen, so they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design. To check this, a developer reads the values of one heading and one paragraph in each language on the finished page, and the designer compares them with the text styles. The page on [fallback fonts](../programming-terms/fonts/fallback-font.md#in-practice) shows how to see which font was really used.
+Those decisions are used on every screen, so they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design. To check this, a developer reads the size, the weight, the line height and the letter spacing of one heading and one paragraph in each language on the finished page, and the name of the font that was really used, as the page on [fallback fonts](../programming-terms/fonts/fallback-font.md#in-practice) shows. The designer compares them with the text styles. Where they differ, the developer changes the code.
 
-But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again. These questions are a start. Each page that is linked here says what changes in the design:
+But the decisions do not always carry over from one [script](../language-terms/writing-systems-and-scripts/script.md) to another. A script is a set of symbols used to write one or more languages. One example is the [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md), which is used for English and French. When a product adds a language, look at each part of its [writing system](../language-terms/writing-systems-and-scripts/writing-system.md), such as the marks above its letters, and identify which typography properties it maps to, such as line height. Then decide those again.
 
+Ask these questions with somebody who reads the language. Each page that is linked here says what to do:
+
+* Does your [font have every symbol](../programming-terms/fonts/font-coverage.md#in-practice) that the language needs?
 * Which [direction](../language-terms/writing-systems-and-scripts/text-direction.md) does the text run in?
 * Are there marks above or below the symbols? That can change the [line height](../design-terms/typography/line-height.md#why-it-matters-in-design-systems).
-* Do the symbols of a word [connect](../language-terms/writing-systems-and-scripts/joining.md), or hang from a line? That can change the [tracking](../design-terms/typography/tracking.md).
+* Do the symbols of a word [connect](../language-terms/writing-systems-and-scripts/joining.md), or hang from a line? If so, keep the [tracking](../design-terms/typography/tracking.md) at zero.
 * Does the script have capital letters? If not, [small caps](../design-terms/typography/small-caps.md) do not work.
+* Are there spaces between words? Thai and Chinese have none, so software cannot find a word by looking for spaces. The page on [segmentation](../programming-terms/text-in-software/segmentation.md) says what to test.
+
+Then show the finished page to that person, and ask which words look wrong.
 
 Two languages that share a script can need different values too. A line height tuned for English can be too tight for Vietnamese, which uses the same Latin script with marks stacked above its letters. So your team raises the line height for Vietnamese, such as from `1.5` to `1.69`, and the buttons and rows that hold the text may need to grow. That is a signal that your tokens may need a language theme, which gives Vietnamese another value in the code. In Figma, a line height typed as a percentage ignores the theme, so Vietnamese needs a second text style. A team without tokens makes that style too, and sets the value in code.
 
@@ -72,10 +78,11 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>To choose the look of text: what are you choosing? (5)</summary>
+<summary>To choose the look of text: what are you choosing? (6)</summary>
 
 * [Fallback font](../programming-terms/fonts/fallback-font.md): the font that is used when yours has no shape for a character. It can change the look of a language without a warning, so check which font was used
 * [Font](../programming-terms/fonts/font.md): the file that holds the shapes. A new font can change how tall the symbols are, how they are spaced and how the digits look
+* [Font coverage](../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. Check it for each language before you choose a font
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes are. Not every font has every weight, so check before you use one in a text style
 * [Script (typeface)](../design-terms/typography/script-typeface.md): a typeface that looks like handwriting. It suits some brands, and it is usually less legible in labels and passwords
 * [Typeface](../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Choosing one is a part of typography, and it is the part that people notice most
@@ -109,7 +116,7 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>To add a language: which decisions do you make again? (9)</summary>
+<summary>To add a language: which decisions do you make again? (10)</summary>
 
 * [Hanging baseline](../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Alignment that was chosen for Latin text may look wrong with them
 * [Joining](../language-terms/writing-systems-and-scripts/joining.md): the rule that connects the letters of a word, as in Arabic. Added letter spacing can break the connections
@@ -117,6 +124,7 @@ Two languages that share a script can need different values too. A line height t
 * [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md): a lot of advice about typography is written for Latin letters. Check whether it holds for the script you are adding
 * [Mark](../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks can need more space between lines
 * [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Its rules decide which typography settings still make sense
+* [Segmentation](../programming-terms/text-in-software/segmentation.md): finding where a word or a sentence ends. In Thai and Chinese, software cannot use spaces for it, so test the search and shortened titles
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs, such as right to left in Arabic. It decides on which side each line starts
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects
