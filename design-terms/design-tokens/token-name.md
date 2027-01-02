@@ -151,11 +151,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Token name</summary>
+<summary>Backlinks: 28 pages that link to Token name</summary>
 
 **Design tokens (21):** [Alias token](alias-token.md) · [Brand](brand.md) · [Casing](casing.md) · [Component-specific token](component-specific-token.md) · [Composite token](composite-token.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Design Tokens Community Group](design-tokens-community-group.md) · [Naming convention](naming-convention.md) · [Naming pattern](naming-pattern.md) · [Scale](scale.md) · [Separator](separator.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
 
 **Writing systems & script terms (1):** [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md)
+
+**Typography (1):** [Readability](../typography/readability.md)
 
 **Design systems (4):** [Breaking change](../breaking-change.md) · [Selection state](../design-systems/selection-state.md) · [Theme](../theme.md) · [Validation state](../design-systems/validation-state.md)
 

@@ -103,7 +103,7 @@ This is the space inside a text input from Future Friendly UI, Sam Gordashko's d
 | `form.input.input-group.padding-block` | `dimension.space.dynamic.half` | `0.125rem` (2px) |
 | `form.input.input-group.gap` | `dimension.space.dynamic.sm` | `0.5rem` (8px) |
 
-`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of what is inside the box, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
+`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of what is inside the box, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual [text size](../typography/font-size.md) of 16px.
 
 `dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. In Future Friendly UI, the first is for space around text, so the space grows with the words. The second is for things that should never change size, such as a gap of one pixel.
 
@@ -156,9 +156,10 @@ To set up your own spacing, try this.
 
 <details>
 
-<summary>To support other languages and screens: does the space follow? (3)</summary>
+<summary>To support other languages and screens: does the space follow? (4)</summary>
 
 * [Breakpoint](breakpoint.md): the width at which a design changes. Some teams change the space there too, so agree with your developers on which amounts change
+* [Font size](../typography/font-size.md): the number that sets how large text is. Space in `rem` grows when a reader sets a larger text size, and not when only the font size of a label changes
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Translated text can be longer, shorter or taller, so test the space with it
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
 
@@ -166,13 +167,13 @@ To set up your own spacing, try this.
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Spacing</summary>
+<summary>Backlinks: 29 pages that link to Spacing</summary>
 
 **Design tokens (9):** [Alias token](alias-token.md) · [Brand](brand.md) · [Breakpoint](breakpoint.md) · [Density](density.md) · [Option token](option-token.md) · [Scale](scale.md) · [Theme dimension](theme-dimension.md) · [Token group](token-group.md) · [Token type](token-type.md)
 
 **Writing systems & script terms (5):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)
 
-**Typography (4):** [Cap height](../typography/cap-height.md) · [Descender](../typography/descender.md) · [Line height](../typography/line-height.md) · [Vertical trim](../typography/vertical-trim.md)
+**Typography (5):** [Cap height](../typography/cap-height.md) · [Descender](../typography/descender.md) · [Font size](../typography/font-size.md) · [Line height](../typography/line-height.md) · [Vertical trim](../typography/vertical-trim.md)
 
 **Design systems (8):** [Accessibility](../design-systems/accessibility.md) · [Component](../component.md) · [Component anatomy](../design-systems/component-anatomy.md) · [Mode](../design-systems/mode.md) · [Parent component](../design-systems/parent-component.md) · [Slot](../design-systems/slot.md) · [Theme](../theme.md) · [Wrapper](../design-systems/wrapper.md)
 

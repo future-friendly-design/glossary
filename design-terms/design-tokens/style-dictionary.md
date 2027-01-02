@@ -20,7 +20,7 @@ related:
   - alias-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,7 +84,7 @@ Here is one token from Future Friendly UI, Sam Gordashko's design system, and ex
 | CSS, the code that styles web pages | `--dimension-space-dynamic-sm` |
 | CSS, with `ffui` added to the front | `--ffui-dimension-space-dynamic-sm` |
 
-All three stand for the same decision, `0.5rem`, which is 8 pixels at the usual browser text size.
+All three stand for the same decision, `0.5rem`, which is 8 pixels at the usual browser [text size](../typography/font-size.md).
 
 To try this with your own tokens, start here.
 
@@ -114,10 +114,11 @@ To try this with your own tokens, start here.
 
 <details>
 
-<summary>To compare the code with your token file: what is different, and why? (5)</summary>
+<summary>To compare the code with your token file: what is different, and why? (6)</summary>
 
 * [Alias token](alias-token.md): takes its value from another token. By default the finished CSS has only the final values, and a setting can keep the references
 * [CSS](../../programming-terms/css.md): the code that styles web pages. The tool can write a CSS file. After a value changes, the tool has to run again and the site has to be published again before readers see it
+* [Font size](../typography/font-size.md): the number that sets how large text is. A value in `rem` can come out as another number of pixels, because it follows the text size that a reader has set
 * [Token flattening](token-flattening.md): joins the groups and the name into one long name for code. It is one of the changes to ask about, because a designer may not recognize the new name
 * [Token name](token-name.md): how people and code ask for a token. The tool can change capitals and punctuation, so the design file does not have to follow the rules of the code
 * [Token type](token-type.md): says what kind of value a token holds. A tool can use it to decide how to write the value, because a colour and a length of time are written differently

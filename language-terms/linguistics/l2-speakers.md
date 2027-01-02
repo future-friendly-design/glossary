@@ -27,7 +27,7 @@ related:
   - pidgin
   - creole
 status: voice-passed
-updated: 2026-12-28
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ When a label like this is part of a shared component, the team that looks after 
 
 The Home Office team saw some people copy questions from a form into a translation tool.<sup>9</sup> That is far easier when the question is real text that people can select, and not a picture of text. In the code, give the page the right [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code for its language, because translation tools can use it.<sup>10</sup>
 
-Keep sentences and paragraphs short too. Longer text also has to be comfortable to read, and the page on readability can help you choose the size, the line length and the spacing.
+Keep sentences and paragraphs short too. Longer text also has to be comfortable to read, and the page on readability can help you choose the line length and the spacing. The page on [font size](../../design-terms/typography/font-size.md#check-a-size-with-people-who-read-the-language) says how to check the size.
 
 If your product is translated, test the translated words with people who read that language, L2 speakers too. Every word can be correct and the message can still be wrong. The page on [localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md), which is adapting a product to a language and a place, has an example.
 
@@ -105,11 +105,12 @@ Trusting a readability score, a number for how hard the words and sentences are.
 
 <details>
 
-<summary>To make text easier to understand: are the words and the layout clear? (5)</summary>
+<summary>To make text easier to understand: are the words and the layout clear? (6)</summary>
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Some rules of WCAG 2.2, the web accessibility standard, also help L2 speakers, such as using real text and not pictures of text
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. Its text is short, so one unclear word can stop a person who reads in a second language
 * [Design system](../../design-terms/design-system.md): a set of related systems for design decisions. Choose plain words for its labels and error messages, because every product uses them again
+* [Font size](../../design-terms/typography/font-size.md): the number that sets how large text is. Choose the smallest one with people who read the language, L2 speakers too
 * [Line length](../../design-terms/typography/line-length.md): how long a line of text is. Long lines are harder to follow, so check it wherever people read more than a label
 * [Readability](../../design-terms/typography/readability.md): how comfortably people can read a block of text. Check the length of the lines and the space between them, as well as the words
 

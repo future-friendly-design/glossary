@@ -18,7 +18,7 @@ related:
   - design-system
 child_of: systems-thinking
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,7 +53,7 @@ When a team sees all of this as one system, it checks the connections as well as
 | Zoom level | The system you are looking at | Some of its parts |
 | --- | --- | --- |
 | Zoomed out | The design system | Naming, typography, components, design tokens, code, documentation |
-| One step in | Typography | Font family, font weight, font size, [line height](../typography/line-height.md), [letter spacing](../typography/letter-spacing.md) |
+| One step in | Typography | [Font family](../../programming-terms/fonts/typeface.md), [font weight](../../programming-terms/fonts/font-weight.md), [font size](../typography/font-size.md), [line height](../typography/line-height.md), [letter spacing](../typography/letter-spacing.md) |
 
 You can zoom in on naming, or on components, in the same way. Each one opens up into parts of its own.
 
@@ -89,14 +89,17 @@ To describe a system you work on, try writing down four things, one idea per sti
 
 <details>
 
-<summary>To zoom in on a design system: what smaller parts do you find? (6)</summary>
+<summary>To zoom in on a design system: what smaller parts do you find? (9)</summary>
 
 * [Component](../component.md): a reusable piece of an interface, and a small system of its own. The container of a button sets rules for the label and the icon inside it
 * [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component and how they are related. It is what you see when you zoom in on one component
 * [Design system](../design-system.md): made of several systems, such as naming, theming and components. Each one can be good, and they still have to work together
 * [Design token](../design-token.md): a design decision written down with a name. When two parts of the system use the same one, a new value changes both
+* [Font size](../typography/font-size.md): the number that sets how large text is. It is one part of typography, and the line height and the line length depend on it
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. It is one part of typography
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It is one part of typography, and it can depend on the typeface and the size
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one part of typography, and a taller line can mean that a button has to grow
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. It is one part of typography, and a new one can change how the other parts fit
 
 </details>
 

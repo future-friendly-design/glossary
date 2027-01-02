@@ -177,7 +177,7 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 <details>
 
-<summary>Backlinks: 28 pages that link to Font weight</summary>
+<summary>Backlinks: 31 pages that link to Font weight</summary>
 
 **Font terms (10):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -185,13 +185,13 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 **Language & linguistic terms (1):** [Creole](../../language-terms/linguistics/creole.md)
 
-**Typography (5):** [Legibility](../../design-terms/typography/legibility.md) · [Line length](../../design-terms/typography/line-length.md) · [Readability](../../design-terms/typography/readability.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md)
+**Typography (7):** [Font size](../../design-terms/typography/font-size.md) · [Legibility](../../design-terms/typography/legibility.md) · [Line length](../../design-terms/typography/line-length.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md)
 
 **Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Emphasis](../../design-terms/design-tokens/emphasis.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
 **Design systems (2):** [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md)
 
-**Systems thinking (1):** [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
+**Systems thinking (2):** [System](../../design-terms/systems-thinking/system.md) · [Systems thinking](../../design-terms/systems-thinking/systems-thinking.md)
 
 **Programming Terms (1):** [CSS](../css.md)
 

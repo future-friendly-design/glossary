@@ -27,7 +27,7 @@ child_of: design-system
 contrasts_with:
   - figma-variable
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ You don't have to choose one or the other. A style can hold values you type in, 
 
 ### Why it matters in design systems
 
-Think of a heading. It has a [typeface](../../programming-terms/fonts/typeface.md), a [font weight](../../programming-terms/fonts/font-weight.md), a font size, a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md), and they only look right together. A style saves all of those settings under one name in Figma, a design tool, so a designer can apply the whole set at once.
+Think of a heading. It has a [typeface](../../programming-terms/fonts/typeface.md), a [font weight](../../programming-terms/fonts/font-weight.md), a [font size](../typography/font-size.md), a [line height](../typography/line-height.md) and [letter spacing](../typography/letter-spacing.md), and they only look right together. A style saves all of those settings under one name in Figma, a design tool, so a designer can apply the whole set at once.
 
 If you don't save that as a style, you are asking designers to recreate those settings by hand every single time. Someone gets the size right and forgets the line height, and now the product has two headings that almost match.
 
@@ -128,8 +128,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To save text settings: what has to stay together? (5)</summary>
+<summary>To save text settings: what has to stay together? (6)</summary>
 
+* [Font size](../typography/font-size.md): the number that sets how large text is. Do not change it without looking at the line height, so save the two together
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. When people set it by hand, two headings can end up almost the same
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It can be right for one size and wrong for another, so save the two together
 * [Line height](../typography/line-height.md): how much space each line takes up. It is easy to forget when somebody copies only the size
@@ -151,11 +152,13 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Style</summary>
+<summary>Backlinks: 12 pages that link to Style</summary>
 
 **Design systems (5):** [Component library](component-library.md) · [Figma variable](../figma-variable.md) · [Scoping](scoping.md) · [Text style](text-style.md) · [Variable collection](variable-collection.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
+
+**Typography (1):** [Font size](../typography/font-size.md)
 
 **Design tokens (3):** [Composite token](../design-tokens/composite-token.md) · [Design token](../design-token.md) · [Elevation](../design-tokens/elevation.md)
 
