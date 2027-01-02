@@ -99,7 +99,7 @@ To work out your own:
 
 1. **Divide the line by the font size.** 18 ÷ 14 is 1.285714, and the digits continue.
 2. **Round up to four decimals,** `1.2858`, which is `128.58%`. A number that is a little too small can make a browser draw the line a fraction short.
-3. **Check every size the style uses.** One percentage has to give whole, even pixels on mobile and on desktop, so that buttons and rows line up on a 2px grid. At `120%`, 40px text gets a 48px line, and 50px text gets 60px.
+3. **Check every size the style uses.** One percentage has to give whole, even pixels on mobile and on desktop, so that buttons and rows line up on a 2px grid. If it does not, go up to the next percentage that does. At `120%`, 40px text gets a 48px line, and 50px text gets 60px.
 
 If another way suits your team, use it.
 
