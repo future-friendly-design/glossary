@@ -93,7 +93,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 * [Kerning](../design-terms/typography/kerning.md): changes the space between specific glyphs. For upright symbols, such as Japanese ones, a font keeps any kerning for columns in a separate feature, so good spacing in a horizontal line does not tell you how a column will look
 * [Leading](../design-terms/typography/leading.md): an older word for line height. Some people mean the whole step from one column to the next, and some mean only the empty space between them, so ask which one a number stands for
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. In vertical text each line is a column, so a larger value moves the columns further apart and does not make them taller. Check a value chosen for horizontal lines again
-* [Line length](../design-terms/typography/line-length.md): how far a line runs, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so a column can be longer. A maximum of `36rem`, about 36 characters, stays under both
+* [Line length](../design-terms/typography/line-length.md): how far a line runs, which in vertical text is the height of a column. For Japanese, W3C gives a limit of about 52 characters in vertical text and about 40 in horizontal text, so a column can be longer. A maximum of `35rem`, about 35 characters, stays under both
 
 </details>
 

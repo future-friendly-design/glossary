@@ -49,8 +49,8 @@ How many characters suit a line changes with the [script](../../language-terms/w
 | 45 to 90 | An average | [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), in Butterick's Practical Typography, a style guide<sup>7</sup> |
 | 45 to 75, with 66 as the ideal | A range that is seen as good | One column in a serif [typeface](../../programming-terms/fonts/typeface.md), in a guideline quoted in The Elements of Typographic Style Applied to the Web<sup>8</sup> |
 | 60 to 80 | A range that is seen as good, for the web | Reading text on a desktop screen, in an article by Oliver Schöndorfer. He says that research does not support it<sup>9</sup> |
-| About 40, or about 52 in a column of [vertical text](../../terms/vertical-text.md) | A maximum | Japanese, in a document from the W3C<sup>10</sup> |
-| 48, or 55 in a column of vertical text | A maximum | Chinese, in a document from the W3C<sup>11</sup> |
+| About 40, or about 52 in [vertical text](../../terms/vertical-text.md) | A maximum | Japanese, in a document from the W3C<sup>10</sup> |
+| 48, or 55 in vertical text | A maximum | Chinese, in a document from the W3C<sup>11</sup> |
 | 80, or 40 in Chinese, Japanese and Korean | A maximum that a reader must be able to get (WCAG 2.2, 1.4.8, Level AAA, the strictest)<sup>12</sup> | Web pages. Your own design does not have to use it. The browser can offer it to the reader instead<sup>13</sup> |
 
 ### Why it matters in design systems
@@ -74,7 +74,7 @@ To get from a number of characters to a width:
 To set it:
 
 * **In Figma,** put the text layer in an auto layout frame, a frame that arranges what is inside it. Open the layer's Width menu, and choose Fill container, so that the text gets as wide as the frame. Then choose "Add max width" and type the width in pixels, such as `576` for `36rem`,<sup>23</sup> or use a number [variable](../figma-variable.md).<sup>24</sup>
-* **In [CSS](../../programming-terms/css.md),** the code that styles web pages, write `max-width: 36rem` for the text.<sup>25</sup> In vertical text, a line runs from top to bottom, so write `max-inline-size: 36rem` there.<sup>26</sup> Do not use pixels in the code: when a reader made the text larger in our test, the lines went from 73 characters to 58. In `rem`, they stayed at 73.<sup>27</sup>
+* **In [CSS](../../programming-terms/css.md),** the code that styles web pages, write `max-width: 36rem` for the text.<sup>25</sup> In vertical text, a line runs from top to bottom, so write `max-inline-size: 36rem` there, or `35rem` in Japanese.<sup>26</sup> Do not use pixels in the code: when a reader made the text larger in our test, the lines went from 73 characters to 58. In `rem`, they stayed at 73.<sup>27</sup>
 * **On the finished page,** open a place that is more than 1.5 times as wide as the maximum, right-click a paragraph, select Inspect, and look at `width` (`height` in vertical text) in the tab Computed. It has to be what you typed in Figma, here 464 pixels. If `box-sizing` is `border-box` there, `width` includes the `padding`,<sup>25</sup> so first take off the `padding` at both ends of the line. In Chrome, your own font has to stand under Rendered Fonts in the same tab. Then set "Font size" to "Very large" in Chrome's settings, under Appearance: now it has to be 1.5 times as wide, here 696 pixels. If it is still 464, the code has pixels in place of `rem`. Set it back to "Medium".
 
 ### Do and don't

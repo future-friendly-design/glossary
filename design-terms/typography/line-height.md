@@ -113,9 +113,10 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To make text readable for everyone: what do readers need? (2)</summary>
+<summary>To make text readable for everyone: what do readers need? (3)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): some readers raise the line height to 1.5 times the font size, and no content can be lost when they do
+* [Phoneme](../../language-terms/linguistics/phoneme.md): the smallest unit of sound in a language that can distinguish one word from another. Small text that shows how a word is said, called `ruby` in HTML, usually needs a taller line
 * [Readability](readability.md): lines too close together are hard to read, and lines too far apart stop looking like one paragraph
 
 </details>
