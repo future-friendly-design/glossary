@@ -45,7 +45,7 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Change the width of a paragraph of body text until this sentence just fits on one line, and the measure is about 78 characters. A sentence of a known length works as a ruler. Set it in the [font](../../programming-terms/fonts/font.md) and the size you use, because another font makes the same sentence wider or narrower.
+Change the width of a paragraph of body text until this sentence just fits on one line. The paragraph then has room for about 78 characters of average width. That is not the average of its lines: in our test, they held about 75, and up to 86 where the letters were narrow.<sup>6</sup> A sentence of a known length works as a ruler. Set it in the [font](../../programming-terms/fonts/font.md) and the size you use, because another font makes the same sentence wider or narrower.
 
 ***
 
@@ -123,4 +123,4 @@ Change the width of a paragraph of body text until this sentence just fits on on
 3. "USWDS has 6 measure tokens to control the reading length of lines in a block of text" - Measure (line length), U.S. Web Design System [https://designsystem.digital.gov/design-tokens/typesetting/measure/](https://designsystem.digital.gov/design-tokens/typesetting/measure/)
 4. "As line length increases, your eye has to travel farther from the end of one line to the beginning of the next, making it harder to track your progress vertically" - Line length, Butterick's Practical Typography [https://practicaltypography.com/line-length.html](https://practicaltypography.com/line-length.html)
 5. "Anything from 45 to 75 characters is widely regarded as a satisfactory length of line for a single-column page set in a serifed text face in a text size. The 66-character line (counting both letters and spaces) is widely regarded as ideal" - Choose a comfortable measure, The Elements of Typographic Style Applied to the Web [https://webtypography.net/2.1.2](https://webtypography.net/2.1.2)
-6. Our own tests, December 2026 and January 2027: English texts at 16px in ten fonts, in Chrome 159 and Firefox 162 on a Mac. When the lines held 66 characters on average, the width had room for 69 to 70 characters of average width. A width of `66ch` had room for 79 to 100. In a monospaced font, it has room for 66. Another text gives different numbers
+6. Our own tests, December 2026 and January 2027: English texts at 16px in ten fonts, in Chrome 159 and Firefox 162 on a Mac. When the lines held 66 characters on average, the width had room for 69 to 70 characters of average width. A width of `66ch` had room for 79 to 100. In a monospaced font, it has room for 66. In a paragraph as wide as the sentence under "Example", lines held 75 to 76 characters on average in six fonts, and at most 86. Another text gives different numbers

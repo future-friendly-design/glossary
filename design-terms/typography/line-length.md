@@ -75,6 +75,7 @@ To set it:
 
 * **In Figma,** put the text layer in an auto layout frame, a frame that arranges what is inside it. Open the layer's Width menu, and choose Fill container, so that the text gets as wide as the frame. Then choose "Add max width" and type the width in pixels, such as `576` for `36rem`,<sup>22</sup> or use a number [variable](../figma-variable.md).<sup>23</sup>
 * **In [CSS](../../programming-terms/css.md),** the code that styles web pages, write `max-width: 36rem` for the text.<sup>24</sup> In vertical text, a line runs from top to bottom, so write `max-inline-size: 36rem` there.<sup>25</sup> Do not use pixels in the code: when a reader made the text larger in our test, the lines went from 73 characters to 58. In `rem`, they stayed at 73.<sup>26</sup>
+* **On the finished page,** open a place that is wider than the maximum, right-click a paragraph, select Inspect, and look at `width` (`height` in vertical text) in the tab Computed. For `29rem` it has to be 464 pixels, and in Chrome your own font has to stand under Rendered Fonts in the same tab.
 
 ### Do and don't
 
