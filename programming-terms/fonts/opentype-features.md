@@ -17,7 +17,7 @@ related:
   - ligature
 child_of: opentype
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -93,7 +93,7 @@ To switch a feature on:
 
 In CSS, a line that starts with `font:` undoes the lines that ask for a feature, so write those below it, in the same rule.<sup>29</sup> A part inside the text with a `font` of its own, such as a bold number, needs the lines for the feature too.<sup>30</sup> Form fields and buttons need them too, even when they take the font family from the text around them.<sup>31</sup>
 
-On the finished page, it works when prices such as 1,111.11 and 8,000.00 line up digit by digit, or the letter has its other shape.
+Then look at the finished page. For prices, it works when 1,111.11, 7,777.77 and 8,000.00 are equally long, in each set of digits that your product shows. For a letter, it works when the letter has its other shape.
 
 If a feature works in Figma and not on the website, there are three usual causes. Another line with `font` has switched it off. The text is in a form field or a button that does not have these lines of CSS. Or the font file on the website does not hold the feature, because it is a smaller copy, or another version, of the font in the design. To check, drag that file into [the test below](#try-it-in-a-free-font). For a style choice that the file does not hold, such as `smcp`, there is no button.<sup>32</sup> The page on [small caps](../../design-terms/typography/small-caps.md#why-it-matters-in-design-systems) shows what a developer can do.
 

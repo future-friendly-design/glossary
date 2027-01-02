@@ -21,7 +21,7 @@ related:
   - unicode
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,7 +89,7 @@ Say your product is in English, in the font Inter, and it adds Bengali. Your tea
 
 **When does one list go wrong?** When two languages share characters and need different families:
 
-* **Arabic and Urdu.** With Noto Sans Arabic before Noto Nastaliq Urdu, the Urdu text was in Noto Sans Arabic in our test. So the developer writes a second list, only for Urdu: `:lang(ur) { font-family: "Inter", "Noto Nastaliq Urdu", serif; }`. That is a signal: the second list may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). This rule works only where the text has the [language tag](../internationalization-and-localization/language-tag.md) `ur`, and where no stronger or later rule sets another font.<sup>26</sup> So the developer looks under Rendered Fonts here too, as in step 5. If it names another font, check the tag, the rules and the loading, in this order. Nastaliq is taller, so check the [line height](../../design-terms/typography/line-height.md) too.
+* **Arabic and Urdu.** With Noto Sans Arabic before Noto Nastaliq Urdu, the Urdu text was in Noto Sans Arabic in our test. So the developer writes a second list, only for Urdu: `:lang(ur) { font-family: "Inter", "Noto Nastaliq Urdu", sans-serif; }`. That is a signal: the second list may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language). This rule works only where the text has the [language tag](../internationalization-and-localization/language-tag.md) `ur`, and where no stronger or later rule sets another font.<sup>26</sup> So the developer looks under Rendered Fonts here too, as in step 5. If it names another font, check the tag, the rules and the loading, in this order. Nastaliq is taller, so check the [line height](../../design-terms/typography/line-height.md) too.
   * **Look at icons and code in Urdu text,** because the rule reaches them too. In our test, an icon of a house became the word "home". If they lose their own font, the developer writes two rules after this one. One is for the icons, by the name of the class that they have in the code. The other is for `code:lang(ur), code:lang(ur) *`.
 * **Japanese, Korean, Simplified Chinese and Traditional Chinese.** Each one needs a list of its own. The page on fallback fonts shows how, and says which font comes first.
 

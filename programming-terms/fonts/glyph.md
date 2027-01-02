@@ -12,7 +12,7 @@ related:
   - ligature
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,7 +51,7 @@ The font for Japanese has a glyph for 骨, so no empty box warns the team that t
 
 So check the glyphs when your team changes a font or adds a language. Show real words from your product, in the design tool and in the finished product, to a person who reads the language. Ask two questions: is a shape missing, and is a shape different from the one you expect?
 
-If a shape is not the right one, the developer first checks that the text has the right language tag, because some fonts hold shapes for several languages, and use the tag to choose.<sup>9</sup> If the shape stays wrong, the designer looks for another font, and compares the two with the reader. For Chinese, Japanese and Korean, the [Noto fonts](noto-fonts.md) have a family for each language. If readers expect a whole other style, as readers of Urdu may expect Nastaliq, the page on [SIL fonts](sil.md) says where to look, and what to ask.
+If a shape is not the right one, the developer first checks that the text has the right language tag, because some fonts hold shapes for several languages, and use the tag to choose.<sup>9</sup> If the shape stays wrong, the designer looks for another font, and compares the two with the reader. For Chinese, Japanese and Korean, the [Noto fonts](noto-fonts.md) have a family for each language. If readers expect a whole other style, such as Nastaliq for Urdu, the page on Noto fonts has a font and a CSS rule for Urdu. For other languages, the page on [SIL fonts](sil.md) says where to look, and what to ask.
 
 ***
 

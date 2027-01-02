@@ -18,7 +18,7 @@ related:
   - variable-font
 child_of: font-weight
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -91,7 +91,7 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
 * **Find the fakes, bold and italic.** This test is for web pages. We did not try it in phone apps.
   1. A developer makes a test page with the product's own [CSS](../css.md), the code that styles web pages. It shows each text style that is semibold, bold or heavier, or italic, with a sentence in each language. The developer copies the sentences from the product together with their language tags. Two more words are there as a check, one in bold and one in italic, in a font that the page loads only in regular. Any font file that has only a regular weight, and no italic, will do. The developer gives both words `style="font-synthesis: weight style"`, so that an ordinary rule in your CSS does not stop the faking.
   2. The developer makes a second copy of the page, with this line added: `* { font-synthesis: none !important; }`. It stops the browser from faking.
-  3. The designer opens the two pages side by side, in Chrome and in Firefox, on a computer that does not have the product's fonts installed. A Mac comes with many Noto fonts. So the developer checks in Chrome, under Rendered Fonts, where the font of each text comes from. The page on [Noto fonts](noto-fonts.md) says how. If it says "Local file", the result is true only for this computer.
+  3. The designer opens the two pages side by side, in Chrome and in Firefox, on a computer that does not have the product's fonts installed. A Mac comes with many [Noto fonts](noto-fonts.md). So the developer checks in Chrome, under Rendered Fonts, where the font of each text comes from. The page on [fallback fonts](fallback-font.md#in-practice) shows where to look. If it says "Local file", the result is true only for this computer.
   4. The designer looks at the two check words first. For each word, there are three possible results:
      * **It changes.** The bold word is thinner on the second page, or the leaning word stands upright there. The test works for this style.
      * **It is plain on both pages:** not bold, or not leaning. The developer looks in your CSS for a rule with `!important` that forbids this fake. If there is one, the browser does not fake this style where the rule works. If the rule is only for the language of the check word, put the word in another language, and look again. If there is no such rule, the developer repairs the test page.

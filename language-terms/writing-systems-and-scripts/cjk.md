@@ -19,7 +19,7 @@ related:
   - script
 child_of: script
 status: voice-passed
-updated: 2026-07-07T00:00:00.000Z
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -111,7 +111,7 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 <summary>To support more languages and scripts: what changes when you add one? (5)</summary>
 
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Plan for it with CJK text, because a keyboard cannot have one key for each character
-* [Language](../linguistics/language.md): CJK covers written Chinese, Japanese and Korean. Set the language of the text, so that Han characters appear in the right regional shapes
+* [Language](../linguistics/language.md): CJK covers written Chinese, Japanese and Korean. Set the language of the text, and give it a font made for that language, so that Han characters appear in the right regional shapes
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a code that says which language a text is in, such as `ja` or `zh-Hant`. Use it in your code to choose the font list, so that shared characters get the right shapes
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Do not use one for all Chinese text, because Simplified and Traditional Chinese need different fonts
 * [Writing system](writing-system.md): the symbols and rules for writing one language. CJK is a name for those of China, Japan and Korea together

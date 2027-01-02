@@ -19,7 +19,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -88,7 +88,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 * **Test real words with a real reader.** Type several words in each language, in each tool your text passes through, and ask someone who reads the language whether the words look right.
 * **Look for two characters with one shape.** A font can have the same shape for two characters. In our test on a Mac, the font Menlo had [Georgian](../../language-terms/writing-systems-and-scripts/georgian-script.md) capitals with the shapes of the small letters, so a title in capitals looked like ordinary text (December 2026).
 * **Choose a font for each script that these languages use, and ask a developer to load it.** Otherwise the device chooses one. Japanese, Korean, Simplified Chinese and Traditional Chinese ([CJK](../../language-terms/writing-systems-and-scripts/cjk.md)) usually need a font each. They share characters, and readers of each language expect small differences in the shapes.<sup>22</sup> The [Noto fonts](noto-fonts.md) are a free collection built to fill gaps.
-* **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>23</sup> The page on [shaping engines](../text-shaping-and-layout/shaping-engine.md) shows how to find out which.
+* **Find the cause before you change the font.** When every character is there and the word is still wrong, the cause can be the font, the software, or extra [letter spacing](../../design-terms/typography/letter-spacing.md) that pulls connected symbols apart.<sup>23</sup> Set the letter spacing to zero first. If the word is still wrong, the three questions in step 4 on the page about [GSUB](gsub.md#why-it-matters-in-design-systems) show which of the other two it is.
 * **Check each [weight](font-weight.md) and style.** Bold and italic are usually separate font files, and they can cover less than the regular one. When a [typeface](typeface.md) covers several scripts, its italic sometimes leaves one out, such as Arabic.<sup>24</sup> The Arial on our Mac does this (December 2026). So check each file.
 * **Check the file you ship, not the font you licensed.** A font file is often cut down to make it smaller, which is called [font subsetting](font-subsetting.md), and the cut can remove characters or instructions. Ask the developer for the smaller file as `.ttf` or `.otf`, and open it in the same checker. When a font is split into several files, no single file has to cover a whole language, so test real words on the finished page instead.
 
