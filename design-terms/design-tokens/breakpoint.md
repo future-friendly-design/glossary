@@ -88,7 +88,7 @@ The names start with `responsive` because that is where the switch happens. The 
 
 Your product may need more than two. To find out, try this.
 
-* **Ask your developers what responsive means in your product.** Ask what is not responsive too. They might say that font sizes change, that [spacing](spacing.md) sometimes changes, and that rounded corners stay the same.
+* **Ask your developers what responsive means in your product.** Ask what is not responsive too. They might say that [font sizes](../typography/font-size.md) change, that [spacing](spacing.md) sometimes changes, and that rounded corners stay the same.
 * **Let the content decide the width.** Make the window slowly narrower and watch for the point where the design stops working. The advice from web.dev, Google's guide to building websites, is to choose breakpoints that way and not from popular device sizes.<sup>8</sup>
 * **Don't make everything smaller on mobile.** Large headings can shrink. Text that people read should stay the same size, and so should the label on a button.
 * **Check the narrowest case.** WCAG 2.2, the [accessibility](../design-systems/accessibility.md) guidelines for the web, require that content which scrolls up and down still works at a width of 320 CSS pixels, the pixels used in web code, without scrolling sideways too, at level AA. Content that needs both directions to make sense, such as a map or a data table, is an exception. The same rule helps people who zoom in. A window 1280 pixels wide, zoomed to 400%, acts like one that is 320 wide.<sup>9</sup>
@@ -108,11 +108,12 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>To decide what changes at each width: what gets smaller, and what stays? (6)</summary>
+<summary>To decide what changes at each width: what gets smaller, and what stays? (7)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): WCAG 2.2 requires content that scrolls up and down to work at a width of 320 CSS pixels with no sideways scrolling, at Level AA, with some exceptions. A page zoomed to 400% can reach that width on a laptop
 * [Decision token](decision-token.md): named for how a value is meant to be used. A heading can use the same name on a phone and a laptop, and get another size at the breakpoint
 * [Density](density.md): how tight or roomy the spacing in an interface is. It is about how much somebody wants to see, and not about the size of the screen
+* [Font size](../typography/font-size.md): the number that sets how large text is. Large headings can get a smaller one on a phone, while paragraphs keep theirs
 * [Readability](../typography/readability.md): how comfortably a reader moves through a block of text. Large headings can get smaller on a phone, while paragraphs keep their size
 * [Spacing](spacing.md): the empty space between things and inside them. It changes with the screen in some systems and not in others, so agree on it with your developers
 * [Text style](../design-systems/text-style.md): a saved set of choices for text. Large headings can shrink on a phone, while the text people read and the label on a button can stay the same size
@@ -125,7 +126,7 @@ Your product may need more than two. To find out, try this.
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. The design file and the CSS need the same width, so write the number down and give it to the developers
 * [Design system](../design-system.md): holds one list of breakpoints for everybody. If a design switches at 767 pixels and the code at 640, people on the screens in between see a layout nobody planned
-* [Figma variable](../figma-variable.md): a named value in Figma. It can hold one text size for mobile and another for desktop, if your Figma plan has modes
+* [Figma variable](../figma-variable.md): a named value in Figma. It can hold one font size for mobile and another for desktop, if your Figma plan has modes
 * [Mode](../design-systems/mode.md): one of the sets of values you can switch between. People can choose light or dark, and at a breakpoint the code switches by itself when the width changes
 * [Platform](../design-systems/platform.md): an environment that apps are built for, such as Android or iOS. Android measures widths in `dp` and not in pixels, so write the unit in your list of breakpoints
 * [Theme dimension](theme-dimension.md): one switch, such as brand, or light and dark. Screen size can be a switch too, and then it can mix with every brand
@@ -135,11 +136,11 @@ Your product may need more than two. To find out, try this.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Breakpoint</summary>
+<summary>Backlinks: 11 pages that link to Breakpoint</summary>
 
 **Design tokens (3):** [Density](density.md) · [Spacing](spacing.md) · [Theme dimension](theme-dimension.md)
 
-**Typography (1):** [Readability](../typography/readability.md)
+**Typography (2):** [Font size](../typography/font-size.md) · [Readability](../typography/readability.md)
 
 **Design systems (5):** [Accessibility](../design-systems/accessibility.md) · [Mode](../design-systems/mode.md) · [Platform](../design-systems/platform.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 

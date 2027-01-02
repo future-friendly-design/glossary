@@ -86,7 +86,7 @@ The team takes these steps:
 
    Do not let the suggestions wait too. On an Android phone, people would see none while they type "recipe".<sup>14</sup> In Japanese too, they can help: Microsoft describes a search where people find a result by its sound.<sup>15</sup> A tap on a row or on the send button is not a key of the IME, so it works at any time.
 
-2. **Build it.** The browser tells the code when a composition starts (`compositionstart`) and ends (`compositionend`).<sup>16</sup> While it runs, the component ignores the arrows, Tab, Escape and Enter. For the Enter that accepts the text, see "Common mistake".
+2. **Build it.** The browser tells the code when a composition starts (`compositionstart`) and ends (`compositionend`).<sup>16</sup> While it runs, the component ignores the arrows, Tab, Escape and Enter. For the Enter that accepts the text, see "[Common mistake](#common-mistake)".
 3. **Draw the field with text that is not finished.** The underline and the small list come from the IME, and the small list can cover your suggestions or an error message. The designer draws it on top, as in the picture. If it hides something that people need then, move your own list or message. Microsoft asks for this check too.<sup>17</sup>
 4. **Test it, also when nobody on the team reads Japanese.** On a Mac, open System Settings, Keyboard. Under Text Input, choose Edit, add "Japanese - Romaji", and choose it in the Input menu.<sup>18</sup> For Windows, Microsoft has [a page](https://support.microsoft.com/en-us/windows/microsoft-japanese-ime-da40471d-6b91-4042-ae8b-713a96476916). For rounds 1 and 2, the developer makes the list show the same three rows for every text:
 

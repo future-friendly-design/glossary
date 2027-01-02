@@ -45,7 +45,7 @@ For example, take the word SETTINGS on a button. With a little tracking, every g
 
 Figma<sup>5</sup> and [CSS](../../programming-terms/css.md), the code that styles web pages,<sup>6</sup> call this setting [letter spacing](letter-spacing.md). Letter spacing is also the name for the space that a font has before anybody changes it.<sup>7</sup>
 
-A tracking of 50 is 5 percent of the font size. The number counts thousandths of an em,<sup>8</sup> as in the design tool Adobe InDesign,<sup>9</sup> and one em is the font size.<sup>10</sup> In Figma, that is `5%`. For CSS, divide by 1000: `0.05em`.<sup>11</sup>
+A tracking of 50 is 5 percent of the [font size](font-size.md). The number counts thousandths of an em,<sup>8</sup> as in the design tool Adobe InDesign,<sup>9</sup> and one em is the font size.<sup>10</sup> In Figma, that is `5%`. For CSS, divide by 1000: `0.05em`.<sup>11</sup>
 
 In some [scripts](../../language-terms/writing-systems-and-scripts/script.md), added space between the characters can break a word into pieces. The table shows which ones. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
 
@@ -70,7 +70,7 @@ So your team sets the tracking to zero for Hindi, and the line stays whole. That
 
 | Do | Don't |
 | --- | --- |
-| Decide the tracking for each language: start from the table above, or at zero for a script that is not in it. Look for advice that was written for its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md),<sup>27</sup> and ask somebody who reads the language: "Is every word still in one piece?" | Copy the tracking of an English label into every language. |
+| Decide the tracking for each language: start from the table above, or at zero for a script that is not in it. Look for advice that was written for its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md),<sup>27</sup> and ask somebody who reads the language: "Is every word still in one piece?" A browser can hide a mistake, so look on the finished page too: where the table says zero, `letter-spacing` has to be `normal` or `0px`, under Inspect, in the tab Computed. | Copy the tracking of an English label into every language. |
 | Add a little tracking to words in capitals, in a script that has them. Butterick's Practical Typography, a style guide, suggests `0.05em` to `0.12em`.<sup>28</sup> | Spread the letters so far that another letter would fit in the gap.<sup>29</sup> |
 | Start with no tracking for lowercase text in paragraphs.<sup>30</sup> Typographers often add some when the text is smaller than 9 point,<sup>31</sup> which is 12 pixels in CSS,<sup>32</sup> or `0.75rem`, and take some away from headlines.<sup>33</sup> So add it to small text only when that looks crowded, with the steps on [Letter spacing](letter-spacing.md#do-and-dont). A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. | Give every text style the same tracking. |
 | Let buttons grow with their labels, because readers can add tracking too. WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard, requires that no content is lost when somebody sets the tracking to 0.12 times the font size, together with [other text spacing](readability.md) (Level AA).<sup>34</sup> <sup>35</sup> Some languages and scripts do not use all of these settings. For them, only the ones that they use count.<sup>36</sup> | Give a button a fixed width that only fits your own tracking. |
@@ -122,11 +122,12 @@ So your team sets the tracking to zero for Hindi, and the line stays whole. That
 
 <details>
 
-<summary>To save it and use it again: where does the value live? (6)</summary>
+<summary>To save it and use it again: where does the value live? (7)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. It calls tracking `letter-spacing`, and a value in `em` grows with the font size
 * [Design system](../design-system.md): shares one text style across many labels, so one tracking value can reach every language in the product
 * [Design token](../design-token.md): a named design decision that tools and code share. Save tracking as a share of the font size, and check that each tool reads it that way
+* [Font size](font-size.md): the number that sets how large text is. Save tracking as a share of it, so that the space grows with the text
 * [Letter spacing](letter-spacing.md): the space itself, and the setting for tracking in Figma and CSS. A tracking of 50 is `0.05em` in CSS and `5%` in Figma
 * [Text style](../design-systems/text-style.md): saves tracking together with the font, the weight, the size and the line height, so that every label gets the same
 * [Theme](../theme.md): in the code, it can give the tracking token another value for one language, such as zero for Hindi or Arabic

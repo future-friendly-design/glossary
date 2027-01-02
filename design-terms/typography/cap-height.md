@@ -53,7 +53,7 @@ If we zoom out to look at a [design system](../design-system.md), cap height is 
 
 Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>14</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
 
-The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>15</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>16</sup>
+The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>15</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding, the [space](../design-tokens/spacing.md) between the text box and the edge of the button. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>16</sup>
 
 When you add a language in a script without capitals, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>17</sup> or Hebrew, ask somebody who reads the script what the icon should line up with.
 
@@ -62,7 +62,7 @@ When you add a language in a script without capitals, such as [Arabic](../../lan
 | Do | Don't |
 | --- | --- |
 | In one Figma text layer, type a large "Hx" in the old and new font.<sup>18</sup> Compare their heights. | Compare only font sizes. |
-| Choose a label size that keeps the x about the same height. Lowercase letters matter more in small text.<sup>19</sup> For labels in capitals, compare the H. Then check that the middle of the icon is still at the middle of the H. | Match only the H. The new x can be much shorter than the old.<sup>20</sup> |
+| Choose a [font size](font-size.md) for the label that keeps the x about the same height. Lowercase letters matter more in small text.<sup>19</sup> For labels in capitals, compare the H. Then check that the middle of the icon is still at the middle of the H. | Match only the H. The new x can be much shorter than the old.<sup>20</sup> |
 | Test labels in the product, with your languages' accents, such as É (French) and Ế (Vietnamese). For cut-off accents, see [Line height](line-height.md#common-mistake). | Use `overflow: hidden` with a trim. This can hide accents, so Ế looks like E.<sup>21</sup> |
 
 ***
@@ -75,12 +75,14 @@ When you add a language in a script without capitals, such as [Arabic](../../lan
 
 <details>
 
-<summary>To line up a label with an icon or a button: what changes when the font does? (6)</summary>
+<summary>To line up a label with an icon or a button: what changes when the font does? (8)</summary>
 
 * [Component](../component.md): a reusable part of an interface, such as a button. If it puts an icon beside a label, check the two together when the cap height changes
 * [Design system](../design-system.md): a rule such as "centre the icon on the cap height" works for scripts with capitals, so a system that supports other scripts needs another rule for them
 * [Font](../../programming-terms/fonts/font.md): a font file can store its cap height, so a new font can move the line that an icon is centred on
+* [Font size](font-size.md): the number that sets how large text is. At the same number, the capitals of two typefaces can differ in height
 * [Line height](line-height.md): how much space each line of text takes up. When it is small, the accent on a capital such as É can be cut off
+* [Spacing](../design-tokens/spacing.md): the empty space between things, such as the padding in a button. Check it when the capitals get taller and the text box is trimmed
 * [Typeface](../../programming-terms/fonts/typeface.md): capitals can be taller in one typeface than in another at the same font size, so check the icon beside a label again
 * [Vertical trim](vertical-trim.md): can end the text box at the top of the capitals. When the font changes, the box can get taller or shorter, and the button with it
 

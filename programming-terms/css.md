@@ -106,7 +106,7 @@ These are easy to mix up when a designer and a developer talk.
 | The colour of the words | `color`<sup>17</sup> | "The button colour" can mean this, or the colour behind the words, which is `background-color`,<sup>18</sup> so say which |
 | The [typeface](fonts/typeface.md) | `font-family` | In CSS, this is a list. When the first font has no shape for a character, the browser usually takes the next one, a [fallback font](fonts/fallback-font.md).<sup>19</sup> A Figma text style holds only one,<sup>20</sup> so decide the others too |
 | [Line height](../design-terms/typography/line-height.md) | `line-height` | `150%` in Figma is `1.5` in CSS, with no unit. Text in Arabic, Hindi, Thai or Vietnamese can need more,<sup>21</sup> so the value may need to live in the language [theme](../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your tokens that changes with the active language. In the CSS, a developer writes that value in a rule for the language, such as one that starts with `:lang(th)`, for text that is marked as Thai<sup>22</sup> |
-| [Letter spacing](../design-terms/typography/letter-spacing.md) | `letter-spacing` | `2%` in Figma is `0.02em` in CSS, because `1em` is the font size. A label in Arabic<sup>23</sup> or Hindi<sup>24</sup> needs `0`, in Figma and in CSS, because added space can break its words apart. The language theme can hold this value too |
+| [Letter spacing](../design-terms/typography/letter-spacing.md) | `letter-spacing` | `2%` in Figma is `0.02em` in CSS, because `1em` is the [font size](../design-terms/typography/font-size.md). A label in Arabic<sup>23</sup> or Hindi<sup>24</sup> needs `0`, in Figma and in CSS, because added space can break its words apart. The language theme can hold this value too |
 | [Font weight](fonts/font-weight.md) | `font-weight` | Semi Bold in Figma is usually `600` in CSS. When the font does not have it, the browser takes a heavier weight, such as bold, so a heading can look bolder than its design. If there is no heavier one, the browser can make a [faux bold](fonts/faux-bold.md), an imitation. In Chrome, Rendered Fonts, at the end of the tab Computed, names the font that was really used<sup>25</sup> |
 | The [spacing](../design-terms/design-tokens/spacing.md) inside a button, before its content | `padding-inline-start` | "Start" follows the [text direction](../language-terms/writing-systems-and-scripts/text-direction.md):<sup>26</sup> on the left in English, and on the right in Arabic, once a developer sets the direction of the page |
 | How a button looks when somebody points at it, an [interaction state](../design-terms/design-systems/interaction-state.md) | `:hover`, added to the first word of a rule, as in `button:hover` | On a touchscreen, this look may never show, or may stay after the tap,<sup>27</sup> so nothing important should appear only on hover |
@@ -164,11 +164,12 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>To plan for every reader and screen: what else can change how a page looks? (7)</summary>
+<summary>To plan for every reader and screen: what else can change how a page looks? (8)</summary>
 
 * [Breakpoint](../design-terms/design-tokens/breakpoint.md): the width where the layout changes. The design and the code need the same number
 * [Fallback font](fonts/fallback-font.md): a developer lists the fonts in order in the CSS, and the browser usually tries the next one when the first is not available or has no shape for a character in the text
 * [Faux bold](fonts/faux-bold.md): when the font has no bold, the browser can make one by itself, and nobody is told
+* [Font size](../design-terms/typography/font-size.md): the number that sets how large text is. Written in `rem`, it follows the text size that a reader has set
 * [Interaction state](../design-terms/design-systems/interaction-state.md): if nobody designs a state, the page may show whatever the browser does by itself
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): decides which side "start" is on. A developer sets it in the HTML, although CSS has a property for it too
 * [Text shaping](text-shaping-and-layout/text-shaping.md): choosing and placing the shapes of a text. Bold or padding on only some letters can break an Arabic or Hindi word, so style the whole word
@@ -178,13 +179,13 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>Backlinks: 56 pages that link to CSS</summary>
+<summary>Backlinks: 57 pages that link to CSS</summary>
 
 **Programming Terms (1):** [Script (programming)](script-programming.md)
 
 **Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
-**Typography (15):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
+**Typography (16):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Font size](../design-terms/typography/font-size.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 

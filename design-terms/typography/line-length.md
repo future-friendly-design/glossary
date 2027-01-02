@@ -65,17 +65,17 @@ Next, your product adds French. It is written in the same script, and at the sam
 
 To get from a number of characters to a width:
 
-1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 32, which stays under the 40 in the table: in our test in five [fonts](../../programming-terms/fonts/font.md), the longest line then held 37.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the text size, so `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. That is under every maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number. For Arabic, we found none apart from the 80 of WCAG. In Hindi and Thai, software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>19</sup> Start with your English maximum, and ask a reader, as above.
+1. **Choose a number of characters to aim for.** For English, aim for 73 on average, which is inside all the ranges in the table. For Korean, aim for 32, which stays under the 40 in the table: in our test in five [fonts](../../programming-terms/fonts/font.md), the longest line then held 37.<sup>18</sup> For Chinese and Japanese, you do not have to count. Most characters are as wide as the [font size](font-size.md), so `36rem` holds about 36 for text at `1rem`, and `45rem` does for text at `1.25rem`. That is under every maximum in the table. For Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), do not aim for a number. For Arabic, we found none apart from the 80 of WCAG. In Hindi and Thai, software also counts [marks](../../language-terms/writing-systems-and-scripts/mark.md) above or below another symbol.<sup>19</sup> Start with your English maximum, and ask a reader, as above.
 2. **Set two paragraphs from your product** in Figma, in the typeface, weight and size of your paragraphs. Each needs at least five lines. Make the text layer 576 pixels wide.
 3. **Count.** Copy both paragraphs into Microsoft Word, without the last line of each. Select the word count at the bottom,<sup>20</sup> and take the number of characters that includes the spaces.<sup>21</sup> Divide it by the number of lines that you copied, counted in Figma: 920 characters in 10 lines is 92.
 4. **Work out the width.** Multiply the width by the number you want, and divide by the number you counted: 576 × 73 ÷ 92 is about 457. Set the text layer to that width, and count again. Stop when you are 1 character away or less.
-5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your text size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1.
+5. **Save the width as a token, in `rem`.** Divide the pixels by 16, whatever your font size, and round up to a whole number: 457 ÷ 16 is about 28.6, so the maximum is `29rem`. In Figma, type 464 pixels, which is 29 × 16. Rounding up can add 2 or 3 characters to a line. Here it adds 1.
 
 To set it:
 
 * **In Figma,** put the text layer in an auto layout frame, a frame that arranges what is inside it. Open the layer's Width menu, and choose Fill container, so that the text gets as wide as the frame. Then choose "Add max width" and type the width in pixels, such as `576` for `36rem`,<sup>22</sup> or use a number [variable](../figma-variable.md).<sup>23</sup>
 * **In [CSS](../../programming-terms/css.md),** the code that styles web pages, write `max-width: 36rem` for the text.<sup>24</sup> In vertical text, a line runs from top to bottom, so write `max-inline-size: 36rem` there.<sup>25</sup> Do not use pixels in the code: when a reader made the text larger in our test, the lines went from 73 characters to 58. In `rem`, they stayed at 73.<sup>26</sup>
-* **On the finished page,** open a place that is wider than the maximum, right-click a paragraph, select Inspect, and look at `width` (`height` in vertical text) in the tab Computed. For `29rem` it has to be 464 pixels, and in Chrome your own font has to stand under Rendered Fonts in the same tab.
+* **On the finished page,** open a place that is wider than the maximum, right-click a paragraph, select Inspect, and look at `width` (`height` in vertical text) in the tab Computed. For `29rem` it has to be 464 pixels, and in Chrome your own font has to stand under Rendered Fonts in the same tab. Then set "Font size" to "Very large" in Chrome's settings, under Appearance: now it has to be 696 pixels, 29 × 24. If it is still 464, the code has pixels in place of `rem`.
 
 ### Do and don't
 
@@ -97,7 +97,7 @@ To set it:
 1. **Set the sentence on one line,** in your typeface and at the size of your paragraphs. In Figma, set the text layer to Auto width, so that the line does not break.<sup>33</sup>
 2. **Use the boldest [weight](../../programming-terms/fonts/font-weight.md) that your paragraphs use,** such as semi-bold. Bold text is usually wider, so the regular text fits too. If you also use that weight in italic, measure both, and take the wider one.
 3. **Read the width of the text layer.** In Inter, semi-bold, at 16px, it is 614px.
-4. **Divide by 16, whatever your text size, and round up to a whole `rem`.** 614 ÷ 16 is about 38.4, so the maximum is `39rem`.
+4. **Divide by 16, whatever your font size, and round up to a whole `rem`.** 614 ÷ 16 is about 38.4, so the maximum is `39rem`.
 5. **Save it as a token,** and do the same for each size of paragraph text. This one is `brand-calculated.line-length-max.body-md`. `brand-calculated` means that the value was worked out for one brand, and `body-md` is the medium size for paragraphs.
 
 This gives a wider maximum than [the steps](#in-your-tools-and-code) under "In your tools and code", for two reasons. The sentence has 78 characters, and for English those steps aim for 73. The sentence is also measured in the widest text that the paragraphs use. In Inter, it is 603px wide in regular, which gives `38rem`, and 614px in semi-bold, which gives `39rem`.<sup>34</sup> Future Friendly UI takes the widest result. A line of regular text then holds about 80 characters on average, in our test in six fonts.<sup>35</sup> If you do not know yet how many characters you want in a line, aim for 73 and follow the steps. For another script, follow the steps too. [Readability](readability.md#future-friendly-approach-to-readability) shows how the maximum works together with the line height and the font size.
@@ -143,10 +143,11 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To change the typeface: does the old maximum still fit? (4)</summary>
+<summary>To change the typeface: does the old maximum still fit? (5)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Two brands with different typefaces can need two maximums for the same number of characters
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. In CSS, `1ch` is the width of its zero, so a width of `66ch` does not always mean 66 characters
+* [Font size](font-size.md): the number that sets how large text is. Larger text needs a wider maximum to hold as many characters
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Bold text is usually wider, so measure the test sentence in the boldest weight that your paragraphs use
 * [Typeface](../../programming-terms/fonts/typeface.md): a new typeface can have wider or narrower symbols, so the same width holds a different number of characters
 

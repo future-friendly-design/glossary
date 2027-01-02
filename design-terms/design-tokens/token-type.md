@@ -45,7 +45,7 @@ One type can fit many properties. A token with the type `color` can be used for 
 
 ### Why it matters in design systems
 
-A [design token](../design-token.md) is a design decision written down with a name and a value. Look at the value `16`. Is it 16 pixels of space, a text size, or a plain number to multiply by? A person can guess. A tool can't, and it shouldn't. The token type answers the question. It is a label on the token that says what kind of value it holds, such as `color`, `dimension` (a size or a distance) or `duration` (a length of time).
+A [design token](../design-token.md) is a design decision written down with a name and a value. Look at the value `16`. Is it 16 pixels of space, a [font size](../typography/font-size.md), or a plain number to multiply by? A person can guess. A tool can't, and it shouldn't. The token type answers the question. It is a label on the token that says what kind of value it holds, such as `color`, `dimension` (a size or a distance) or `duration` (a length of time).
 
 Without a token type, a design tool can't tell which tokens belong in the colour picker, so it may offer you a size when you want a colour, or nothing at all. The tools that turn tokens into code may not know how to write the value either, because a colour and a length of time are written very differently.
 
@@ -87,7 +87,7 @@ This is a selection of types from Future Friendly UI, Sam Gordashko's design sys
 | `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick the strokes of a font are |
 | `shadow` | `elevation.small-container.on-theme.standard` | the shadow that lifts a small panel off the page |
 
-Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>14</sup> A `number` token has no unit,<sup>15</sup> so this line height of `1.2858` means about 1.29 times the size of the text.
+Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>14</sup> A `number` token has no unit,<sup>15</sup> so this line height of `1.2858` means about 1.29 times the font size.
 
 Types such as `shadow` bundle several values into one decision. These make a [composite token](composite-token.md).<sup>16</sup> A [typography](../../terms/typography.md) token is one too, so it is written very differently from a duration for an animation.
 
@@ -123,9 +123,10 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To choose the right type: which kind of value is it? (7)</summary>
+<summary>To choose the right type: which kind of value is it? (8)</summary>
 
 * [Composite token](composite-token.md): one token with several values that belong together. Types such as `shadow` and `typography` are for these
+* [Font size](../typography/font-size.md): how large text is. It is saved as a `dimension`, a number with its unit
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. It has a type of its own, `fontWeight`
 * [Line height](../typography/line-height.md): a multiplier such as `1.5` has no unit, so its type is `number` and not `dimension`
 * [Spacing](spacing.md): the empty space between things and inside them. An amount with a unit, such as `0.5rem`, has the type `dimension`

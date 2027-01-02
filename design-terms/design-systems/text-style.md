@@ -45,7 +45,7 @@ Composite means made of several parts. A text style is one kind of [style](style
 
 ### Why it matters in design systems
 
-A heading has a [typeface](../../programming-terms/fonts/typeface.md), a [weight](../../programming-terms/fonts/font-weight.md), a size and a [line height](../typography/line-height.md), which is how much space each line takes up. A text style keeps them together under one name, so nobody has to set them one at a time.
+A heading has a [typeface](../../programming-terms/fonts/typeface.md), a [weight](../../programming-terms/fonts/font-weight.md), a [size](../typography/font-size.md) and a [line height](../typography/line-height.md), which is how much space each line takes up. A text style keeps them together under one name, so nobody has to set them one at a time.
 
 Without text styles, one designer makes a page title 32 pixels and semi-bold, and another makes it 30 pixels and bold. Both look fine alone, and side by side they don't match. With a text style, both designers pick the same name and get the same title.
 
@@ -129,8 +129,9 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>To fill in a text style: what does a text style hold? (6)</summary>
+<summary>To fill in a text style: what does a text style hold? (7)</summary>
 
+* [Font size](../typography/font-size.md): the number that sets how large text is. When it changes with the screen, the name of the style can stay the same
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. In Figma, type it as a percentage into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, such as kerning, or digits of equal width for prices. A font that does not have one cannot show it
@@ -165,13 +166,13 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Text style</summary>
+<summary>Backlinks: 34 pages that link to Text style</summary>
 
 **Design systems (3):** [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
-**Typography (13):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Kerning](../typography/kerning.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Script (typeface)](../typography/script-typeface.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
+**Typography (14):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Font size](../typography/font-size.md) · [Kerning](../typography/kerning.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Script (typeface)](../typography/script-typeface.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 

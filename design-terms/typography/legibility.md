@@ -64,7 +64,7 @@ Sometimes the font can help. Maybe you want all of your zeros to have a line thr
 | --- | --- |
 | Test every language that you support, with words from your product, at their smallest size. Show them as a list of single words to somebody who reads the language, such as your translator, and ask them to type what they see, and to underline each word that they had to guess. Compare that with your list, both in large type. If a word is different, or underlined, use the next larger size of your text styles, or try another typeface. | Test with English only. It has almost no marks, so it cannot show that one is cut off. |
 | Type people's names too, such as Illia and Nguyễn, because a font can lack a letter. The ễ can then look different from the letters beside it. [Font coverage](../../programming-terms/fonts/font-coverage.md) has a checker for each language, and says what to do then. | Test only the words in your design file. |
-| If r and n look like an m, start with a letter spacing of zero. If they still look like an m, add `0.01em` (`1%` in Figma) at a time, until you see a gap at your smallest size. Stop at `0.04em`, about the most that three design systems on the page about [letter spacing](letter-spacing.md#do-and-dont) add to small labels. If you see no gap then, try another typeface. | Add letter spacing in a script whose letters connect, such as that of Arabic or Hindi. It can break the words, so keep it at zero there. |
+| If r and n look like an m, use the next larger size. If the text has to stay this small, start with a letter spacing of zero, and add `0.01em`, which is 1 percent of the [font size](font-size.md) (`1%` in Figma), at a time, until you see a gap at your smallest size. Stop at `0.04em`, about the most that three design systems on the page about [letter spacing](letter-spacing.md#do-and-dont) add to small labels. If you see no gap then, try another typeface. | Add letter spacing in a script whose letters connect, such as that of Arabic or Hindi. It can break the words, so keep it at zero there. |
 
 #### What to check in each script
 
@@ -81,7 +81,7 @@ This table does not cover every script. Select a linked term to read more.
 **If I, l and 1 look alike, or O and 0,** more letter spacing cannot help. Take these steps:
 
 1. **Test the normal shapes first, at your smallest size.** Give a few people a made-up code each, to read and type. Put I, l, 1, O and 0 in it, in another order for each person, such as 0lI1O and 1OIl0, so that nobody can guess the next one. If nobody makes a mistake, and no user has reported one, stop here. A second shape can be less clear: in Raleway, the second shape of the l is a plain line, like the capital I.<sup>16</sup>
-2. **Look for a second shape in the same font.** In Figma, open the type settings, then the Details tab.<sup>17</sup> The zero is under Numbers, and letters are under Stylistic Sets and Character Variants. A stylistic set (`ss01` to `ss20`) can change several characters, also ones that you want to keep. A character variant (`cv01` to `cv99`) is made to change one, so try it first.<sup>18</sup> If you find nothing, test the font file, as under "[Try it in a free font](#try-it-in-a-free-font)".
+2. **Look for a second shape in the same font.** In Figma, open the type settings, in the right sidebar under Typography, then the Details tab.<sup>17</sup> The zero is under Numbers, and letters are under Stylistic Sets and Character Variants. A stylistic set (`ss01` to `ss20`) can change several characters, also ones that you want to keep. A character variant (`cv01` to `cv99`) is made to change one, so try it first.<sup>18</sup> If you find nothing, test the font file, as under "[Try it in a free font](#try-it-in-a-free-font)".
 3. **Ask a developer to turn the second shape on.** It is an [OpenType feature](../../programming-terms/fonts/opentype-features.md), a named group of instructions in the font file. In [CSS](../../programming-terms/css.md), the code that styles web pages, the zero is `font-variant-numeric: slashed-zero`.<sup>19</sup> <sup>20</sup> If the digits also have equal widths, write both: `font-variant-numeric: tabular-nums slashed-zero`. For the I and the l in Inter, it is `font-feature-settings: "cv08", "cv05"`.<sup>21</sup> Other fonts use other numbers, so look in the font's documentation. Then repeat step 1 on a test page. On the same page, show words in your other languages, with and without this CSS, because `cv08` can change something else in another font. If a word changes, the page on OpenType features shows how to limit the CSS to one font.
 4. **If nothing changed, look for the cause.** Form fields and buttons need the CSS from step 3 too, and a later line that starts with `font:` undoes them. Or the font file has lost the second shapes in [font subsetting](../../programming-terms/fonts/font-subsetting.md), which makes a smaller copy of the file. Google Fonts, a service that hosts fonts, sends websites copies without them,<sup>22</sup> and keeps them in the files that you download.<sup>23</sup> Ask the developer to load the full file, and to remove the line of code that asks Google Fonts for the same font.<sup>24</sup> Then repeat step 1.
 5. **If there is no second shape, or people still mix them up, choose another typeface.**
@@ -115,7 +115,7 @@ turn tum
 
 Set the string in the real font, at the smallest size your text will appear. We want to be sure that at small sizes similar letters don't blend into each other (the last line), and that for technical use cases it's easy to identify the difference between letters and numbers with similar shapes.
 
-The groups "esa" and "eco" are part of the squint test, where you look with half-closed eyes: check if the openings in letters such as e, s and c close up when very small. In the last line, compare the "rn" in "turn" with the "m" in "tum". The idea of testing u, m and n comes from a talk by [Oliver Schöndorfer](https://pimpmytype.com/bio/), a typography consultant.
+The groups "esa" and "eco" are part of the squint test, where you look with half-closed eyes: check if the openings in letters such as e, s and c close up when very small. In the last line, compare the "rn" in "turn" with the "m" in "tum". If the openings close up, or the two words look the same, try the next larger size, or another typeface. The idea of testing u, m and n comes from a talk by [Oliver Schöndorfer](https://pimpmytype.com/bio/), a typography consultant.
 
 For another script or language, as in Arabic, Hindi, Chinese or Vietnamese text, the string is going to be different. Ask somebody who reads it: what are the little combinations of symbols that might look similar, if the font is not set up for this purpose?
 
@@ -148,11 +148,12 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>To tell similar characters apart: what can you check in the font? (7)</summary>
+<summary>To tell similar characters apart: what can you check in the font? (8)</summary>
 
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. Legibility asks whether a reader can tell one character from another
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Not every font has a second shape for the zero, the I or the l, so look at them again when the font changes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. One letter of a name can come from another font, so test real names
+* [Font size](font-size.md): the number that sets how large text is. If people mix up characters at your smallest one, try the next larger
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file. The copy can lose the slashed zero and other second shapes, so look at the finished page
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. Two characters are easy to mix up when their glyphs are too alike
 * [Letter spacing](letter-spacing.md): the space between characters. Too little of it can make an r and an n look like an m, and more of it cannot help when the shapes are the same
@@ -208,9 +209,9 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Legibility</summary>
+<summary>Backlinks: 12 pages that link to Legibility</summary>
 
-**Typography (6):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Tracking](tracking.md) · [x-height](x-height.md)
+**Typography (7):** [Figure styles](figure-styles.md) · [Font size](font-size.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (1):** [Digit](../../language-terms/writing-systems-and-scripts/digit.md)
 

@@ -104,6 +104,7 @@
   * [Figure styles](design-terms/typography/figure-styles.md)
   * [Script (typeface)](design-terms/typography/script-typeface.md)
   * [x-height](design-terms/typography/x-height.md)
+  * [Font size](design-terms/typography/font-size.md)
   * [Vertical trim](design-terms/typography/vertical-trim.md)
   * [Small caps](design-terms/typography/small-caps.md)
   * [Line length](design-terms/typography/line-length.md)

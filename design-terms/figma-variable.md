@@ -51,7 +51,7 @@ Figma has six types of variable.<sup>1</sup>
 | Type | What it holds | Where you might use it |
 | --- | --- | --- |
 | Color | A solid colour, with optional opacity<sup>2</sup> | The background of a button |
-| Number | A number<sup>3</sup> | Padding, corner radius, font size |
+| Number | A number<sup>3</sup> | Padding, corner radius, [font size](typography/font-size.md) |
 | String | Text<sup>4</sup> | The name of a [typeface](../programming-terms/fonts/typeface.md), or a label in another [language](../language-terms/linguistics/language.md) |
 | Boolean | True or false<sup>5</sup> | Showing or hiding a layer |
 | Timing | A length of time in milliseconds<sup>6</sup> | How long an animation takes |
@@ -144,8 +144,9 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To type in a number: what will Figma do with it? (3)</summary>
+<summary>To type in a number: what will Figma do with it? (4)</summary>
 
+* [Font size](typography/font-size.md): the number that sets how large text is. Figma takes it as pixels, and the code uses `rem`, so a developer divides it, usually by 16
 * [Letter spacing](typography/letter-spacing.md): the space between the characters in a piece of text. Figma reads a number variable for it as pixels and not as a percentage, so a value meant as a percentage comes out wrong
 * [Line height](typography/line-height.md): how much space each line takes up. A value with no unit, such as 1.5, can arrive in Figma as 1.5 pixels, so check that after a tool has sent it
 * [Text style](design-systems/text-style.md): a saved set of text settings. A number you type there stays the same in every mode, and a variable can change
@@ -162,11 +163,11 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>Backlinks: 26 pages that link to Figma variable</summary>
+<summary>Backlinks: 27 pages that link to Figma variable</summary>
 
 **Design systems (12):** [Component library](design-systems/component-library.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Mode](design-systems/mode.md) · [Platform](design-systems/platform.md) · [Scoping](design-systems/scoping.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Theme](theme.md) · [Variable collection](design-systems/variable-collection.md) · [Variant](design-systems/variant.md)
 
-**Typography (2):** [Letter spacing](typography/letter-spacing.md) · [Line length](typography/line-length.md)
+**Typography (3):** [Font size](typography/font-size.md) · [Letter spacing](typography/letter-spacing.md) · [Line length](typography/line-length.md)
 
 **Design tokens (9):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Composite token](design-tokens/composite-token.md) · [Design token](design-token.md) · [Design Tokens Community Group](design-tokens/design-tokens-community-group.md) · [Option token](design-tokens/option-token.md) · [Syntax](design-tokens/syntax.md) · [Token group](design-tokens/token-group.md)
 
