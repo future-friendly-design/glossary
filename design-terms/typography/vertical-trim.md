@@ -63,7 +63,7 @@ Then think about the languages you support. English and Vietnamese are both writ
 | Names in | Above | Below |
 | --- | --- | --- |
 | Vietnamese, Thai, or Arabic without vowel marks | 8px | 8px |
-| Hindi | 8px | 9px |
+| Hindi, in the Noto fonts | 8px | 9px |
 | Arabic without vowel marks, in the font Amiri | 8px | 11px |
 | Arabic with vowel marks, in the Noto fonts and Cairo | 13px | 12px |
 | Urdu in the Nastaliq style, in bold | 29px for almost all words. The tallest reached 39px | 11px for almost all words |

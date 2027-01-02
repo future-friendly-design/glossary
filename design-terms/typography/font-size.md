@@ -88,12 +88,11 @@ When a font size changes, check these again:
 
 Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
-1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with a list of words from your product at that size, and any for your script in [this table](legibility.md#what-to-check-in-each-script). For a new language, start at the size of your main language.
-2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
-3. **Ask somebody who reads the language to type what they see,** and to underline each word they guessed, as on [Legibility](legibility.md#do-and-dont), on a phone and, with other words, on a computer, at 100% zoom.
-4. **Keep the size when every word matches your list, and none is underlined.** If not, go one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with other words. If that does not help, choose another typeface, weight or style.
+1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with lists of words from your product. For a new language, start at the size of your main language. If a [mark](../../language-terms/writing-systems-and-scripts/mark.md), a small symbol added to another, is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
+2. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at 100% zoom. Ask more than one reader, also somebody who finds small text hard to read.
+3. **If anybody gets a word wrong, or guesses one, go one step larger** on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with a new list. If that does not help, choose another typeface, weight or style.
 
-Then compare paragraphs, as on [Readability](readability.md#do-and-dont), and use no size that failed here.
+If nobody does, keep the size. That shows that these readers can make out the words, not that everybody can, so [test larger text](#test-a-finished-page-with-larger-text) too.
 
 #### Test a finished page with larger text
 
@@ -123,7 +122,7 @@ Then compare paragraphs, as on [Readability](readability.md#do-and-dont), and us
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. When part of the text is shown in another font, it can look larger or smaller at the same font size
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Very thin strokes are harder to read, so check the font size again when the weight changes
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape of a character in a font. The font size is the height of the box it is designed in, so the number does not say how tall the shape itself is
-* [Legibility](legibility.md): how easily people tell characters apart. Its tests show whether your smallest font size is large enough in each language
+* [Legibility](legibility.md): how easily people tell characters apart. Its tests can show that your smallest font size is too small in a language
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Its shape in a font is designed inside a box, and the font size is the height of that box
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. A new one can look larger or smaller at the same font size, so check every size again
 * [x-height](x-height.md): the height of a lowercase x. In a script with lowercase letters, compare it in two typefaces to find the font size at which they look alike
