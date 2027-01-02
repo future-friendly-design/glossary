@@ -18,7 +18,7 @@ summary: "When it comes to describing token structure (also known as token archi
 related: [token-structure, decision-token, component-specific-token, alias-token, design-token]
 child_of: token-structure
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -79,7 +79,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 | ---------------------- | --------- | ------------------------------------------------- |
 | `colors.light.gray.12` | `#202020` | Colours, the light palette, grey, step 12         |
 | `colors.dark.gray.12`  | `#eeeeee` | Colours, the dark palette, grey, step 12          |
-| `spacing.dynamic.2`    | `0.5rem`  | [Spacing](spacing.md), the set that grows with text size, step 2 |
+| `spacing.dynamic.2`    | `0.5rem`  | [Spacing](spacing.md), the set that grows with [text size](../typography/font-size.md), step 2 |
 
 `#202020` is a hex code, a short way of writing a colour for screens. It is a very dark grey, and `#eeeeee` is a very light one. A `rem` is a unit based on the reader's base text size, so `0.5rem` is half of that size.
 
@@ -107,12 +107,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To choose what goes in: how many options do you need? (7)</summary>
+<summary>To choose what goes in: how many options do you need? (8)</summary>
 
 * [Brand](brand.md): one kind of theme. With several brands, this tier can have a second step for each brand's choices. Those can change with the brand, and the full set of colours behind them stays the same
 * [Colour ramp](colour-ramp.md): one colour in steps. The code library your developers use may bring its own, so ask before you build another
 * [Design system](../design-system.md): its team can keep a full set of options as an index, and give each project a short list
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. Most products use a few fonts, and the option tokens can say which ones are available
+* [Font size](../typography/font-size.md): the number that sets how large text is. An option in `rem` grows with the text size that a reader has set, and one in pixels does not
 * [Scale](scale.md): steps in an order, such as small to large. A short scale is easier to choose from and to look after than every possible value
 * [Spacing](spacing.md): the empty space between things and inside them. Each amount can be an option, and its name can say its place on the scale and not its size
 * [Token value](token-value.md): the answer a token holds. Option tokens are where most of the typed-in values are, so this is the place to change one

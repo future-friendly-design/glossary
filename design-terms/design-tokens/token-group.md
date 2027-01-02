@@ -23,7 +23,7 @@ contrasts_with:
   - composite-token
   - variable-collection
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,7 +89,7 @@ This is a shortened piece of a token file from Future Friendly UI, Sam Gordashko
 }
 ```
 
-In a token file, each pair of curly braces holds what is inside one thing. These are not the braces around a token name, which make a reference. `spacing` is a group. `dynamic` is a group inside it, for the [spacing](spacing.md) that grows with the text size a reader has set. `1` and `2` are tokens, because they have a `$value`. A group does not.<sup>13</sup> `$type` says each value is a `dimension`, a size, and `rem` is a unit based on the reader's text size.
+In a token file, each pair of curly braces holds what is inside one thing. These are not the braces around a token name, which make a reference. `spacing` is a group. `dynamic` is a group inside it, for the [spacing](spacing.md) that grows with the [text size](../typography/font-size.md) a reader has set. `1` and `2` are tokens, because they have a `$value`. A group does not.<sup>13</sup> `$type` says each value is a `dimension`, a size, and `rem` is a unit based on the reader's text size.
 
 The two full names are `spacing.dynamic.1` and `spacing.dynamic.2`.
 
@@ -109,9 +109,10 @@ Try it with one of your longest names. Read it one part at a time, and ask wheth
 
 <details>
 
-<summary>To decide what goes in a group: will people want to open it? (6)</summary>
+<summary>To decide what goes in a group: will people want to open it? (7)</summary>
 
 * [Design system](../design-system.md): can hold hundreds of tokens. Without groups, people scroll past every colour to find a shadow
+* [Font size](../typography/font-size.md): the number that sets how large text is. Its page explains `rem`, the unit of the tokens in this group, which follows the text size that a reader has set
 * [Spacing](spacing.md): the empty space between things and inside them. With all the amounts in one group, people see the ones that exist and do not have to add another
 * [Token description](token-description.md): an optional note on how to use a token. A group can have one too, for something that is true for every token in it
 * [Token name](token-name.md): how people and code ask for a token. Every group it sits in becomes part of the full name, so each extra group makes the name longer

@@ -97,6 +97,7 @@ The rest is Claude's proposal:
 
 - Also plain: a number, a mark, text that is wrong on screen (Ã©), and ordinary text that somebody types into a field or a test. A word on a button too: "Save".
 - Also without quotation marks: a table cell that holds only the sample, a letter with a mark (é), a name (José), words in capitals, and numbers.
+- The name of a unit is code too: `px`, `pt`, `rem`. A measurement in a sentence stays plain, such as 16px. (Sam asked on 2027-01-02: "why is `rem` in the inline code block, but `px` and `pt` are not?")
 - A meaning goes in brackets after the word, "evlerim" ("my houses"), and a punctuation mark has its name first, a question mark (?). Not on pages that Sam wrote, because these add words.
 
 GitBook's highlight is allowed where it helps (Sam), and is no rule. Today `check_safety.py` refuses its tag, `<mark>`.
@@ -175,7 +176,7 @@ A page gets on this list only with Sam's own words about that opening, quoted, w
   - If nothing supports a link, find another, and never invent one. Write "may" or "often" where the source does.
 - **Be specific,** with the words a team would search for. Sam changed "show the name" to "show the name of a language to a user".
 - **Keep the map off the page.** A [systems map](../systems-maps/README.md) is for checking the connections afterwards. Its words are not for readers.
-- **Use a table when the section gets long,** after the opening, as on [Line height](../../design-terms/typography/line-height.md).
+- **Use a table when the section gets long,** after the opening, when a reader sees at once what it is for, as on [Font size](../../design-terms/typography/font-size.md). Sam asked about the older one on Line height, "also connected to": "Is the table adding value or only adding length" (2027-01-02). What to do goes under "Do and don't", and what to check when something looks wrong goes near it (proposed).
 - **Add `#### Examples` at the end only where they help.** Sam: "some entries they will be helpful, in others they will end up being overkill."
 - **Do not group the points by project:** "thats not the point of the glossary" ([record 0034](../../adr-decisions/0034-entries-are-not-grouped-by-project.md)).
 - **Move what does not fit, and do not lose it.** Advice that the opening does not need goes in the [section for guidance](#guidance), a fact about the term in the Definition, and any other fact in the section it fits. A fact with no source comes out, and the pull request says so.

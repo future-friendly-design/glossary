@@ -70,7 +70,7 @@ Now suppose the font sets aside 19px for its symbols. In the first meaning of th
 **Also called:**
 
 * Line height: the name in [Figma](https://help.figma.com/hc/en-us/articles/360039956634-Explore-text-properties) and in [CSS](https://developer.mozilla.org/en-US/docs/Web/CSS/line-height), the code that styles web pages. It is the main term, so it has [its own page](line-height.md)
-* Line spacing: in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing), the accessibility standard.<sup>13</sup> [Monotype](https://www.monotype.com/resources/expertise/typography-terms-and-definitions) writes it as one word
+* Line spacing: in [WCAG 2.2](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation), the accessibility standard.<sup>13</sup> [Monotype](https://www.monotype.com/resources/expertise/typography-terms-and-definitions) writes it as one word. It has two meanings as well: mostly the whole step, and in the code of phone apps only the extra space. [Line height](line-height.md#definition) says where
 
 ### Related terms and mentions
 
@@ -154,4 +154,4 @@ Now suppose the font sets aside 19px for its symbols. In the first meaning of th
 10. "For a device that uses a left-to-right language, the leading edge is on the left" - leading, SwiftUI, Apple Developer Documentation [https://developer.apple.com/documentation/swiftui/horizontalalignment/leading](https://developer.apple.com/documentation/swiftui/horizontalalignment/leading)
 11. "For example, when type is specified as 10/12, this notation is traditionally expressed verbally as 10 point type with 2 points of leading" - leading, Fontology glossary, Fonts.com, now on MyFonts [https://www.myfonts.com/pages/fontscom-learning-fontology-glossary-l](https://www.myfonts.com/pages/fontscom-learning-fontology-glossary-l)
 12. "Half the leading (its half-leading) is added above A of the first available font, and the other half below D of the first available font" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-13. "Line height (line spacing) to at least 1.5 times the font size" - Success Criterion 1.4.12 Text Spacing (Level AA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#text-spacing)
+13. "Line spacing (leading) is at least space-and-a-half within paragraphs" - Success Criterion 1.4.8 Visual Presentation (Level AAA), Web Content Accessibility Guidelines (WCAG) 2.2, W3C Recommendation [https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation](https://www.w3.org/TR/2024/REC-WCAG22-20241212/#visual-presentation)

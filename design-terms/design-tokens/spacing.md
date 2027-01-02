@@ -32,7 +32,7 @@ related:
   - design-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -103,7 +103,7 @@ This is the space inside a text input from Future Friendly UI, Sam Gordashko's d
 | `form.input.input-group.padding-block` | `dimension.space.dynamic.half` | `0.125rem` (2px) |
 | `form.input.input-group.gap` | `dimension.space.dynamic.sm` | `0.5rem` (8px) |
 
-`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of what is inside the box, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual text size of 16px.
+`input-group` is the box that holds the text and any icons. In English, `padding-inline` is the space on the left and right of what is inside the box, and `padding-block` is the space above and below it. `gap` is the space between the text and an icon. The pixels in brackets are at the usual [text size](../typography/font-size.md) of 16px.
 
 `dynamic` means the space is measured in `rem`, a unit that grows with the text size a reader has set. The same scale also exists as `dimension.space.fixed`, measured in pixels, which stays the same. In Future Friendly UI, the first is for space around text, so the space grows with the words. The second is for things that should never change size, such as a gap of one pixel.
 
@@ -156,9 +156,10 @@ To set up your own spacing, try this.
 
 <details>
 
-<summary>To support other languages and screens: does the space follow? (3)</summary>
+<summary>To support other languages and screens: does the space follow? (4)</summary>
 
 * [Breakpoint](breakpoint.md): the width at which a design changes. Some teams change the space there too, so agree with your developers on which amounts change
+* [Font size](../typography/font-size.md): the number that sets how large text is. Space in `rem` grows when a reader sets a larger text size, and not when only the font size of a label changes
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Translated text can be longer, shorter or taller, so test the space with it
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
 

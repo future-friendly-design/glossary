@@ -24,7 +24,7 @@ related:
   - alias-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,7 +81,7 @@ These tokens come from Future Friendly UI, Sam Gordashko's design system.
 
 The last one is the background of a switch that is turned on. Its curly brackets hold the name of a decision token, so the switch takes whatever colour that decision gives it.
 
-The amount of space in `spacing.dynamic.2` is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>8</sup> A `rem` is a unit based on the default text size, which a reader may be able to change.<sup>9</sup> Here is how `spacing.dynamic.2` is written in its file:
+The amount of space in `spacing.dynamic.2` is a `dimension`, which is a number plus a unit. The format allows `px` (pixels) or `rem`.<sup>8</sup> A `rem` is a unit based on the default [text size](../typography/font-size.md), which a reader may be able to change.<sup>9</sup> Here is how `spacing.dynamic.2` is written in its file:
 
 ```json
 "2": {
@@ -121,10 +121,11 @@ Try it with one token from your own system. Look at its value and ask whether it
 
 <details>
 
-<summary>To write the value: is it typed in, taken from another token, or made of parts? (4)</summary>
+<summary>To write the value: is it typed in, taken from another token, or made of parts? (5)</summary>
 
 * [Alias token](alias-token.md): a token whose value is the name of another token. "The value" can mean that name, or the colour or size it leads to, so say which one you mean
 * [Composite token](composite-token.md): one token whose value has several named parts, such as the colour, width and style of a border. Each part can be typed in or be a reference
+* [Font size](../typography/font-size.md): the number that sets how large text is. In `rem` it follows the text size that a reader has set, and in `px` it does not, so the unit is part of the decision
 * [Option token](option-token.md): a value you can choose from, such as one grey. In a system with tiers, the values that are typed in are mostly here
 * [Token structure](token-structure.md): how tokens are organized and named, often in tiers. You can follow the references from tier to tier, back to the value that is typed in
 

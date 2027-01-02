@@ -8,7 +8,7 @@ depth: core
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [line-length, line-height, typography]
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: "Line length (Butterick's Practical Typography)"
@@ -77,7 +77,7 @@ Change the width of a paragraph of body text until this sentence just fits on on
 
 <summary>To read more easily: what else changes with the measure? (2)</summary>
 
-* [Line height](line-height.md): how much space each line takes up. Longer lines usually need more, so check the line height when the measure changes
+* [Line height](line-height.md): how much space each line takes up. Limit the measure first. A longer line often reads better with a little more line height, because the eye has a longer way back, so check it with a reader
 * [Readability](readability.md): how comfortably a reader moves through a block of text. In a long line, the start of the next line is harder to find
 
 </details>

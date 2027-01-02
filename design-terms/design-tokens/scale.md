@@ -22,7 +22,7 @@ child_of: design-token
 contrasts_with:
   - scaling
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -99,7 +99,7 @@ These come from Future Friendly UI, Sam Gordashko's design system.
 
 Step 1 is nearly white and step 12 is nearly black. These are hex codes, a short way of writing colours for screens. `colors.dark.gray` is a separate scale for dark mode.
 
-**A spacing scale.** `dimension.space.dynamic` is mostly named with t-shirt sizes, short names like the ones on clothing, plus `half` and `none`. `dimension` means a size, `space` means spacing, and `dynamic` means it grows with the text size a reader has set. These are decision tokens, and each one except `none` [references](alias-token.md) a step of the option scale `spacing.dynamic`.
+**A spacing scale.** `dimension.space.dynamic` is mostly named with t-shirt sizes, short names like the ones on clothing, plus `half` and `none`. `dimension` means a size, `space` means spacing, and `dynamic` means it grows with the [text size](../typography/font-size.md) a reader has set. These are decision tokens, and each one except `none` [references](alias-token.md) a step of the option scale `spacing.dynamic`.
 
 | Step | What it comes to (pixels at the usual 16px text size) |
 | --- | --- |
@@ -131,9 +131,10 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To build a scale: how many steps, and how far apart? (4)</summary>
+<summary>To build a scale: how many steps, and how far apart? (5)</summary>
 
 * [Colour ramp](colour-ramp.md): a scale for one colour, in steps between light and dark. The step number can mean how light the colour is or what it is for, so check which before you use a scale from somebody else
+* [Font size](../typography/font-size.md): the number that sets how large text is. Font sizes can have a scale of their own. Look at two steps side by side, because people have to see the difference
 * [Option token](option-token.md): a value you can choose from. Each step of a scale can be one, so a long scale means a long list to look after
 * [Spacing](spacing.md): the empty space between things and inside them. Small steps can be close together and large ones further apart, because 72 and 80 pixels look nearly the same
 * [Typography](../../terms/typography.md): every choice about how text looks. A tool can work out a scale of font sizes from a number pattern, so you do not have to invent each size

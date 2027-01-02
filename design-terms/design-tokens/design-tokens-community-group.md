@@ -28,7 +28,7 @@ related:
   - style-dictionary
 child_of: design-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -100,7 +100,7 @@ When you start working with the format, try this.
 
 * **Link to the dated version.** The group also publishes drafts that are still changing. The address with `2025.10` in it stays the same, so the person who follows your link sees what you saw.
 * **Notice which words are rules.** In the format, MUST marks a requirement and SHOULD marks strong advice. The examples, diagrams, notes and writing guidelines are there to help and are not rules, and neither is any section marked non-normative.<sup>17</sup>
-* **Ask each tool what it supports.** "Supports DTCG" can mean an older draft or only some kinds of token. On 25 December 2026, Figma's help page said that it only imports sizes written in pixels,<sup>18</sup> so a size written in `rem`, a unit that grows with the reader's text size, would not come in. Try a real file with a shadow, a text style and a reference in it, and look at what comes out.
+* **Ask each tool what it supports.** "Supports DTCG" can mean an older draft or only some kinds of token. On 25 December 2026, Figma's help page said that it only imports sizes written in pixels,<sup>18</sup> so a size written in `rem`, a unit that grows with the reader's [text size](../typography/font-size.md), would not come in. Try a real file with a shadow, a text style and a reference in it, and look at what comes out.
 * **Take part if you want to.** The group is open to everyone, and there is no fee to join a W3C community group.<sup>19</sup>
 
 ***
@@ -141,9 +141,10 @@ When you start working with the format, try this.
 
 <details>
 
-<summary>To move tokens between tools: does everything arrive? (3)</summary>
+<summary>To move tokens between tools: does everything arrive? (4)</summary>
 
 * [Figma variable](../figma-variable.md): Figma's own stored value. In December 2026 Figma imported sizes only if they were in pixels, so a size in `rem` would not come in
+* [Font size](../typography/font-size.md): the number that sets how large text is. If it is saved in `rem`, check that it arrives in Figma, because an import may take only pixels
 * [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. Tools can store these in different ways, so test a token with two values
 * [Style Dictionary](style-dictionary.md): a tool engineers use to turn tokens into code. "Supports DTCG" can mean an older draft, so ask which version it reads
 
