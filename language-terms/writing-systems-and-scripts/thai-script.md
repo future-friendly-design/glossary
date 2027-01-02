@@ -18,7 +18,7 @@ related:
   - complex-text-layout
 child_of: abugida
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -168,7 +168,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of "g". Thai text can reach well below Latin descenders
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Thai, adding more does not show the reader where words end
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Thai needs more than Latin, or its marks can touch the next line or be cut off
-* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Thai marks end up outside the text box
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text, down to the top of the capitals. Thai has none, so leave its text untrimmed
 
 </details>
 

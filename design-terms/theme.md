@@ -110,11 +110,11 @@ Of the settings of a text style, the language theme of Future Friendly UI holds 
 
 Which tokens belong in it is different for each project, because it depends on the languages. To find yours:
 
-1. **List the settings of a text style:** typeface, weight, line height and letter spacing.
+1. **List the settings of a text style:** typeface, weight, font size, line height, letter spacing and [vertical trim](typography/vertical-trim.md).
 2. **Try each setting in each language,** with real text, together with somebody who reads the language.
 3. **When a language needs another value, give that setting a token in the language theme.** For the other languages, the token can point to the value of the brand.
 
-**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the [font size](typography/font-size.md). The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
+**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the [font size](typography/font-size.md). The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage, or another trim, needs another text style. In the code, the theme can switch both.
 
 ***
 
@@ -177,7 +177,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>To support another language: which settings may need another value? (6)</summary>
+<summary>To support another language: which settings may need another value? (7)</summary>
 
 * [Font size](typography/font-size.md): the number that sets how large text is. If one language needs larger text, its theme can hold another value
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. In Future Friendly UI, the language theme holds it beside the typeface
@@ -185,6 +185,7 @@ Which tokens belong in it is different for each project, because it depends on t
 * [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
 * [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own
 * [Typography](../terms/typography.md): the work of deciding how text looks. Some of its decisions hold for every language, and some have to be made again for one
+* [Vertical trim](typography/vertical-trim.md): cuts the text box to the height of the capitals. A language without capitals, or with marks above them, may need it off
 
 </details>
 

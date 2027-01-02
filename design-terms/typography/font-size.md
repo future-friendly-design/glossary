@@ -90,7 +90,7 @@ Do this for a new size or language, when text looks too small, and when the [typ
 
 1. **For a new typeface or language, first match the size.** Set its text beside the old typeface or your main language, and [change its size until both look equally large](x-height.md#do-and-dont).
 2. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with lists of words from your product, at the size you are checking. If a [mark](../../language-terms/writing-systems-and-scripts/mark.md), a small symbol added to another, is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
-3. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at that size, 100% zoom and text size "Medium". Ask more than one reader, also somebody who finds small text hard to read.
+3. **Do [the test with words on Legibility](legibility.md#do-and-dont)** at that size, on a phone and, with another list, on a computer (100% zoom, text size "Medium"). Ask more than one reader, also somebody who finds small text hard to read.
 4. **If anybody gets a word wrong, or guesses one, go one step larger** on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with a new list. If that does not help, choose another typeface, weight or style.
 
 If nobody does, keep the size. These readers can make out the words, but not everybody may, so [test larger text](#test-a-finished-page-with-larger-text) too.

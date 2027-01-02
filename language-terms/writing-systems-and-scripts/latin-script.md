@@ -21,7 +21,7 @@ related:
   - complex-text-layout
 child_of: alphabet
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -174,7 +174,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 * [Kerning](../../design-terms/typography/kerning.md): moves certain pairs of shapes so that the space between them looks even. In Latin text, the "o" in "To" often sits a little under the "T"
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Vietnamese can need more than English or French, because one letter can carry two marks
-* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that marks on capitals, such as the ones on Ẩ, do not end up outside the text box
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Marks on capitals, such as the ones on Ẩ, then stand outside the text box, so leave room for them in the padding
 
 </details>
 

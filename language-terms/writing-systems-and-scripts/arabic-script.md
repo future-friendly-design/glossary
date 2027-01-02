@@ -168,7 +168,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Descender](../../design-terms/typography/descender.md): the part of a letter that drops below the line the letters sit on, such as the tail of "g". In Arabic, these parts can reach much further down, so they can touch the next line
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. Keep it at zero for Arabic, because extra space can pull joined letters apart
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. Choose the value with real Arabic text, not from English, and test with vowel marks if your product shows them
-* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Arabic letters or marks end up outside the text box
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text, down to the top of the capitals. Arabic has none, so leave its text untrimmed
 
 </details>
 

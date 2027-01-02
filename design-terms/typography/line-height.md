@@ -39,7 +39,7 @@ In [typography](../../terms/typography.md), line height is how much space each l
 
 For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the [font size](font-size.md).<sup>2</sup> Raise it to `2` and each line gets 32px. The text stays the same size, and the lines sit further apart.
 
-An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> It can mean only the extra space between the lines, without the text.<sup>4</sup> Another name is line spacing. In Figma<sup>5</sup> and in WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard ("Line height (line spacing)"<sup>6</sup>), it is the same as line height. In Word, `1.5` can be about `175%`, and in the code of phone apps, the number can be only the gap,<sup>7</sup> so write "line height" beside yours.
+An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> It can mean only the extra space between the lines, without the text.<sup>4</sup> Another name is line spacing. In Figma<sup>5</sup> and in WCAG 2.2, the [accessibility](../design-systems/accessibility.md) standard ("Line height (line spacing)"<sup>6</sup>), it is the same as line height. In Word, `1.5` can be about `175%`, and in the code of phone apps, the number can be only the gap,<sup>7</sup> so write "line height" beside your number.
 
 ### Why it matters in design systems
 
@@ -56,10 +56,10 @@ The token now needs two values. That is a signal that your tokens may need a lan
 | Do | Don't |
 | --- | --- |
 | Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese, อยู่ in [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), الله and تاريخ in Arabic, or ٱللَّٰهِ in Arabic with vowel marks. Put each word in a box one line tall, with no padding, that hides what goes past its edge (`overflow: hidden` in CSS, Clip content on a frame in Figma), beside a large copy that hides nothing. First turn off a [vertical trim](vertical-trim.md), which cuts the text box down to the capitals, and marks with it. It passes when no mark is cut off or missing, at every size the [text style](../design-systems/text-style.md) uses. | Test with English and call every language done. |
-| Then check the finished page. Right-click the text and select Inspect: at `1.69`, text of 16px has to show a `line-height` of about 27px in the tab Computed. | Look only at the design file. |
-| Test your headings in the same way, because their lines are often tighter. [Readability](readability.md#line-heights-to-start-from) has line heights to start from in several languages. Urdu in the Nastaliq style and [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) with vowel marks need far more than `1.69`. | Fix the paragraphs and stop there. |
+| Then check the finished page. Right-click the text and select Inspect: at `1.69`, text of 16px has to show a `line-height` of about 27px in the tab Computed. Then do [the test with larger text](font-size.md#test-a-finished-page-with-larger-text): there, it has to show about 41px. A fixed `27px` passes the first check, and stays 27px. | Look only at the design file. |
+| Test your headings in the same way, because their lines are often tighter. [Readability](readability.md#line-heights-to-start-from) has line heights to start from in several languages. Urdu in the Nastaliq style and [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) with [vowel marks](../../language-terms/writing-systems-and-scripts/harakat.md) need far more than `1.69`. | Fix the paragraphs and stop there. |
 | Test a new language too when it has the same [script](../../language-terms/writing-systems-and-scripts/script.md) in its [writing system](../../language-terms/writing-systems-and-scripts/writing-system.md) as one that you have. Vietnamese uses [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) letters, as French does, but can stack two [marks](../../language-terms/writing-systems-and-scripts/mark.md) on one letter.<sup>12</sup> | Keep the line height because the letters are the same. |
-| Let buttons, cards and rows grow with their text, and [test that](readability.md#test-a-website-with-a-readers-spacing). Some readers set a larger line height themselves. They use a browser extension, an app, a bookmark that runs some code, or a file with CSS of their own.<sup>13</sup> WCAG 2.2 requires that nothing is lost when they set 1.5 times the [font size](font-size.md), with other text spacing (1.4.12, Level AA).<sup>14</sup> | Read 1.5 as a value that your design must have.<sup>15</sup> |
+| Let buttons, cards and rows grow with their text, and [test that](readability.md#test-a-website-with-a-readers-spacing). Some readers set a larger line height themselves, such as with a browser extension.<sup>13</sup> WCAG 2.2 requires that nothing is lost when they set 1.5 times the [font size](font-size.md), with other text spacing (1.4.12, Level AA).<sup>14</sup> | Read 1.5 as a value that your design must have.<sup>15</sup> |
 | Limit the [line length](line-length.md) first. A longer line often, and not always, reads better with a little more line height, because the eye has a longer way back.<sup>16</sup> Check it with a reader, as on [Readability](readability.md#do-and-dont). | Raise the line height to repair a line that is too long. |
 
 ### Common mistake
@@ -69,8 +69,8 @@ The token now needs two values. That is a signal that your tokens may need a lan
 **Text that is cut off.** The line height was chosen for one language, and the text is now in another. The marks reach past the line, and a box that hides whatever goes past its edge cuts them off. The setting that hides it is often `overflow: hidden` in [CSS](../../programming-terms/css.md),<sup>20</sup> or Clip content on a frame in Figma.<sup>21</sup> Check these, in this order:
 
 1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is [marked as Thai](../../programming-terms/internationalization-and-localization/language-tag.md).<sup>22</sup> The number depends on your [font](../../programming-terms/fonts/font.md), so test it. Another rule on the same text can override it, so check the result. In Figma, give the language its own text style.
-2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
-3. **[Vertical trim](vertical-trim.md).** Turn it off in a script without capital letters, such as Thai or Arabic, or, in one with capitals, leave room for the marks outside the box.
+2. **The box.** Keep its padding, and give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
+3. **[Vertical trim](vertical-trim.md).** Turn it off in a script without capital letters, such as Thai, Hindi or Arabic, and [work out the padding again](vertical-trim.md#do-and-dont), or, in one with capitals, leave room for the marks outside the box.
 4. **The font.** If the marks are cut off in one app and not in another, the [limits stored in the font](../../programming-terms/fonts/ascent-and-descent.md) may be the cause.
 
 **Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>23</sup> It leaves the number to the font, so keep your percentage, which follows the font size, and check each text style again.
@@ -139,12 +139,13 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To see what reaches past the line: how far up and down does text go, and from where? (8)</summary>
+<summary>To see what reaches past the line: how far up and down does text go, and from where? (9)</summary>
 
 * [Ascender](ascender.md): reaches up, towards the line above
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. Line height is usually measured from one to the next
 * [Descender](descender.md): reaches down, towards the line below
 * [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md): a small mark that can add height above or below a symbol, and can be cut off
+* [Harakat](../../language-terms/writing-systems-and-scripts/harakat.md): the vowel marks of Arabic, above and below the letters. Text that shows them needs a much larger line height
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): two can stack on one symbol, so the line needs more room
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): puts symbols above and below each other, so the tallest stack sets the room you need
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. In some scripts, symbols reach further up and down, so the line needs more room
