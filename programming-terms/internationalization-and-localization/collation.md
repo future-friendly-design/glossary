@@ -88,7 +88,7 @@ Say your product has a list of contacts in English, with a button "A to Z". It a
 
    Then test three more things:
 
-   * **The person who reads.** Nobody has chosen a language in your product. In Chrome, open Settings, Languages, add Danish and move it to the top. Load the page again. Åsa is now the last of the names in Latin letters, in whatever language the page is.
+   * **The person who reads.** Nobody has chosen a language in your product. In Chrome, open Settings, Languages, add Danish and move it to the top. Then open your product in a new private window, without signing in, because it may remember an earlier choice. Åsa is now the last of the names in Latin letters, in whatever language the page is.
    * **The region,** if you have French. Add côté, coté, côte and cote. For Canada (`fr-CA`), the order is cote, côte, coté, côté. For France (`fr-FR`), it is cote, coté, côte, côté.
    * **A missing reading.** Add 林 with no reading. In Japanese, it stands at the end, under "No reading yet".
 

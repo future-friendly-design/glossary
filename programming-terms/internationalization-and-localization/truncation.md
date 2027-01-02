@@ -95,7 +95,7 @@ The team takes these steps:
    * **Long names:** the longest one in your product, and, on an English page and on an Arabic page, Christina Rodriguez and عبد الرحمن الخطيب المصري. The beginning of each name is there. The Arabic one begins on the right, with عبد.
    * **Short names in the same list:** Anna and أحمد. All the names stand on one side.
    * **Two names that differ only at the end,** such as "Sales report 2025" and "Sales report 2026". They are on the list from step 1, so they are not cut, and you can read both ends. In a list of people, nobody knows which names will look alike, so let those wrap too.
-   * **Two Hindi texts:** दी twenty times with no spaces, and the same text with अ before it and after it. You see only whole units, दी and अ. If you see द without its mark, or a mark on a circle of dots, the cut is inside a unit.
+   * **Two Hindi texts:** दी twenty times with no spaces, and the same text with अ before it and after it. You see only whole units, दी and अ. If you see द without its mark, or a mark on a circle of dots, the cut is inside a unit. This test finds a cut made by code. When the browser hides the end, you may not see such a cut, because it happens only in some texts and at some widths.
 5. **Then get the rest of each text** with only the keyboard, on a phone, and with a screen reader, such as VoiceOver on a Mac. The designer and the developer do this together. If people cannot reach the full text in one of these three ways, choose another row in step 2.
 
 Only somebody who reads the language can say whether the visible part makes sense.
