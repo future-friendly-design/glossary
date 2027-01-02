@@ -79,7 +79,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 ### In practice
 
 * **Cover the script and give people a way to type it:** confirm the font ships the Ol Chiki letters and digits, and pair it with a [keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md) so the community can actually enter text. See [font coverage](../../programming-terms/fonts/font-coverage.md).
-* **Test with a real word, not a letter grid:** set a real Santali word and confirm the letters and any modifier symbols render cleanly at your text sizes.
+* **Test with a real word, not a letter grid:** set a real Santali word and confirm the letters and any modifier symbols render cleanly at your [text sizes](../../design-terms/typography/font-size.md).
 * **Check the orthography, and which script the community uses:** Santali is written in Ol Chiki, Devanagari, [Bengali](bengali-assamese.md), Odia, and Latin in different places, so do not assume one script. Pull per-language conventions from [locale](../../programming-terms/internationalization-and-localization/locale.md) data that Unicode's [CLDR](../../programming-terms/internationalization-and-localization/cldr.md) publishes.
 * **If a rule above is not documented, you may be the source:** the conventions for a use you support may not be in any library yet. Capture them with fluent speakers, write them into your specs and [tokens](../../design-terms/design-token.md), and add them here (see [how to contribute](../../CONTRIBUTING.md)) or upstream, where Unicode's [CLDR Survey Tool](https://cldr.unicode.org/index/survey-tool) accepts community submissions and new locales.
 
@@ -163,8 +163,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To space the text well: will one value work for every language? (1)</summary>
+<summary>To space the text well: will one value work for every language? (2)</summary>
 
+* [Font size](../../design-terms/typography/font-size.md): the number that sets how large text is. Small shapes can be hard to see, so check real words at your smallest one with somebody who reads the language
 * [Kerning](../../design-terms/typography/kerning.md): adjusts the space between pairs of shapes. Good kerning in your brand font says nothing about the font that shows Ol Chiki, so look at that one too
 
 </details>

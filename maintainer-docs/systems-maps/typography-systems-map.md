@@ -245,7 +245,7 @@ On nearly every page the change starts in one of two places, and this is what ma
      | Open Sans | 79 |
      | EB Garamond | 92 |
 
-  2. A wider column > longer lines > harder to find the start of the next line [Butterick-line] > a maximum width > or more line height: "Generally, longer lines need more generous line spacing" [GF-meas].
+  2. A wider column > longer lines > harder to find the start of the next line [Butterick-line] > a maximum width > or more line height: "Generally, longer lines need more generous line spacing" [GF-meas]. This is common advice with mixed evidence, so the width comes first (January 2027).
   3. Script: a CJK character is about twice as wide > half as many.
 - **Matters when:** the column, the typeface or the script changes.
 - **Case:** Open Sans to EB Garamond: 79 becomes 92, over Butterick's 90 and over the 80 in WCAG 2.2, 1.4.8 (Level AAA) > the team makes the column narrower or the text larger.

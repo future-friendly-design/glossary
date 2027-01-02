@@ -147,7 +147,7 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <summary>To save the value: what does each tool do with the number? (9)</summary>
 
-* [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into em or a percentage before you save it
+* [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into `em` or a percentage before you save it
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em` on the text itself, because a value in pixels stays the same when the text gets larger
 * [Design system](../design-system.md): shares one text style across many labels, so one letter spacing value reaches all of them
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
@@ -179,9 +179,9 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>Backlinks: 29 pages that link to Letter spacing</summary>
+<summary>Backlinks: 30 pages that link to Letter spacing</summary>
 
-**Typography (6):** [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Small caps](small-caps.md) · [Tracking](tracking.md)
+**Typography (7):** [Font size](font-size.md) · [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Small caps](small-caps.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (8):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 

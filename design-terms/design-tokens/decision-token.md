@@ -14,7 +14,7 @@ child_of: token-structure
 contrasts_with:
   - alias-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: Design Tokens Format Module 2025.10 (Design Tokens Community Group)
@@ -88,7 +88,7 @@ The name reads from left to right. `mode-color` is a colour that changes between
 
 The curly brackets mean "take the value of the token with this name". The token it takes from is the brand's choice of neutral colour, which references a primitive. So the chain ends at the grey `#202020` in the light theme and `#eeeeee` in the dark theme. The name you apply never changes. [Token structure](token-structure.md) follows this chain one step at a time.
 
-Decisions are not only about colour. In the same system, `dimension.space.dynamic.sm` is a small (`sm`) amount of space that grows with the reader's text size. It references `{spacing.dynamic.2}`.
+Decisions are not only about colour. In the same system, `dimension.space.dynamic.sm` is a small (`sm`) amount of space that grows with the reader's [text size](../typography/font-size.md). It references `{spacing.dynamic.2}`.
 
 To try this in your own system, start here.
 
@@ -112,10 +112,11 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To make a decision: which option does it take, and what is it for? (5)</summary>
+<summary>To make a decision: which option does it take, and what is it for? (6)</summary>
 
 * [Alias token](alias-token.md): takes its value from another token. Most decision tokens do, and so do tokens in other tiers, so the two names do not mean the same
 * [Colour ramp](colour-ramp.md): one colour in steps. When light and dark each have a ramp, a decision token can reference the same step in both
+* [Font size](../typography/font-size.md): the number that sets how large text is. A decision can be saved in `rem`, and then it grows with the text size that a reader has set
 * [Option token](option-token.md): a value you can choose from. It says which grey this is, and the decision token says what the grey is for
 * [Scale](scale.md): steps in an order. A decision token can reference step 500 in light mode and step 300 in dark mode, and keep its name
 * [Token value](token-value.md): the answer a token holds. In a decision token it is usually the name of another token, and not a colour code

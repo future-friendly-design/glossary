@@ -89,7 +89,7 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 3. Under "Tester", select the text, and type UNICEF Settings settings in its place.
 4. Select the button beside `smcp`. The words look as in the middle column of the table. Then select the one beside `c2sc` too, and they look as in the last column.
 
-Then ask a developer for the font file that your website loads, and test it in the same way. Type words from your product, in each language that has capital letters. With `smcp` on, every lowercase letter has to become a small capital, also the ệ in Việt and the ffi in office. With `c2sc` on too, so do the capitals. If a button is not there, or a letter stays as it was, use another font for your small caps, or leave such words without them. Arabic, Hindi, Thai and Chinese have no capital letters, so turn small caps off there, as under "[Do and don't](#do-and-dont)". Then look at a label in each of these languages in Chrome. It has to be as large as other text of the same font size.
+Then ask a developer for the font file that your website loads, and test it in the same way. Type words from your product, in each language that has capital letters. With `smcp` on, every lowercase letter has to become a small capital, also the ệ in Việt and the ffi in office. With `c2sc` on too, so do the capitals. If a button is not there, or a letter stays as it was, use another font for your small caps, or leave such words without them. Arabic, Hindi, Thai and Chinese have no capital letters, so turn small caps off there, as under "[Do and don't](#do-and-dont)". Then look at a label in each of these languages in Chrome. It has to be as large as other text of the same [font size](font-size.md).
 
 ### Do and don't
 
@@ -158,12 +158,13 @@ If your labels have the class name `label`, a developer writes `.label:lang(ar),
 
 <details>
 
-<summary>To set them in a design: which settings go with them? (10)</summary>
+<summary>To set them in a design: which settings go with them? (11)</summary>
 
 * [Design system](../design-system.md): when its font changes, or another copy of the font is used, the small caps may be imitated, and that is easy to miss
 * [Design token](../design-token.md): a named design decision that tools and code share. If small caps are on in English and off in Arabic, the decision needs a value for each language
 * [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Some fonts hold digits that are designed to sit with small caps
 * [Figure styles](figure-styles.md): the different designs of digits in a font. Some fonts have digits that are made to sit beside small caps
+* [Font size](font-size.md): the number that sets how large text is. In a language with no capital letters, a larger one can make a heading stand out in place of small caps
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. In a script without capitals, a heavier weight can show what small caps show in English, if the font for that script has one
 * [Kerning](kerning.md): a change to the space between specific glyphs, usually a pair. One style guide says to turn it on for small caps
 * [Letter spacing](letter-spacing.md): the name of tracking in Figma and CSS. Small caps often get a little more of it. In Arabic it has to be zero, and in Hindi start at zero
@@ -190,9 +191,9 @@ If your labels have the class name `label`, a developer writes `.label:lang(ar),
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Small caps</summary>
+<summary>Backlinks: 12 pages that link to Small caps</summary>
 
-**Typography (4):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Tracking](tracking.md) · [x-height](x-height.md)
+**Typography (5):** [Figure styles](figure-styles.md) · [Font size](font-size.md) · [Letter spacing](letter-spacing.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (5):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

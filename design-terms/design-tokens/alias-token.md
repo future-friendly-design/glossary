@@ -24,7 +24,7 @@ contrasts_with:
   - decision-token
   - token-structure
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -80,7 +80,7 @@ These three tokens come from Future Friendly UI, Sam Gordashko's design system.
 | `dimension.space.dynamic.sm` | `{spacing.dynamic.2}` | `0.5rem` |
 | `action.button.sm.root.padding-inline` | `{dimension.space.dynamic.sm}` | `0.5rem` |
 
-The second and third are alias tokens. `rem` is a unit that grows with the text size a reader has set. In the last name, `action` is the group of components, `button` is the component, `sm` is the small size, `root` is the button's outer part, and `padding-inline` is the space inside it before and after the label.
+The second and third are alias tokens. `rem` is a unit that grows with the [text size](../typography/font-size.md) a reader has set. In the last name, `action` is the group of components, `button` is the component, `sm` is the small size, `root` is the button's outer part, and `padding-inline` is the space inside it before and after the label.
 
 `spacing.dynamic.2` names an option: step 2 of the [spacing](spacing.md) that grows with text. `dimension.space.dynamic.sm` names a decision: this is the small (`sm`) amount of space to use, where `dimension` means a size and `space` means spacing.
 
@@ -112,9 +112,10 @@ Try it with one value from your own system. Follow the references until you reac
 
 <details>
 
-<summary>To follow a value to where it starts: what is in the chain? (5)</summary>
+<summary>To follow a value to where it starts: what is in the chain? (6)</summary>
 
 * [Design Tokens Community Group](design-tokens-community-group.md): writes the shared format for token files. In that format a reference can point to another alias, and the references must not go in a circle
+* [Font size](../typography/font-size.md): the number that sets how large text is. When the value at the end of the chain is in `rem`, it grows with the text size that a reader has set
 * [Spacing](spacing.md): the empty space between things and inside them. A small space can be a chain of three tokens that all come to `0.5rem`
 * [Token group](token-group.md): holds related tokens together, like a folder. A reference has to include the names of the groups, as in `{spacing.dynamic.2}`
 * [Token name](token-name.md): how people and code ask for a token. An alias token gives a value a second name, which can say what it is for, such as `link-colour` for `blue-500`

@@ -171,7 +171,7 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 
 <details>
 
-<summary>Backlinks: 79 pages that link to Typeface</summary>
+<summary>Backlinks: 80 pages that link to Typeface</summary>
 
 **Font terms (12):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font](font.md) · [Font coverage](font-coverage.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [Variable font](variable-font.md)
 
@@ -184,6 +184,8 @@ Italic can be missing too. Many scripts have no tradition of it, and fonts for C
 **Design tokens (5):** [Brand](../../design-terms/design-tokens/brand.md) · [Composite token](../../design-terms/design-tokens/composite-token.md) · [Design token](../../design-terms/design-token.md) · [Theme dimension](../../design-terms/design-tokens/theme-dimension.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
 **Design systems (6):** [Figma variable](../../design-terms/figma-variable.md) · [Platform](../../design-terms/design-systems/platform.md) · [Style](../../design-terms/design-systems/style.md) · [Text style](../../design-terms/design-systems/text-style.md) · [Theme](../../design-terms/theme.md) · [Variable collection](../../design-terms/design-systems/variable-collection.md)
+
+**Systems thinking (1):** [System](../../design-terms/systems-thinking/system.md)
 
 **Programming Terms (2):** [CSS](../css.md) · [Script (programming)](../script-programming.md)
 

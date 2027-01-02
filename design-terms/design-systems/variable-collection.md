@@ -23,7 +23,7 @@ child_of: figma-variable
 contrasts_with:
   - token-group
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,7 +43,7 @@ Every [Figma variable](../figma-variable.md), a named and reusable value in Figm
 
 ### Why it matters in design systems
 
-A [Figma variable](../figma-variable.md) is a value saved under a name in Figma, a design tool, such as a colour or an amount of space. Open a file with every colour, space and font size in one long list, and it is hard to know where to look. Variable collections split that list into parts that make sense on their own.
+A [Figma variable](../figma-variable.md) is a value saved under a name in Figma, a design tool, such as a colour or an amount of space. Open a file with every colour, space and [font size](../typography/font-size.md) in one long list, and it is hard to know where to look. Variable collections split that list into parts that make sense on their own.
 
 They also decide what switches together. A collection can have [modes](mode.md), which are sets of values you can switch between, such as light and dark. A mode belongs to one collection, so everything in the collection changes when you change the mode.
 
@@ -96,9 +96,10 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To split your variables: what belongs together? (5)</summary>
+<summary>To split your variables: what belongs together? (6)</summary>
 
 * [Component](../component.md): a reusable piece of an interface. The values made for components can have a collection of their own
+* [Font size](../typography/font-size.md): the number that sets how large text is. If it changes with the screen and the colours do not, keep the two in separate collections
 * [Option token](../design-tokens/option-token.md): a value you can choose from, such as one grey. All of them can go in one collection that has one mode and never switches
 * [Style](style.md): a set of settings saved in Figma. A collection holds variables, and it cannot hold a style
 * [Token group](../design-tokens/token-group.md): holds related tokens together, like a folder. In Figma, a group is a smaller folder inside a collection, and it has no modes of its own
