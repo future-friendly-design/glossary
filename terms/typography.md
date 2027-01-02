@@ -51,7 +51,7 @@ If we zoom out to look at a [design system](../design-terms/design-system.md), t
 
 Open almost any screen of a product and a lot of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them.
 
-In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text [style](../design-terms/design-systems/style.md) is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
+In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text style is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again.
 
 Those decisions are used on every screen, so they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design.
 

@@ -10,7 +10,7 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If a text field cuts an emoji, or the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four, open [Grapheme cluster](grapheme-cluster.md). If a search misses a name because of its accent, open [Normalization](normalization.md). If it misses words in Thai or Japanese, open [Segmentation](segmentation.md). If a form refuses the digits that somebody types, such as ０１２ or ٠١٢, open [Full-width](full-width.md). If a name shows odd characters, open [Character encoding](character-encoding.md). If that happens in a spreadsheet, or if a database refuses a name that the form accepted, open [UTF-8](utf-8.md).
 
-If an emoji breaks in a preview, or in a heading that appears piece by piece, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a script that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
+If an emoji breaks in a preview, or in a heading that appears piece by piece, open [Surrogate pair](surrogate-pair.md). If a specification says "255", and not 255 of what, open [Code unit](code-unit.md). If a developer counts text with `length`, open [UTF-16](utf-16.md). If your product supports a [script](../../language-terms/writing-systems-and-scripts/script.md) that is new in Unicode, open [Unicode Standard](unicode-standard.md). To choose a font for a language or a place, open [Font coverage](../fonts/font-coverage.md).
 
 If this is new to you, start with [Character](character.md).
 
@@ -27,7 +27,7 @@ Here is one letter, é, counted at each layer.
 | [Glyph](../fonts/glyph.md)                  | the shape a font holds                      | one glyph, or two placed together    |
 | [Character encoding](character-encoding.md) | the rule for storing it as bytes            | in [UTF-8](utf-8.md), two bytes, or three        |
 
-The gap between the rows widens in [scripts](../../language-terms/writing-systems-and-scripts/script.md) that often combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader will disagree.
+The gap between the rows widens in scripts that often combine symbols and marks. In [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), नमस्ते is six characters that a reader sees as three written units, so a "six character" limit and a reader will disagree.
 
 ***
 
