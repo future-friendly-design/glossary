@@ -64,7 +64,7 @@ Figma and [CSS](../../programming-terms/css.md), the code that styles web pages,
 
 If we zoom out to look at a [design system](../design-system.md), font size is part of typography, and is related to your [text styles](../design-systems/text-style.md), to the [components](../component.md) that hold text, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because it helps decide whether people can read the text, and how much room the text takes. One font size may not suit every language, so it may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which font sizes the product has, which kind of text gets each one, and which languages need another. Then people can read a long page and a small label.
 
-Say your team saves `0.875rem` (14px) as a token. The text style for labels uses it, and every button uses the text style. Then your product adds [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), and somebody who reads it cannot count the dots that tell some letters apart. In your typeface, they can at `1rem` (16px), so the token gets that value in the language theme. In the code, every Arabic label follows, and the button has to be able to grow. In Figma, a [variable](../figma-variable.md) can switch the size, but not a [line height](line-height.md) in percent. Arabic needs a taller one, so make a second text style.
+Say your team saves `0.875rem` (14px) as a token. The text style for labels uses it, and every button uses the text style. Then your product adds [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), and somebody who reads it cannot count the dots that tell some letters apart. In your typeface, they can at `1rem` (16px), so the token gets that value in the language theme. In the code, every Arabic label follows, and the button has to be able to grow. In Figma, a [variable](../figma-variable.md) can switch the size, but not a [line height](line-height.md) in percent. Arabic needs a taller one, such as `169%`, so make a second text style.
 
 On a phone, a large heading may need a smaller size, as on [Breakpoint](../design-tokens/breakpoint.md#future-friendly-approach-to-breakpoints).
 
@@ -72,17 +72,17 @@ On a phone, a large heading may need a smaller size, as on [Breakpoint](../desig
 
 | Do | Don't |
 | --- | --- |
-| Start paragraphs at `1rem` (16px). The design systems of the U.S. and South Korean governments give that as the least for most text.<sup>8</sup> <sup>9</sup> If it looks smaller than in your old typeface, go up 1px at a time until they look alike. | Expect one number to look the same in every [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. [x-height](x-height.md#do-and-dont) says how to compare two scripts. |
+| Start paragraphs at `1rem` (16px). The design systems of the U.S. and South Korean governments give that as the least for most text.<sup>8</sup> <sup>9</sup> If it looks smaller than in your old typeface, go up 1px at a time until they look alike, and use the nearest size on your [scale](../design-tokens/scale.md). | Expect one number to look the same in every [script](../../language-terms/writing-systems-and-scripts/script.md), a set of symbols used to write one or more languages. [x-height](x-height.md#do-and-dont) says how to compare two scripts. |
 | Start headings at `1.25rem`, `1.5rem`, `1.75rem` and `2rem` (20, 24, 28 and 32px), as Atlassian does.<sup>10</sup> On a page with all of them, people have to see which heading belongs under which. | Use two sizes that people cannot tell apart. |
 | Start your smallest labels at `0.75rem` (12px), the smallest size of Atlassian and Carbon.<sup>10</sup> <sup>11</sup> Then test each language, as on [Legibility](legibility.md#what-to-check-in-each-script), with somebody who reads it. In Arabic, use your next larger size until they can count the dots. | Look for a smallest size in WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content. It has none.<sup>12</sup> |
-| In CSS, write `rem`: divide the pixels in Figma by 16. | Write pixels in CSS, for the text or for the whole page (`html`). The text then stays small when a reader sets a larger text size.<sup>6</sup> |
+| In CSS, write `rem`: divide the pixels in Figma by 16, or by 10 if the code sets `html` to `62.5%`. | Write pixels in CSS, for the text or for the whole page (`html`). The text then stays small when a reader sets a larger text size.<sup>6</sup> |
 
 #### Test a finished page with larger text
 
 1. **Open your product in Chrome,** on a computer, and take a screenshot of a page in each language.
-2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>13</sup> <sup>14</sup> All text has to be larger than in the screenshot. If some is not, ask a developer for `rem`.
-3. **Set it back to "Medium", and zoom in** with Ctrl and + (⌘ and + on a Mac) until all text is twice as large. WCAG 2.2 requires that this works (1.4.4, Level AA).<sup>15</sup> Text in pixels can pass, so do step 2 too.
-4. **It fails if text is cut off, covered or gone.** Ask for `min-height` in place of `height`, and test again.
+2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>13</sup> <sup>14</sup> All text has to be larger than in the screenshot, with its lines further apart. If not, ask a developer for `rem`, and for a line height with no unit. Nothing may be cut off or covered, unless the reader has another way to see it, such as a menu behind a button.
+3. **Set it back to "Medium", and zoom in** with Ctrl and + (⌘ and + on a Mac) until all text is twice as large. Again, nothing may be cut off or covered. WCAG 2.2 requires this (1.4.4, Level AA).<sup>15</sup> Text in pixels can pass, so do step 2 too.
+4. **If something is cut off,** ask for `min-height` and `min-width` in place of `height` and `width`, and test again.
 
 ***
 

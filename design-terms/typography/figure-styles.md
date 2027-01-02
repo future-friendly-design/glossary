@@ -54,7 +54,7 @@ tags:
 
 In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
-"Figure" is the word typographers use for a [digit](../../language-terms/writing-systems-and-scripts/digit.md).<sup>2</sup> Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. The table describes the number 1867 in each style:
+"Figure" is the word typographers use for a [digit](../../language-terms/writing-systems-and-scripts/digit.md).<sup>2</sup> Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. The table explains these four styles, with the number 1867:
 
 | Style | What it is | In the number 1867 | Good for |
 | --- | --- | --- | --- |
@@ -112,7 +112,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 3. Under "Tester", select the text, and type 1,111.11 in its place. Press Enter, and type 8,000.00 on the next line. The first price is much shorter.
 4. Select the button beside `tnum`. Both prices are now equally long. Then select the one beside `lnum` too, and the digits are also equally tall.
 
-Then ask a developer for the font file that your website loads, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the ones beside `tnum` and `lnum` once, if they are there. If you see boxes in place of digits, the font does not have them, so test the font that your product uses for that language. The figures are tabular when all ten | stand under each other. If they do not, select `lnum` again, so that it says "Off". If they do now, and the digits are equally tall, ask for tabular figures alone in the CSS. If not, use another font for that column. Last, look at the finished page, in each set of digits: 1,111.11 and 8,000.00 have to be equally long.
+Then ask a developer for the font file that your website loads, and test it with the rows of seven digits from "A column of prices" above. Type them in each set of digits that your product shows, such as 0 to 9 or ० to ९, with a | at the end of each row. Select the button beside `kern` twice, so that it says "Off", and the ones beside `tnum` and `lnum` once, if they are there. If you see boxes in place of digits, the font does not have them, so test the font that your product uses for that language. The figures are tabular when all ten | stand under each other. If they do not, select `lnum` again, so that it says "Off". If they do now, and the digits are equally tall, ask for tabular figures alone in the CSS. If not, use another font for that column. Last, look at the finished page, in each set of digits: 1,111.11, 7,777.77 and 8,000.00 have to be equally long.
 
 ***
 

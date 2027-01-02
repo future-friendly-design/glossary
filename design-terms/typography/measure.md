@@ -45,7 +45,7 @@ Here is a sentence of 78 characters, counting spaces.
 
 > Large text that's as dependable as your morning coffee, balanced and readable.
 
-Change the width of a paragraph of body text until this sentence just fits on one line. The paragraph then has room for about 78 characters of average width. That is not the average of its lines: in our test, they held about 75, and up to 86 where the letters were narrow.<sup>6</sup> A sentence of a known length works as a ruler. Set it in the [font](../../programming-terms/fonts/font.md) and the size you use, because another font makes the same sentence wider or narrower.
+Change the width of a paragraph of body text until this sentence just fits on one line. The paragraph then has room for about 78 characters of average width. That is not the average of its lines: in our test, they held about 75, and up to 86 where the letters were narrow.<sup>6</sup> [Line length](line-length.md#future-friendly-approach-to-line-length) gets about 80 from it, because there it is set in the boldest weight, and the width is rounded up. A sentence of a known length works as a ruler. Set it in the [font](../../programming-terms/fonts/font.md) and the size you use, because another font makes the same sentence wider or narrower.
 
 ***
 
