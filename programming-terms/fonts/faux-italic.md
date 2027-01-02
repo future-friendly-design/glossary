@@ -13,7 +13,7 @@ level: intermediate
 depth: deep
 summary: >-
   Faux italic is an imitation of italic text that software makes by slanting the
-  shapes of a regular font, because it has no italic font to use.
+  shapes of an upright font, because it has no italic font to use.
 related:
   - faux-bold
   - typeface
@@ -21,7 +21,7 @@ related:
   - font
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ tags:
 
 ## Definition
 
-Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.<sup>1</sup> <sup>2</sup>
+Faux italic is an imitation of italic text that software makes by slanting the shapes of an upright font, because it has no italic font to use.<sup>1</sup> <sup>2</sup>
 
 For example, here are an English word, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), and the Russian word тигр ("tiger"), in [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md):
 
@@ -65,15 +65,15 @@ Say your product sells books, and it shows each title in italic. In English, ita
 
 | Language | A title | Emphasis |
 | --- | --- | --- |
-| Arabic | Song titles stand in quotation marks, in one guide for subtitles.<sup>12</sup> For book titles, the sources on this page give no rule. Sources differ on slanted letters: some print uses them, in some cases leaning to the left,<sup>13</sup> and the same guide says not to use italic at all<sup>14</sup> | Sometimes the writer makes the connecting lines in a word longer<sup>15</sup> |
-| Chinese | Between 《 and 》, the rule in mainland China.<sup>16</sup> A wavy line under the title is another way<sup>17</sup> | Dots under the characters,<sup>18</sup> or thicker strokes<sup>19</sup> |
-| Hindi | In quotation marks, in one guide for subtitles<sup>20</sup> | Quotation marks, in Microsoft's guide for Hindi.<sup>21</sup> Italic is not a tradition,<sup>22</sup> and people disagree on bold |
-| Japanese | Between 『 and 』<sup>23</sup> | Often another typeface, or brackets. Dots beside the characters are traditional, and less common.<sup>24</sup> Sometimes the word is written in [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), one of the scripts of Japanese<sup>25</sup> |
-| Thai | Song titles stand in quotation marks, in one guide for subtitles.<sup>26</sup> For book titles, the sources on this page give no rule. In newspapers and magazines, names of things are often bold<sup>27</sup> | In newspapers and magazines, bold. Italic is used there for other things, such as captions and quoted speech.<sup>28</sup> The guide for subtitles says not to use it<sup>29</sup> |
+| [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) | Song titles stand in quotation marks, in one guide for subtitles.<sup>12</sup> For book titles, the sources on this page give no rule. Sources differ on slanted letters: some print uses them, in some cases leaning to the left,<sup>13</sup> and the same guide says not to use italic at all<sup>14</sup> | Sometimes the writer makes the connecting lines in a word longer<sup>15</sup> |
+| [Chinese](../../language-terms/writing-systems-and-scripts/cjk.md) | Between 《 and 》, the rule in mainland China.<sup>16</sup> A wavy line under the title is another way<sup>17</sup> | Dots under the characters,<sup>18</sup> or thicker strokes<sup>19</sup> |
+| [Hindi](../../language-terms/writing-systems-and-scripts/devanagari.md) | In quotation marks, in one guide for subtitles<sup>20</sup> | Quotation marks, in Microsoft's guide for Hindi.<sup>21</sup> Italic is not a tradition,<sup>22</sup> and people disagree on bold |
+| [Japanese](../../language-terms/writing-systems-and-scripts/cjk.md) | Between 『 and 』<sup>23</sup> | Often another typeface, or brackets. Dots beside the characters are traditional, and less common.<sup>24</sup> Sometimes the word is written in [katakana](../../language-terms/writing-systems-and-scripts/katakana.md), one of the scripts of Japanese<sup>25</sup> |
+| [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) | Song titles stand in quotation marks, in one guide for subtitles.<sup>26</sup> For book titles, the sources on this page give no rule. In newspapers and magazines, names of things are often bold<sup>27</sup> | In newspapers and magazines, bold. Italic is used there for other things, such as captions and quoted speech.<sup>28</sup> The guide for subtitles says not to use it<sup>29</sup> |
 
 The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A shop may do it in another way. So show the table to somebody who reads the language, such as your translator, before you use it.
 
-**Is your language not here,** such as Bengali? The designer asks a reader two questions, with a page of the product on the screen: how do you write the title of a book, and how do you make one word stand out? Then the designer writes both answers in the specification, and the developer adds a rule for that language, as under "[In practice](#in-practice)".
+**Is your language not here,** such as [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md)? The designer asks a reader two questions, with a page of the product on the screen: how do you write the title of a book, and how do you make one word stand out? Then the designer writes both answers in the specification, and the developer adds a rule for that language, as under "[In practice](#in-practice)".
 
 ### Common mistake
 
@@ -82,10 +82,10 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 ### In practice
 
 * **Mark the meaning, and not the look.** In the code, a developer marks a title as a title (`<cite>`) and emphasis as emphasis (`<em>`). In the design, the designer names a [text style](../../design-terms/design-systems/text-style.md) for its job, such as `title`, and not `italic`. Then each language can show the two in its own way.<sup>30</sup>
-* **Let the translator type the brackets or quotation marks.** They are part of the text, like a comma. A [design token](../../design-terms/design-token.md), a named design decision, cannot hold them. For गोदान, the title of a Hindi novel, the translator types “गोदान”.<sup>31</sup>
+* **Let the translator type the brackets or [quotation marks](../../language-terms/writing-systems-and-scripts/punctuation-mark.md).** They are part of the text, like a comma. A [design token](../../design-terms/design-token.md), a named design decision, cannot hold them. For गोदान, the title of a Hindi novel, the translator types “गोदान”.<sup>31</sup>
 * **Then write a rule for each language.** The developer takes the italic away and puts in what the reader chose. This is in the [CSS](../css.md), the code that styles web pages:<sup>32</sup>
   * Titles stand upright: `cite:lang(ja), cite:lang(hi) { font-style: normal; }`.
-  * Emphasis with dots in Japanese: `em:lang(ja) { font-style: normal; text-emphasis: dot; }`.
+  * Emphasis in Japanese, if the reader chose dots: `em:lang(ja) { font-style: normal; text-emphasis: dot; }`.
   * Emphasis in Hindi, with quotation marks that the translator types: `em:lang(hi) { font-style: normal; }`. Titles and emphasis then have the same marks. If the reader wants to tell them apart, use bold for emphasis: the developer adds `font-weight: 700;` to this rule, and loads a real bold. It does not show in text that is already bold.
 
   The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`. They also reach longer tags, such as `hi-Latn`, Hindi in Latin letters. Ask the reader about such text too.
@@ -133,12 +133,14 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 
 <details>
 
-<summary>To replace italic: what can show a title or emphasis? (4)</summary>
+<summary>To replace italic: what can show a title or emphasis? (6)</summary>
 
+* [Bengali-Assamese script](../../language-terms/writing-systems-and-scripts/bengali-assamese.md): used for Bengali and Assamese. This page found no rule for titles there, so ask a reader the two questions
 * [Design system](../../design-terms/design-system.md): where you switch faux italic off, decide on another way to show emphasis, or the emphasis is lost
 * [Emphasis](../../design-terms/design-tokens/emphasis.md): what makes one part stand out. Mark the meaning in the text, and not only the slant, so each language can show it in its own way
 * [Font weight](font-weight.md): how thick the strokes are. Bold can take the place of italic, when the font for that language has a real bold
 * [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md): one of the scripts of Japanese. A word written in it can stand out, as italic does in English. That is the choice of the writer, and no style can do it
+* [Punctuation mark](../../language-terms/writing-systems-and-scripts/punctuation-mark.md): a symbol such as a comma or a question mark. Quotation marks differ by language, so the translator types them, and no style can
 
 </details>
 
@@ -198,7 +200,7 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 21. "Quotation marks are used when you want to emphasize something." - Hindi Style Guide, Microsoft (PDF), read in December 2026 [https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf](https://download.microsoft.com/download/2/b/5/2b543b85-0ed4-49a7-8b3a-98ffa7addcfb/hin-ind-StyleGuide.pdf)
 22. "Italicisation and bolding are not traditionally used for highlighting text in Devanagari." - Hindi orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
 23. "the Japanese person may find that the content communicates better if they use wakiten (boten marks) for emphasis, corner brackets for 『document names』" - Using b and i elements, W3C Internationalization [https://www.w3.org/International/questions/qa-b-and-i-tags](https://www.w3.org/International/questions/qa-b-and-i-tags)
-24. "Selecting a different typeface and enclosing text within brackets are generally used and popular emphasis methods. Attaching emphasis dots is not very common but one of the long-established and traditional methods" - Requirements for Japanese Text Layout (JLREQ), W3C Working Group Note, 3.3.9 Composition of Emphasis Dots [https://www.w3.org/TR/jlreq/#composition\_of\_emphasis\_dots](https://www.w3.org/TR/jlreq/#composition_of_emphasis_dots)
+24. "Selecting a different typeface and enclosing text within brackets are generally used and popular emphasis methods. Attaching emphasis dots is not very common but one of the long-established and traditional methods typically used in kanbun composition (classic Chinese text)". The article in the source before this one counts the dots among the usual ways - Requirements for Japanese Text Layout (JLREQ), W3C Working Group Note, 3.3.9 Composition of Emphasis Dots [https://www.w3.org/TR/jlreq/#composition\_of\_emphasis\_dots](https://www.w3.org/TR/jlreq/#composition_of_emphasis_dots)
 25. "Japanese sometimes uses katakana characters to create visual emphasis." - Japanese orthography notes, Richard Ishida (r12a) [https://r12a.github.io/scripts/jpan/ja.html](https://r12a.github.io/scripts/jpan/ja.html)
 26. "Song titles should be placed in quotation marks." - Thai Timed Text Style Guide, Netflix [https://backlothelp.netflix.com/hc/en-us/articles/220448308](https://backlothelp.netflix.com/hc/en-us/articles/220448308)
 27. "It’s common to see bold (or sometimes bold italic) used this way for inline emphasis and names of things" - Thai italics part 1: Usage, Ben Mitchell, Fontpad [https://www.fontpad.co.uk/thai-italics-1/](https://www.fontpad.co.uk/thai-italics-1/)

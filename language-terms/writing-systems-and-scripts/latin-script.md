@@ -146,7 +146,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. One that works for English may not have the letters and marks Vietnamese needs
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A label such as "supports Latin" is not enough, so check each language, and the names that people type
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has none for é, software may borrow it from another font, and one letter looks different from the rest
-* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Latin, but a script such as Devanagari has a Noto font of its own
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. One of them, Noto Sans, covers Latin, but a script such as Arabic has Noto fonts of its own
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. An OpenType font can hold instructions for Latin text, such as kerning and where to place marks
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. In Latin text, standard ligatures are normally on to begin with, and small caps are off until you choose them
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Thai or Arabic text

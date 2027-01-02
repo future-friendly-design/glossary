@@ -20,7 +20,7 @@ related:
   - ideographic
 child_of: script
 status: voice-passed
-updated: 2026-06-18T00:00:00.000Z
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -85,9 +85,10 @@ For type and product work the defining consequence is scale. A logographic scrip
 
 <details>
 
-<summary>To choose a font: does it have everything the script needs? (3)</summary>
+<summary>To choose a font: does it have everything the script needs? (4)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For a logographic script it can be very large, so plan how it loads
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. "Supports Chinese" does not say how many of the thousands it has, so check the text and the names that your product shows
 * [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font by leaving shapes out. This matters for a logographic script with thousands of them, but a name with a character you left out will not show in your font
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. When a font has no glyph for a Han character, the reader sees an empty box or a shape from another font
 

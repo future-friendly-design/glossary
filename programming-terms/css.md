@@ -184,7 +184,7 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>Backlinks: 58 pages that link to CSS</summary>
+<summary>Backlinks: 59 pages that link to CSS</summary>
 
 **Programming Terms (1):** [Script (programming)](script-programming.md)
 
@@ -196,7 +196,7 @@ These are easy to mix up when a designer and a developer talk.
 
 **Design systems (6):** [Figma variable](../design-terms/figma-variable.md) · [Interaction state](../design-terms/design-systems/interaction-state.md) · [Mode](../design-terms/design-systems/mode.md) · [Scoping](../design-terms/design-systems/scoping.md) · [Selection state](../design-terms/design-systems/selection-state.md) · [Style](../design-terms/design-systems/style.md)
 
-**Font terms (13):** [Ascent and descent](fonts/ascent-and-descent.md) · [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font](fonts/font.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Ligature](fonts/ligature.md) · [Noto fonts](fonts/noto-fonts.md) · [OpenType features](fonts/opentype-features.md) · [SIL fonts](fonts/sil.md) · [Typeface](fonts/typeface.md) · [Variable font](fonts/variable-font.md)
+**Font terms (14):** [Ascent and descent](fonts/ascent-and-descent.md) · [Fallback font](fonts/fallback-font.md) · [Faux bold](fonts/faux-bold.md) · [Faux italic](fonts/faux-italic.md) · [Font](fonts/font.md) · [Font subsetting](fonts/font-subsetting.md) · [Font weight](fonts/font-weight.md) · [Glyph](fonts/glyph.md) · [Ligature](fonts/ligature.md) · [Noto fonts](fonts/noto-fonts.md) · [OpenType features](fonts/opentype-features.md) · [SIL fonts](fonts/sil.md) · [Typeface](fonts/typeface.md) · [Variable font](fonts/variable-font.md)
 
 **Internationalization & localization terms (5):** [Case mapping](internationalization-and-localization/case-mapping.md) · [Internationalization (i18n)](internationalization-and-localization/internationalization.md) · [Language tag](internationalization-and-localization/language-tag.md) · [Text expansion](internationalization-and-localization/text-expansion.md) · [Truncation](internationalization-and-localization/truncation.md)
 

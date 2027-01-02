@@ -69,7 +69,7 @@ Say your product opens in Hong Kong. A designer looks for a font, and tests the 
 | Noto Sans TC, for Traditional Chinese | Yes | Yes |
 | Noto Sans SC, for Simplified Chinese | Yes | No |
 
-The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢: in Chrome under Elements, Computed, Rendered Fonts, and in Firefox in the Fonts tab.<sup>7</sup> The font has to be the one that the designer chose, and Chrome has to say "Network resource" beside it. "Local file" means that the font came from this computer, and other people may not have it. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each weight that the product uses. If your product shows Simplified Chinese in another font, that is a signal: the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) that changes with the active language.
+The screen can hide the "No". On the designer's Mac, 𨋢 looked right with all three fonts, because the browser took it from another font when Noto Sans SC did not have it. So a developer opens the browser's developer tools, and looks up which font was used for 𨋢: in Chrome under Elements, Computed, Rendered Fonts, and in Firefox in the Fonts tab.<sup>7</sup> The font has to be the one that the designer chose, and Chrome has to say "Network resource" beside it. "Local file" means that the font came from this computer, and other people may not have it. The page on [font coverage](../fonts/font-coverage.md) has other ways. The team chooses Noto Sans HK, and the developer checks 𨋢 once more on the finished page, in each [weight](../fonts/font-weight.md) that the product uses. If your product shows Simplified Chinese in another font, that is a signal: the font may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the part of your [design tokens](../../design-terms/design-token.md) that changes with the active language.
 
 Then the developer tests the database, the place where the product keeps its saved data: save 𨋢 in a comment, and open the comment again. This shows whether there is room for characters outside the first plane. If 𨋢 is not the same, and the database is MySQL, it may have an old setting. Ask for `utf8mb4`, as the page on [UTF-8](utf-8.md) explains.
 
@@ -106,10 +106,11 @@ An emoji such as 👍 shows the same mistake in a database. It says nothing abou
 
 <details>
 
-<summary>To find out why only some text breaks: how is it stored? (6)</summary>
+<summary>To find out why only some text breaks: how is it stored? (7)</summary>
 
 * [Character](character.md): the basic unit of text that software stores. Most of the ones people use every day are in the first plane, so a problem with the others can stay hidden until somebody types an emoji
 * [Code point](code-point.md): the number Unicode gives a character. When it has five or six digits after `U+`, the character is outside the first plane
+* [Font weight](../fonts/font-weight.md): how thick the strokes are. A bold file can lack a character that the regular one has, so look at 𨋢 in both
 * [Language](../../language-terms/linguistics/language.md): a system of words and grammar that a community uses. Fulani can be written in Adlam, a script outside the first plane, so a problem that English never shows can reach every word
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. Many historic ones and some in use today are outside the first plane, so look up yours before you test
 * [Surrogate pair](surrogate-pair.md): the two code units that UTF-16 uses for a character outside the first plane. Code that cuts text can split them, and then the character is broken

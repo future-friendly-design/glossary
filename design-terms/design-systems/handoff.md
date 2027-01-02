@@ -25,7 +25,7 @@ related:
   - design-system
 child_of: design-system
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -69,7 +69,7 @@ The GOV.UK guidance adds a warning: do not just copy the code of a prototype int
 
 ### Common mistake
 
-Saving the conversation for the end. A new typeface is chosen. The page is designed and approved, and every zero on it has a slash through it. Then the developer opens the font files and finds that this font does not have that zero. A design tool can show many things that the code cannot do, or not without a lot of extra work. Figma's own handbook says that it is never too early to bring a developer in.<sup>7</sup> If you are not sure, ask, and ask early.
+Saving the conversation for the end. A new [typeface](../../programming-terms/fonts/typeface.md) is chosen. The page is designed and approved, and every zero on it has a slash through it. Then the developer opens the [font files](../../programming-terms/fonts/font.md) and finds that this font does not have that zero. A design tool can show many things that the code cannot do, or not without a lot of extra work. Figma's own handbook says that it is never too early to bring a developer in.<sup>7</sup> If you are not sure, ask, and ask early.
 
 ### Future friendly approach to handoff
 
@@ -116,13 +116,15 @@ To make the next handoff easier, try this. If another way suits your team, use i
 
 <details>
 
-<summary>To show what a still picture cannot: what will the developer have to ask? (5)</summary>
+<summary>To show what a still picture cannot: what will the developer have to ask? (7)</summary>
 
 * [Accessibility](accessibility.md): whether people with disabilities can use what you make. Notes can say what a screen reader should read aloud, because the picture does not
 * [Architecture decision record](../architecture-decision-record.md): keeps the reason for a decision, so "why is it not blue?" has an answer after the meeting is forgotten
 * [Documentation](documentation.md): shows people how to use a part. It can say what happens when the text is long or when something fails
+* [Font](../../programming-terms/fonts/font.md): the file that carries a typeface into software. It can lack a shape that the design shows, such as a zero with a slash, so open it before the design is approved
 * [Interaction state](interaction-state.md): how a component looks while somebody uses it. If the loading button is not drawn, the question can come two weeks later
 * [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `ar` for Arabic. A developer may not recognize the language of a text, so write its tag beside it, and "right to left" if it runs that way
+* [Typeface](../../programming-terms/fonts/typeface.md): the design. What the developer gets is its font files, which can hold less than the design tool shows
 
 </details>
 

@@ -76,7 +76,7 @@ Say your product adds Arabic, and the website looks right. Then somebody makes a
 Your team can find this before the video goes out:
 
 1. **List the tools.** The designer writes down every tool that turns your text into shapes: the design tool, the website, the app, and the tools that make videos, PDF files, images and slides. Count the picture that appears beside a shared link too. Ask the developer and the people who make videos and documents, because each of them knows other tools. Look for somebody who reads each language now, because that can take time.
-2. **Put test words through each tool.** The person who uses the tool does this. The page on shaping engines has the words, and says what you should see. For a script that runs from right to left, it also sends you to three lines that test the direction. Look at the finished file, and not only at the window where you type. These words test the tool, in the Noto fonts. Then test your own font too, in each tool that uses it, also for videos and images. The pages about GSUB and GPOS have words for this, and the page on shaping engines has two for Thai.
+2. **Put test words through each tool.** The person who uses the tool does this. The page on shaping engines has the words, and says what you should see. For a script that runs from right to left, it also sends you to three lines that test the direction. Look at the finished file, and not only at the window where you type. These words test the tool, in the [Noto fonts](../fonts/noto-fonts.md). Then test your own font too, in each tool that uses it, also for videos and images. The pages about GSUB and GPOS have words for this, and the page on shaping engines has two for Thai.
 3. **Ask somebody who reads the language,** such as your translator: is each word written the way you expect? Also show them a text of three lines in the finished video, image or page, with your own font, style and effects. Take a paragraph from your own product in that language, and let the tool end the lines by itself. If it cannot, the reader says where each line ends. Is every word whole, also at the end of a line? Are the lines in the right order, and does no line touch another? Thai has no spaces between words, so a tool can cut a word in two there. The page on [segmentation](../text-in-software/segmentation.md) says what a developer can do about it on a website.
 4. **Write the answers beside each script,** in the guidelines of the design system. For example: "Arabic: the design tool, the website and the app. Not for subtitles." For each "not", the person who uses the tool reports the wrong word to its makers.
 5. **Test again after a big update of a tool.** The same person does this, because a new version can shape text in another way.
@@ -114,7 +114,7 @@ Your team can find this before the video goes out:
 
 * [Fallback font](../fonts/fallback-font.md): another font that software uses for part of the text. When the font changes halfway through a word, the two parts are shaped separately, so symbols that should connect may stand apart
 * [Font](../fonts/font.md): the file that holds the shapes and some of the instructions for shaping. When a font lacks the instructions for Arabic, its letters can stand apart
-* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. Its page has a table that helps you tell a font that lacks shapes from a font that lacks instructions
+* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. Its page shows how to find out whether a shape is missing. When every shape is there and the word is still wrong, the font may lack instructions
 * [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. The cut can remove instructions for shaping, and every character still appears
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Browsers use it to choose glyphs, so without it a character can appear in the form of another language
 * [Shaping engine](shaping-engine.md): the software that does the shaping. Its page has words to test a tool with, and questions for the seller
@@ -124,12 +124,13 @@ Your team can find this before the video goes out:
 
 <details>
 
-<summary>To test a word: what should correct shaping look like? (6)</summary>
+<summary>To test a word: what should correct shaping look like? (7)</summary>
 
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge, as in Devanagari. Which ones merge depends on the font and the language, so ask somebody who reads the language
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and change shape with their place in the word, as in Arabic. Some never connect to the next letter, so a gap can be correct
 * [Ligature](../fonts/ligature.md): one shape that stands for two or more characters. Arabic needs one for lam and alef, and the "fi" in English is optional
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Check that each mark is with the symbol it belongs to, and does not overlap another mark
+* [Noto fonts](../fonts/noto-fonts.md): a free collection of fonts for many scripts. Use them to test the tool first, so that your own font cannot be the cause
 * [Reordering](reordering.md): showing symbols in a different order from the stored one. A vowel mark that is typed second and appears first can be correct, so do not retype it
 * [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md): a script that builds stacks of consonants. When the consonants of one stack stand in a row, the stack was not built
 
@@ -192,7 +193,7 @@ Your team can find this before the video goes out:
 
 <details>
 
-<summary>Backlinks: 55 pages that link to Text shaping</summary>
+<summary>Backlinks: 56 pages that link to Text shaping</summary>
 
 **Text shaping & layout terms (3):** [Complex text layout](complex-text-layout.md) · [Reordering](reordering.md) · [Shaping engine](shaping-engine.md)
 
@@ -204,7 +205,7 @@ Your team can find this before the video goes out:
 
 **Programming Terms (1):** [CSS](../css.md)
 
-**Font terms (9):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md) · [Tofu](../fonts/tofu.md)
+**Font terms (10):** [Fallback font](../fonts/fallback-font.md) · [Font](../fonts/font.md) · [Font coverage](../fonts/font-coverage.md) · [Font weight](../fonts/font-weight.md) · [Glyph](../fonts/glyph.md) · [GPOS](../fonts/gpos.md) · [GSUB](../fonts/gsub.md) · [Ligature](../fonts/ligature.md) · [OpenType](../fonts/opentype.md) · [Tofu](../fonts/tofu.md)
 
 **Text encoding & character terms (1):** [Unicode](../text-in-software/unicode.md)
 

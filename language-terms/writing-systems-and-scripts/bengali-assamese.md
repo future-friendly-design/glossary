@@ -189,7 +189,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Bengali-Assamese script</summary>
+<summary>Backlinks: 15 pages that link to Bengali-Assamese script</summary>
 
 **Writing systems & script terms (8):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Hanging baseline](hanging-baseline.md) · [Ol Chiki script](ol-chiki.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md)
 
@@ -197,7 +197,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (3):** [Kerning](../../design-terms/typography/kerning.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
-**Font terms (1):** [Noto fonts](../../programming-terms/fonts/noto-fonts.md)
+**Font terms (3):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 </details>
 

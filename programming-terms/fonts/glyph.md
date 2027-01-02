@@ -30,7 +30,7 @@ tags:
 
 A glyph is a visual shape that a font holds for one or more characters.<sup>1</sup>
 
-A [font](font.md) is the file that software takes these shapes from,<sup>2</sup> and a [character](../text-in-software/character.md) is one unit of text, such as a letter or a digit. For example, here is the letter "a" in regular and in bold: a and **a**. It is one character, shown with two glyphs. The bold glyph usually comes from another font. In another [typeface](typeface.md), the same letter has another shape again.
+A [font](font.md) is the file that software takes these shapes from,<sup>2</sup> and a [character](../text-in-software/character.md) is one unit of text, such as a letter or a [digit](../../language-terms/writing-systems-and-scripts/digit.md). For example, here is the letter "a" in regular and in bold: a and **a**. It is one character, shown with two glyphs. The bold glyph usually comes from another font. In another [typeface](typeface.md), the same letter has another shape again.
 
 A character is what software stores when people write a text. A glyph is what they see. So when a team changes the font, the glyphs change and the stored text stays the same. When software finds no font with a glyph for a character, it usually shows an empty box, called [tofu](tofu.md). The text itself can be right, so look at the fonts before you type the word again.
 
@@ -49,9 +49,9 @@ Say your product is in Japanese, and it adds Simplified Chinese. Both languages 
 
 The font for Japanese has a glyph for 骨, so no empty box warns the team that the Chinese text has the Japanese shape. A person who reads Chinese can see it. Then the designer chooses a font made for Simplified Chinese. A developer gives the Chinese text its own [list of fonts](fallback-font.md), with that font before any Japanese one, and the right [language tag](../internationalization-and-localization/language-tag.md), the code for its language. In our test with a separate font for each language, the tag alone did not change the shape.<sup>8</sup> So Chinese needs its own font, and that is a signal: the typeface may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
 
-So check the glyphs when your team changes a font or adds a language. The developer makes a test page with a paragraph from your product in each language, with its language tag and its list of fonts, once at the size of the product and once in large type, such as `4rem` (64 pixels). For Chinese, Japanese and Korean, add 骨. In the Noto fonts, its small box is on the left for Simplified Chinese, and on the right for the others. In Noto Sans TC, for Traditional Chinese, the two short lines at the bottom also slant.<sup>8</sup> The developer checks which font each text is in, as the page on [fallback fonts](fallback-font.md#in-practice) shows. Then show this page, the same text in the design tool, and later the finished product to a person who reads the language. Ask two questions: is a shape missing, and is a shape different from the one you expect?
+So check the glyphs when your team changes a font or adds a language. The developer makes a test page with a paragraph from your product in each language, with its language tag and its list of fonts, once at the size of the product and once in large type, such as `4rem` (64 pixels). For Chinese, Japanese and Korean, add 骨. In the Noto fonts, its small box is on the left for Simplified Chinese, and on the right for the others. In Noto Sans TC, for Traditional Chinese, the two short lines at the bottom also slant.<sup>8</sup> If your product sets Japanese [in columns](../../terms/vertical-text.md), add a column with 「はい」と言う。 ("says yes"). The brackets have to be turned, and the full stop has to stand at the top right of its square.<sup>9</sup> The developer checks which font each text is in, as the page on [fallback fonts](fallback-font.md#in-practice) shows. Then show this page, the same text in the design tool, and later the finished product to a person who reads the language. Ask two questions: is a shape missing, and is a shape different from the one you expect?
 
-If a shape is not the right one, the developer first checks that the text has the right language tag, because some fonts hold shapes for several languages, and use the tag to choose.<sup>9</sup> If the shape stays wrong, the designer looks for another font, and compares the two with the reader. For Chinese, Japanese and Korean, the [Noto fonts](noto-fonts.md) have a family for each language. If readers expect a whole other style, such as Nastaliq for Urdu, the page on Noto fonts has a font and a CSS rule for Urdu. For other languages, the page on [SIL fonts](sil.md) says where to look, and what to ask.
+If a shape is not the right one, the developer first checks that the text has the right language tag, because some fonts hold shapes for several languages, and use the tag to choose.<sup>10</sup> If the shape stays wrong, the designer looks for another font, and compares the two with the reader. For Chinese, Japanese and Korean, the [Noto fonts](noto-fonts.md) have a family for each language. If readers expect a whole other style, such as Nastaliq for Urdu, the page on Noto fonts has a font and a [CSS](../css.md) rule for Urdu. For other languages, the page on [SIL fonts](sil.md) says where to look, and what to ask.
 
 ***
 
@@ -91,29 +91,39 @@ If a shape is not the right one, the developer first checks that the text has th
 
 <details>
 
-<summary>To count glyphs: why is it not one for each character? (6)</summary>
+<summary>To count glyphs: why is it not one for each character? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): one letter can have up to four basic forms, and more in Nastaliq, a way of writing that is preferred for Urdu, so a font with one shape for each letter is not enough
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge, as in Devanagari. The merged shape can be one glyph for all of them
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. One digit can have several glyphs in a font, such as a narrow 1 and one as wide as the 0
 * [GSUB](gsub.md): the part of a font that lists which glyphs to swap, for example two glyphs for one merged glyph
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. Some connect only to the letter before them and need two glyphs, and others need four
 * [Ligature](ligature.md): one glyph that stands for two or more characters, such as the merged "fi"
 * [Reordering](../text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one, so the first glyph on screen may not belong to the first stored character
+* [Vertical text](../../terms/vertical-text.md): text in columns. In Japanese, a bracket needs a second glyph there, and a full stop too, so test a real column
 
 </details>
 
 <details>
 
-<summary>To use another design of a letter or digit: does the font have the glyphs? (8)</summary>
+<summary>To give one language other glyphs: what do you set? (5)</summary>
+
+* [CSS](../css.md): the code that styles web pages. A rule there gives each language its own list of fonts, so readers get the glyphs that they expect
+* [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `bg` for Bulgarian. In some fonts it brings out other glyphs for the same letters
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. For Chinese, Japanese and Korean it has separate families, each with the shapes that its readers expect
+* [SIL fonts](sil.md): free fonts from SIL Global. Some hold several shapes for one character, for different languages, so look there when readers do not know the shapes in your font
+* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give one language another font, when its readers expect other glyphs
+
+</details>
+
+<details>
+
+<summary>To use another design of a letter or digit: does the font have the glyphs? (4)</summary>
 
 * [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. Each one is a set of glyphs for the same ten digits
-* [Language tag](../internationalization-and-localization/language-tag.md): a short code for the language of a text, such as `bg` for Bulgarian. In some fonts it brings out other glyphs for the same letters
 * [Legibility](../../design-terms/typography/legibility.md): how easily people can tell characters apart. If the glyphs for 0 and "O" look alike, look for a zero with a line through it
-* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. For Chinese, Japanese and Korean it has separate families, each with the shapes that its readers expect
 * [OpenType features](opentype-features.md): named instructions in a font that can swap one glyph for another. A feature does nothing in a font that does not have it
-* [SIL fonts](sil.md): free fonts from SIL Global. Some hold several shapes for one character, for different languages, so look there when readers do not know the shapes in your font
 * [Small caps](../../design-terms/typography/small-caps.md): small capital letters with glyphs of their own. When a font has none, a browser usually shrinks the capitals instead
-* [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. It can give one language another font, when its readers expect other glyphs
 
 </details>
 
@@ -151,4 +161,5 @@ If a shape is not the right one, the developer first checks that the text has th
 6. "In displaying Unicode character data, one or more glyphs may be selected to depict a particular character. These glyphs are selected by a rendering engine during composition and layout processing" - Unicode Glossary: Glyph [https://www.unicode.org/glossary/#glyph](https://www.unicode.org/glossary/#glyph)
 7. "the well-known example of the CJK ideograph for “bone,” which shows significant shape differences from typeface to typeface, with some forms preferred in China and some in Japan. All of these forms are considered to be the same character, encoded at U+9AA8 in the Unicode Standard" - The Unicode Standard, Core Specification, Chapter 2 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-2/)
 8. Our own test, December 2026: 骨 (U+9AA8) in Noto Sans JP and in Noto Sans SC, in Chrome 159 and Firefox 162 on a Mac. With Noto Sans JP before Noto Sans SC in the list, or alone, text with the tag `zh-Hans` still got the shape for Japanese. With Noto Sans SC first, it got the shape for Simplified Chinese, also without a tag. One font that holds both shapes, Noto Sans CJK JP, did follow the tag. In January 2027, we also looked at Noto Sans TC, HK and KR in Chrome. The box was on the right in all three, and the two lines slanted only in Noto Sans TC
-9. Our own test, December 2026, with Abyssinica SIL from Google Fonts, in Chrome 159 and Firefox 162 on a Mac: ኟ (U+129F) had one shape with the tag `guk`, for Gumuz, and another with the tag `sgw`, for Sebat Bet Gurage
+9. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Noto Sans JP and with a copy without its shapes for vertical text. In the copy, the full stop stood at the bottom left in both browsers. The brackets were not turned in Chrome, and Firefox turned them by itself
+10. Our own test, December 2026, with Abyssinica SIL from Google Fonts, in Chrome 159 and Firefox 162 on a Mac: ኟ (U+129F) had one shape with the tag `guk`, for Gumuz, and another with the tag `sgw`, for Sebat Bet Gurage

@@ -109,13 +109,13 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Vertical text</summary>
+<summary>Backlinks: 20 pages that link to Vertical text</summary>
 
 **Writing systems & script terms (10):** [CJK](../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../language-terms/writing-systems-and-scripts/han-characters.md) · [Hangul script](../language-terms/writing-systems-and-scripts/hangul.md) · [Hiragana script](../language-terms/writing-systems-and-scripts/hiragana.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Katakana script](../language-terms/writing-systems-and-scripts/katakana.md) · [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Tategaki](../language-terms/writing-systems-and-scripts/tategaki.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md)
 
 **Typography (4):** [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md)
 
-**Font terms (1):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md)
+**Font terms (4):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md) · [Font subsetting](../programming-terms/fonts/font-subsetting.md) · [Glyph](../programming-terms/fonts/glyph.md) · [OpenType features](../programming-terms/fonts/opentype-features.md)
 
 **Internationalization & localization terms (2):** [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md) · [Truncation](../programming-terms/internationalization-and-localization/truncation.md)
 

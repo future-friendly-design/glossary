@@ -66,7 +66,7 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product is in Hindi. A tester who does not read Hindi reports a label: "This mark is in the wrong place." Nobody can tell that from the look alone. Hindi has other tall marks, which belong on the right, and in some words the mark for "i" stands in the middle. So compare first:
 
-1. The developer copies the stored text of the label, and puts it on a plain test page twice, each time in one piece. The first line has the font of the label. Another font can place the mark in another spot.<sup>15</sup> The second line has Noto Sans Devanagari, and is only there to look for a circle. The developer checks that both fonts have loaded, and that the first line uses the same font file as the label. A font that is installed on the computer can stand in for a file. Step 2 on the page about GSUB says how to see that.
+1. The developer copies the stored text of the label, and puts it on a plain test page twice, each time in one piece. The first line has the font of the label. Another font can place the mark in another spot.<sup>15</sup> The second line has [Noto Sans Devanagari](../fonts/noto-fonts.md), and is only there to look for a circle. The developer checks that both fonts have loaded, and that the first line uses the same font file as the label. A font that is installed on the computer can stand in for a file. Step 2 on the page about [GSUB](../fonts/gsub.md#why-it-matters-in-design-systems) says how to see that.
 2. The designer opens this page in Firefox. It reordered our test words correctly,<sup>16</sup> and it also shows when a font lacks the mark, which Chrome can hide.<sup>17</sup>
 3. The designer puts the label and the page side by side, in large type, and takes the first row of this table that fits. For a PDF, an image or a video, use a screenshot of the finished file as the label. In step 1, take the text and the font from the person who made the file, because text copied out of a PDF can come out wrong.
 
@@ -120,16 +120,25 @@ A circle in that line has two common causes:
 
 <details>
 
-<summary>To fix a mark on the wrong side: what do you change? (8)</summary>
+<summary>To fix a mark on the wrong side: what do you change? (7)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. When the tool is the cause, leave the stored order as it is, because moving a mark breaks the word in tools that shape text
 * [Design system](../../design-terms/design-system.md): write down who repairs what: the developer or the maker of a tool the software, and a reader of the language the text
-* [Font](../fonts/font.md): the file that holds the shapes. When the "i" in Devanagari is on the wrong side, another font will usually not move it, so look at the tool first
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. The instructions in a Devanagari font expect glyphs that software has already put in order
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. A vowel mark that appears before its consonant can be correct, so ask a reader before you change anything
 * [OpenType](../fonts/opentype.md): the most widely used format for font files. For Devanagari, a font in this format is not meant to do the reordering
 * [Shaping engine](shaping-engine.md): the software that does the reordering, by its own rules for the scripts that need it. A mark on the wrong side usually means that a tool did not do it
 * [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes the vowel of a consonant. When a font shows it between two consonants, the mark for "i" stands after it, and that is the right place
+
+</details>
+
+<details>
+
+<summary>To compare two fonts: which one is the cause? (3)</summary>
+
+* [Font](../fonts/font.md): the file that holds the shapes. When the "i" in Devanagari is on the wrong side, another font will usually not move it, so look at the tool first
+* [GSUB](../fonts/gsub.md): the part of a font that lists which glyphs to swap. Its page shows how to see whether a word comes from the file that you are testing
+* [Noto fonts](../fonts/noto-fonts.md): a free collection of fonts for many scripts. The test uses one of them because some fonts show no circle of dots
 
 </details>
 

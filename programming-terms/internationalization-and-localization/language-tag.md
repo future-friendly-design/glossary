@@ -188,7 +188,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 <details>
 
-<summary>Backlinks: 34 pages that link to Language tag</summary>
+<summary>Backlinks: 36 pages that link to Language tag</summary>
 
 **Internationalization & localization terms (6):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md)
 
@@ -200,7 +200,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 **Design systems (2):** [Accessibility](../../design-terms/design-systems/accessibility.md) · [Handoff](../../design-terms/design-systems/handoff.md)
 
-**Font terms (6):** [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Faux italic](../fonts/faux-italic.md) · [Glyph](../fonts/glyph.md) · [Noto fonts](../fonts/noto-fonts.md) · [SIL fonts](../fonts/sil.md)
+**Font terms (8):** [Fallback font](../fonts/fallback-font.md) · [Faux bold](../fonts/faux-bold.md) · [Faux italic](../fonts/faux-italic.md) · [Glyph](../fonts/glyph.md) · [Ligature](../fonts/ligature.md) · [Noto fonts](../fonts/noto-fonts.md) · [OpenType features](../fonts/opentype-features.md) · [SIL fonts](../fonts/sil.md)
 
 **Text shaping & layout terms (1):** [Text shaping](../text-shaping-and-layout/text-shaping.md)
 

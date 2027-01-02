@@ -91,7 +91,7 @@ This is one [text style](text-style.md) from Future Friendly UI, Sam Gordashko's
 | Line height | `brand-calculated.line-heights.body-md-comfortable` | `1.375` |
 | Letter spacing | `brand-identity.letter-spacing.body-md` | `0em` |
 
-A designer picks one style and gets all five settings. When the [language](../../language-terms/linguistics/language.md) is switched to Ukrainian, the font family becomes Noto Sans and the designer does not have to pick a new style. `rem` is a unit that grows with the text size a reader has set, and `em` is a unit equal to the font size of the text.
+A designer picks one style and gets all five settings. When the [language](../../language-terms/linguistics/language.md) is switched to Ukrainian, the font family becomes [Noto Sans](../../programming-terms/fonts/noto-fonts.md) and the designer does not have to pick a new style. `rem` is a unit that grows with the text size a reader has set, and `em` is a unit equal to the font size of the text.
 
 To try this in your own file, start here.
 
@@ -128,12 +128,13 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To save text settings: what has to stay together? (7)</summary>
+<summary>To save text settings: what has to stay together? (8)</summary>
 
 * [Font size](../typography/font-size.md): the number that sets how large text is. Do not change it without looking at the line height, so save the two together
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. When people set it by hand, two headings can end up almost the same
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It can be right for one size and wrong for another, so save the two together
 * [Line height](../typography/line-height.md): how much space each line takes up. It is easy to forget when somebody copies only the size
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. A style can change to one for a language, so check that the family has every weight that the style uses
 * [Text style](text-style.md): the kind of style that holds the settings for text
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. The size and line height that suit one may not suit another, so save them together
 * [Typography](../../terms/typography.md): every choice about how text looks. A text style saves several of these choices together

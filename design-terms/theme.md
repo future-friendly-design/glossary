@@ -104,7 +104,7 @@ To try this in your own system, start here.
 
 When you learn that one [typography](../terms/typography.md) setting may not suit every language, that is a signal. The decision may need to live in the part of your design tokens that changes with the active language, the one that the product is showing. In Future Friendly UI, that part is called the language theme.
 
-It sits between the brand and the [text styles](design-systems/text-style.md). A language keeps the decisions of the brand, and overrides one only where it needs something else. For example, English, French, German and Dutch keep the typefaces of the brand, and Ukrainian overrides them with typefaces from the Noto family.
+It sits between the brand and the [text styles](design-systems/text-style.md). A language keeps the decisions of the brand, and overrides one only where it needs something else. For example, English, French, German and Dutch keep the typefaces of the brand, and Ukrainian overrides them with typefaces from the [Noto](../programming-terms/fonts/noto-fonts.md) family.
 
 Of the settings of a text style, the language theme of Future Friendly UI holds the typeface and the [weight](../programming-terms/fonts/font-weight.md) today. [Letter spacing](typography/letter-spacing.md) and [line height](typography/line-height.md) come from the brand there. When a language needs another value for one of them, that setting first gets a token in the language theme. For most languages, the token points to the value of the brand. For the language that needs something else, it holds a value of its own.
 
@@ -177,12 +177,13 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>To support another language: which settings may need another value? (7)</summary>
+<summary>To support another language: which settings may need another value? (8)</summary>
 
 * [Font size](typography/font-size.md): the number that sets how large text is. If one language needs larger text, its theme can hold another value
 * [Font weight](../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. In Future Friendly UI, the language theme holds it beside the typeface
 * [Letter spacing](typography/letter-spacing.md): the space between the characters in a piece of text. Arabic needs zero added space, so a small space that helps in English cannot be one setting for every language
 * [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
+* [Noto fonts](../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. A theme can switch to one of its families for a language, and the product has to load that family too
 * [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own
 * [Typography](../terms/typography.md): the work of deciding how text looks. Some of its decisions hold for every language, and some have to be made again for one
 * [Vertical trim](typography/vertical-trim.md): cuts the text box to the height of the capitals. A language without capitals, or with marks above them, may need it off

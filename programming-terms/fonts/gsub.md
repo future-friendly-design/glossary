@@ -87,7 +87,7 @@ Then take four steps:
 2. **Show the words in each place where people will read them.** Use the regular, the bold and the italic, if your product has them, because each is usually a file of its own. Set the [letter spacing](../../design-terms/typography/letter-spacing.md) to zero.
    * **The designer** types the words in the design tool.
    * **The developer** puts them in the app, and on a test page that uses the code of your website. A browser can take letters from another font, so the developer checks that each word comes whole from the font you are testing. The page on [fallback fonts](fallback-font.md#in-practice) shows where to look.
-   * **Then the developer looks where the font comes from.** If your page loads a font file, the name of the font has to have "Network resource" beside it in Chrome. "Local file" means a font that is installed on this computer, such as the Noto fonts that come with a Mac. Then the test says nothing about the file that your page loads.<sup>14</sup> If your product uses a font of the device on purpose, "Local file" is right. Then test on each kind of device that you support, because its fonts can differ.
+   * **Then the developer looks where the font comes from.** If your page loads a font file, the name of the font has to have "Network resource" beside it in Chrome. "Local file" means a font that is installed on this computer, such as the Noto fonts that come with a Mac. Then the test says nothing about the file that your page loads.<sup>14</sup> If your product uses a font of the device on purpose, often called a system font, "Local file" is right. Then test on each kind of device that you support, because its fonts can differ.
 3. **Ask the reader.** Is each word written the way you expect? The font passes when the answer is yes for every word. If a word is wrong anywhere, take step 4 before you decide.
 4. **If a word is wrong, find the cause.** Ask three questions, in this order:
    * **Is it the same font file?** An app and a website can load two copies of one font, and a smaller copy can lack the swaps. Making one is called [font subsetting](font-subsetting.md). The developer compares the files, and loads the one that has the swaps.
@@ -165,11 +165,11 @@ No list tests every word. Use these words again when the font changes, or when s
 
 <details>
 
-<summary>Backlinks: 9 pages that link to GSUB</summary>
+<summary>Backlinks: 10 pages that link to GSUB</summary>
 
 **Font terms (7):** [Font coverage](font-coverage.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md)
 
-**Text shaping & layout terms (2):** [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
+**Text shaping & layout terms (3):** [Reordering](../text-shaping-and-layout/reordering.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 </details>
 

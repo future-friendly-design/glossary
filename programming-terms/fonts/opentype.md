@@ -48,7 +48,7 @@ The end of the file name tells you a little:
 | --- | --- |
 | `.ttf` or `.otf` | An OpenType font<sup>2</sup> |
 | `.ttc` or `.otc` | Several OpenType fonts in one file<sup>3</sup> |
-| `.woff2` | The same kind of font, made smaller for websites.<sup>4</sup> In 2025, about 65 percent of the fonts that web pages asked for were in this form<sup>5</sup> |
+| `.woff2` | The same kind of font, packed into a smaller file for websites, with nothing taken out.<sup>4</sup> In 2025, about 65 percent of the fonts that web pages asked for were in this form<sup>5</sup> |
 
 This is what an OpenType font can hold:
 
@@ -62,7 +62,7 @@ This is what an OpenType font can hold:
 
 The word "can" is important. The format can support every character in [Unicode](../text-in-software/unicode.md), the standard that aims to give every character a number.<sup>11</sup> But each font has only the glyphs and instructions that its makers put in. For example, the Open Sans that we tested has [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md), [Greek](../../language-terms/writing-systems-and-scripts/greek-script.md), [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) letters, and no Arabic letters.<sup>12</sup> So "it is an OpenType font" does not tell you which [scripts](../../language-terms/writing-systems-and-scripts/script.md) the font has. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md).
 
-People also say "OpenType" when they mean [OpenType features](opentype-features.md).<sup>13</sup> Those are named groups of instructions in the font, such as the one that makes all digits equally wide. Design tools show some of them as settings.
+People also say "OpenType" when they mean [OpenType features](opentype-features.md).<sup>13</sup> Those are named groups of instructions in the font, such as the one that makes all [digits equally wide](../../design-terms/typography/figure-styles.md). Design tools show some of them as settings.
 
 A font is a file, so it does nothing by itself. A [shaping engine](../text-shaping-and-layout/shaping-engine.md), a part of the software, reads the font and follows its instructions.<sup>14</sup> Two more jobs belong to the software:
 
@@ -77,12 +77,12 @@ Say your product is in English, in Open Sans, and it adds Arabic. Somebody on th
 
 | Question | Who finds out, and how | Read more |
 | --- | --- | --- |
-| Does the font have a glyph for every character that our languages need? | The designer opens the font in a checker, such as the website Hyperglot | [Font coverage](font-coverage.md) |
-| Does it have the swaps that our scripts need? | The designer types test words, and somebody who reads the language looks at them | GSUB, which has words to start with |
-| Does it have the right places for our marks? | The same two people, with words that have marks | GPOS, which has words too |
-| Does it have the extra shapes that our design uses, such as digits of equal width? | The designer looks at the type settings in Figma, and tests the digits | OpenType features |
-| Does it have the weights that we use? | The designer compares the font with the text styles | Font weight |
-| May we use it in our design tool, on our website and in our app? | The person who gets the font reads its licence | Font |
+| Does the font have a glyph for every character that our languages need? | The designer opens each font file, regular and bold, in a checker, such as the website Hyperglot | [Font coverage](font-coverage.md) |
+| Does it have the swaps that our scripts need? | The designer types test words, and somebody who reads the language looks at them | [GSUB](gsub.md#why-it-matters-in-design-systems), which has words to start with |
+| Does it have the right places for our marks? | The same two people, with words that have marks | [GPOS](gpos.md#why-it-matters-in-design-systems), which has words too |
+| Does it have the extra shapes that our design uses, such as digits of equal width? | The designer looks at the type settings in Figma, and tests the digits | [OpenType features](opentype-features.md) |
+| Does it have the weights that we use? | The designer compares the font with the [text styles](../../design-terms/design-systems/text-style.md) | [Font weight](font-weight.md) |
+| May we use it in our design tool, on our website and in our app? | The person who gets the font reads its licence | [Font](font.md) |
 
 Ask all six. A font can have every Arabic letter, for example, and still show the letters apart.
 
@@ -115,9 +115,8 @@ Then the designer and the developer put the test words into each place that show
 
 <details>
 
-<summary>To find your way in the file: what can an OpenType font hold? (8)</summary>
+<summary>To find your way in the file: what can an OpenType font hold? (7)</summary>
 
-* [Font weight](font-weight.md): how thick the strokes are. Some OpenType fonts hold one weight, and others hold a whole range
 * [Glyph](glyph.md): the shape a font holds for a character. All the glyphs in the font are stored in the file, usually as outlines
 * [GPOS](gpos.md): the part of the file that says where glyphs go, such as a mark above or below a symbol
 * [GSUB](gsub.md): the part of the file that lists which glyphs to swap, such as several glyphs for one merged glyph
@@ -125,6 +124,16 @@ Then the designer and the developer put the test words into each place that show
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. The file can hold several shapes for one symbol
 * [Unicode](../text-in-software/unicode.md): the standard that gives every character a number. The format can support any character in it, and each font covers only some
 * [Variable font](variable-font.md): a kind of OpenType font that holds a range of styles, such as weights or widths
+
+</details>
+
+<details>
+
+<summary>To use it in a text style: which extras does your design need? (3)</summary>
+
+* [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits. A font can have equal widths from the start, or only when you ask, so test a column of prices
+* [Font weight](font-weight.md): how thick the strokes are. Some OpenType fonts hold one weight, and others hold a whole range
+* [Text style](../../design-terms/design-systems/text-style.md): text settings with one name, such as the weight and the size. List the weights in yours before you ask whether a font has them
 
 </details>
 

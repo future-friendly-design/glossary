@@ -221,7 +221,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 12 pages that link to Readability</summary>
+<summary>Backlinks: 13 pages that link to Readability</summary>
 
 **Typography (7):** [Font size](font-size.md) · [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Line length](line-length.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
@@ -230,6 +230,8 @@ If another way suits your team, use it.
 **Design tokens (1):** [Breakpoint](../design-tokens/breakpoint.md)
 
 **Design systems (2):** [Accessibility](../design-systems/accessibility.md) · [Text style](../design-systems/text-style.md)
+
+**Font terms (1):** [Noto fonts](../../programming-terms/fonts/noto-fonts.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

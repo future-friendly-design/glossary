@@ -142,13 +142,15 @@ For a limit that people see, count [grapheme clusters](grapheme-cluster.md) inst
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Normalization</summary>
+<summary>Backlinks: 18 pages that link to Normalization</summary>
 
 **Text encoding & character terms (9):** [Character](character.md) · [Character encoding](character-encoding.md) · [Code point](code-point.md) · [Combining mark](combining-mark.md) · [Full-width](full-width.md) · [Grapheme cluster](grapheme-cluster.md) · [Precomposed character](precomposed-character.md) · [Segmentation](segmentation.md) · [Unicode Standard](unicode-standard.md)
 
 **Writing systems & script terms (5):** [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hangul script](../../language-terms/writing-systems-and-scripts/hangul.md) · [Katakana script](../../language-terms/writing-systems-and-scripts/katakana.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Nukta](../../language-terms/writing-systems-and-scripts/nukta.md)
 
 **Language & linguistic terms (1):** [Endangered language](../../language-terms/linguistics/endangered-language.md)
+
+**Font terms (1):** [Ligature](../fonts/ligature.md)
 
 **Internationalization & localization terms (1):** [Collation](../internationalization-and-localization/collation.md)
 

@@ -125,7 +125,7 @@ The CJK group gathers several scripts and this glossary doesn't cover every one;
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the next font in the list, for characters yours does not have. Make a list for each CJK language. In one shared list the first font wins, and Japanese can get Chinese shapes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. Choose a CJK font made for the language of your text, not one font for all of them
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for each CJK script you need, not for CJK as a whole
-* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. CJK fonts are very large, so plan for this
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file, or splitting it into slices. CJK fonts are very large, so plan for slices, and keep every character, because names need characters that are on no list
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Two or three CJK scripts can share a line, so their weights have to look even
 * [Full-width](../../programming-terms/text-in-software/full-width.md): a character that fills a whole square. CJK characters are drawn in squares of the same size, so design to a fixed grid
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same Han character can need a different shape for Chinese, Japanese or Korean

@@ -75,16 +75,16 @@ Bold is also not used in the same way in every language. Here are four examples:
 
 | Language | Bold |
 | --- | --- |
-| Chinese | Often used for headings<sup>13</sup> |
-| Hindi | People disagree. In a discussion at W3C, a group wanted to discourage it, and others answered that it has long been used in print.<sup>14</sup> One guide to the script says that it is not a traditional way to make words stand out<sup>15</sup> |
-| Japanese | Writers may avoid it at small sizes, because many [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) are complicated<sup>16</sup> |
-| Thai | In newspapers and magazines, common for emphasis and for names of things<sup>17</sup> |
+| [Chinese](../../language-terms/writing-systems-and-scripts/cjk.md) | Often used for headings<sup>13</sup> |
+| [Hindi](../../language-terms/writing-systems-and-scripts/devanagari.md) | People disagree. In a discussion at W3C, a group wanted to discourage it, and others answered that it has long been used in print.<sup>14</sup> One guide to the script says that it is not a traditional way to make words stand out<sup>15</sup> |
+| [Japanese](../../language-terms/writing-systems-and-scripts/cjk.md) | Writers may avoid it at small sizes, because many [Han characters](../../language-terms/writing-systems-and-scripts/han-characters.md) are complicated<sup>16</sup> |
+| [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) | In newspapers and magazines, common for emphasis and for names of things<sup>17</sup> |
 
 Is your language not here? Ask somebody who reads it, and do not take the answer from another language with the same script.
 
 ### Common mistake
 
-**Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font.** Software chooses a font for each [character](../text-in-software/character.md),<sup>18</sup> so another script is often shown in another font. The brand font may have six weights, and the font for [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) only one. So one bold [text style](../../design-terms/design-systems/text-style.md) can be real in English and faked in Thai.
+**Checking bold only in the [brand](../../design-terms/design-tokens/brand.md) font.** Software chooses a font for each [character](../text-in-software/character.md),<sup>18</sup> so another script is often shown in another font. The brand [typeface](typeface.md) may have six weights, and the one for Thai only one. So one bold [text style](../../design-terms/design-systems/text-style.md) can be real in English and faked in Thai.
 
 ### In practice
 
@@ -122,14 +122,12 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
 
 <details>
 
-<summary>To find out why bold looks wrong: is it a real one? (8)</summary>
+<summary>To find out why bold looks wrong: is it a real one? (6)</summary>
 
 * [Fallback font](fallback-font.md): the font software uses when the main one has no shape for a character. It may have no bold, although your main font does
 * [Faux italic](faux-italic.md): the same kind of imitation for italic, made by slanting the regular shapes. A family with no bold file may have no italic file, so check both
 * [Font](font.md): the file that holds the shapes. A real bold is usually a file of its own, so check that the product loads it
 * [Font coverage](font-coverage.md): the characters a font has shapes for. A real bold file can cover fewer characters than the regular one, so part of a bold word can appear in a different font, although the rest is a real bold. Check the bold file too
-* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. A Mac comes with many of them, so a bold can look real there although the product does not load it
-* [Text style](../../design-terms/design-systems/text-style.md): a set of text settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
 * [Typeface](typeface.md): the design that a font carries. A family may have a real bold for one script and not cover another at all, so check its scripts as well as its weights
 * [Variable font](variable-font.md): one file that can hold a range of weights. A bold inside that range is real, because it comes from the type designer's drawings
 
@@ -137,16 +135,26 @@ Is your language not here? Ask somebody who reads it, and do not take the answer
 
 <details>
 
-<summary>To use bold in every language: what can go wrong? (8)</summary>
+<summary>To use bold in every language: what can go wrong? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): faux bold can make the dots of a letter run together, and dots tell letters apart. CSS can switch it off for Arabic text only
-* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may have six weights, and the font for another script only one, so do not check bold only in the brand font
-* [Character](../text-in-software/character.md): software chooses a font for each character, so one line can have real bold and faux bold
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Some characters are too detailed for bold at small sizes, so test bold at the size that people will see
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): the script of Hindi. People disagree on bold there, so ask a reader before you use it for importance
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): used for Chinese and, in part, for Japanese and Korean. Writers of Japanese may avoid bold at small sizes, so ask somebody who reads the language
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Bold does not suit every script equally well
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. One with many strokes may not look good in bold at a small size, so test bold with real text
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): a font for Thai may have only one weight, so look at your bold style with Thai text
+
+</details>
+
+<details>
+
+<summary>To test your bold: where can it be real in one place and faked in another? (4)</summary>
+
+* [Brand](../../design-terms/design-tokens/brand.md): a brand's font may have six weights, and the font for another script only one, so do not check bold only in the brand font
+* [Character](../text-in-software/character.md): software chooses a font for each character, so one line can have real bold and faux bold
+* [Noto fonts](noto-fonts.md): a free collection of fonts for many scripts. A Mac comes with many of them, so a bold can look real there although the product does not load it
+* [Text style](../../design-terms/design-systems/text-style.md): a set of text settings that is saved and used again. One bold text style can show real bold in one script and faux bold in another
 
 </details>
 

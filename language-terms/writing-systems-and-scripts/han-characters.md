@@ -25,7 +25,7 @@ related:
   - hangul
 child_of: logographic
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -165,7 +165,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 <summary>To load the font: how large is the file, and can it be smaller? (2)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of characters. A font for Han characters holds thousands, so the file is large, and you need to plan how it loads
-* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font with only the characters you expect to use. A Han character left out of the copy is shown in another font, or as an empty box
+* [Font subsetting](../../programming-terms/fonts/font-subsetting.md): making a smaller copy of a font file, or splitting it into slices. For Han characters, keep every one and use slices. One that is left out, such as a rare one in a name, is shown in another font, or as an empty box
 
 </details>
 

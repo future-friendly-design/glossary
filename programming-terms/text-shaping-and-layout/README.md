@@ -64,7 +64,7 @@ Complex text layout is a name for text shaping in the scripts where shaping has 
 
 #### What shaping does to the glyphs
 
-Shaping swaps glyphs for other glyphs, moves them relative to one another, and in some scripts changes the order they appear in. An OpenType font, the most common kind, has a list for each of the first two jobs: GSUB for the swaps, and GPOS for the places. The shaping engine changes the order by rules of its own.
+Shaping swaps glyphs for other glyphs, moves them relative to one another, and in some scripts changes the order they appear in. An [OpenType](../fonts/opentype.md) font, the most common kind, has a list for each of the first two jobs: GSUB for the swaps, and GPOS for the places. The shaping engine changes the order by rules of its own.
 
 [**GSUB**](../fonts/gsub.md)
 

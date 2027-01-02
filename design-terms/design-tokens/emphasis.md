@@ -26,7 +26,7 @@ child_of: design-system
 contrasts_with:
   - hierarchy
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -81,7 +81,7 @@ These are three versions of the neutral button in Future Friendly UI, Sam Gordas
 
 One word, such as `strong`, brings a fill, a border, a text colour and a shadow with it. That is what "a combination of design decisions" means. The shadow has levels of its own, called [elevation](elevation.md).
 
-A [text style](../design-systems/text-style.md), a saved set of choices for text, can use the same words. `font.body.md-standard` and `font.body.md-strong` are the same size, and the second one stands out more. It doesn't matter whether the typeface gives you semi-bold, bold or black for it. The name still says that it is the stronger one.
+A [text style](../design-systems/text-style.md), a saved set of choices for text, can use the same words. `font.body.md-standard` and `font.body.md-strong` are the same size, and the second one stands out more. It doesn't matter whether the [typeface](../../programming-terms/fonts/typeface.md) gives you semi-bold, bold or black for it. The name still says that it is the stronger one.
 
 When you choose your own levels, try this.
 
@@ -128,24 +128,25 @@ When you choose your own levels, try this.
 
 <details>
 
-<summary>To show emphasis in text: does it work in every language? (4)</summary>
+<summary>To show emphasis in text: does it work in every language? (5)</summary>
 
-* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation that software makes when there is no italic font. If emphasis means italics, check that every typeface has an italic font, and that the product loads it
+* [Faux italic](../../programming-terms/fonts/faux-italic.md): an imitation that software makes when there is no italic font. If emphasis means italics, decide for each language whether its readers use them. Where they do, check that the font has a real italic, and that the product loads it
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. If the product has no semibold font, semibold and bold text can look the same
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. Not every script has italics, so ask people who read it how they show emphasis
 * [Text style](../design-systems/text-style.md): a saved set of choices for text. Two styles of the same size can differ only in emphasis, and use the same words as your buttons
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. A typeface for another script may have no bold, so the emphasis can need something else there
 
 </details>
 
 <details>
 
-<summary>Backlinks: 13 pages that link to Emphasis</summary>
+<summary>Backlinks: 15 pages that link to Emphasis</summary>
 
 **Design tokens (5):** [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Elevation](elevation.md) · [Hierarchy](hierarchy.md) · [Scale](scale.md)
 
 **Design systems (4):** [Accessibility](../design-systems/accessibility.md) · [Component property](../design-systems/component-property.md) · [Text style](../design-systems/text-style.md) · [Variation](../design-systems/variation.md)
 
-**Font terms (3):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md)
+**Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

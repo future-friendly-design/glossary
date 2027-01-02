@@ -22,7 +22,7 @@ related:
   - endangered-language
 child_of: syllabary
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -139,7 +139,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols, often one file for each weight. If the bold file for Canadian Aboriginal Syllabics is not loaded, a browser makes a rough copy by thickening the regular shapes
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. Check it for every language you support that uses Canadian Aboriginal Syllabics, because a font can have the common Cree set and miss the rest
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. If one is missing, change the font. Do not flip another: ᐱ (pi) turned over is ᐯ (pe), a different syllable
-* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Canadian Aboriginal covers this one, but ask people who read the script if they like to read it in that style
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. Noto Sans Canadian Aboriginal covers this one, but ask people who read the script if they like to read it in that style. For Cree and Naskapi, BJCree from SIL Global was made in the style that readers around James Bay prefer
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. A file in this format holds only the shapes somebody drew, so the name does not promise that Canadian Aboriginal Syllabics is included
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Canadian Aboriginal Syllabics has none that are required, but check any that your languages rely on, because a web page shows no error when one is missing
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Your brand's Latin typeface may not include Canadian Aboriginal Syllabics, so choose a second typeface that does, and ask someone who reads the script to judge it

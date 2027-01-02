@@ -58,7 +58,7 @@ It also helps to know what a text style leaves out, because that depends on the 
 | Font family, weight and size | Colour |
 | Line height and [letter spacing](../typography/letter-spacing.md) | Alignment |
 | Space between paragraphs, and indents | How the text box resizes |
-| Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md), because the style holds one font<sup>2</sup> |
+| Underlines and other decoration | [Fallback fonts](../../programming-terms/fonts/fallback-font.md), because the style holds one [font](../../programming-terms/fonts/font.md)<sup>2</sup> |
 | Letter case, such as all capitals, and lists | |
 | [OpenType features](../../programming-terms/fonts/opentype-features.md), instructions built into a font, some of them optional | |
 | [Vertical trim](../typography/vertical-trim.md), which removes the space above and below the text | |
@@ -144,10 +144,11 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>To use a text style in more languages and themes: what has to be checked again? (5)</summary>
+<summary>To use a text style in more languages and themes: what has to be checked again? (6)</summary>
 
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the one in the style is not available, or has no shape for a character. The style does not say which font that is, so look for the list in the code
 * [Figma variable](../figma-variable.md): a value saved under a name in Figma. It can hold another typeface for each language, so check which text styles use it
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. A style holds one font, and another script often needs a second one
 * [Language](../../language-terms/linguistics/language.md): try each style with real text in every language you support
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): the symbols, marks and rules used to write one or more languages. A line height that suits English text can be too tight for the marks in another script
 * [Theme](../theme.md): the styling decisions for one context, such as a brand. Only the parts of the style that use variables can change with it
@@ -167,7 +168,7 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 35 pages that link to Text style</summary>
+<summary>Backlinks: 36 pages that link to Text style</summary>
 
 **Design systems (3):** [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
 
@@ -177,7 +178,7 @@ To try this with your own text styles, start here.
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 
-**Font terms (10):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable font](../../programming-terms/fonts/variable-font.md)
+**Font terms (11):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable font](../../programming-terms/fonts/variable-font.md)
 
 **Internationalization & localization terms (1):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md)
 

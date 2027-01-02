@@ -51,7 +51,7 @@ From a linguistics perspective, the [symbol](symbol.md) sits inside a larger str
 
 When a written language is read, the smallest symbol, or combination of symbols, that distinguishes one meaning from another is a [grapheme](../../programming-terms/text-in-software/grapheme.md). For example, "e" is one symbol and one grapheme; é is two symbols, a letter plus an [accent mark](diacritic.md), but still one grapheme.
 
-When a written language is to be printed or shown on a screen, [typography](../../terms/typography.md) refers to the specific shape a [font](../../programming-terms/fonts/font.md) draws for a symbol as a [glyph](../../programming-terms/fonts/glyph.md). For example, the "e" and é you see on this page are glyphs. The same symbol in the same font family can have more than one glyph. For example "e", "_e_", "**e**", "_**e**_", are the same symbol represented as four different glyphs.
+When a written language is to be printed or shown on a screen, [typography](../../terms/typography.md) refers to the specific shape a [font](../../programming-terms/fonts/font.md) draws for a symbol as a [glyph](../../programming-terms/fonts/glyph.md). For example, the "e" and é you see on this page are glyphs. The same symbol in the same [font family](../../programming-terms/fonts/typeface.md) can have more than one glyph. For example "e", "_e_", "**e**", "_**e**_", are the same symbol represented as four different glyphs.
 
 In computer programming, there is a universal coding standard called [Unicode](../../programming-terms/text-in-software/unicode.md). What this glossary calls a symbol, Unicode refers to as a [character](../../programming-terms/text-in-software/character.md). Each character is given a unique ID number called a [code point](../../programming-terms/text-in-software/code-point.md). In its character categories, Unicode uses the term "symbol" for math symbols like +, currency symbols like $, modifier symbols, and other symbols such as © and emoji 🔠.<sup>1</sup>
 
@@ -120,10 +120,11 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <details>
 
-<summary>To show it on screen: what does it need to look right? (3)</summary>
+<summary>To show it on screen: what does it need to look right? (4)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. Each language has different requirements for the symbols a font needs to have
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. The same symbol can have more than one, such as "e" in regular and in bold
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. It gives the same symbol another shape, such as the "a" in two typefaces, and the symbol stays the same
 * [Typography](../../terms/typography.md): the work of deciding how text looks. In typography, the shape that a font draws for a symbol is called a glyph
 
 </details>
@@ -150,7 +151,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 <details>
 
-<summary>Backlinks: 99 pages that link to Symbol</summary>
+<summary>Backlinks: 100 pages that link to Symbol</summary>
 
 **Writing systems & script terms (42):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [CJK](cjk.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Diacritic](diacritic.md) · [Digit](digit.md) · [Ethiopic script](ethiopic-script.md) · [Featural script](featural-alphabet.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hanging baseline](hanging-baseline.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Logographic](logographic.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Pictographic](pictographic.md) · [Punctuation mark](punctuation-mark.md) · [Reph](reph.md) · [Script](script.md) · [Script rules](script-rules.md) · [Syllabary](syllabary.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Vertical text](../../terms/vertical-text.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md) · [Writing system](writing-system.md)
 
@@ -160,7 +161,7 @@ The colon never changed. What it meant changed in every system it crossed: an as
 
 **Programming Terms (1):** [Script (programming)](../../programming-terms/script-programming.md)
 
-**Font terms (18):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (19):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font](../../programming-terms/fonts/font.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [GPOS](../../programming-terms/fonts/gpos.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Tofu](../../programming-terms/fonts/tofu.md) · [Typeface](../../programming-terms/fonts/typeface.md) · [Variable font](../../programming-terms/fonts/variable-font.md)
 
 **Internationalization & localization terms (3):** [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md) · [Language tag](../../programming-terms/internationalization-and-localization/language-tag.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 
