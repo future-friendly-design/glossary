@@ -19,7 +19,7 @@ related:
   - conjunct
 child_of: abugida
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -185,7 +185,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. When Devanagari and Latin share a line, their tops do not line up by default
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): adds or removes space between characters. In Devanagari, adding space can break the line that joins the top of a word
 * [Line height](../../design-terms/typography/line-height.md): how much space each line takes up. A value that just fits English may be too tight for Devanagari vowel marks
-* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text. Check that no Devanagari marks end up outside the text box
+* [Vertical trim](../../design-terms/typography/vertical-trim.md): removes the extra space above and below text, down to the top of the capitals. Devanagari has none, so leave its text untrimmed
 
 </details>
 
@@ -214,13 +214,13 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 55 pages that link to Devanagari script</summary>
+<summary>Backlinks: 56 pages that link to Devanagari script</summary>
 
 **Writing systems & script terms (18):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Digit](digit.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (4):** [Autonym](../linguistics/autonym.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [SILICON](../linguistics/silicon.md)
 
-**Typography (10):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+**Typography (11):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 **Font terms (9):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 

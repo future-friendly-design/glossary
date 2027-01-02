@@ -1,11 +1,13 @@
 # Systems maps
 
 A systems map is made of a whole cluster of terms before its pages are written or revised, so that the pages fit together.
+It may be brought up to date when all pages of the cluster are merged.
 It names the parts, the lines between them, where each term stands, and which page has the detail about what.
 
 These maps are working material.
 They are in the repo and not on the site, so never list them in `SUMMARY.md`.
-Each map shows the sources and test results as they were on its date, so a page may since say more, or say it differently.
+Each map shows the sources and test results as they were on its newest date, so a page may since say more, or say it differently.
+Git keeps the older version.
 
 AI drafted them from sources.
 No linguist, type designer or reader of the languages has reviewed them.
@@ -28,7 +30,7 @@ In the text of a diagram, `A -->|fills| B` draws an arrow from box `A` to box `B
 | Map | Date | What it covers |
 | --- | --- | --- |
 | [Language & linguistic terms](linguistics-systems-map.md) | 2026-12-28 | Seven parts of a design system and where 14 language terms stand among them |
-| [Typography](typography-systems-map.md) | 2026-12-28 | Typography and code, and where the typography terms stand among them |
+| [Typography](typography-systems-map.md) | 2026-12-28, brought up to date 2027-01-02 | Typography and code, where the typography terms stand among them, and five chains to follow from page to page |
 | [Fallback font](fallback-font-systems-map.md) | 2026-12-28 | One page and not a cluster: only a diagram of what brings a fallback font in, and what it changes |
 
 ## Which page has the detail
