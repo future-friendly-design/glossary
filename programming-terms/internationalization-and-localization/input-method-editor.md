@@ -16,7 +16,7 @@ child_of: internationalization
 contrasts_with:
   - keyboard-layout
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ In 2026, people reported a chat that sent the message at this Enter, and a list 
 
 The team takes these steps:
 
-1. **The designer writes in the specification of each text field what waits:**
+1. **The designer writes in the specification of each text field what waits.** A specification is the page that says how a component looks and behaves. This table can go into it:
 
    | May follow unfinished text | Waits for confirmed text |
    | --- | --- |
@@ -97,6 +97,8 @@ The team takes these steps:
    | 2 | Type "shi", and press the space bar and Escape. If your component uses Tab, press Tab before Escape | Your list stays open, and Tab takes no row |
    | 3 | On an Android phone, with the real search, type "recipe" without a space | Suggestions appear while you type |
    | | Press Enter, and in a chat try the send button too | The search or the message goes out |
+
+   This test says nothing about Chinese or Korean. For those, ask the people in step 5.
 
    Do rounds 1 and 2 in Chrome, Firefox and Safari, and in every kind of field. The rounds cannot find an error message that comes too early, or text that is cut at a limit. Afterwards, remove the IME, and Japanese from the Mac's list of languages. We have not tried this with a real IME or phone. In Chrome 159 and Firefox 162, key presses sent by code gave these results.<sup>19</sup>
 

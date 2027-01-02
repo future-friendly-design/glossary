@@ -15,7 +15,7 @@ related:
   - text-shaping
 child_of: opentype
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,16 +72,18 @@ So test the font before it goes into the text style. These words are a start:
 | Language | Words |
 | --- | --- |
 | Arabic | The words العَرَبِيَّة ("Arabic"), كِتَابًا ("a book") and سلام ("peace"). The page on GSUB has the same words, and says how their letters should look |
-| Hindi | किंतु ("but") and कृपया ("please"). The dot has to stand above the क, and the small curve under the क |
+| Hindi | किंतु ("but") and कृपया ("please"). The dot has to stand above the क. The tall stroke of the क has to end in the small curve. It is wrong when the stroke ends free, and the curve stands to the right of it |
 | Vietnamese | Tiếng Việt ("Vietnamese"), and Nguyễn (a family name), also in capitals |
 | Yoruba | ẹ́ and its capital Ẹ́. The page on [combining marks](../text-in-software/combining-mark.md) shows how to list the other letters |
+
+The Vietnamese and the Yoruba words can look right in a font without GPOS, because it has one ready glyph for a letter with its marks, or because the browser guesses well. That is a pass: the test asks whether the marks are right, and not whether the font has GPOS.
 
 Then take four steps:
 
 1. **Finish the list.** Somebody who reads the language, such as your translator, adds words. Use whole words, and not only single letters: most Arabic letters have another shape at the start, in the middle and at the end of a word, and a mark needs a place on each shape. Include a mark above, a mark below, and two marks on one letter.
-2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font. Then the marks can look right, and nobody has tested your font. A font that is installed on the computer can stand in for your file too. Step 2 on the page about GSUB says how to see both.
-3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the real size. If a mark is cut off, the [line height](../../design-terms/typography/line-height.md) may be too small.
-4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes. The [typeface](typeface.md) (the design) may then need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
+2. **Test every font file that the text style can use.** Regular, bold and italic are usually separate files, and one can pass while another fails. The designer types the words in the design tool. The developer shows them on a test page, in Chrome and in Firefox, and in the app. The developer also checks that each word comes whole from the file you are testing, because a browser can take a letter from another font. Then the marks can look right, and nobody has tested your font. A font that is installed on the computer can stand in for your file too. The page on [fallback fonts](fallback-font.md#in-practice) shows where to see both.
+3. **Look at the words in large type,** such as `4rem` (64 pixels). The designer looks for marks that hang beside their letter, touch it, or touch each other. The exact place can differ from font to font: in Arabic, the mark for "i" can stand below the letter, or above it under a second mark.<sup>14</sup> So the person who reads the language decides whether each word is right. Then look at the words in the product's own components, such as a button, at the smallest size that you use. If a mark is cut off there, the [line height](../../design-terms/typography/line-height.md) may be too small.
+4. **Decide.** The text style gets the font when every word passes. If a word fails, find the cause with the three questions in step 4 of the page on GSUB: is it the same file, is it the font, or is it the software? Use the same weight for the comparison, such as bold beside bold. If it is the font, keep the old font for that language until you find one that passes. A new language waits until then. The [typeface](typeface.md) (the design) may then need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) (design decisions for one language).
 
 Keep the words beside the text style, and use them again each time its font changes. A checker for [font coverage](font-coverage.md) cannot replace this test, because a font can have a glyph for every mark and still put the marks in the wrong place.
 
@@ -129,8 +131,9 @@ Keep the words beside the text style, and use them again each time its font chan
 
 <details>
 
-<summary>To find who does what: is it the font or the software? (7)</summary>
+<summary>To find who does what: is it the font or the software? (8)</summary>
 
+* [Fallback font](fallback-font.md): the font that software uses when yours has no shape for a character. A mark can come from it and stand in the right place, so check which font was used
 * [Font](font.md): the file that holds the shapes and the measurements. Another font has other measurements, so test the marks again after a change
 * [Font coverage](font-coverage.md): the characters a font has shapes for. It can include every mark, and the measurements can still be missing
 * [Glyph](glyph.md): the shape a font holds for a character. The measurements depend on the glyphs of one font, so they do not fit another font

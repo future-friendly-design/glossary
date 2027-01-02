@@ -24,7 +24,7 @@ related:
   - orthography
 child_of: internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -89,7 +89,7 @@ Is your language not here? Ask somebody who reads it, and add a row.
 
 The team then takes these steps:
 
-1. **Write the table in the specification** of each style with capitals. The designer does this, and adds that names are never in capitals.
+1. **Write the table in the specification** of each style with capitals. A specification is the page that says how something looks and behaves. The designer writes the table there, and adds that names are never in capitals.
 2. **Turn the setting off where the table says no.**
    * In Figma, a theme cannot change the letter case,<sup>19</sup> so the designer makes a second text style without capitals.
    * In the code, a language theme can do it. Without one, if the button has the class name `label`, the developer writes `.label:lang(ka) { text-transform: none; }` after the rule that sets the capitals. `ka` is the tag for Georgian. Add the other languages with a no.

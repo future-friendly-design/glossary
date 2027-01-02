@@ -19,7 +19,7 @@ related:
   - character
 child_of: character
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -85,7 +85,7 @@ To test the field, copy each of these into it, and send the form once with the E
 
 This shows whether the steps work for a Japanese postcode, and not for another country. Then somebody types one with a real Japanese input method, on a computer and on a phone.
 
-Wide digits are not the only other digits. Somebody in Egypt can type ٠١٢, somebody who writes Marathi, in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, ०१२, and somebody who writes [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) ๐๑๒.<sup>15</sup> NFKC does not change these digits, and code that removes everything except 0 to 9 deletes them all.<sup>16</sup> So for a product in these languages, the developer turns them into the digits 0 to 9 in step 2 too. For web pages, libphonenumber does this for the digits used with Arabic and Persian, and not for ०१२ or ๐๑๒.<sup>14</sup> To test it, a developer writes one phone number that starts with 0 in each kind of digit, for you to copy. The same number has to be saved each time.
+Wide digits are not the only other digits. Somebody in Egypt can type ٠١٢, somebody who writes Marathi, in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, ०१२, and somebody who writes [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) ๐๑๒.<sup>15</sup> NFKC does not change these digits, and code that removes everything except 0 to 9 deletes them all.<sup>16</sup> So for a product in these languages, the developer turns them into the digits 0 to 9 in step 2 too. The page on [digits](../../language-terms/writing-systems-and-scripts/digit.md#in-your-tools-and-code) has the code. For web pages, libphonenumber does this for the digits used with Arabic and Persian, and not for ०१२ or ๐๑๒.<sup>14</sup> To test it, a developer writes one phone number that starts with 0 in each kind of digit, for you to copy. The same number has to be saved each time.
 
 ### Common mistake
 

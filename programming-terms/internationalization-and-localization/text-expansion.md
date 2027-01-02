@@ -16,7 +16,7 @@ related:
   - pseudolocalization
 child_of: internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ Say your product has a button for FAQ, and it adds German. The button has a fixe
 Before there is a translation, the team takes these steps:
 
 1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. Never draw less than 25 characters, because very short labels can grow far more: FAQ would get 9, and the German label has 23. At this length, the component has to look good. A longer label must still be readable.
-2. **Choose what the component does, and write it in its specification.** For example:
+2. **Choose what the component does, and write it in its specification,** the page that says how it looks and behaves. For example:
    * A button or a link grows. When it is as wide as the space around it, its text wraps.
    * A row of buttons continues on a second line.
    * A menu gets as wide as its longest item. When it reaches the edge of the screen, the item wraps.
@@ -82,7 +82,7 @@ Before there is a translation, the team takes these steps:
 
 3. **Draw both lengths.** The designer shows the component with the English label, and with a text of the length from step 1. The page on [pseudolocalization](pseudolocalization.md) has texts to copy.
 4. **Build it.** The developer gives the button a minimum height, no fixed width or height, and lets it get as wide as the space around it. For long words, the developer adds the two settings under "[In practice](#in-practice)".
-5. **Look at the finished screen,** at the width of a small phone. The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label to its end, unless your specification allows a cut there, and nothing covers its neighbour.
+5. **Look at the finished screen,** at the width of a small phone (320 pixels). The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label to its end, unless your specification allows a cut there, and nothing covers its neighbour.
 
 Room to grow also helps people who read your product in English. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires, at Level AA, that people can make text twice as large and lose nothing.<sup>11</sup>
 

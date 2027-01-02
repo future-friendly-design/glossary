@@ -16,7 +16,7 @@ related:
 contrasts_with:
   - localization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,7 +49,7 @@ This is one [component](../../design-terms/component.md), and some of its parts 
 | --- | --- | --- |
 | The words | A translator cannot reach words that were typed into the code | Keeps every text in a list apart from the code, and loads a translated list in its place.<sup>3</sup> The list also has names that nobody sees and a screen reader says aloud, such as "More" for a button with three dots<sup>4</sup> |
 | How long a text is ([text expansion](text-expansion.md)) | A longer label is cut off ([truncation](truncation.md)), or leaves its box | Lets the text wrap onto the next line, and lets the box grow<sup>5</sup> |
-| The order of a sentence | The pieces "You have", "3" and "new messages" come out in the wrong order<sup>6</sup> | Writes one sentence with a gap for the number.<sup>7</sup> Code such as [ICU](icu.md) fills it |
+| The order of a sentence | The pieces "You have", "3" and "new messages" come out in the wrong order<sup>6</sup> | Writes a whole sentence with a gap for the number,<sup>7</sup> in a version for each form, such as "You have {count} new message" for 1 and "You have {count} new messages" for 3. Code such as [ICU](icu.md) picks the version and fills the gap |
 | Dates, numbers, prices, and times such as "2 hours ago" | 03/04 is March 4 in the United States, and 3 April in most of Europe<sup>8</sup> | Saves the date, the number, or the amount with its currency. Software writes the text for the reader's [locale](locale.md), a code for a language and often a place, with shared data ([CLDR](cldr.md))<sup>9</sup> |
 | The order of a list ([collation](collation.md)), and capitals ([case mapping](case-mapping.md)) | People do not find a name, or a word in capitals is spelled wrongly | Names the language in the code that sorts the list or changes the letters<sup>10</sup> <sup>11</sup> |
 | The side where a line starts ([text direction](../../language-terms/writing-systems-and-scripts/text-direction.md)) | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) start on the right,<sup>12</sup> and icons and space stay on the wrong side | Describes sides as start and end, and not as left and right.<sup>13</sup> Flips the arrows that mean next or back<sup>14</sup> |
@@ -77,12 +77,12 @@ Say your product has this card, only in English. The team takes these steps befo
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
 2. **Build it.** The developer takes each text from the list and the line height from a token, gives the button a minimum height and no fixed width, lets its label wrap, and uses start and end in the code. The arrow follows the direction in the code, and not the language.
-3. **Test the room.** The developer puts fake text into the card ([pseudolocalization](pseudolocalization.md)). The designer looks: can you read all of the title and the label, do both stay inside the button and the card, and does the arrow keep its size? After a repair, look at the English card again.
-4. **Test the sides.** The developer switches the test version to right to left, as the product will for Arabic. On a web page, that is `dir="rtl"`. The words can stay in English. The designer compares the card with the Arabic one:
+3. **Test the room.** The developer puts fake text into the card ([pseudolocalization](pseudolocalization.md)). The designer looks: can you read all of the title and the label, do both stay inside the button and the card, and does the arrow keep its size? If a tool made the fake text from your list, also check the names that only a screen reader says, as that page shows, because you cannot see that one is still in English. After a repair, look at the English card again.
+4. **Test the sides.** The developer switches the test version to right to left, as the product will for Arabic. On a web page, that is `dir="rtl"`. Switch the fake text off first, because a long fake word can stick out here although the button is right. The words can stay in English. The designer compares the card with the Arabic one:
    * The picture stands on the right, and the handle of the cup is still on its right side.
    * The arrow stands left of the label and points left, with the same space between them.
 
-   Some parts can still stand as in English, because the code gives them a direction of their own, so look again when the words are in Arabic. The test can also miss an arrow that is flipped only for Arabic.
+   Some parts can still stand as in English, because the code gives them a direction of their own, so look again when the words are in Arabic.
 
 5. **Test the price.** The developer shows 1,234.50 Canadian dollars for `en-CA`, `fr-CA` and `fr-FR`. The designer compares them with the three prices on the page about locale.
 
@@ -97,7 +97,7 @@ The component is ready when it passes these three tests, and all its texts are i
 ### In practice
 
 * **Name component [children](../../design-terms/design-systems/child-component.md) based on logical property names.** Children are the parts inside, such as the icon in a button. Logical properties are names in [CSS](../css.md), the code that styles web pages, that say start and end, and not left and right: `padding-inline-start`, and not `padding-left`.<sup>23</sup> Use the same two words for the layers in your design file, and for [properties](../../design-terms/design-systems/component-property.md) and tokens that are about one side: `icon-start`, and not `icon-left`. The start is on the left in English and on the right in Arabic,<sup>24</sup> and the name is right in both. The designer and the developer agree on it before the component is published. A new name later can be a [breaking change](../../design-terms/breaking-change.md).
-* **In the rules for the words in your product, ask for whole sentences.** "You have {count} new messages" is one message. A translator has to be able to move the gap to any place in it.<sup>25</sup>
+* **In the rules for the words in your product, ask for whole sentences.** "You have {count} new messages" is one message. It also holds the version for 1, "You have {count} new message", and another language can need more versions, as the page on ICU shows. A translator has to be able to move the gap to any place in it.<sup>25</sup>
 
 ***
 

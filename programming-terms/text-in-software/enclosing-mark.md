@@ -14,7 +14,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -50,7 +50,7 @@ Then the writer tries the keycap 1️⃣. It appears in both browsers. But in ou
 
 The ready-made ① does better, and it is still not a good choice for steps. In our test it appeared with all ten fonts, and it turned red in a red label. But with eight of them, Chrome took it from another font. And when our code searched the page for 1, Chrome found the ① and Firefox did not.<sup>8</sup>
 
-So the team gives this job to the component. The writer types an ordinary 1. The designer decides the size and the colour of the circle, and a developer builds the component so that it draws the circle around the number, with the colours of both from your design tokens. Then a new colour in those tokens reaches them too.
+So the team gives this job to the component. The writer types an ordinary 1. The designer decides the size and the colour of the circle, and a developer builds the component so that it draws the circle around the number, with the colours of both from your design tokens. Then a new colour in those tokens reaches them too. To check it, put the steps 1 and 10 in the list, and change both colours in the tokens: 10 has to fit inside its circle, and the number and the circle have to take the new colours.
 
 This rule is for the steps that your team writes. When a customer types 1️⃣ in a message, keep it as they typed it.
 

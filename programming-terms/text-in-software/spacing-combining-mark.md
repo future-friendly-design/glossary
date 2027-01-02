@@ -20,7 +20,7 @@ related:
   - unicode
 child_of: combining-mark
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,9 +52,9 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product shows a table of names. A developer gives the column room for a number of grapheme clusters, and tests it with the Hindi name नमन (Naman), which fits. Then दीपिका (Deepika) signs up. A reader counts three units in each name, but each unit of दीपिका has a vowel mark that takes up room. In our test with six Devanagari fonts, दीपिका was 46 to 70 percent wider than नमन. A single का was 34 to 48 percent wider than क.<sup>4</sup> So the end of the longer name is cut off.
 
-The designer changes the specification of the table: "The column grows with the longest name. If there is no more room, the name continues on a second line, also when it is one word." On a web page, a developer then takes away the fixed width, and the browser measures the text by itself. In our test, a browser did not continue दीपिका on a second line by itself, so the developer has to allow that in the code.<sup>5</sup> Some code has to know the width before the text is shown, for example in a chart. There the developer can ask the browser with `measureText()`, which gives back the width of a text in a font.<sup>6</sup> The font has to be loaded first.
+The designer changes the specification of the table: "The column is as wide as the longest name, and each name stays whole, on one line. When the table is wider than the screen, it scrolls sideways in a box of its own." On a web page, a developer then takes away the fixed width, writes `white-space: nowrap` for the names, and puts the table in a box with `overflow-x: auto`. The browser measures the names by itself.<sup>5</sup> Some code has to know the width before the text is shown, for example in a chart. There the developer can ask the browser with `measureText()`, which gives back the width of a text in a font.<sup>6</sup> The font has to be loaded first.
 
-Test the table with names that have these marks, such as दीपिका. A name such as नमन has none, so it does not show the problem. For more names, and for longer words, ask somebody who reads the [language](../../language-terms/linguistics/language.md).
+Test the table with names that have these marks, such as दीपिका, and with a first and last name, such as दीपिका शर्मा (Deepika Sharma). Put a long sentence in the cell beside each name, and look at the page at a width of 320 pixels, as on a small phone. A developer can set this width in the browser's developer tools. Each name has to be whole and on one line, and you have to be able to reach the last column while the rest of the page stays in its place. With only short cells beside the names, a mistake can stay hidden. A name such as नमन has no such marks, so it does not show the problem. For more names, and for longer words, ask somebody who reads the [language](../../language-terms/linguistics/language.md).
 
 ***
 
@@ -124,5 +124,5 @@ Test the table with names that have these marks, such as दीपिका. A n
 2. Unicode's Mark category (M) is "Mn | Mc | Me": Mn is "a nonspacing combining mark (zero advance width)", Mc "a spacing combining mark (positive advance width)" and Me "an enclosing combining mark" - Unicode Standard Annex #44: General Category Values [https://www.unicode.org/reports/tr44/#General\_Category\_Values](https://www.unicode.org/reports/tr44/#General_Category_Values)
 3. The rule "Do not break before SpacingMarks" applies to extended grapheme clusters, the default kind, and the definition of SpacingMark names some spacing marks that "are specifically excluded", such as U+102B MYANMAR VOWEL SIGN TALL AA - Unicode Standard Annex #29: Grapheme Cluster Boundary Rules [https://www.unicode.org/reports/tr29/#Grapheme\_Cluster\_Boundary\_Rules](https://www.unicode.org/reports/tr29/#Grapheme_Cluster_Boundary_Rules)
 4. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the fonts Noto Sans Devanagari, Kohinoor Devanagari, Devanagari MT, Devanagari Sangam MN, ITF Devanagari and Shree Devanagari 714. The letters of the two names differ too, so only part of the difference between the names comes from the marks
-5. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: in a box that was too narrow, दीपिका stayed on one line and ran out of the box. With `overflow-wrap: anywhere` it broke into दीपि and का, between two grapheme clusters
+5. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: a table with seven names in five scripts, a long sentence and an email address, in a box of 700 and one of 320 pixels. With `white-space: nowrap`, each name stayed on one line, and in the narrow box the table scrolled. Without it, "Katherine Richardson" took two lines. With `overflow-wrap: anywhere`, दीपिका took three lines in the narrow box, and "Katherine" two lines in the wide one
 6. "returns a TextMetrics object that contains information about the measured text (such as its width, for example)" - CanvasRenderingContext2D: measureText() method, MDN [https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText](https://developer.mozilla.org/en-US/docs/Web/API/CanvasRenderingContext2D/measureText)
