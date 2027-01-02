@@ -10,14 +10,14 @@ That trip is not always one to one. What a reader counts as one [character](char
 
 If this is new to you, start with [Character](character.md).
 
-Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. If you have one of these problems, open the page beside it:
+Many text problems in a [design system](../../design-terms/design-system.md) come from confusing two of those layers. Find your case, and open the page beside it:
 
 * **A text field cuts an emoji, or the [accent](../../language-terms/writing-systems-and-scripts/diacritic.md) off a letter, or a character limit counts one emoji as four:** [Grapheme cluster](grapheme-cluster.md)
 * **A search misses a name because of its accent:** [Normalization](normalization.md)
 * **A search misses words in Thai or Japanese:** [Segmentation](segmentation.md)
 * **A form refuses the digits that somebody types, such as ０１２ or ٠١٢:** [Full-width](full-width.md)
 * **A name shows odd characters, such as Ã©:** [Character encoding](character-encoding.md)
-* **That happens in a spreadsheet, or a database refuses a name that the form accepted:** [UTF-8](utf-8.md)
+* **A name shows odd characters in a spreadsheet, or a database refuses a name that the form accepted:** [UTF-8](utf-8.md)
 * **The preview of a message ends with a broken emoji, or a developer counts text with `length`, the size that JavaScript gives:** [UTF-16](utf-16.md)
 * **An emoji or a word breaks in a heading that appears piece by piece:** [Surrogate pair](surrogate-pair.md)
 * **A specification says "at most 255", and not whether that means characters, bytes or something else:** [Code unit](code-unit.md)
@@ -67,7 +67,7 @@ A plane is one slice of Unicode's numbering range, 65,536 numbers long; the Basi
 
 [**Surrogate pair**](surrogate-pair.md)
 
-A surrogate pair is two code units, small pieces of stored text, that the encoding UTF-16 uses together to store one character that does not fit in a single unit.
+A surrogate pair is two small pieces of stored text, called code units, that together hold one character whose number is too big for one piece.
 
 [**Unicode**](unicode.md)
 
