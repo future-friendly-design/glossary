@@ -8,8 +8,8 @@ keywords:
 level: advanced
 depth: core
 summary: >-
-  A surrogate pair is two small pieces of stored text, called code units, that
-  together hold one character whose number is too big for one piece.
+  A surrogate pair is two code units, small pieces of stored text, that together
+  hold one character whose number is too big for one unit of UTF-16.
 related:
   - utf-16
   - plane-bmp
@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A surrogate pair is two small pieces of stored text, called code units, that together hold one character whose number is too big for one piece.<sup>1</sup>
+A surrogate pair is two code units, small pieces of stored text, that together hold one character whose number is too big for one unit of UTF-16.<sup>1</sup>
 
 For example, 👍 is one [character](character.md), and [UTF-16](utf-16.md) stores it in two halves. A surrogate is something that stands in for something else: here, the two halves together stand in for one number that is too big.
 
@@ -68,7 +68,7 @@ The designer adds these texts:
 | --- | --- |
 | Welcome to our café 👍🏽 👨‍👩‍👧 🇨🇦 | The é, the thumb, the family and the flag each appear whole, in one step. In a narrow window, no word is cut at the end of a line |
 | स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त |
-| Each of these by itself, on a page that runs from left to right: Take the 𨋢 to floor 3; مرحبا ("hello"), in Arabic; வணக்கம் ("hello"), in Tamil; and a word in each other script that your product supports | Each one appears in one step |
+| Each of these by itself, on a page that runs from left to right: Take the 𨋢 to floor 3; مرحبا ("hello"), in Arabic; வணக்கம் ("hello"), in Tamil; and a word in each script that your product supports, apart from Latin and Devanagari | Each one appears in one step |
 | Google Maps, on a page that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md) | It appears in one step |
 | Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, on the same page | It appears in one step, with Google Maps on the right |
 

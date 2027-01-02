@@ -67,7 +67,7 @@ A plane is one slice of Unicode's numbering range, 65,536 numbers long; the Basi
 
 [**Surrogate pair**](surrogate-pair.md)
 
-A surrogate pair is two small pieces of stored text, called code units, that together hold one character whose number is too big for one piece.
+A surrogate pair is two code units, small pieces of stored text, that together hold one character whose number is too big for one unit of UTF-16.
 
 [**Unicode**](unicode.md)
 
