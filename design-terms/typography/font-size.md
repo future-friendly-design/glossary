@@ -70,9 +70,9 @@ When a font size changes, check these again:
 
 | What to check | Why |
 | --- | --- |
-| [Line height](line-height.md) | Write `1.5` in CSS, with no unit, and `150%` in Figma. It is multiplied by the font size,<sup>11</sup> so the lines follow. Pixels, or a percentage in CSS, [can stay fixed](line-height.md#common-mistake), and larger lines can overlap. |
+| [Line height](line-height.md) | Write a number with no unit in CSS, such as `1.5`, and a percentage in Figma, such as `150%`. It is multiplied by the font size,<sup>11</sup> so the lines follow. Pixels, or a percentage in CSS, [can stay fixed](line-height.md#common-mistake), and larger lines can overlap. |
 | [Line length](line-length.md) | Larger text has fewer [characters](../../programming-terms/text-in-software/character.md) in a line, so it needs [another maximum width](line-length.md#do-and-dont). |
-| [Letter spacing](letter-spacing.md) | In `em` or percent, it is a share of the font size,<sup>12</sup> so it follows. Small Latin letters [may need a little more](legibility.md#do-and-dont). In Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), keep it at zero. |
+| [Letter spacing](letter-spacing.md) | As a percentage in Figma, or in `em` [on the text itself](letter-spacing.md#common-mistake), it is a share of the font size,<sup>12</sup> so it follows. If small Latin letters look crowded, first try [the next larger size](legibility.md#do-and-dont). In Arabic, Hindi and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md), keep it at zero. |
 | Buttons and form fields | They have to grow with their text. In CSS, that text [has a size of its own](../../programming-terms/css.md#examples) until a developer sets it. |
 | Colour contrast | WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, requires 4.5:1, or 3:1 for text from 24px, or about 18.5px in bold (1.4.3, Level AA).<sup>13</sup> For Chinese, Japanese and Korean, it asks for an equivalent size and gives no number. |
 
@@ -81,24 +81,24 @@ When a font size changes, check these again:
 | Do | Don't |
 | --- | --- |
 | Make room for text at twice the size. WCAG 2.2 requires it, except for captions and text inside images (1.4.4, Level AA).<sup>14</sup> [Test it](#test-a-finished-page-with-larger-text). | Look for a smallest size in WCAG 2.2. It has none.<sup>15</sup> |
-| In CSS, write `rem`, so that text follows the reader's text size (good practice, not a WCAG requirement). Divide the pixels in Figma by 16, or by 10 if your developer says that `html` is set to `62.5%`. | Write pixels in CSS, for the text or for the whole page (`html`). Then it does not follow.<sup>6</sup> |
+| In CSS, write `rem`, so that text follows the reader's text size. Divide the pixels in Figma by 16, or by 10 if your developer says that `html` (the whole page) is `62.5%`. | Write pixels in CSS, for the text or for `html`. Then it does not follow.<sup>6</sup> |
 | [Check each size](#check-a-size-with-people-who-read-the-language) with people who read the language. | Copy the sizes of another product. It has its own typeface. |
 
 #### Check a size with people who read the language
 
 Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
-1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with a paragraph and single words from your smallest text, each one twice:
-   * **After a change,** old and new, at the same size.
-   * **For a new language,** at the size of your main language, and one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from. For a new size, that size and one step larger.
-2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), and not the size.
-3. **Ask somebody who reads the language to read it all aloud,** on a phone and a computer, at 100% zoom. After a change, also ask: "Which one is easier to read?" [Legibility](legibility.md#what-to-check-in-each-script) says what to look at.
-4. **Keep the size, or the smaller one of two, when no word is guessed or read wrong.** If one is, or if the old text was easier, go one step larger and ask again. If that does not help, choose another typeface, weight or style.
+1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with single words from your product at that size, and any for your script in [this table](legibility.md#what-to-check-in-each-script). For a new language, start at the size of your main language.
+2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
+3. **Ask somebody who reads the language to type what they see,** and to underline each word they had to guess, as on [Legibility](legibility.md#do-and-dont), on a phone and, with other words, on a computer, at 100% zoom.
+4. **Keep the size when every word matches your list, and none is underlined.** If not, go one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with other words. If that does not help, choose another typeface, weight or style.
+
+Then compare paragraphs, as on [Readability](readability.md#do-and-dont), and use no size that failed here.
 
 #### Test a finished page with larger text
 
 1. **Open a page in each language in Chrome,** on a computer. Right-click a paragraph and a label, select Inspect, and note the `font-size` in the tab Computed. Do the same in its menus, dialogs and error messages.
-2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>18</sup> <sup>19</sup> Each number has to be 1.5 times as high, such as 24px in place of 16px. A heading may grow less. If a number is lower, ask a developer for `rem`, and if the lines are not further apart, for a line height with no unit. If text is cut off or covered, and readers cannot get to it in another way, ask for `min-height` and `min-width`.
+2. **In Chrome's settings, under Appearance, set "Font size" to "Very large".**<sup>18</sup> <sup>19</sup> Each number has to be 1.5 times as high, such as 24px in place of 16px. A heading may grow less, but has to grow. If a number is lower, ask a developer for `rem`, and if the lines are not further apart, for a line height with no unit. If text is cut off or covered, and readers cannot get to it in another way, ask for boxes that can grow (`min-height`, `min-width`).
 3. **Set it back to "Medium", and zoom to 200%** with Ctrl and + (⌘ and + on a Mac). Paragraphs and labels have to look twice as large, uncut. A menu may now be behind a button. Text that does not grow may take its size from the width of the window (`vw`),<sup>20</sup> so ask for `rem`.
 
 ***

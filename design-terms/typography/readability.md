@@ -89,10 +89,10 @@ Each number is multiplied by the font size. The last column is a second value fo
 * **The words of your own product decide.** These numbers are where the test starts. In Urdu, 5 of the 11,885 words that we measured were cut off at `3.5`, and 7 in bold at `4`.<sup>20</sup> If one of your words is cut off, raise the number until it is whole.
 * **Some fonts need more,** so test your own, as on [Line height](line-height.md#do-and-dont). For example, in Arabic, Amiri starts at `2`, and at `2.6` with vowel marks. Tajawal starts at `2`.<sup>20</sup>
 * **In the first two rows,** raise a value if a part of a letter, such as É, Å, Ё or g, is cut off. At `1.5`, none was.<sup>20</sup>
-* **In Chinese and Japanese,** `1.5` is the low end of what is common for paragraphs: line heights run from `1.5` to `2`.<sup>22</sup> <sup>23</sup> For lines of more than 35 characters, a W3C document on Japanese asks for a value close to `2`,<sup>23</sup> so [keep them to 35](line-length.md#in-your-tools-and-code). Headings start at `1.5` because at `1.25` the characters were whole, but an English g beside them was cut off.<sup>20</sup>
-* **In Korean,** the design system of the South Korean government asks for at least `1.5`.<sup>21</sup> Google uses about `1.69` there too,<sup>20</sup> so the two differ.
+* **In Chinese and Japanese,** `1.5` is the low end of what is common for paragraphs: line heights run from `1.5` to `2`.<sup>22</sup> <sup>23</sup> For Japanese lines of more than 35 characters, a W3C document asks for a value close to `2`,<sup>23</sup> so [keep those to 35](line-length.md#in-your-tools-and-code). Headings start at `1.5` because at `1.25` the characters were whole, but an English g beside them was cut off.<sup>20</sup>
+* **In Korean,** the design system of the South Korean government asks for at least `1.5`.<sup>21</sup> Google uses about `1.69` there too.<sup>20</sup>
 
-For a new page in another language, there is no old page to show. So show it at the first and the last number of its row, and ask the same two questions. The last number is about `0.3` higher, so that there is something to compare. If your font starts higher, as Amiri does, show that number and `0.3` more. Take the width from [the steps on Line length](line-length.md#in-your-tools-and-code).
+A new page in another language has no old version. So show it at the first and the last number of its row, and ask the same two questions. If your font starts higher, as Amiri does, show that number and `0.3` more. Take the width from [the steps on Line length](line-length.md#in-your-tools-and-code).
 
 #### When a text is hard to read
 
@@ -100,7 +100,7 @@ For a new page in another language, there is no old page to show. So show it at 
 | --- | --- |
 | Readers lose their place | The line length and the line height. Limit the length first. A longer line often, and not always, reads better with a little more line height, because the eye has a longer way back.<sup>24</sup> Check it with a reader. |
 | The text looks smaller after a new typeface | The [font size](font-size.md#check-a-size-with-people-who-read-the-language). At the same number, one typeface can look much bigger than another.<sup>25</sup> Then check the line height and the line length again. |
-| Marks touch or are cut off in a new language | The line height of that language. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more, because its consonants and marks reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>26</sup> |
+| Marks touch or are cut off in a new language | The line height. Start at the number in [the table above](#line-heights-to-start-from), and raise it until no mark is cut off or touches another line. If that does not help, take [the next checks](line-height.md#common-mistake). [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) needs more, because its consonants and marks reach further than those of the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md).<sup>26</sup> |
 
 #### Test a website with a reader's spacing
 
