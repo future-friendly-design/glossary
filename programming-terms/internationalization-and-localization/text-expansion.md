@@ -82,7 +82,7 @@ Before there is a translation, the team takes these steps:
 
 3. **Draw both lengths.** The designer shows the component with the English label, and with a text of the length from step 1. The page on [pseudolocalization](pseudolocalization.md) has texts to copy.
 4. **Build it.** The developer gives the button a minimum height, no fixed width or height, and lets it get as wide as the space around it. For long words, the developer adds the two settings under "[In practice](#in-practice)".
-5. **Look at the finished screen,** at the width of a small phone. The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label to its end, unless your specification allows a cut there, and nothing covers its neighbour.
+5. **Look at the finished screen,** at the width of a small phone (320 pixels). The designer first uses the fake text, and later the real translation, together with somebody who reads the language. The component passes when people can read every label to its end, unless your specification allows a cut there, and nothing covers its neighbour.
 
 Room to grow also helps people who read your product in English. The [accessibility](../../design-terms/design-systems/accessibility.md) standard WCAG 2.2 requires, at Level AA, that people can make text twice as large and lose nothing.<sup>11</sup>
 
