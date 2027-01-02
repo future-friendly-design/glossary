@@ -118,9 +118,11 @@ When you add a language in a script without capitals, such as [Arabic](../../lan
 
 <details>
 
-<summary>Backlinks: 6 pages that link to Cap height</summary>
+<summary>Backlinks: 7 pages that link to Cap height</summary>
 
 **Typography (5):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Figure styles](figure-styles.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+
+**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

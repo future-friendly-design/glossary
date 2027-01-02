@@ -118,7 +118,7 @@ Your team can find this before the video goes out:
 * [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. The cut can remove instructions for shaping, and every character still appears
 * [Language tag](../internationalization-and-localization/language-tag.md): a short code that says which language a text is in. Browsers use it to choose glyphs, so without it a character can appear in the form of another language
 * [Shaping engine](shaping-engine.md): the software that does the shaping. Its page has words to test a tool with, and questions for the seller
-* [Tracking](../../design-terms/typography/tracking.md): extra space between characters, also called letter spacing. In some tools it pulls the connected letters of Arabic apart, so keep it at zero for scripts like Arabic
+* [Tracking](../../design-terms/typography/tracking.md): the adjustment of the space between all the characters in a piece of text by the same amount. In some tools, added space pulls the connected letters of Arabic apart, so keep it at zero for scripts like Arabic
 
 </details>
 

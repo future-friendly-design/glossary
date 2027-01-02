@@ -171,7 +171,7 @@ In every tool, test the shapes, as in step 3 above.
 * [Brand](../../design-terms/design-tokens/brand.md): in LibreOffice, the brand's font goes in the font setting for Latin text. It may not cover these scripts, so choose a font that does in the setting for complex text layout
 * [Design system](../../design-terms/design-system.md): list the tools your team uses, and test each script in every one
 * [Design token](../../design-terms/design-token.md): a design decision with a name. In a theme for Arabic, a token for letter spacing can have the value zero
-* [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between all the characters. Keep it at zero for scripts that connect, because it can pull connected letters apart
+* [Letter spacing](../../design-terms/typography/letter-spacing.md): the space between the characters in a piece of text. Add none in scripts that connect, because added space can pull connected letters apart
 * [Theme](../../design-terms/theme.md): the styling for one context, such as a language. In a theme for Arabic, the letter spacing can be zero
 
 </details>

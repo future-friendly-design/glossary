@@ -131,11 +131,11 @@ To try this with your own text styles, start here.
 
 <summary>To fill in a text style: what does a text style hold? (6)</summary>
 
-* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between the characters in a text. In Figma, a percentage goes into the style itself, because a number variable is read as pixels
+* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. In Figma, type it as a percentage into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
-* [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, and a font that does not have one cannot show it
+* [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, such as kerning, or digits of equal width for prices. A font that does not have one cannot show it
 * [Readability](../typography/readability.md): how comfortably a reader moves through a block of text. It depends on the size and the line height in the style, and on the line length, which you save beside it
-* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable
+* [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable. When it changes, look at the size and the line height of every style again, because the new one can look larger or smaller, and sit higher or lower
 * [Vertical trim](../typography/vertical-trim.md): the setting that removes the extra space above and below the text in a text box. In Figma, a text style can hold it. A button with that style can then get shorter, so look at its padding again
 
 </details>

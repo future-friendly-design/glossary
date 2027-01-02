@@ -21,7 +21,7 @@ child_of: design-token
 contrasts_with:
   - token-group
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -121,7 +121,7 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A family name in the token does not say which font files your product has, so check those too
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. A weight that is in the token and not in the font files can come out as another weight or an imitation
-* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between all the characters. In the shared format it needs a unit, while the line height is a number with none
+* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. The shared format allows only `px` or `rem` for it, so ask whether your tool can read a share of the font size, such as `0.02em`. The line height is a number with no unit
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one of the five parts, and it is easy to miss when the settings are put together by hand
 * [Typography](../../terms/typography.md): every choice about how text looks. In the shared format, it is the name of the composite type for text, with five required parts
 
@@ -189,7 +189,7 @@ Try it with one heading from your own system. Write down every setting it has, a
 11. "The $type property MUST be set to the string typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 12. "The $type property MUST be set to the string transition." - Design Tokens Format Module 2025.10, 9.5 Transition (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-5-transition](https://www.designtokens.org/tr/2025.10/format/#x9-5-transition)
 13. "The $type property MUST be set to the string strokeStyle." - Design Tokens Format Module 2025.10, 9.3 Stroke style (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-3-stroke-style](https://www.designtokens.org/tr/2025.10/format/#x9-3-stroke-style)
-14. "The value MUST be an object with the following properties:" and, in the list that follows, "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token. lineHeight: The vertical spacing between lines of typography." - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
+14. "The value MUST be an object with the following properties:" and, in the list that follows, "letterSpacing: The horizontal spacing between characters. The value of this property MUST be a valid dimension value or a reference to a dimension token. lineHeight: The vertical spacing between lines of typography.", and for a dimension, "$value.unit may only be "px" or "rem"" (8.2.1) - Design Tokens Format Module 2025.10, 9.8 Typography (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-8-typography](https://www.designtokens.org/tr/2025.10/format/#x9-8-typography)
 15. "color : The color of the border." and "width : The width or thickness of the border." and "style : The border's style." - Design Tokens Format Module 2025.10, 9.4 Border (a requirement) [https://www.designtokens.org/tr/2025.10/format/#x9-4-border](https://www.designtokens.org/tr/2025.10/format/#x9-4-border)
 16. "Variables can store single, raw values." and "Styles are built to hold a combination of values, where all values get expressed all at once." - The difference between variables and styles, Figma Learn [https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles](https://help.figma.com/hc/en-us/articles/15871097384471-The-difference-between-variables-and-styles)
 17. "Sub-values may be explicit values (e.g. color values) or references to other design tokens that have the sub-value's type" - Design Tokens Format Module 2025.10, 9. Composite types [https://www.designtokens.org/tr/2025.10/format/#x9-composite-types](https://www.designtokens.org/tr/2025.10/format/#x9-composite-types)
