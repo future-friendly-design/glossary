@@ -18,7 +18,7 @@ related:
   - line-height
   - fallback-font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -59,7 +59,7 @@ In CSS, a developer can give a font other numbers, with `ascent-override` and `d
 
 1. **Find the numbers of the old font.** They are in its file: drag it onto the website [FontDrop](https://fontdrop.info/), and look under Data. Divide each one by the units per em, the size of the grid that the font was drawn on, and write it as a percentage, without a minus sign. If the line height is left to the font, do the same with the line gap, a number for extra space between lines, also when it is 0.<sup>13</sup>
 2. **Choose a pair.** A file can hold three pairs. If they are the same, copy that pair. If they differ, browsers and computers can use different ones.<sup>14</sup> Then start with the pair called `hhea`, which a Mac often uses.
-3. **Write the pair into the `@font-face` rule of the new font,** such as `ascent-override: 107%; descent-override: 29%;`. The line gap of the same pair goes there too, as `line-gap-override`. The Windows pair has none, so write `0%`.<sup>13</sup> If each weight or style has a rule of its own, write the numbers into every one.
+3. **Write the pair into the `@font-face` rule of the new font,** such as `ascent-override: 107%; descent-override: 29%;`. If the line height is left to the font, the line gap of the same pair goes there too, as `line-gap-override`. The Windows pair has none, so write `0%`.<sup>13</sup> If each weight or style has a rule of its own, write the numbers into every one.
 4. **Compare the label before and after,** on a Mac and on Windows, and in more than one browser. Lay one screenshot over the other: the letters have to stand at the same height. If the label still moves, try the next pair. Then look at a label with marks, such as MẪU or ปั้น, and raise the line height if the old numbers push a mark out of its line.<sup>15</sup>
 5. **If no pair keeps the label in place in every browser,** use other padding, or a vertical trim for text with capitals, and check the label in each browser.
 

@@ -16,7 +16,7 @@ related:
   - text-shaping
 child_of: opentype
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -75,7 +75,7 @@ So test with several words. These are a start. The Arabic words also test the ma
 
 | Word | It looks right when | It looks wrong when |
 | --- | --- | --- |
-| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | Each letter connects to the next one, except after ا and ر, and other letters that never do | There is a gap in another place, or a letter has the wrong shape |
+| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | In these two words, each letter connects to the next one, except after ا and ر | There is a gap in another place, or a letter has the wrong shape |
 | Arabic: سلام ("peace") | The ل and the ا form one shape, لا | They stand side by side as two upright strokes. In a few modern fonts, this is on purpose<sup>13</sup> |
 | Hindi: हिन्दी | The न is short and joins the द | A small mark hangs under the न |
 | Hindi: मार्च ("March") | A small hook stands above the च | A whole र stands before the च |
@@ -86,7 +86,7 @@ Then take four steps:
 1. **Finish the list.** Somebody who reads the language adds words. Languages can share a script and still have letters of their own. For Pashto, add پښتو ("Pashto"), because the Arabic language does not use its letter ښ. For another script, this person writes the whole list, and says what a wrong shape looks like. If nobody on your team reads the language, ask your translator.
 2. **Show the words in each place where people will read them.** Use the regular, the bold and the italic, if your product has them, because each is usually a file of its own. Set the [letter spacing](../../design-terms/typography/letter-spacing.md) to zero.
    * **The designer** types the words in the design tool.
-   * **The developer** puts them in the app, and on a test page that uses the code of your website. A browser can take letters from another font, so the developer checks that each word comes whole from the font you are testing. The page on [combining marks](../text-in-software/combining-mark.md) says how.
+   * **The developer** puts them in the app, and on a test page that uses the code of your website. A browser can take letters from another font, so the developer checks that each word comes whole from the font you are testing. The page on [fallback fonts](fallback-font.md#in-practice) shows where to look.
    * **Then the developer looks where the font comes from.** If your page loads a font file, the name of the font has to have "Network resource" beside it in Chrome. "Local file" means a font that is installed on this computer, such as the Noto fonts that come with a Mac. Then the test says nothing about the file that your page loads.<sup>14</sup> If your product uses a font of the device on purpose, "Local file" is right. Then test on each kind of device that you support, because its fonts can differ.
 3. **Ask the reader.** Is each word written the way you expect? The font passes when the answer is yes for every word. If a word is wrong anywhere, take step 4 before you decide.
 4. **If a word is wrong, find the cause.** Ask three questions, in this order:
@@ -152,9 +152,10 @@ No list tests every word. Use these words again when the font changes, or when s
 
 <details>
 
-<summary>To set up the test: what can give a wrong answer? (5)</summary>
+<summary>To set up the test: what can give a wrong answer? (6)</summary>
 
 * [Design system](../../design-terms/design-system.md): it names a font for each script. Keep the test words beside that name, to use them again when the font changes
+* [Fallback font](fallback-font.md): the font that software uses when yours has no shape for a character. A word can look right in it, and then nobody has tested your font
 * [Font subsetting](font-subsetting.md): making a smaller copy of a font file. The copy can lose swaps, so test that file too
 * [Language](../../language-terms/linguistics/language.md): two languages with one script can need different swaps, so test words from each language
 * [Letter spacing](../../design-terms/typography/letter-spacing.md): added space can pull connected letters apart in some tools. Set it to zero, or a good font can seem to fail
