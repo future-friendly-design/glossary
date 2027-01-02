@@ -10,7 +10,7 @@ Text shaping happens before text appears on a screen: software reads the font fi
 
 ### Why it matters
 
-Choosing fonts for a multilingual product needs to be done with care. A font that looks right in the English brand deck may have no [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) glyphs which means you need to choose a fallback font.
+Choosing fonts for a multilingual product needs to be done with care. A font that looks right in the English [brand](../../design-terms/design-tokens/brand.md) deck may have no [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) glyphs which means you need to choose a fallback font.
 
 #### Example
 
@@ -28,7 +28,7 @@ Set a page in a font made only for the [Latin script](../../language-terms/writi
 | Prices that do not line up in a column | [Figure styles](../../design-terms/typography/figure-styles.md) |
 | A word that is right on the website, and broken in a video, an image or a PDF | [Text shaping](../text-shaping-and-layout/text-shaping.md). [OpenType](opentype.md) has the case of a certificate |
 | Letters that stand apart everywhere, and should connect | [Shaping engine](../text-shaping-and-layout/shaping-engine.md) |
-| A mark that hangs beside its letter, or touches it | [GPOS](gpos.md) |
+| A mark, such as an accent, that hangs beside its letter, or touches it | [GPOS](gpos.md) |
 | A mark on the wrong side of its letter, or on a circle of dots | [Reordering](../text-shaping-and-layout/reordering.md) |
 | Arabic text that starts at the wrong side | [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) |
 | A reader says that one character has the wrong shape | [Glyph](glyph.md) |
@@ -48,8 +48,8 @@ First find somebody who reads the language, such as your translator, because mos
 4. **[Text shaping](../text-shaping-and-layout/text-shaping.md).** The designer lists the other tools that show your text, such as the ones that make PDF files and videos. The people who use them test each one now, because it takes time to find another tool.
 5. **[GSUB](gsub.md) and [GPOS](gpos.md).** The designer and the reader test the font with real words. The developer loads the font on a test page and in a test version of the app, puts the words there, and checks which font was used. For Chinese, Japanese and Korean, use the test page and the questions on [Glyph](glyph.md) in place of these two pages, because each of these languages can need other shapes for the same character. If a word is wrong and the font is the cause, go back to step 2.
 6. **[Variable font](variable-font.md) and [Fallback font](fallback-font.md).** The developer and the designer choose which files to load. Then the developer loads them in the product, and writes the list of fonts for each language.
-7. **[Faux bold](faux-bold.md) and [Faux italic](faux-italic.md).** The designer and the developer look for faked styles. Then they decide with the reader how this language shows titles and emphasis, and look for faked styles again.
-8. **[Font subsetting](font-subsetting.md).** For a website, the developer asks of each font: is it already cut down, or in slices (several small files)? Fonts from Google's server and from the [Fontsource](https://fontsource.org/) packages are. A file that you downloaded from its makers, or from Google Fonts, is usually whole. If a font is whole, or nobody knows, take the steps on [Font subsetting](font-subsetting.md), which uses slices for Chinese, Japanese and Korean. Then the reader looks at the words of step 5 again. If no font is whole, this step is done: a font for Arabic or Hindi may stay larger than the one for English.
+7. **[Faux bold](faux-bold.md) and [Faux italic](faux-italic.md).** The designer and the developer look for faked styles. Then they decide with the reader how this language shows titles and [emphasis](../../design-terms/design-tokens/emphasis.md), and look for faked styles again.
+8. **[Font subsetting](font-subsetting.md).** For a website, the developer asks of each font: is it already cut down, or in slices (several small files)? Fonts from Google's server and from the [Fontsource](https://fontsource.org/) packages are. These lack [small caps](../../design-terms/typography/small-caps.md) and other extra shapes, and can lack rare Chinese characters, so if you need those, start from the whole font. A file that you downloaded from its makers, or from Google Fonts, is usually whole. If a font is whole, or nobody knows, take the steps on [Font subsetting](font-subsetting.md), which uses slices for Chinese, Japanese and Korean. Then the reader looks at the words of step 5 again. If no font is whole, this step is done: a font for Arabic or Hindi may stay larger than the one for English.
 9. **[Ascent and descent](ascent-and-descent.md) and [Tofu](tofu.md).** The designer looks at the finished screens with the reader. Does the text fit its line and its button, and is there no empty box?
 
 If you add several languages, do step 1 for all of them together, steps 2 to 7 for one language at a time, and steps 8 and 9 for all of them at the end. If two languages use the same font, you read its licence only once.
@@ -154,7 +154,7 @@ Faux bold is an imitation of bold text that software makes by thickening the sha
 
 [**Faux italic**](faux-italic.md)
 
-Faux italic is an imitation of italic text that software makes by slanting the shapes of a regular font, because it has no italic font to use.
+Faux italic is an imitation of italic text that software makes by slanting the shapes of an upright font, because it has no italic font to use.
 
 
 

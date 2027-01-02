@@ -20,7 +20,7 @@ related:
   - scaling
   - design-system
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -45,7 +45,7 @@ The simplest way to say it is thinking about all things as systems. A [system](s
 
 A [design system](../design-system.md), the set of related systems that manage a team's design decisions, is full of parts that depend on each other. Systems thinking is a way to look at the parts and the connections between them at the same time. Without it, a team fixes one part and is surprised by what happens to another.
 
-Here is an example. A company chooses a new typeface. It looks like one decision about type. But the guidelines say that each icon has to match the height of the line of text beside it, so the icons are part of the decision too. Somebody who looks only at the type finds out after the change is made. Somebody who asks "what is this connected to?" finds out before.
+Here is an example. A company chooses a new [typeface](../../programming-terms/fonts/typeface.md). It looks like one decision about type. But the guidelines say that each icon has to match the height of the line of text beside it, so the icons are part of the decision too. Somebody who looks only at the type finds out after the change is made. Somebody who asks "what is this connected to?" finds out before.
 
 Systems thinking also makes a big topic small enough to work on. You can zoom in on one part, such as colour, work on that, and zoom out again to see where it fits.
 
@@ -105,13 +105,14 @@ If another framework suits your team better, use it. The habit of asking what so
 
 <details>
 
-<summary>To use systems thinking on a design system: what is easy to miss? (5)</summary>
+<summary>To use systems thinking on a design system: what is easy to miss? (6)</summary>
 
 * [Design system](../design-system.md): full of parts that depend on each other, so a fix to one part can change another
 * [Figma variable](../figma-variable.md): a value saved under a name in Figma. The variables are in rows and columns, and a system with brands, modes and screen sizes has more sides than that
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. Light text on a dark background may need another weight, so dark mode is not only about colours
 * [Scaling](scaling.md): doing more without the same amount of extra work. Before you add a brand, look at which parts it will reach
 * [Theme dimension](../design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. Asking "is this a brand or a mode?" keeps two switches from being mixed up
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. Changing it can also change line heights, icons and the room for other languages
 
 </details>
 

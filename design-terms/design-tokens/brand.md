@@ -185,7 +185,7 @@ When you set up your own brands, try this.
 
 <details>
 
-<summary>Backlinks: 42 pages that link to Brand</summary>
+<summary>Backlinks: 43 pages that link to Brand</summary>
 
 **Design tokens (15):** [Alias token](alias-token.md) · [Colour ramp](colour-ramp.md) · [Component-specific token](component-specific-token.md) · [Controlled vocabulary](controlled-vocabulary.md) · [Decision token](decision-token.md) · [Density](density.md) · [Design token](../design-token.md) · [Emphasis](emphasis.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Style Dictionary](style-dictionary.md) · [Theme dimension](theme-dimension.md) · [Token structure](token-structure.md) · [Token value](token-value.md) · [White-label](white-label.md)
 
@@ -195,7 +195,7 @@ When you set up your own brands, try this.
 
 **Programming Terms (2):** [CSS](../../programming-terms/css.md) · [Script (programming)](../../programming-terms/script-programming.md)
 
-**Font terms (5):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (6):** [Faux bold](../../programming-terms/fonts/faux-bold.md) · [Font](../../programming-terms/fonts/font.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Text shaping & layout terms (1):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md)
 

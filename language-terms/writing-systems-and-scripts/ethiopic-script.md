@@ -24,7 +24,7 @@ related:
   - segmentation
 child_of: abugida
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -126,7 +126,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of symbols. For Ethiopic, it needs a shape for each syllable, which means hundreds of them
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A font with only part of the Ethiopic set leaves out real syllables, so check it for every language you support that uses the script
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. In Ethiopic, one missing shape removes a whole syllable from the word, not only a vowel
-* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Sans Ethiopic for Ethiopic text
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. It is split by script, so a product adds Noto Sans Ethiopic for Ethiopic text. For Gumuz, and for the older orthography of Sebat Bet Gurage, Abyssinica SIL from SIL Global has shapes that those readers may expect
 * [OpenType](../../programming-terms/fonts/opentype.md): the most widely used format for font files. The format does not tell you which scripts a font has shapes for, so look for Ethiopic in the font itself
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): named groups of instructions inside a font. Ethiopic can be shown correctly without any special ones
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a font carries. One that is drawn only for Latin has nothing to offer Ethiopic text

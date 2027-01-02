@@ -40,7 +40,7 @@ tags:
 
 Complex text layout is a name for text shaping in the scripts where shaping has the most to do.<sup>1</sup> In those scripts, the right shape or position of a [character](../text-in-software/character.md) depends on the characters around it, or characters appear in a different order from the one they are stored in.<sup>2</sup>
 
-It is not a separate step from [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a font for a piece of text and decides where each one goes.
+It is not a separate step from [text shaping](text-shaping.md). Text shaping is the step in which software picks the right shapes from a [font](../fonts/font.md) for a piece of text and decides where each one goes.
 
 The name "complex text layout" is often shortened to CTL. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). The scripts that need the most shaping are often called complex scripts. [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) are three of them.<sup>3</sup>
 
@@ -169,7 +169,7 @@ In every tool, test the shapes, as in step 3 above.
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. The stored characters can be right while the shapes on screen are wrong, so do not retype them first
 * [Font](../fonts/font.md): the file that holds the shapes. It needs extra shapes for these scripts, and instructions for when to use them
-* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. Its page has a table that helps you tell missing shapes from missing instructions
+* [Font coverage](../fonts/font-coverage.md): the characters a font has shapes for. Its page shows how to find out whether a shape is missing. When none is, look for missing instructions
 * [Glyph](../fonts/glyph.md): the shape a font holds for a character. These scripts often need more than one for a character
 * [Shaping engine](shaping-engine.md): the software that does this work. Without one, the font's instructions are not used
 

@@ -86,11 +86,13 @@ Punctuation shares the word "[mark](mark.md)" but not the sense: unlike a [combi
 
 <details>
 
-<summary>Backlinks: 7 pages that link to Punctuation mark</summary>
+<summary>Backlinks: 9 pages that link to Punctuation mark</summary>
 
 **Writing systems & script terms (3):** [Armenian script](armenian-script.md) · [Mark](mark.md) · [Tsheg](tsheg.md)
 
 **Typography (1):** [Measure](../../design-terms/typography/measure.md)
+
+**Font terms (2):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md)
 
 **Text encoding & character terms (3):** [Character encoding](../../programming-terms/text-in-software/character-encoding.md) · [Code point](../../programming-terms/text-in-software/code-point.md) · [Full-width](../../programming-terms/text-in-software/full-width.md)
 

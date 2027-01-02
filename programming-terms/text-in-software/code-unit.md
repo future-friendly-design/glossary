@@ -18,7 +18,7 @@ related:
   - character-encoding
 child_of: character-encoding
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -57,7 +57,7 @@ So one text can have a different count in each encoding, and the count is often 
 | दीपिका (Deepika), a Hindi name | 3 | 6 | 18 | 6 |
 | The word 𞤆𞤵𞤤𞤢𞤪 (Pular), a name of the Fulani language, in the Adlam [script](../../language-terms/writing-systems-and-scripts/script.md)<sup>3</sup> | 5 | 5 | 20 | 10 |
 
-If you see boxes in the last row, your device has no font for Adlam ([tofu](../fonts/tofu.md)). The numbers stay the same.
+If you see boxes in the last row, your device has no [font](../fonts/font.md) for Adlam ([tofu](../fonts/tofu.md)). The numbers stay the same.
 
 Three terms are easy to mix up. In short, a [code point](code-point.md) says which character it is, and code units are the room that the character takes.
 
@@ -113,9 +113,10 @@ When somebody gives you a limit as a number alone, such as 255, ask: 255 of what
 
 <details>
 
-<summary>To read a number from the code: which encoding is it about? (6)</summary>
+<summary>To read a number from the code: which encoding is it about? (7)</summary>
 
 * [Code point](code-point.md): the number Unicode gives a character. That number is the same in every encoding, and only the count of code units changes
+* [Font](../fonts/font.md): the file that holds the shapes. A box here means that the device has no font for the script, and the count of code units is still right
 * [Surrogate pair](surrogate-pair.md): two UTF-16 code units that hold one character. Code that cuts after a fixed number of units can split the two, and then the character is broken
 * [Tofu](../fonts/tofu.md): the empty box that appears when no available font has a shape for a character. A box does not change the count, because code units belong to the stored text and not to the font
 * [Unicode](unicode.md): the standard that gives every character a number. It has three encodings, so "it is Unicode" does not tell you how many code units a name takes

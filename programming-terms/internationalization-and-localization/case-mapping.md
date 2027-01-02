@@ -105,7 +105,7 @@ The team then takes these steps:
 
 <figure><img src="../../.gitbook/assets/case-mapping-georgian.png" alt="The Georgian word აკაკი three times. As typed, two of its letters reach below the line. In capitals in Noto Sans Georgian, all letters are taller and stand on the line. In capitals in Menlo, two letters still reach below the line."><figcaption><p>In Menlo, the capitals have the same shapes as the small letters. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
-The two words have to look different. If not, the cause is often a font like Menlo, or an old browser.<sup>21</sup> Try Noto Sans Georgian, or test another font.
+The two words have to look different. If not, the cause is often a [font](../fonts/font.md) like Menlo, or an old browser.<sup>21</sup> Try [Noto Sans Georgian](../fonts/noto-fonts.md), or test another font.
 
 ### Common mistake
 
@@ -155,16 +155,24 @@ The two words have to look different. If not, the cause is often a font like Men
 
 <details>
 
-<summary>To support a script with capitals: which rules does the script or the language add? (8)</summary>
+<summary>To support a script with capitals: which rules does the script or the language add? (6)</summary>
 
 * [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): used to write Armenian. It has capital and small letters, so check that the font has both
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): used to write Russian, Ukrainian and other languages. It has capitals, so the setting works there, and the font needs both forms of each letter
 * [Fallback font](../fonts/fallback-font.md): the font software uses when yours has no shape for a character. Capitals that appear can come from it, so check which font they come from before you choose one
-* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have no glyphs for them
-* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital. Chrome 159 and Firefox 162 put Mtavruli letters under an uppercase setting, and older browsers may not, so decide whether you want that on a button
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): used to write Greek. Σ becomes ς at the end of a word and σ in other places, so going back to small letters needs the whole word
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): used to write languages all over the world. The same letter "i" has another capital in Turkish than in English, so the script alone does not give the rule
 * [Orthography](../../language-terms/writing-systems-and-scripts/orthography.md): the rules one language has for using a script. It decides which words take a capital. German gives one to every noun, so do not let one style decide for every language
+
+</details>
+
+<details>
+
+<summary>To find out why capitals look small: is it the font? (3)</summary>
+
+* [Font](../fonts/font.md): the file that holds the shapes software uses to show text. When capitals look like another font or turn into boxes, the font may have no glyphs for them
+* [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md): used to write Georgian, Mingrelian and Svan. Sentences do not start with a capital. Chrome 159 and Firefox 162 put Mtavruli letters under an uppercase setting, and older browsers may not, so decide whether you want that on a button
+* [Noto fonts](../fonts/noto-fonts.md): a free collection of fonts for many scripts. Try its Georgian font when capitals look like small letters, to see whether your font is the cause
 
 </details>
 

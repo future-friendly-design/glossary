@@ -17,7 +17,7 @@ related:
   - component
   - localization
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -53,7 +53,7 @@ Somebody on a team might say, "The language picker is already built, so adding J
 
 It's true that 日本語 is only one word in that list, and an autonym stays the same in every language version. A team can keep it once, in the [source of truth](../../design-terms/source-of-truth.md) it trusts, and find it in [CLDR](../../programming-terms/internationalization-and-localization/cldr.md), a shared collection of language data.<sup>7</sup> But the name also brings the writing of its language into the picker.
 
-The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Somebody then has to check whether the font has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
+The autonym decides which [script](../writing-systems-and-scripts/script.md), and which symbols of that script, the picker has to show. Somebody then has to check whether the [font](../../programming-terms/fonts/font.md) has every shape, which is called [font coverage](../../programming-terms/fonts/font-coverage.md), or needs help from a second one, a [fallback font](../../programming-terms/fonts/fallback-font.md). If no font has the shapes, people see empty boxes, called [tofu](../../programming-terms/fonts/tofu.md).<sup>8</sup> The script also influences how tall each row has to be, and with it the layout of the [component](../../design-terms/component.md).
 
 The language of the name is just as important as its script. A [language tag](../../programming-terms/internationalization-and-localization/language-tag.md), a short code, tells software which language the name is in, so that it can be shown and read aloud correctly.<sup>9</sup> The rules for sorting the list are called [collation](../../programming-terms/internationalization-and-localization/collation.md), and there is no simple answer for a list in many languages.<sup>10</sup>
 
@@ -103,10 +103,11 @@ Then the website adds German and Czech. "Deutsch" uses letters the font already 
 
 <details>
 
-<summary>To show every name on the screen: does a font have all the shapes? (5)</summary>
+<summary>To show every name on the screen: does a font have all the shapes? (6)</summary>
 
 * [Devanagari script](../writing-systems-and-scripts/devanagari.md): a script used to write Hindi and other languages, called देवनागरी in Hindi. A font made only for Latin cannot show this name
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font used when the first one has no shape for a symbol. Choose one for each name in the picker that has such a symbol, or the device chooses for you
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. One font rarely has every script in the list, so check each name in the font that will show it
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters a font has shapes for. A picker can show many scripts in one small menu, so check every name in it and not only the text of the page
 * [Script](../writing-systems-and-scripts/script.md): a set of symbols, marks and rules for writing. When a language is offered in two scripts, add the script's own name to each option, written in that script
 * [Tofu](../../programming-terms/fonts/tofu.md): the empty box people see when no font has a shape for a symbol. In a language picker, it can take the place of the one name a reader is looking for

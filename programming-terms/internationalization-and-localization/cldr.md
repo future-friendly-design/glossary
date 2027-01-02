@@ -51,7 +51,7 @@ And this is what two browsers showed when we asked for the name of each language
 
 **How a language gets into CLDR.** People who use the language supply the data and check it, on a website called the [Survey Tool](https://cldr.unicode.org/index/survey-tool). It is usually open once a year.<sup>11</sup> Anyone can look, and you need an account to propose something.<sup>12</sup> Native speakers can get a guest account.<sup>13</sup> A new language is added only when somebody promises to supply its data.<sup>14</sup> If the basic data does not come, CLDR can take the language out again.<sup>15</sup> When people disagree, they vote. All guests together have one vote, and the vote of an organization counts four times as much. A tribal government, a university or an NGO, an organization that does not belong to a government, can apply to be one.<sup>16</sup>
 
-What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a font with a shape for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
+What a community enters once can reach every product that uses the data. But data alone does not put a language on everybody's phone. A browser can leave data out, as Chrome does with Swampy Cree. And people also need a [keyboard layout](keyboard-layout.md) to type, and a [font](../fonts/font.md) with a shape for every character ([font coverage](../fonts/font-coverage.md)). The page on [endangered languages](../../language-terms/linguistics/endangered-language.md) has the other steps in order.
 
 CLDR is one of the tools of [internationalization (i18n)](internationalization.md), the design and development work that makes a product able to be adapted to other languages and places.<sup>17</sup>
 
@@ -138,9 +138,10 @@ Say your product adds Plains Cree. The words are translated. But in Chrome the p
 
 <details>
 
-<summary>To bring a language to a phone: what is needed besides the data? (4)</summary>
+<summary>To bring a language to a phone: what is needed besides the data? (5)</summary>
 
 * [Endangered language](../../language-terms/linguistics/endangered-language.md): a language at risk of falling out of use. That page lists what people need, from the spelling to the form field, so check it before you promise that CLDR is enough
+* [Font](../fonts/font.md): the file that holds the shapes. CLDR can have the names of a language, and people still cannot read them when no font on their device has the characters
 * [Font coverage](../fonts/font-coverage.md): the characters that a font has shapes for. CLDR can have the name of a month, and people still see boxes if no font has its characters
 * [Font subsetting](../fonts/font-subsetting.md): making a smaller copy of a font file. The lists of characters in CLDR help to choose what to keep, and that page has the steps
 * [Keyboard layout](keyboard-layout.md): the rules for which character each key gives. For most languages, the support for typing is missing or not good enough, so ask people how they type today
