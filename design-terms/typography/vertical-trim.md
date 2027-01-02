@@ -63,7 +63,7 @@ Then think about the languages you support. English and Vietnamese are both writ
 | Names in | Above | Below |
 | --- | --- | --- |
 | Vietnamese, Thai, or Arabic without vowel marks | 8px | 8px |
-| Hindi, in the Noto fonts | 8px | 9px |
+| Hindi, in the [Noto fonts](../../programming-terms/fonts/noto-fonts.md) | 8px | 9px |
 | Arabic without vowel marks, in the font Amiri | 8px | 11px |
 | Arabic with vowel marks, in the Noto fonts and Cairo | 13px | 12px |
 | Urdu in the Nastaliq style, in bold | 29px for almost all words. The tallest reached 39px | 11px for almost all words |
@@ -124,10 +124,11 @@ The top of the capitals and the baseline do not fit every script, but Chrome 159
 
 <details>
 
-<summary>To save the trim: what else does it change, and for which languages? (4)</summary>
+<summary>To save the trim: what else does it change, and for which languages? (5)</summary>
 
 * [Design token](../design-token.md): a named design decision that tools and code share. The same padding token usually leaves less space above and below the symbols on a trimmed label than on an untrimmed one
 * [Language](../../language-terms/linguistics/language.md): two languages can share a script and still need a different trim. Vietnamese stacks marks above its letters, and English does not
+* [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a free collection of fonts for many scripts. The room for Hindi in the table was measured in them, and another font can need more, so measure yours
 * [Text style](../design-systems/text-style.md): a set of text settings saved under one name. In Figma it can hold the trim, so look at every component that uses the style
 * [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, a theme can switch the trim off for a language whose marks reach above the capitals
 
