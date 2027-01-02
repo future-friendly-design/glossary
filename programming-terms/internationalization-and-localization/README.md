@@ -31,7 +31,7 @@ Translation is only one part of this. Before a translator gets the first word, y
 
 #### When your product stays in one language
 
-People with names in Arabic, Hindi or Chinese can use a product that is only in English. Then you need no translator and no list of texts. You need the parts that save, show and sort a name:
+People with names in Arabic, Hindi or Chinese can use a product that is only in English. Then you need no translator and no list of texts until you add a language. You need the parts that save, show and sort a name:
 
 * **Ask for it:** W3C, the group that writes web standards, says to think about one field for the whole name, and not to require a family name ([Personal names around the world](https://www.w3.org/International/questions/qa-personal-names)).
 * **Save it:** [UTF-8](../text-in-software/utf-8.md), and [Grapheme cluster](../text-in-software/grapheme-cluster.md) for a limit on its length.

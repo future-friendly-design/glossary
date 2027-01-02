@@ -98,7 +98,7 @@ The team takes these steps:
    | 3 | On an Android phone, with the real search, type "recipe" without a space | Suggestions appear while you type |
    | | Press Enter, and in a chat try the send button too | The search or the message goes out |
 
-   In Chinese and Korean, the browser reports a composition with the same two events, so this test is a start for them too. The keys can do other things there, so leave those to the people in step 5.
+   This test says nothing about Chinese or Korean. For those, ask the people in step 5.
 
    Do rounds 1 and 2 in Chrome, Firefox and Safari, and in every kind of field. The rounds cannot find an error message that comes too early, or text that is cut at a limit. Afterwards, remove the IME, and Japanese from the Mac's list of languages. We have not tried this with a real IME or phone. In Chrome 159 and Firefox 162, key presses sent by code gave these results.<sup>19</sup>
 
