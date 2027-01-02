@@ -91,7 +91,7 @@ A circle in that line has two common causes:
 
 ### In practice
 
-* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". To test it, the designer fills the component with कि, again and again with no spaces, until the text is cut. Then once more, with "aaa" in front. Every piece has to end in a whole कि, before any dots that show the cut. The page on grapheme clusters has tests for a counter and for a limit. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
+* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". To test it in the finished product, the designer types plain letters with no spaces, one fewer than the limit, then क्षि, and then a few more words. The first piece has to end in the whole क्षि, or in the whole क्षि and then three dots. The page on [UTF-16](../text-in-software/utf-16.md) does the same with a preview. If the component cuts by width, and not by a number, take the page on [truncation](../internationalization-and-localization/truncation.md). The page on grapheme clusters has tests for a counter and for a limit. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
 * **Test a word that reorders in each tool.** हिन्दी has a vowel mark on the left, and मार्च ("March") has a reph. The page on shaping engines has a picture of both, right and wrong. Ask somebody who reads the language whether every symbol is where it belongs.
 
 ***
@@ -135,12 +135,14 @@ A circle in that line has two common causes:
 
 <details>
 
-<summary>To cut or count text: how do you keep a syllable together? (4)</summary>
+<summary>To cut or count text: how do you keep a syllable together? (6)</summary>
 
 * [Component](../../design-terms/component.md): a reusable part of an interface. One that divides a message can leave a vowel mark without its consonant, on a circle of dots
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Ask for text to be cut by these, so a consonant keeps its vowel mark
 * [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can usually be cut safely
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. If you cut the last stored one from कि, the symbol on the left is the one that goes
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short so that it fits. When the browser cuts by width, it can cut inside a syllable in Devanagari, so its page says what to do there
+* [UTF-16](../text-in-software/utf-16.md): a way of storing text in pieces of one size. Code that cuts by these pieces can take a vowel mark off its consonant, and its page has a test for that
 
 </details>
 

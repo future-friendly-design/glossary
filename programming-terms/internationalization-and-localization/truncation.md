@@ -181,13 +181,15 @@ People who enlarge the text meet more cuts. WCAG 2.2 requires, at Level AA, that
 
 <details>
 
-<summary>Backlinks: 17 pages that link to Truncation</summary>
+<summary>Backlinks: 18 pages that link to Truncation</summary>
 
 **Internationalization & localization terms (4):** [Internationalization (i18n)](internationalization.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md)
 
 **Writing systems & script terms (4):** [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Vertical text](../../terms/vertical-text.md)
 
 **Language & linguistic terms (2):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Language](../../language-terms/linguistics/language.md)
+
+**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
 
 **Text encoding & character terms (7):** [Code point](../text-in-software/code-point.md) · [Grapheme](../text-in-software/grapheme.md) · [Grapheme cluster](../text-in-software/grapheme-cluster.md) · [Segmentation](../text-in-software/segmentation.md) · [Spacing combining mark](../text-in-software/spacing-combining-mark.md) · [Surrogate pair](../text-in-software/surrogate-pair.md) · [UTF-8](../text-in-software/utf-8.md)
 
