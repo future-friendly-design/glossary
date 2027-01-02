@@ -17,7 +17,7 @@ related:
   - line-height
 child_of: baseline
 status: voice-passed
-updated: 2026-06-30T00:00:00.000Z
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,7 +58,7 @@ Which baseline a script uses is a [script rule](script-rules.md): it holds for e
 
 Set a hanging-baseline script and Latin on the same line and software by default still aligns both on the alphabetic baseline while their top lines differ, so a text box and any vertical centring cannot assume Latin proportions. The script also carries [marks](mark.md) that stack above and below the base [symbol](symbol.md), reaching past where Latin [ascender](../../design-terms/typography/ascender.md)s and [descender](../../design-terms/typography/descender.md)s stop, so [line-height](../../design-terms/typography/line-height.md) [tokens](../../design-terms/design-token.md) tuned to Latin can clip them, and these scripts usually need a taller line box than a Latin default gives.<sup>5</sup> Covering the script is not only about glyphs, either: the font has to render any continuous top line and the hanging behaviour correctly, or a word looks broken even when every symbol is present.
 
-On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline` aligns content to the hanging baseline instead of the alphabetic one.<sup>6</sup> Still, the baseline is only one script rule. To support a language written in a hanging-baseline script, walk the other script rules too (direction, [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md), breaking), then its [orthography](orthography.md); the baseline tells you how to align and space the script vertically, not whether you can render it at all.
+On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline` aligns content to the hanging baseline instead of the alphabetic one.<sup>6</sup> In our test, this worked for text in an SVG, a format for drawings. For ordinary page text, it worked in Firefox 162 and not in Chrome 159 (January 2027). Still, the baseline is only one script rule. To support a language written in a hanging-baseline script, walk the other script rules too (direction, [shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md), breaking), then its [orthography](orthography.md); the baseline tells you how to align and space the script vertically, not whether you can render it at all.
 
 ***
 
@@ -141,4 +141,4 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 3. "hanging baseline from which characters in Tibetan and similar unicameral scripts with a strong but not absolute top edge seem to 'hang'" - CSS Inline Layout Module Level 3 (W3C) [https://www.w3.org/TR/css-inline-3/](https://www.w3.org/TR/css-inline-3/)
 4. "Indian languages which use hanging baseline such as Hindi, Bengali" ... "Punjabi etc." ... "Scripts that don't have hanging baseline such as Kannada, Tamil, Telugu, Malayalam , Odia etc" - Indic Layout Requirements (W3C) [https://www.w3.org/TR/ilreq/](https://www.w3.org/TR/ilreq/)
 5. In Devanagari "the bottom edge of basic letters sits on the alphabetic baseline used by the Latin letters", while "ascenders and vowel signs ... push slightly beyond the Latin ascenders and descenders", so its marks reach above and below where Latin's do - Devanagari Orthography Notes, r12a (W3C i18n) [https://r12a.github.io/scripts/deva/hi.html](https://r12a.github.io/scripts/deva/hi.html)
-6. "The baseline-identifier for the dominant-baseline is set to be hanging, the derived baseline-table is constructed using the hanging baseline-table in the font" - dominant-baseline (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/dominant-baseline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/dominant-baseline)
+6. "The baseline-identifier for the dominant-baseline is set to be hanging, the derived baseline-table is constructed using the hanging baseline-table in the font", and a note that the property "only has an effect on" text in SVG - dominant-baseline (MDN) [https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/dominant-baseline](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/dominant-baseline)
