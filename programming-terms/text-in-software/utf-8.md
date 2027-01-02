@@ -63,13 +63,15 @@ So the designer writes "20 grapheme clusters" beside the field, and asks a devel
 
 This is a place to start, and not a guarantee. For a limit below 8, ask for more, because one short word can go over it: राष्ट्र ("nation") is 2 clusters and 21 bytes. And 20 of the family emoji take 360 bytes. So the designer also writes the message that people see when a text is too long to save.
 
-These texts show whether the database has too little room. They are for a limit of 20. For another limit, repeat राष्ट्रीय, which is 3 clusters, as many times as fits in the limit, and the emoji as many times as the limit. For 50, that is 16 times and 50 times. A developer saves each one and opens it again:
+These texts show whether a text that fits in the field is also saved whole. They are for a limit of 20. For another limit, repeat राष्ट्रीय, which is 3 clusters, as many times as fits in the limit, and the emoji as many times as the limit. For 50, that is 16 times and 50 times. A developer saves each one and opens it again:
 
 | Save this | What has to happen |
 | --- | --- |
-| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is whole. If it is not, or if the form says that it is too long, look at how many clusters the form counts. If it counts 18, the database has too little room. If it counts more, it does not count grapheme clusters, or counts them with rules from before 2023. Repair that, and save the text again |
-| The longest names that readers of each script give you, up to 20 clusters | They are whole. If one is not, or if the form refuses it after the first text was saved whole, give the database more room |
-| 👨‍👩‍👧 20 times | It is whole, or the form says that the text is too long |
+| राष्ट्रीय ("national") six times, without spaces: 18 clusters and 162 bytes | It is saved whole |
+| The longest names that readers of each script give you, up to 20 clusters | Each one is saved whole |
+| 👨‍👩‍👧 20 times | It is saved whole, or a message says that the text is too long |
+
+If something else happens, a developer finds out where: in the form, on the server (the computer that receives the text) or in the database. The page on [grapheme clusters](grapheme-cluster.md) shows how a form has to count, the page on [UTF-16](utf-16.md) how a server can count in another way, and this page what a database needs. After the repair, save all the texts again.
 
 ### Common mistake
 
