@@ -79,7 +79,7 @@ So your team sets the tracking to zero for Hindi, and the line stays whole. That
 
 ### Common mistake
 
-**Saying "kerning" when you mean tracking.**<sup>38</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls whether the kerning stored in the font is used,<sup>39</sup> and it cannot space out a whole label. Say tracking or letter spacing, and give the value.
+**Saying "kerning" when you mean tracking.**<sup>38</sup> A note such as "add some kerning to the labels" can send a developer to `font-kerning`. That CSS property controls whether the kerning stored in the font is used,<sup>39</sup> and it cannot space out a whole label. Say letter spacing, and give the value.
 
 ***
 

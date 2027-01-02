@@ -56,7 +56,7 @@ Line height is also connected to:
 | Connected to | How they are connected |
 | --- | --- |
 | Languages that share a script | Vietnamese uses Latin letters, as French does, but can stack two marks on one letter,<sup>9</sup> so it can need taller lines. |
-| Other scripts | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters tend to reach further than Latin ones.<sup>10</sup> Start at `1.69`, or at `2.5` with vowel marks, which most Arabic text leaves out: in Noto Sans Arabic, our test words then fitted.<sup>11</sup> Some fonts need more. [Readability](readability.md#do-and-dont) names them, and has numbers for Chinese, Japanese and Urdu, where lines are often further apart than in English. |
+| Other scripts | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters tend to reach further than Latin ones.<sup>10</sup> Start at `1.69`, or at `2.5` with vowel marks, which most Arabic text leaves out: in Noto Sans Arabic, our test words then fitted.<sup>11</sup> Some fonts need more, so test yours, as under "[Do and don't](#do-and-dont)". [Readability](readability.md#line-heights-to-start-from) has examples, and numbers for Chinese, Japanese and Urdu, where lines are often further apart than in English. |
 | [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font has its own [ascenders](ascender.md) and [descenders](descender.md), and stores [how much room software leaves for it](../../programming-terms/fonts/ascent-and-descent.md), so a new one may not fit the old value. At 20px, `1.5` fits our Thai words in Noto Sans Thai, but not in Noto Sans Thai Looped.<sup>12</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, with other text spacing (Level AA).<sup>13</sup> |
 | [Line length](line-length.md), how far a line runs | Longer lines usually need more space between them,<sup>14</sup> so check the line height when a column gets wider. |
@@ -66,7 +66,7 @@ Line height is also connected to:
 | Do | Don't |
 | --- | --- |
 | Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese, อยู่ in Thai, الله and تاريخ in Arabic, or ٱللَّٰهِ in Arabic with vowel marks. Put each word in a box one line tall, with no padding above or below, that hides what goes past its edge (`overflow: hidden` in CSS, Clip content on a frame in Figma), beside a large copy that hides nothing. Turn a [vertical trim](vertical-trim.md) off first, because it cuts marks off at every line height. It passes when no mark is cut off or missing, at every size the text style uses. Then check the finished page: at `1.69`, text of 16px has to show a `line-height` of about 27px, under Inspect, in the tab Computed. | Test with English and call every language done. |
-| Test your headings in the same way, because their lines are often tighter. [Readability](readability.md#do-and-dont) has line heights to start from, for the headings and paragraphs of several languages. | Fix the paragraphs and stop there. |
+| Test your headings in the same way, because their lines are often tighter. [Readability](readability.md#line-heights-to-start-from) has line heights to start from, for the headings and paragraphs of several languages. | Fix the paragraphs and stop there. |
 
 ### Common mistake
 
