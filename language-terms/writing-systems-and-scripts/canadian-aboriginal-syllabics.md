@@ -59,7 +59,7 @@ These properties of Canadian Aboriginal Syllabics apply to any language that use
 | Languages                            | Cree, Ojibwe, Inuktitut, and other Algonquian, Inuit, and Athabaskan (Dene) languages                                                                                        |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                                            |
 | [Marks](mark.md)                     | None (vowel-modified forms are separate symbols, not a base plus a combining mark)                                                                                           |
-| Numerals                             | Common ASCII digits                                                                                                                                                          |
+| Numerals                             | Common ASCII [digits](digit.md)                                                                                                                                                          |
 | Script type                          | [Syllabary](syllabary.md) (often described as a featural syllabary or featural [abugida](abugida.md))                                                                        |
 | [Symbols](symbol.md)                 | Syllabic symbols, each a consonant plus a vowel (or a standalone vowel), where the symbol's orientation shows the vowel; separate final and standalone-consonant symbols too |
 
@@ -116,10 +116,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. Canadian Aboriginal Syllabics has no single one, so ask each community which name to show
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a language you support is not there, your product has to supply its formats
+* [Digit](digit.md): a symbol for a whole number from zero to nine. The script has no digits of its own and uses 0 to 9, so choose a font in which they look right beside the syllabics
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Poor support on devices is a different problem, so a missing font for Canadian Aboriginal Syllabics does not show that a language is at risk
 * [Language](../linguistics/language.md): Cree, Ojibwe and Inuktitut are three that use Canadian Aboriginal Syllabics. Name the language in your plan, because each one can need different symbols
 * [Latin script](latin-script.md): several languages that use Canadian Aboriginal Syllabics are written in Latin too. Ask which script a community uses, because the name of the language does not tell you

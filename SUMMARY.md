@@ -23,6 +23,7 @@
   * [Cyrillic script](language-terms/writing-systems-and-scripts/cyrillic.md)
   * [Diacritic](language-terms/writing-systems-and-scripts/diacritic.md)
   * [Devanagari script](language-terms/writing-systems-and-scripts/devanagari.md)
+  * [Digit](language-terms/writing-systems-and-scripts/digit.md)
   * [Ethiopic script](language-terms/writing-systems-and-scripts/ethiopic-script.md)
   * [Featural script](language-terms/writing-systems-and-scripts/featural-alphabet.md)
   * [Georgian script](language-terms/writing-systems-and-scripts/georgian-script.md)

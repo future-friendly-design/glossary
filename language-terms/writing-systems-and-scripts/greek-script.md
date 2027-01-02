@@ -58,7 +58,7 @@ These properties of the Greek script apply to any [language](../linguistics/lang
 | Languages                            | Greek                                                                                                                                                           |
 | Letter case                          | Bicameral (uppercase and lowercase)<sup>2</sup>                                                                                                                 |
 | [Marks](mark.md)                     | Modern Greek uses two diacritics, the tonos (stress accent) and the dialytika (diaeresis); classical (polytonic) spelling adds more accents and breathing marks |
-| Numerals                             | Common ASCII digits (Greek also has a traditional system that uses letters as numbers)                                                                          |
+| Numerals                             | Common ASCII [digits](digit.md) (Greek also has a traditional system that uses letters as numbers)                                                                          |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                         |
 | [Symbols](symbol.md)                 | Separate letters for consonants and vowels, in uppercase and lowercase                                                                                          |
 
@@ -115,11 +115,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (8)</summary>
+<summary>To support a language that uses the script: what is different for each language? (9)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Greek, the script is called Ελληνικό αλφάβητο
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Greek capitals drop most accents, and nothing in the capitals shows where they were, so keep the original text
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Greek there before you design those formats
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Greek uses 0 to 9 for prices and dates, and letters in its traditional system, so the page on digits covers only the first
 * [ICU](../../programming-terms/internationalization-and-localization/icu.md): ready-made code that products can use to change the case of Greek text, so that Σ becomes ς at the end of a word
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. The Greek script is used to write the Greek language
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With a code for Greek, software can look up how dates and numbers are written

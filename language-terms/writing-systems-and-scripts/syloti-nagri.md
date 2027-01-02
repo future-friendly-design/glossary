@@ -57,7 +57,7 @@ These properties of Syloti Nagri apply to any [language](../linguistics/language
 | Languages                            | Sylheti                                                                    |
 | Letter case                          | None (no uppercase and lowercase)                                          |
 | [Marks](mark.md)                     | Dependent vowel signs; a hasanta (like a [virama](virama.md)) and anusvara |
-| Numerals                             | No digits of its own; Bengali digits are generally used<sup>7</sup> |
+| Numerals                             | No [digits](digit.md) of its own; Bengali digits are generally used<sup>7</sup> |
 | Script type                          | [Abugida](abugida.md) (Brahmic)                                            |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel /o/, plus independent vowels         |
 
@@ -115,11 +115,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (10)</summary>
+<summary>To support a language that uses the script: what is different for each language? (11)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For this script, it is ꠍꠤꠟꠐꠤ ꠘꠣꠉꠞꠤ
 * [Bengali-Assamese script](bengali-assamese.md): another script that Sylheti is written in. Syloti Nagri has no digits of its own and generally uses the Bengali ones, so test numbers too
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Check what it has for Sylheti, and in which script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Syloti Nagri has none of its own, so the font for your numbers has to have the Bengali ones, or 0 to 9 if readers prefer those
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. A script can be at risk too, and its rules may not be written down yet, so ask fluent readers
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character each key types. Offer a layout for Syloti Nagri with the font, so that people can type the script
 * [Language](../linguistics/language.md): Syloti Nagri is used to write Sylheti, which is spoken in northeast Bangladesh and in southeast Assam in India

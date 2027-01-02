@@ -58,7 +58,7 @@ These properties of the Tibetan script apply to any [language](../linguistics/la
 | Languages                            | Tibetan, Dzongkha, and others                                                                           |
 | Letter case                          | None (no uppercase and lowercase)                                                                       |
 | [Marks](mark.md)                     | Four vowel marks placed above and below the consonant, and subjoined consonant forms that build a stack |
-| Numerals                             | Tibetan digits ༠ to ༩ (alongside common ASCII digits)                                                   |
+| Numerals                             | Tibetan [digits](digit.md) ༠ to ༩ (alongside common ASCII digits)                                                   |
 | Script type                          | [Abugida](abugida.md)                                                                                   |
 | [Symbols](symbol.md)                 | Thirty consonants carrying an inherent vowel, plus vowel marks                                          |
 
@@ -170,10 +170,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. When a menu names the Tibetan script, show its own name too: བོད་ཡིག
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Tibetan script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. In our test, Firefox wrote numbers in Dzongkha with the Tibetan digits, and Chrome with 0 to 9, so look at a price in both
 * [Language](../linguistics/language.md): the Tibetan script is used to write several, such as Tibetan and Dzongkha
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Tibetan and Dzongkha each need their own
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Tibetan script can have different rules

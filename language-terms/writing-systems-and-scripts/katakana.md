@@ -55,7 +55,7 @@ These properties of katakana apply to any [language](../linguistics/language.md)
 | Languages                            | Japanese; extended katakana also writes Ainu                                                                                                               |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                          |
 | [Marks](mark.md)                     | Voiced-sound mark (dakuten) and semi-voiced-sound mark (handakuten); the prolonged sound mark (ー) lengthens a vowel; small kana modify the preceding sound |
-| Numerals                             | Common ASCII digits (Japanese also uses kanji numerals)                                                                                                    |
+| Numerals                             | Common ASCII [digits](digit.md) (Japanese also uses kanji numerals)                                                                                                    |
 | Script type                          | [Syllabary](syllabary.md)                                                                                                                                  |
 | [Symbols](symbol.md)                 | Symbols each standing for a syllable (mora), matching the [hiragana](hiragana.md) set but angular in form                                                  |
 
@@ -110,10 +110,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For katakana, it is カタカナ
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, people who use the language can propose it
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Katakana has none of its own. Beside it stand 0 to 9 or numbers in kanji, so look at a price in the same line as a product name
 * [Language](../linguistics/language.md): katakana is used to write Japanese, and Ainu can be written with an extended set of katakana symbols
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Japanese with Japanese text in katakana
 * [Orthography](orthography.md): the rules one language has for using a script. In Japanese, katakana can show that a word is a loanword, so do not change the script to fit a layout

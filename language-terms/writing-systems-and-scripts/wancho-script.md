@@ -53,7 +53,7 @@ These properties of the Wancho script apply to any [language](../linguistics/lan
 | Languages                            | Wancho                                                                                                                                                  |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                       |
 | [Marks](mark.md)                     | [Tone marks](tone-mark.md) sit on vowel letters to write tone (Wancho is a tonal language); the vowels themselves are full letters, not dependent marks |
-| Numerals                             | Wancho digits (U+1E2F0 to U+1E2F9), alongside common ASCII digits                                                                                       |
+| Numerals                             | Wancho [digits](digit.md) (U+1E2F0 to U+1E2F9), alongside common ASCII digits                                                                                       |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                 |
 | [Symbols](symbol.md)                 | Full letters for consonants and vowels                                                                                                                  |
 
@@ -105,11 +105,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. The sources on this page give none for the script, so ask the community and do not guess
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Wancho early, because your product has to supply any format that is missing
 * [Devanagari script](devanagari.md): another script that the Wancho language is written in. A Devanagari font does not show the Wancho script, so a product with both needs shapes for both
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Wancho has ten of its own. In our test, Chrome and Firefox had no data for the language Wancho, so a developer has to add the set to another language, as in `en-u-nu-wcho`
 * [Endangered language](../linguistics/endangered-language.md): a language at risk of falling out of use. Poor support on devices is a different problem, so a missing font for Wancho does not show that a language is at risk
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Check that people can type the Wancho tone marks with it, not only the letters
 * [Language](../linguistics/language.md): Wancho is the name of a language and of a script. The language is written in Devanagari and Latin too, so "supports Wancho" does not say which script

@@ -64,7 +64,7 @@ These properties of Ethiopic apply to any [language](../linguistics/language.md)
 | Languages                            | Amharic, Tigrinya, Tigre, Oromo (formerly), Ge'ez, and others                                                           |
 | Letter case                          | None (no uppercase and lowercase)                                                                            |
 | [Marks](mark.md)                     | No separate vowel or [tone marks](tone-mark.md); the vowel is built into the letterform rather than added as a separate mark |
-| Numerals                             | Ethiopic numerals ፩, ፪, ፫ … (a traditional system; European digits also common)                              |
+| Numerals                             | Ethiopic numerals ፩, ፪, ፫ … (a traditional system; European [digits](digit.md) also common)                              |
 | Script type                          | [Abugida](abugida.md)                                                                                        |
 | [Symbols](symbol.md)                 | Consonant-and-vowel syllables, each a single character; one consonant has a form for each vowel              |
 
@@ -165,10 +165,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. When a menu names the Ethiopic script, show its own name too: ግዕዝ
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Ethiopic script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Ethiopic numerals have no zero and have symbols for ten and a hundred, so software cannot swap them in one by one
 * [Language](../linguistics/language.md): the Ethiopic script is used to write several, such as Amharic, Tigrinya, Tigre and Ge'ez
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. Use it to decide details such as whether to show Ethiopic or European digits
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Ethiopic script can have different rules
@@ -201,9 +202,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 8 pages that link to Ethiopic script</summary>
+<summary>Backlinks: 9 pages that link to Ethiopic script</summary>
 
-**Writing systems & script terms (1):** [Abugida](abugida.md)
+**Writing systems & script terms (2):** [Abugida](abugida.md) · [Digit](digit.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
 

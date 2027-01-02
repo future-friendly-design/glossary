@@ -199,9 +199,11 @@ If another string suits your text better, use it.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Legibility</summary>
+<summary>Backlinks: 11 pages that link to Legibility</summary>
 
 **Typography (6):** [Figure styles](figure-styles.md) · [Letter spacing](letter-spacing.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Tracking](tracking.md) · [x-height](x-height.md)
+
+**Writing systems & script terms (1):** [Digit](../../language-terms/writing-systems-and-scripts/digit.md)
 
 **Font terms (3):** [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

@@ -58,6 +58,7 @@ A script consists of the visual symbols and marks used to write a language, plus
 
 A symbol is an individual visual element that makes up a script. Scripts have different names for their symbols. For example, in a script classified as an alphabet, the symbols that represent vowels and consonants are called letters.
 
+* [Digit](digit.md)
 * [Grapheme](../../programming-terms/text-in-software/grapheme.md)
 * [Grapheme cluster](../../programming-terms/text-in-software/grapheme-cluster.md)
 * [Symbol](symbol.md)

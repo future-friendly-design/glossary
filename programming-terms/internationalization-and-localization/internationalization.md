@@ -72,7 +72,7 @@ Say your product has this card, only in English. The team takes these steps befo
    | --- | --- | --- |
    | Picture | Its size and the drawing: the handle of the cup stays on the right | Its side, and the file. It has no words in it, because a translator cannot reach them |
    | Title | All of it can be read | The number of lines and the line height, and with them the height of the card |
-   | Price | The amount and the currency | The digits, the comma, the side of the currency sign. Software writes them |
+   | Price | The amount and the currency | The [digits](../../language-terms/writing-systems-and-scripts/digit.md), the comma, the side of the currency sign. Software writes them |
    | Button | Its smallest height | Its width and its number of lines |
    | Arrow | Its size, its place after the label, and the space between them | The side, and the way it points |
 
@@ -173,11 +173,12 @@ The component is ready when it passes these three tests, and all its texts are i
 
 <details>
 
-<summary>To follow the rules of each language and place: what should software look up, so that nobody types it in? (5)</summary>
+<summary>To follow the rules of each language and place: what should software look up, so that nobody types it in? (6)</summary>
 
 * [Case mapping](case-mapping.md): changing small letters to capitals, or back. The capital of "i" is İ in Turkish, so software needs to know the language of the text, and not the language of the reader
 * [CLDR](cldr.md): a shared collection of data about languages. It holds how dates, numbers and plurals are written in many of them, so check that yours is there before you collect it yourself
 * [Collation](collation.md): the rules for putting text in order. Swedish puts ä after "z" and German can put it with "a", so software needs to know whose rules to use
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Many scripts have digits of their own, so find out which ones your readers expect
 * [ICU](icu.md): ready-made code that many products use to write dates and sort lists. It can also choose the right version of a message for the number in it, when somebody has written all the versions that the language needs
 * [Locale](locale.md): a code for a language, and often a place, such as `en-GB`. Software uses it to decide whether the day or the month comes first, so treat a date in a component as a value that changes
 

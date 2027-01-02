@@ -58,7 +58,7 @@ These properties of the Armenian script apply to any [language](../linguistics/l
 | Languages                            | Armenian                                                                                                                                                             |
 | Letter case                          | Bicameral (uppercase and lowercase)<sup>2</sup>                                                                                                                      |
 | [Marks](mark.md)                     | No combining vowel or [tone marks](tone-mark.md); Armenian has its own [punctuation marks](punctuation-mark.md) for questions, exclamation, and emphasis, and the ligature և ("and") |
-| Numerals                             | Common ASCII digits (Armenian letters also carry traditional numeric values)                                                                                         |
+| Numerals                             | Common ASCII [digits](digit.md) (Armenian letters also carry traditional numeric values)                                                                                         |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                              |
 | [Symbols](symbol.md)                 | Separate letters for consonants and vowels, in uppercase and lowercase                                                                                               |
 
@@ -112,10 +112,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Armenian, the script is called Հայոց այբուբեն
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Armenian there before you design those formats
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes numbers in Armenian with 0 to 9. The old numbers written with Armenian letters are another system, so do not expect a locale to give them
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. The Armenian script is used for the Armenian language, so ask people who read it to check your text
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With a code for Armenian, software can look up how dates and numbers are written
 * [Orthography](orthography.md): the rules one language has for using a script, such as spelling and punctuation. Armenian has its own question mark, so do not copy the punctuation of English

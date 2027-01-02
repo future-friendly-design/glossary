@@ -64,7 +64,7 @@ These properties of the Arabic script apply to any language that uses it in its 
 | Languages                            | Arabic, Persian, Urdu, Pashto, Sindhi, Kashmiri, Uyghur, and many others                                                                                                                                                                |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                                                                                                       |
 | [Marks](mark.md)                     | [harakat](harakat.md) (short-vowel marks) and other tashkil such as shadda and sukun, e.g. كتب ("ktb") shown with harakat as كَتَبَ                                                                                                     |
-| Numerals                             | Arabic-Indic digits ٠ to ٩ (Persian and Urdu use a separate Extended Arabic-Indic set ۰ to ۹), written left to right even though embedded in right-to-left running text (see Bidirectional text below); common ASCII digits also appear |
+| Numerals                             | Arabic-Indic [digits](digit.md) ٠ to ٩ (Persian and Urdu use a separate Extended Arabic-Indic set ۰ to ۹), written left to right even though embedded in right-to-left running text (see Bidirectional text below); common ASCII digits also appear |
 | Script type                          | [Abjad](abjad.md) (also an [alphabet](alphabet.md) for some languages, see Definition)                                                                                                                                                  |
 | [Symbols](symbol.md)                 | Consonants and long vowels, with short vowels normally unwritten                                                                                                                                                                        |
 
@@ -185,10 +185,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. The Arabic script is called الأبجدية العربية, and in a menu that name needs its direction set too
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates. For counting, it lists six word forms for the Arabic language and two for English, so plan for labels with more than two forms
+* [Digit](digit.md): a symbol for a whole number from zero to nine. The digits used with Arabic and with Persian are two sets, and some readers expect 0 to 9
 * [Language](../linguistics/language.md): the Arabic script is used to write many, such as Arabic, Persian, Urdu and Pashto
 * [Language family](../linguistics/language-family.md): languages that share an origin. Hindi and Urdu are in one family, but Urdu is written in the Arabic script, so it needs a different font and a right-to-left layout
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With `ar-EG`, for Arabic in Egypt, numbers can appear in the digits of the Arabic script, so leave room for those as well as 0 to 9
@@ -209,9 +210,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 80 pages that link to Arabic script</summary>
+<summary>Backlinks: 81 pages that link to Arabic script</summary>
 
-**Writing systems & script terms (33):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+**Writing systems & script terms (34):** [Abjad](abjad.md) · [Alphabet](alphabet.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Digit](digit.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Harakat](harakat.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Joining](joining.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Mark](mark.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Right-to-left](right-to-left.md) · [Script](script.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (3):** [Ethnologue](../linguistics/ethnologue.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md)
 

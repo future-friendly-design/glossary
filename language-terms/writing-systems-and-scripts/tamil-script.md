@@ -59,7 +59,7 @@ These properties of the Tamil script apply to any [language](../linguistics/lang
 | Languages                            | Tamil, Badaga, and others                                                                                                                                      |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                              |
 | [Marks](mark.md)                     | Dependent vowels ([matra](matra.md), some written to the left of the consonant) and the pulli, the visible [virama](virama.md) that cancels the inherent vowel |
-| Numerals                             | Common ASCII digits; Tamil digits ௦ to ௯ and traditional number symbols exist but are largely archaic                                                          |
+| Numerals                             | Common ASCII [digits](digit.md); Tamil digits ௦ to ௯ and traditional number symbols exist but are largely archaic                                                          |
 | Script type                          | [Abugida](abugida.md)                                                                                                                                          |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel, plus independent vowels                                                                                                 |
 
@@ -115,10 +115,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Tamil, the script is called தமிழ் அரிச்சுவடி
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Tamil script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes numbers in Tamil with 0 to 9, and with the Tamil set only when a developer names it, so ask readers before you name it
 * [Language](../linguistics/language.md): the Tamil script is used to write the Tamil language, and minority languages such as Badaga
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. The Tamil script is used in India, Sri Lanka, Singapore and Malaysia, so the place matters too
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Tamil script can have different rules

@@ -59,7 +59,7 @@ These properties of Devanagari apply to any [language](../linguistics/language.m
 | Languages                            | Hindi, Marathi, Sanskrit, Nepali, and many others                                                                                     |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                     |
 | [Marks](mark.md)                     | Dependent vowels ([matra](matra.md)), the [virama](virama.md), the [nukta](nukta.md), and nasalization marks (anusvara, chandrabindu) |
-| Numerals                             | Devanagari digits ० to ९ (alongside common ASCII digits)                                                                              |
+| Numerals                             | Devanagari [digits](digit.md) ० to ९ (alongside common ASCII digits)                                                                              |
 | Script type                          | [Abugida](abugida.md)                                                                                                                 |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel, plus independent vowels                                                                        |
 
@@ -123,10 +123,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Hindi, the script is called देवनागरी
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses Devanagari
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes numbers in Hindi with 0 to 9 and in Marathi with ० to ९, unless a developer names the set, so ask readers of each
 * [Language](../linguistics/language.md): Devanagari is used to write many, such as Hindi, Marathi, Sanskrit and Nepali
 * [Language family](../linguistics/language-family.md): languages that share an origin. English and Hindi are in one family, but Hindi needs a font for Devanagari, so do not choose fonts by language family
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With it, software can look up what is usual for Hindi or for Nepali, which share Devanagari
@@ -213,9 +214,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 53 pages that link to Devanagari script</summary>
+<summary>Backlinks: 54 pages that link to Devanagari script</summary>
 
-**Writing systems & script terms (17):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
+**Writing systems & script terms (18):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Digit](digit.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (4):** [Autonym](../linguistics/autonym.md) · [Language](../linguistics/language.md) · [Language family](../linguistics/language-family.md) · [SILICON](../linguistics/silicon.md)
 

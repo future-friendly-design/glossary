@@ -52,7 +52,7 @@ Here are some of the rules an orthography sets, with examples of how the same sc
 | Spelling                     | Which letters spell a word | color vs colour            | US and British English |
 | Capitalization               | Which words take a capital | every noun capitalized, or not | German and English     |
 | Punctuation                  | Which marks, placed how    | "…" vs « … »               | English and French     |
-| Numbers                      | How digits are grouped     | 1,000.5 vs 1 000,5         | English and French     |
+| Numbers                      | How [digits](digit.md) are grouped     | 1,000.5 vs 1 000,5         | English and French     |
 
 ### Why it matters in design systems
 
@@ -107,11 +107,12 @@ So orthography forks into two layers that must not be mixed. The words a person 
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (13)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (14)</summary>
 
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. The rules depend on the language: Turkish "istanbul" becomes İSTANBUL, with a dot on the capital
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things. It holds parts of an orthography, such as quotation marks and number formats
 * [Cyrillic script](cyrillic.md): one of the two scripts used to write Serbian. The other is Latin, so the name of the language does not tell you which orthography to use
+* [Digit](digit.md): a symbol for a whole number from zero to nine. An orthography can use the same digits as another and still group them in its own way, and some languages use another set
 * [Grapheme](../../programming-terms/text-in-software/grapheme.md): the smallest unit of writing that a writing system treats as different from any other. Ask readers what counts as one letter, because software can count differently
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. It can help people type the orthography they want
 * [Latin script](latin-script.md): used by many languages, each with its own orthography. In German every noun has a capital letter, and in English it does not

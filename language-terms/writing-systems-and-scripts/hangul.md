@@ -58,7 +58,7 @@ These properties of Hangul apply to any [language](../linguistics/language.md) t
 | Languages                            | Korean                                                                                                      |
 | Letter case                          | None (no uppercase and lowercase)                                                                           |
 | [Marks](mark.md)                     | None in modern text (Hangul has no combining vowel marks; Old Korean uses two combining [tone marks](tone-mark.md), U+302E and U+302F); the jamo themselves compose the syllable                |
-| Numerals                             | Common ASCII digits (Korean also has native and Sino-Korean number words)                                   |
+| Numerals                             | Common ASCII [digits](digit.md) (Korean also has native and Sino-Korean number words)                                   |
 | Script type                          | [Featural script](featural-alphabet.md)                                                                     |
 | [Symbols](symbol.md)                 | Letters (jamo: an initial consonant, a vowel, and an optional final consonant) grouped into syllable blocks |
 
@@ -117,10 +117,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For Hangul, it is 한글
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Korean is missing there, people who use the language can propose it
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Korean prices and dates use 0 to 9, and a number that is read aloud can be one of two words, so ask a reader which one a voice feature should say
 * [Language](../linguistics/language.md): a system of words and grammar that a community uses. Korean is written in Hangul, so test with real Korean text and not with single letters
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Korean with text in Hangul
 * [Orthography](orthography.md): the rules one language has for using a script. Take the ones for Korean from people who read it, and do not copy them from English

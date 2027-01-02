@@ -93,7 +93,7 @@ When text runs right to left, most of the layout of a component or page is mirro
 | When text runs right to left | For example |
 | --- | --- |
 | What mirrors | The order of the navigation buttons, the side that text lines up on, the side an icon sits on, and arrows that mean next or back<sup>3</sup> |
-| What is not flipped, even when it moves to the other side | Logos, checkmarks and the controls of a media player.<sup>4</sup> Apple's guidelines also list photographs, clocks and, in Arabic and Hebrew, the order of the digits in a number.<sup>5</sup> Material Design 2 adds charts and graphs<sup>6</sup> |
+| What is not flipped, even when it moves to the other side | Logos, checkmarks and the controls of a media player.<sup>4</sup> Apple's guidelines also list photographs, clocks and, in Arabic and Hebrew, the order of the [digits](digit.md) in a number.<sup>5</sup> Material Design 2 adds charts and graphs<sup>6</sup> |
 | What your team does | Sets the direction in the code, and places things by start and end instead of left and right.<sup>7</sup> Decides icon by icon which ones to flip, and flips the drawing.<sup>8</sup> An arrow typed as `›` or `>` is different: once the direction is set, the browser turns it beside words in a right-to-left script, so do not flip it again.<sup>9</sup> The browser does not turn a typed `→` |
 | What the browser does | Moves what was placed by start and end to the other side.<sup>10</sup> Reverses the items in a row made with flexbox, a way to lay things out in CSS,<sup>11</sup> and the columns of a table<sup>12</sup> |
 
@@ -168,8 +168,9 @@ Direction is just one of a script's [script rules](script-rules.md), and the sam
 
 <details>
 
-<summary>To support more languages and scripts: what changes when you add one? (5)</summary>
+<summary>To support more languages and scripts: what changes when you add one? (6)</summary>
 
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Mirroring a layout for Arabic does not turn its numbers around. The page says how to check a phone number there
 * [Joining](joining.md): a script rule about letters that connect. A page can run in the correct direction and still show Arabic letters standing apart
 * [Language](../linguistics/language.md): adding one that runs in a direction you support already is much less work than adding one that brings a new direction
 * [Orthography](orthography.md): the rules one language has for using a script. Two languages can share a direction and still need different punctuation or spelling

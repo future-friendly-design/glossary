@@ -187,11 +187,11 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 <details>
 
-<summary>Backlinks: 31 pages that link to Language tag</summary>
+<summary>Backlinks: 32 pages that link to Language tag</summary>
 
 **Internationalization & localization terms (6):** [Case mapping](case-mapping.md) · [CLDR](cldr.md) · [Internationalization (i18n)](internationalization.md) · [Locale](locale.md) · [Localization (l10n)](localization.md) · [Text expansion](text-expansion.md)
 
-**Writing systems & script terms (2):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
+**Writing systems & script terms (3):** [CJK](../../language-terms/writing-systems-and-scripts/cjk.md) · [Digit](../../language-terms/writing-systems-and-scripts/digit.md) · [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md)
 
 **Language & linguistic terms (13):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Dialect](../../language-terms/linguistics/dialect.md) · [Ethnologue](../../language-terms/linguistics/ethnologue.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [ISO 639](../../language-terms/linguistics/iso-639.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Lexifier](../../language-terms/linguistics/lexifier.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [Sign language](../../language-terms/linguistics/sign-language.md)
 
