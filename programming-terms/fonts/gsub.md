@@ -75,7 +75,7 @@ So test with several words. These are a start. The Arabic words also test the ma
 
 | Word | It looks right when | It looks wrong when |
 | --- | --- | --- |
-| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | Each letter connects to the next one, except after ا and ر, and other letters that never do | There is a gap in another place, or a letter has the wrong shape |
+| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | In these two words, each letter connects to the next one, except after ا and ر | There is a gap in another place, or a letter has the wrong shape |
 | Arabic: سلام ("peace") | The ل and the ا form one shape, لا | They stand side by side as two upright strokes. In a few modern fonts, this is on purpose<sup>13</sup> |
 | Hindi: हिन्दी | The न is short and joins the द | A small mark hangs under the न |
 | Hindi: मार्च ("March") | A small hook stands above the च | A whole र stands before the च |
