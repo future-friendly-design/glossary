@@ -68,7 +68,7 @@ The whole rule is Claude's proposal ([record 0046](../../adr-decisions/0046-advi
 
 - **It says what to do, how much, with which tool or setting, on which text, and how you see that it is done.** Or it links to the place that says so, which can be a section of the same page. Text higher up counts only with that link.
 - **Leave one of these out only when the row makes it plain.** "Align left" needs no tool, no amount and no sign that it is done. Any other row that tells somebody to choose, set or change a value or a setting gives the amount, or links to it. Only "until" and a visible sign can replace it: "raise the line height until no mark is cut off".
-- **Explain a special term in the row,** in a few words: "success criterion 1.4.12, a rule in the accessibility standard WCAG 2.2". A link alone is not an explanation.
+- **Explain a special term in the row,** in a few words: "success criterion 1.4.12, a Level AA rule in the accessibility standard WCAG 2.2". A link alone is not an explanation.
 - **Name the thing in place of "real":** "a paragraph from your own help page", "the width of the card". It can stay when the row shows what it means: "real words that have marks above or below, such as MẪU".
 - **Advice can stay general** when it says when to decide, what not to rely on or whom to ask, and why. Once somebody has to choose or set a value, or run a test, it needs the points above.
 - **A Don't** names what to avoid, and what goes wrong when that is not plain.
@@ -157,7 +157,7 @@ A fact about the term itself, such as that a resource has a free and a paid vers
 
 For one that is filled in, read the first paragraph of this section on [Tracking](../../design-terms/typography/tracking.md).
 
-**These pages keep their own openings:** every page in Writing systems & scripts, because they are Sam's own writing, and Baseline, because she said yes to its words ("Yes, use it", 2026-12-27).
+**These pages keep their own openings:** every page in Writing systems & scripts, because they are Sam's own writing (not Digit, a new page that starts with the template), and Baseline, because she said yes to its words ("Yes, use it", 2026-12-27).
 A page gets on this list only with Sam's own words about that opening, quoted, with the date. An approved layout is not an approved wording. Both rules are proposed ([record 0040](../../adr-decisions/0040-why-it-matters-starts-with-sams-template.md)).
 
 ### Fill in the blanks
@@ -353,7 +353,7 @@ It is closed, and last in Related terms and mentions.
 | --- | --- |
 | State | Settled |
 | Last changed | 2027-01-01: advice that somebody could carry out tomorrow, pages with the same name, what is drawn wrongly, inline code, "In your tools and code", which pages keep their own openings, and one source number at two sentences. The reasons are in records 0036 to 0046 |
-| Older shape | None. All 235 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
-| "Why it matters" from the template | On 2027-01-01, 96 of the 208 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
+| Older shape | None. All 236 written entries have the References layout. The two [topic pages](topic-page.md) have their own |
+| "Why it matters" from the template | On 2027-01-01, 97 of the 209 written entries that have this section start with it. Without it, apart from the pages that keep their own opening: Sam's own subjects and Vertical text. They get it when the section is next written or reviewed |
 | To check on older pages, when next reviewed | Whether somebody could do each piece of advice tomorrow. "Why it matters" has no new facts, and its opening says what the team decides. The order of the Definition, and how the term differs from the ones in `contrasts_with`; on a page that Sam wrote, only as a suggestion to her |
 | Open | Whether older titles that are only an abbreviation, such as CJK, get their meaning too. "Do and don't" or "In practice" on standard terms; see [standard-term.md](standard-term.md) |
