@@ -88,8 +88,8 @@ When a font size changes, check these again:
 
 Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
-1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with lists of words from your product. For a new language, start at the size of your main language. If a [mark](../../language-terms/writing-systems-and-scripts/mark.md), a small symbol added to another, is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
-2. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at 100% zoom. Ask more than one reader, also somebody who finds small text hard to read.
+1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with lists of words from your product, at the size you are checking. For a new language, start at the size of your main language. If a [mark](../../language-terms/writing-systems-and-scripts/mark.md), a small symbol added to another, is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
+2. **Do [the test with words on Legibility](legibility.md#do-and-dont)** on a phone and, with another list, on a computer, at that size and 100% zoom. Ask more than one reader, also somebody who finds small text hard to read.
 3. **If anybody gets a word wrong, or guesses one, go one step larger** on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with a new list. If that does not help, choose another typeface, weight or style.
 
 If nobody does, keep the size. That shows that these readers can make out the words, not that everybody can, so [test larger text](#test-a-finished-page-with-larger-text) too.
