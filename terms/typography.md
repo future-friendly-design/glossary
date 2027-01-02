@@ -64,7 +64,7 @@ Ask these questions with somebody who reads the language. The linked pages help 
 * Are there marks above or below the symbols? That can change the [line height](../design-terms/typography/line-height.md#why-it-matters-in-design-systems).
 * Do the symbols of a word [connect](../language-terms/writing-systems-and-scripts/joining.md), as in Arabic, or [hang from a line](../language-terms/writing-systems-and-scripts/hanging-baseline.md), as in Hindi? If so, keep the [tracking](../design-terms/typography/tracking.md) at zero. If not, start at zero too, and add some only when a reader says that the text looks better with it.
 * Does the script have capital letters? If not, [small caps](../design-terms/typography/small-caps.md) do not work.
-* Are there spaces between words? Thai and Chinese have none, so software cannot find a word by looking for spaces. The page on [segmentation](../programming-terms/text-in-software/segmentation.md) says what to test.
+* Is there a space after each word? In Thai and Chinese there is not, so software cannot find a word by looking for spaces. The page on [segmentation](../programming-terms/text-in-software/segmentation.md) says what to test.
 
 Then show the finished page to that person, and ask which words look wrong.
 
