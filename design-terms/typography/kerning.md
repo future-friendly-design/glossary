@@ -56,15 +56,14 @@ Kerning is not [tracking](tracking.md), which changes the space between all the 
 
 The design tool Penpot is not in the table. Its help calls letter spacing "also known as kerning", and we found no other setting for it there.<sup>16</sup>
 
-To see whether your font has kerning, and what it does, look at a word with kerning on and off. You need Chrome or Firefox, the font installed on your computer, and the line below. A font that you see in Figma may not be on your computer, so download and install it first.
+To see what kerning does, look at a word with kerning on and off. [Alegreya](https://fonts.google.com/specimen/Alegreya) is a free font with kerning. The preview on its page cannot switch it off, so try this:<sup>17</sup>
 
-```
-data:text/html;charset=utf-8,<style>p{font:120px 'Verdana',cursive}</style><p style=font-kerning:normal>To AVATAR<p style=font-kerning:none>To AVATAR
-```
+1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
+2. Drag `Alegreya-VariableFont_wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Tester", select the text, and type To AVATAR in its place.
+4. Select the button beside `kern` twice, so that it says "Off". The gaps between the letters grow.
 
-1. Copy the line into the address bar of the browser.
-2. Change `Verdana` to the name of your font, keep the quotes, and press Enter. For its bold, write `700 120px`. You can change the words `To AVATAR` too, in both places.
-3. First check that you see your own font. If the letters look like handwriting, the browser does not use your font, so check the name. Your font may also lack these letters: for an Arabic font, put an Arabic word in both places. Firefox can hide installed fonts to protect your privacy, so also try Chrome. Then compare the two lines. Kerning is on in the first, and off in the second. If the gaps differ, the font has kerning for these letters. If nothing differs, it has none for them, except in some fonts for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "Do and don't").<sup>17</sup>
+Then ask a developer for your own font file, and test it in the same way. Type several words from your product, in each language that the font is for. If the gaps change, the font has kerning for these letters. If nothing changes, or there is no button beside `kern`, it has none for them, except in some fonts for scripts such as [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md), [Bengali](../../language-terms/writing-systems-and-scripts/bengali-assamese.md) and Khmer (see "Do and don't").
 
 In an [OpenType](../../programming-terms/fonts/opentype.md) font, kerning is usually a [feature](../../programming-terms/fonts/opentype-features.md) named `kern`, in the part of the font that says where glyphs go, called [GPOS](../../programming-terms/fonts/gpos.md).<sup>18</sup>
 
@@ -211,7 +210,7 @@ The website can still load a file of the font without its kerning. So ask the de
 14. "Font kerning information stored in the font must be applied" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
 15. "The browser determines whether font kerning should be used or not. For example, some browsers will disable kerning on small fonts" - font-kerning, MDN [https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning](https://developer.mozilla.org/en-US/docs/Web/CSS/font-kerning)
 16. "Letter Spacing, also known as kerning, defines the horizontal distance between individual characters" - Design Tokens, Penpot user guide, read 30 December 2026 [https://help.penpot.app/user-guide/design-systems/design-tokens/](https://help.penpot.app/user-guide/design-systems/design-tokens/)
-17. Our own test, 30 December 2026, in Chrome 159 and Firefox 162 on a Mac: "To AVATAR" at 120px in Inter, Raleway, Figtree, Lora, Open Sans, Times New Roman and Verdana, with `font-kerning: normal` and then `none`. The second was wider in six, by 22 to 69px, and in Open Sans both were 609px wide. Raleway and Lora were loaded from their font files, and the others were installed
+17. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Alegreya, version 2.009, and Wakamai Fondue. To AVATAR was 328.8px wide with the button at "Default" and at "On", and 342.8px at "Off". Its page on Google Fonts has no switch for features. The licence of Alegreya is the SIL Open Font License: [https://github.com/google/fonts/tree/main/ofl/alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya). The help on Wakamai Fondue says: "Everything is processed inside the browser—your font will not be sent to a server!" [https://wakamaifondue.com/](https://wakamaifondue.com/)
 18. "The font adjusts metrics for pairs of glyphs (GPOS lookup type 2 or 8, xPlacement, xAdvance, yPlacement and yAdvance)" - Registered features, k-o: Tag 'kern' (OpenType 1.9.1), Microsoft Learn [https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern](https://learn.microsoft.com/en-us/typography/opentype/spec/features_ko#tag-kern)
 19. "Apply feature 'kern' to provide pair kerning between base glyphs requiring adjustment for better typographical quality" - Developing OpenType Fonts for Arabic Script, Microsoft Learn [https://learn.microsoft.com/en-us/typography/script-development/arabic](https://learn.microsoft.com/en-us/typography/script-development/arabic)
 20. "Apply feature 'kern' to adjust distances (e.g., to provide kerning between post- or pre-base elements and the base glyph)" - Developing OpenType Fonts for Devanagari Script, Microsoft Learn [https://learn.microsoft.com/en-us/typography/script-development/devanagari](https://learn.microsoft.com/en-us/typography/script-development/devanagari)

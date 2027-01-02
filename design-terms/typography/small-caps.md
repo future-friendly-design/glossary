@@ -24,6 +24,9 @@ further_reading:
   - title: Small caps (Butterick's Practical Typography)
     url: https://practicaltypography.com/small-caps.html
     type: authority
+  - title: Real small caps and other OpenType Features in Apple Pages, Keynote and Numbers (Pimp my Type)
+    url: https://pimpmytype.com/otf-in-pages/
+    type: resource
 child_of: typeface
 license: CC-BY-4.0
 tags:
@@ -76,6 +79,17 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 | UNICEF | Nothing changes | All small caps |
 | Settings | A full capital S, then small caps | All small caps |
 | settings | All small caps | All small caps |
+
+#### Try it in a free font
+
+[Alegreya](https://fonts.google.com/specimen/Alegreya) is a free font that has both features. The preview on its page cannot switch them on, so try this:<sup>21</sup>
+
+1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
+2. Drag `Alegreya-VariableFont_wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Tester", select the text, and type UNICEF Settings settings in its place.
+4. Select the button beside `smcp`. The words look as in the middle column of the table. Then select the one beside `c2sc` too, and they look as in the last column.
+
+Then ask a developer for your own font file, and test it in the same way. Type words from your product, in each language that has capital letters. With `smcp` on, every lowercase letter has to become a small capital, also those with marks, such as the ệ in Việt. If there is no button beside `smcp`, the font has no small caps.
 
 ### Do and don't
 
@@ -178,6 +192,7 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 
 * Code & specs: [font-variant-caps (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-caps)
 * Foundations: [Small caps (Butterick's Practical Typography)](https://practicaltypography.com/small-caps.html)
+* Resource library: [Real small caps and other OpenType Features in Apple Pages, Keynote and Numbers (Pimp my Type)](https://pimpmytype.com/otf-in-pages/)
 
 ## Cited sources
 
@@ -201,7 +216,7 @@ In a font that has both `smcp` and `c2sc`, what you get depends on how the word 
 18. 'pcap': "Some fonts contain an additional size of capital letters, shorter than the regular smallcaps and whimsically referred to as petite caps" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
 19. 'smcp': "Forms related to small capitals, such as oldstyle figures, may be included" - Registered features, p-t, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/features\_pt](https://learn.microsoft.com/en-us/typography/opentype/spec/features_pt)
 20. Our own test, December 2026, on a Mac. The word "UNICEF" was set in EB Garamond with `font-variant-caps: all-small-caps`, once with `font-synthesis-small-caps: none` and once without. With the font from the Google Fonts CSS address, `none` brought back full-size capitals in Chrome 159 and Firefox 162, so the small ones had been imitated. With the full file, `none` changed nothing. It was the same with Alegreya, Cormorant Garamond, Playfair Display, Raleway, Roboto, Source Sans 3, Spectral and Vollkorn. The full file of EB Garamond is at [https://github.com/google/fonts/tree/main/ofl/ebgaramond](https://github.com/google/fonts/tree/main/ofl/ebgaramond)
-21. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the full font files of EB Garamond, Alegreya, Raleway and Vollkorn, and with `font-synthesis-small-caps: none`, so that nothing was imitated
+21. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, with the full font files of EB Garamond, Alegreya, Raleway and Vollkorn, and with `font-synthesis-small-caps: none`, so that nothing was imitated. In January 2027, we did the steps with Alegreya, version 2.009, and Wakamai Fondue, in both browsers. The letters of tiếng việt became small capitals too. Its page on Google Fonts has no switch for features. The licence of Alegreya is the SIL Open Font License: [https://github.com/google/fonts/tree/main/ofl/alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya). The help on Wakamai Fondue says: "Everything is processed inside the browser—your font will not be sent to a server!" [https://wakamaifondue.com/](https://wakamaifondue.com/)
 22. "This property controls whether user agents are allowed to synthesize small caps font faces when a font family lacks small caps faces" and "none Synthesis of small caps faces is not allowed" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.8.3 Controlling synthesized small caps: The font-synthesis-small-caps property [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-synthesis-small-caps](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-synthesis-small-caps)
 23. "Don't click on the small-cap formatting box in your word processor. Ever" and "It produces inferior counterfeits. (Even when you're using a font with real small caps.)" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)
 24. "The rules for all caps also apply to small caps: use small caps sparingly, add letterspacing, and turn on kerning" - Small caps, Butterick's Practical Typography [https://practicaltypography.com/small-caps.html](https://practicaltypography.com/small-caps.html)

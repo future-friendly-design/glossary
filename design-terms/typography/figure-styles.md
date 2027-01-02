@@ -29,7 +29,7 @@ related:
   - cap-height
   - typeface
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -39,6 +39,9 @@ further_reading:
   - title: Alternate figures (Butterick's Practical Typography)
     url: https://practicaltypography.com/alternate-figures.html
     type: authority
+  - title: Improving the Typography of the iOS clock (Pimp my Type)
+    url: https://pimpmytype.com/ios-clock/
+    type: resource
 child_of: typeface
 license: CC-BY-4.0
 tags:
@@ -51,7 +54,7 @@ tags:
 
 In [typography](../../terms/typography.md), figure styles are the different designs a font can hold for a whole set of digits, such as lining or oldstyle shapes and tabular or proportional widths.<sup>1</sup>
 
-"Figure" is the word typographers use for a digit.<sup>2</sup> Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. The table describes the number 1867 in each style:
+"Figure" is the word typographers use for a [digit](../../language-terms/writing-systems-and-scripts/digit.md).<sup>2</sup> Figure styles are some of the designs a [typeface](../../programming-terms/fonts/typeface.md) can include. The table describes the number 1867 in each style:
 
 | Style | What it is | In the number 1867 | Good for |
 | --- | --- | --- | --- |
@@ -100,6 +103,17 @@ So check the digits each time the font changes, even when somebody only makes a 
 1. **A column of prices.** Use tabular lining figures. Line the amounts up on the right, with the same number of decimals. To check a font, ask for the same styles as in the column, turn kerning off, and type 0000000 with 1111111 below it.<sup>33</sup> Then add a row of seven for each of the other digits, because in some fonts only one or two digits have another width.<sup>34</sup> If all ten rows are equally long, the figures are tabular. Keep kerning off in the column.
 2. **A date inside a sentence.** The ordinary digits of the font are fine here, because they are meant to work well in many kinds of text.<sup>35</sup> If you want "in 2019" to blend in with the words around it, try oldstyle proportional figures.
 
+#### Try it in a free font
+
+[Alegreya](https://fonts.google.com/specimen/Alegreya) is a free font that has all four styles. The preview on its page cannot switch them on, so try this:<sup>36</sup>
+
+1. On that page, select "Get font". If a tip opens, select "Get font" again. Then select "Download all", and open the zip file.
+2. Drag `Alegreya-VariableFont_wght.ttf`, and not the file with Italic in its name, onto [Wakamai Fondue](https://wakamaifondue.com/), a free website that tests a font without sending it to a server.
+3. Under "Tester", select the text, and type 1,111.11 in its place. Press Enter, and type 8,000.00 on the next line. The first price is much shorter.
+4. Select the button beside `tnum`. Both prices are now equally long. Then select the one beside `lnum` too, and the digits are also equally tall.
+
+Then ask a developer for your own font file, and test it in the same way. Type the rows of seven digits from "A column of prices" above, in the digits that your product shows. Select the button beside `kern` twice, so that it says "Off", and the ones beside `tnum` and `lnum` once. If one of these buttons is not there, go on without it. The figures are tabular when all ten rows are equally long.
+
 ***
 
 ## References
@@ -140,13 +154,14 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 <details>
 
-<summary>To support another script: are its digits a style, or different characters? (8)</summary>
+<summary>To support another script: are its digits a style, or different characters? (9)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): text in Arabic can use digits such as ٠ to ٩. They are other characters, so no figure style changes 0 to 9 into them
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has digits of its own, ० to ९. Test whether they are equally wide in your font
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Many scripts have digits of their own, and a font can have tabular figures for 0 to 9 only
 * [Language](../../language-terms/linguistics/language.md): which digits to use depends on the language and its readers. Settle that before any figure style
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is used with the digits 0 to 9. The examples of figure styles on this page use those digits
-* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language, and often a place. Software can choose the digits by it: in our test, `ar-EG` gave Arabic digits, and `ar` gave 0 to 9
+* [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language, and often a place. Software can choose the digits by it: in our test, `ar-EG` gave the digits ٠ to ٩, and `ar` gave 0 to 9
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Many scripts have their own digits, and a font may not have figure styles for them
 * [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): has digits of its own, ๐ to ๙. They are other characters, not a style of 0 to 9, and Thai text can use both. Test whether both line up
 * [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. The digits 0 to 9 are used in many writing systems
@@ -189,9 +204,9 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Figure styles</summary>
+<summary>Backlinks: 12 pages that link to Figure styles</summary>
 
-**Typography (5):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Kerning](kerning.md) · [Small caps](small-caps.md)
+**Typography (6):** [Ascender](ascender.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Kerning](kerning.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
 
 **Writing systems & script terms (1):** [Digit](../../language-terms/writing-systems-and-scripts/digit.md)
 
@@ -205,6 +220,7 @@ So check the digits each time the font changes, even when somebody only makes a 
 
 * Code & specs: [font-variant-numeric (MDN)](https://developer.mozilla.org/en-US/docs/Web/CSS/font-variant-numeric)
 * Foundations: [Alternate figures (Butterick's Practical Typography)](https://practicaltypography.com/alternate-figures.html)
+* Resource library: [Improving the Typography of the iOS clock (Pimp my Type)](https://pimpmytype.com/ios-clock/)
 
 ## Cited sources
 
@@ -243,3 +259,4 @@ So check the digits each time the font changes, even when somebody only makes a 
 33. "To check if your font has tabular figures, type a line of zeroes above a line of ones. If they're the same length, then your font has tabular figures" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
 34. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, at a font size of 16px, with `font-variant-numeric: tabular-nums` and `font-kerning: none`. In Geist Italic, a variable font, a line of seven 7s was 68px wide, and the same line of any other digit was 67px. In Vazirmatn, with `lining-nums tabular-nums` and a font size of 100px, seven 6s were 400px wide, seven 8s were 407px, and seven of any other digit were 393px. With `tabular-nums` alone, all ten were 393px
 35. "It's never wrong to use the default figures in your font" and "Those are put in the default position because they're intended to work well across a range of contexts" - Alternate figures, Butterick's Practical Typography [https://practicaltypography.com/alternate-figures.html](https://practicaltypography.com/alternate-figures.html)
+36. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Alegreya, version 2.009, and Wakamai Fondue. In the font file, the lining digits 0, 1 and 8 have the same height. Its page on Google Fonts has no switch for features. The licence of Alegreya is the SIL Open Font License: [https://github.com/google/fonts/tree/main/ofl/alegreya](https://github.com/google/fonts/tree/main/ofl/alegreya). The help on Wakamai Fondue says: "Everything is processed inside the browser—your font will not be sent to a server!" [https://wakamaifondue.com/](https://wakamaifondue.com/)
