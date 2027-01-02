@@ -88,9 +88,9 @@ When a font size changes, check these again:
 
 Do this for a new size or language, and when the [typeface](../../programming-terms/fonts/typeface.md), the [weight](../../programming-terms/fonts/font-weight.md) or the style, such as italic, changes. At 16px, an x is 8.6px tall in Open Sans, and 7.7px in Georgia.<sup>16</sup> Very thin strokes and unusual shapes are harder to read.<sup>17</sup>
 
-1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with single words from your product at that size, and any for your script in [this table](legibility.md#what-to-check-in-each-script). For a new language, start at the size of your main language.
+1. **Ask a developer for a test page** in [the right font](../../programming-terms/fonts/fallback-font.md#in-practice), with a list of words from your product at that size, and any for your script in [this table](legibility.md#what-to-check-in-each-script). For a new language, start at the size of your main language.
 2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), not the size.
-3. **Ask somebody who reads the language to type what they see,** and to underline each word they had to guess, as on [Legibility](legibility.md#do-and-dont), on a phone and, with other words, on a computer, at 100% zoom.
+3. **Ask somebody who reads the language to type what they see,** and to underline each word they guessed, as on [Legibility](legibility.md#do-and-dont), on a phone and, with other words, on a computer, at 100% zoom.
 4. **Keep the size when every word matches your list, and none is underlined.** If not, go one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from, and test again with other words. If that does not help, choose another typeface, weight or style.
 
 Then compare paragraphs, as on [Readability](readability.md#do-and-dont), and use no size that failed here.
