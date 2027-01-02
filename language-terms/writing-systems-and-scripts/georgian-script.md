@@ -64,7 +64,7 @@ These properties of the Georgian script apply to any [language](../linguistics/l
 | Languages                            | Georgian; also Mingrelian and Svan                                                                                                                                                                                                                                 |
 | Letter case                          | One set of letters in everyday text, with no capital at the start of a word or a sentence. Since Unicode 11.0, each Mkhedruli letter (lowercase) is paired with a Mtavruli letter (uppercase); Mtavruli is used for whole words in titles and emphasis<sup>6</sup> |
 | [Marks](mark.md)                     | No combining vowel or [tone marks](tone-mark.md); Georgian is written with base letters and uses essentially no [diacritics](diacritic.md)                                                                                                                                                         |
-| Numerals                             | Common ASCII digits                                                                                                                                                                                                                                                |
+| Numerals                             | Common ASCII [digits](digit.md)                                                                                                                                                                                                                                                |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                                                                                                                            |
 | [Symbols](symbol.md)                 | Separate letters for consonants and vowels, a single set with no case in everyday text                                                                                                                                                                                              |
 
@@ -122,11 +122,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Georgian, the everyday form of the script is called მხედრული
 * [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md): changing text to capitals or small letters. Software can change everyday Georgian letters to Mtavruli, but some browsers have left them unchanged, so test it
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Georgian script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes numbers in Georgian with 0 to 9, so they can come from your Latin font while the words come from the Georgian one
 * [Language](../linguistics/language.md): the Georgian script is used to write several, such as Georgian, Mingrelian and Svan
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With a code for Georgian, software can look up how dates and numbers are written
 * [Orthography](orthography.md): the rules one language has for using a script. In Georgian, a word or a sentence does not start with a capital

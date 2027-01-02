@@ -65,7 +65,7 @@ These properties of Han characters apply to any language that uses them in its [
 | Languages                            | Chinese, Japanese, Korean (historically also Vietnamese)                                                                                                        |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                               |
 | [Marks](mark.md)                     | Rare: historic ideographic [tone marks](tone-mark.md) (U+302A to U+302D) mark unusual pronunciations in classical texts; no regular combining vowel or tone marks in modern use |
-| Numerals                             | Han numerals (一, 二, 三, and so on) alongside common ASCII digits                                                                                                 |
+| Numerals                             | Han numerals (一, 二, 三, and so on) alongside common ASCII [digits](digit.md)                                                                                                 |
 | Script type                          | [Logographic](logographic.md) (Chinese is more precisely a [logosyllabary](logosyllabary.md))                                                                   |
 | [Symbols](symbol.md)                 | Logographic characters, each standing for a word or morpheme (and mapping to a spoken syllable)                                                                 |
 
@@ -130,10 +130,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (9)</summary>
+<summary>To support a language that uses the script: what is different for each language? (10)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For Han characters, it is written 漢字
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for one of the languages that use Han characters is missing there, people can propose it
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes prices in Chinese with 0 to 9, and with Han numerals only when a developer asks for them, so agree on where each one is used
 * [Input method editor (IME)](../../programming-terms/internationalization-and-localization/input-method-editor.md): software that turns what a person types into the characters they mean. Han characters need it, because there are too many for one key each
 * [Language](../linguistics/language.md): Han characters are used to write Chinese and, in part, Japanese and Korean. Tell software which language the text is in, or readers can see the wrong regional shapes
 * [Language family](../linguistics/language-family.md): languages that share an origin. Japanese and Mandarin Chinese both use Han characters, but are in different families, so a shared script does not mean related languages

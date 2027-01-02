@@ -58,7 +58,7 @@ These properties of the Thai script apply to any [language](../linguistics/langu
 | Languages                            | Thai, Kuy, Lanna Tai, Pali, and others                                                                       |
 | Letter case                          | None (no uppercase and lowercase)                                                                            |
 | [Marks](mark.md)                     | Vowel marks (written before, after, above, or below the consonant) and four [tone marks](tone-mark.md) above |
-| Numerals                             | Thai digits ๐ to ๙ (alongside common ASCII digits)                                                           |
+| Numerals                             | Thai [digits](digit.md) ๐ to ๙ (alongside common ASCII digits)                                                           |
 | Script type                          | [Abugida](abugida.md)                                                                                        |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel, plus vowel marks written around them                                  |
 
@@ -111,10 +111,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Thai, the script is called อักษรไทย. That is not the name of the language, so do not use it for Thai in a language menu
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up each language you support that uses the Thai script
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Software writes numbers in Thai with 0 to 9, unless a developer asks for ๐ to ๙, so ask readers which they expect
 * [Language](../linguistics/language.md): the Thai script is used to write several, such as Thai, Kuy, Lanna Tai and Pali
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, such as `th-TH` for Thai in Thailand, so that software can look up what is usual there
 * [Orthography](orthography.md): the rules one language has for using a script, so two languages that share the Thai script can have different rules
@@ -206,9 +207,9 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 30 pages that link to Thai script</summary>
+<summary>Backlinks: 31 pages that link to Thai script</summary>
 
-**Writing systems & script terms (4):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Mark](mark.md) · [Script rules](script-rules.md)
+**Writing systems & script terms (5):** [Abugida](abugida.md) · [Brahmic scripts](brahmic-scripts.md) · [Digit](digit.md) · [Mark](mark.md) · [Script rules](script-rules.md)
 
 **Language & linguistic terms (2):** [L1 speakers (first language)](../linguistics/l1-speakers.md) · [Language](../linguistics/language.md)
 

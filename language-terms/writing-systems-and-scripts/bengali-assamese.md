@@ -62,7 +62,7 @@ These properties of the Bengali-Assamese script apply to any language that uses 
 | Languages                            | Bengali (Bangla), Assamese, and others                                                                                                            |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                 |
 | [Marks](mark.md)                     | Dependent vowels ([matra](matra.md), some written to the left), the hasant (the [virama](virama.md)) that forms conjuncts, and nasalization marks |
-| Numerals                             | Bengali digits ০ to ৯ (alongside common ASCII digits)                                                                                             |
+| Numerals                             | Bengali [digits](digit.md) ০ to ৯ (alongside common ASCII digits)                                                                                             |
 | Script type                          | [Abugida](abugida.md)                                                                                                                             |
 | [Symbols](symbol.md)                 | Consonants carrying an inherent vowel, plus independent vowels                                                                                    |
 
@@ -124,10 +124,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. In Bengali, the script is called বাংলা লিপি
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Bengali and Assamese separately
+* [Digit](digit.md): a symbol for a whole number from zero to nine. In our test, Chrome and Firefox wrote prices in Bengali with ০ to ৯. For Bengali in India, CLDR 49.1 has 0 to 9 first, so ask readers there, and name the set in the locale
 * [Language](../linguistics/language.md): the Bengali-Assamese script is used to write several, such as Bengali (also called Bangla) and Assamese
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. With it, software can look up what is usual for Bengali or for Assamese
 * [Orthography](orthography.md): the rules one language has for using a script. Assamese uses ৰ for "ra", and Bengali uses র

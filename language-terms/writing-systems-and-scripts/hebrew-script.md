@@ -63,7 +63,7 @@ These properties of the Hebrew script apply to any [language](../linguistics/lan
 | Languages                            | Hebrew, Yiddish, Ladino (Judezmo), and others                                                                                                                                                 |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                                                             |
 | [Marks](mark.md)                     | Vowel points (niqqud), the dagesh, and cantillation marks, positioned above, below, or within the consonants as [combining marks](../../programming-terms/text-in-software/combining-mark.md), e.g. שלום shown with niqqud as שָׁלוֹם                       |
-| Numerals                             | Common ASCII digits, written left to right even though embedded in right-to-left running text (see Bidirectional text below); a traditional additive system using Hebrew letters is also used |
+| Numerals                             | Common ASCII [digits](digit.md), written left to right even though embedded in right-to-left running text (see Bidirectional text below); a traditional additive system using Hebrew letters is also used |
 | Script type                          | [Abjad](abjad.md)                                                                                                                                                                             |
 | [Symbols](symbol.md)                 | Consonants, five of which take a distinct word-final form (see Marks for how vowels can be shown)                                                                                             |
 
@@ -120,10 +120,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
+<summary>To set the direction: which way does the text run, and what if two directions meet? (7)</summary>
 
 * [Bidirectional text](bidirectional-text.md): text with both directions in one line. Isolate text that people type (set it apart in the code), so that it cannot change the order of the Hebrew text around it
 * [Component](../../design-terms/component.md): a reusable piece of an interface, such as a button. The same component can hold Hebrew and English, so test it with both directions in one line
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Hebrew uses 0 to 9, from left to right, so a line with a price in it runs both ways. Test one with a phone number that has spaces
 * [Left-to-right](left-to-right.md): the opposite direction to Hebrew. Numbers, web addresses and Latin names run this way inside a Hebrew line
 * [Right-to-left](right-to-left.md): the direction Hebrew runs in. On the web, a developer has to set it, because naming the language as Hebrew does not set the direction
 * [Spacing](../../design-terms/design-tokens/spacing.md): the empty space between and around things. In a Hebrew layout, space on the left of a word ends up on the wrong side, so name the sides "start" and "end", not "left" and "right"

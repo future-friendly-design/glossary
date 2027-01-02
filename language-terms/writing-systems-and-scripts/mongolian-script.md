@@ -60,7 +60,7 @@ These properties of the traditional Mongolian script apply to any [language](../
 | Languages                            | Mongolian (used especially in Inner Mongolia, China)                                                            |
 | Letter case                          | None (no uppercase and lowercase)                                                                               |
 | [Marks](mark.md)                     | None (no combining vowel or [tone marks](tone-mark.md)); free variation selectors are appended to pick a letter's shape variant |
-| Numerals                             | Mongolian digits (U+1810 to U+1819), alongside common ASCII digits                                              |
+| Numerals                             | Mongolian [digits](digit.md) (U+1810 to U+1819), alongside common ASCII digits                                              |
 | Script type                          | [Alphabet](alphabet.md) (cursive)                                                                               |
 | [Symbols](symbol.md)                 | Letters for consonants and vowels, joining cursively, many with initial, medial, final, and isolate forms       |
 
@@ -165,11 +165,12 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (7)</summary>
+<summary>To support a language that uses the script: what is different for each language? (8)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. When a menu names the traditional Mongolian script, show its own name too: ᠮᠣᠩᠭᠣᠯ ᠪᠢᠴᠢᠭ
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Find out which script your readers use before you look up Mongolian, because there are two
 * [Cyrillic script](cyrillic.md): another script for writing Mongolian. A font made for Cyrillic does not show traditional Mongolian, so supporting one script does not give you the other
+* [Digit](digit.md): a symbol for a whole number from zero to nine. The script has ten of its own beside 0 to 9, so ask readers first. In our test, Firefox wrote them in Mongolian when the locale named the set, and Chrome still wrote 0 to 9, so look at a price in both
 * [Language](../linguistics/language.md): the traditional Mongolian script is used to write Mongolian, which is written in the Cyrillic script too
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place. Mongolian is largely written in Cyrillic in Mongolia, and in the traditional script in Inner Mongolia, China
 * [Orthography](orthography.md): the rules one language has for using a script. The rules for Mongolian in the traditional script are not the rules for Mongolian in Cyrillic

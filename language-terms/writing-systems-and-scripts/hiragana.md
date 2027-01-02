@@ -55,7 +55,7 @@ These properties of hiragana apply to any [language](../linguistics/language.md)
 | Languages                            | Japanese                                                                                                                                                                        |
 | Letter case                          | None (no uppercase and lowercase)                                                                                                                                               |
 | [Marks](mark.md)                     | Voiced-sound mark (dakuten) and semi-voiced-sound mark (handakuten), which turn a base symbol into its voiced or semi-voiced counterpart; small kana modify the preceding sound |
-| Numerals                             | Common ASCII digits (Japanese also uses kanji numerals)                                                                                                                         |
+| Numerals                             | Common ASCII [digits](digit.md) (Japanese also uses kanji numerals)                                                                                                                         |
 | Script type                          | [Syllabary](syllabary.md)                                                                                                                                                       |
 | [Symbols](symbol.md)                 | Symbols each standing for a syllable (mora): a vowel alone, or a consonant plus a vowel                                                                                         |
 
@@ -109,10 +109,11 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (6)</summary>
+<summary>To support a language that uses the script: what is different for each language? (7)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. For hiragana, it is ひらがな
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. If a rule for Japanese is missing there, people who use the language can propose it
+* [Digit](digit.md): a symbol for a whole number from zero to nine. Japanese text mixes 0 to 9 with numbers in kanji, and people can type wide digits such as ０, so test a field with both widths
 * [Language](../linguistics/language.md): hiragana is used to write Japanese, together with katakana and Han characters
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, so that software can look up what is usual there. Use the one for Japanese with text in hiragana
 * [Orthography](orthography.md): the rules one language has for using a script. In Japanese, they guide which words are in hiragana, so do not change the script to fit a layout

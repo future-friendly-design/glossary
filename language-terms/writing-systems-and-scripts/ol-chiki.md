@@ -57,7 +57,7 @@ These properties of Ol Chiki apply to any [language](../linguistics/language.md)
 | Languages                            | Santali                                                                                                   |
 | Letter case                          | None (no uppercase and lowercase)                                                                         |
 | [Marks](mark.md)                     | Vowels are full letters, not dependent marks; a small set of modifier symbols is also encoded<sup>4</sup> |
-| Numerals                             | Ol Chiki digits (U+1C50 to U+1C59), alongside common ASCII digits                                         |
+| Numerals                             | Ol Chiki [digits](digit.md) (U+1C50 to U+1C59), alongside common ASCII digits                                         |
 | Script type                          | [Alphabet](alphabet.md)                                                                                   |
 | [Symbols](symbol.md)                 | Full letters for consonants and vowels (30 letters)<sup>5</sup>                                           |
 
@@ -117,13 +117,14 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>To support a language that uses the script: what is different for each language? (10)</summary>
+<summary>To support a language that uses the script: what is different for each language? (11)</summary>
 
 * [Autonym](../linguistics/autonym.md): the name people use for their own language or script. If a language menu offers a choice of scripts, show this one as ᱚᱞ ᱪᱤᱠᱤ
 * [Bengali-Assamese script](bengali-assamese.md): another script that Santali is written in, in some places. Its vowel marks and conjuncts need testing that Ol Chiki does not
 * [CLDR](../../programming-terms/internationalization-and-localization/cldr.md): shared data on how each language writes things such as dates and numbers. Look up Santali early, because your product has to supply any format that is missing
 * [Devanagari script](devanagari.md): another script that Santali is written in, in some places. A Devanagari font does not show Ol Chiki, so a product with both needs shapes for both
 * [Dialect](../linguistics/dialect.md): a form of a language that one group of people uses. Ol Chiki is used mainly for the southern dialect of Santali, so do not assume that every Santali reader uses it
+* [Digit](digit.md): a symbol for a whole number from zero to nine. In our test, Firefox wrote numbers in Santali with the digits of Ol Chiki, and Chrome with 0 to 9, so look at a price in both
 * [Keyboard layout](../../programming-terms/internationalization-and-localization/keyboard-layout.md): decides which character appears when a person presses a key. Without a layout for Ol Chiki, people can read the script in your product but cannot type it
 * [Language](../linguistics/language.md): Ol Chiki is a script, and Santali is the language. Santali is written in several scripts, so "supports Santali" does not say which one
 * [Locale](../../programming-terms/internationalization-and-localization/locale.md): a short code for a language and a place, used to look up things such as how numbers are written. Ol Chiki has its own digits, so ask which digits readers expect
