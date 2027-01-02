@@ -14,7 +14,7 @@ related: [icu, locale, language-tag, collation, internationalization]
 child_of: internationalization
 contrasts_with: [icu]
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: "Unicode CLDR Project"
@@ -57,7 +57,7 @@ CLDR is one of the tools of [internationalization (i18n)](internationalization.m
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../../design-terms/design-system.md), CLDR is part of the data behind your [components](../../design-terms/component.md), and is related to locales and to the languages you support. It matters because a language picker or a date can show a code, or another language, when the data is missing, and no error appears. So your team has to decide what your product shows when CLDR, or a browser, has no name or date format for a language. Then people find their language in the picker, and can read every date.
+If we zoom out to look at a [design system](../../design-terms/design-system.md), CLDR is part of the data behind your [components](../../design-terms/component.md), and is related to locales and to the languages you support. It matters because a date, or a language picker (the menu that changes the language of a website or an app), can show a code, or another language, when the data is missing, and no error appears. So your team has to decide what your product shows when CLDR, or a browser, has no name or date format for a language. Then people find their language in the picker, and can read every date.
 
 Say your product adds Plains Cree. The words are translated. But in Chrome the picker shows `crk`, and in Chrome and Firefox the dates are in the language of the browser, such as English. The developer tells you, "CLDR has its name in English, and no dates. And Chrome leaves out the name." The team takes these steps:
 

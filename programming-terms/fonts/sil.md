@@ -19,7 +19,7 @@ related:
   - unicode-standard
 child_of: font
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -79,7 +79,7 @@ SIL fonts have the SIL Open Font License (OFL),<sup>23</sup> a licence written f
 | Change the font, or make a smaller copy of its file | Yes. Taking out shapes that nobody uses is a change too<sup>32</sup> | The copy needs another name, if the makers reserved the old one and have not given you written permission.<sup>33</sup> If you give the copy to others, also on a website, it keeps this licence<sup>34</sup> |
 | Sell the font by itself | No<sup>35</sup> | |
 
-This is a short version. Before the product goes out, the person who gets the new files reads [the licence itself](https://openfontlicense.org/open-font-license-official-text/), and asks a lawyer if something is not clear.
+This is a short version. When the new files come, the person who gets them reads [the licence itself](https://openfontlicense.org/open-font-license-official-text/), and asks a lawyer if something is not clear.
 
 SIL does other work with languages too. It publishes [Ethnologue](../../language-terms/linguistics/ethnologue.md), a catalogue of languages,<sup>36</sup> looks after the three-letter language codes of [ISO 639-3](../../language-terms/linguistics/iso-639.md),<sup>37</sup> and proposes new characters to Unicode.<sup>38</sup> None of these is a font.
 
@@ -99,7 +99,7 @@ Say your product adds Cree, for people who live near James Bay in Canada. The de
 2. **Compare the two fonts with the reader.** The designer shows the same real text from the product in both. Is every word written the way you expect? Which shapes do you know? The designer and the reader choose together. If the reader prefers the Noto font, keep that one.
 3. **Take the files from SIL.** The developer downloads the font from its page at SIL. The files for the web are in the same package.<sup>41</sup> Google Fonts has some SIL fonts too, and SIL warns that those copies may have fewer characters, and may not support some languages properly.<sup>42</sup> If you use such a copy, show that copy to the reader.
 4. **Keep the licence with the files.** The developer puts the file `OFL.txt` beside the font files. This matters most for a smaller copy, which is called [font subsetting](font-subsetting.md): the tool fontTools took the licence text out of the copy in our test.<sup>43</sup> For such a copy, look at the lines about copyright too, at the top of `OFL.txt`. If they say "with Reserved Font Name", give the copy a name without the words that come after it. For Charis, they are "Charis" and "SIL". For BJCree, those lines reserved no name on 30 December 2026.<sup>44</sup> The developer writes the new name into the font file, and into the [CSS](../css.md), the code that styles web pages.
-5. **Add the font to the list for that language.** [Fallback font](fallback-font.md) explains the list. Use the same name in the list as in the code that loads the font: Google Fonts still says "Charis SIL", and a page that asked for "Charis" got another font.<sup>45</sup> So check under Rendered Fonts, as in step 5 on the page about Noto fonts. Then look at the finished page with the reader. [Font coverage](font-coverage.md) shows how to test real words.
+5. **Add the font to the list for that language.** [Fallback font](fallback-font.md) explains the list. Use the same name in the list as in the code that loads the font: Google Fonts still says "Charis SIL", and a page that asked for "Charis" got another font.<sup>45</sup> So check under Rendered Fonts, as the page on fallback fonts shows. Then look at the finished page with the reader. [Font coverage](font-coverage.md) shows how to test real words.
 
 ***
 

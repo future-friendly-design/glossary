@@ -17,7 +17,7 @@ related:
 contrasts_with:
   - internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ Say your shop in English adds Arabic. The components have passed the tests of in
    <figure><img src="../../.gitbook/assets/localization-missing-translation.png" alt="Two copies of a box with an Arabic title and two Arabic buttons. The question between them is still in English. With nothing set, it says ?Delete 3 files, with the question mark at the beginning. With its own language and direction, it stands at the left and says Delete 3 files? with the question mark at the end."><figcaption><p>An English text in an Arabic box. The second box is right: the question mark is at the end, and the line starts on the left, as English does. Chrome 159 on a Mac, December 2026. Firefox 162 did the same.</p></figcaption></figure>
 
 3. **Hand over the text.** The writer adds a note to each text in the list: where it stands, and which meaning a word such as "party" has. A missing note can lead to a wrong translation.<sup>20</sup> The developer then sends the list to the translator, with each message whole<sup>21</sup> and with the names that only a screen reader says.
-4. **Test what you can without reading Arabic.** The designer and the developer put the translation into a test version, and use the tests on these pages:
+4. **Test what you can without reading Arabic.** The designer and the developer put the translation into a test version. First they check the names that only a screen reader says, in the way that the page on [pseudolocalization](pseudolocalization.md), a test with fake text, shows. Here, each one is in Arabic, apart from the names of brands and the texts that step 2 lets you show in another language. Then they use the tests on these pages:
 
    | You can see | The page with the test | Only a reader can say |
    | --- | --- | --- |
@@ -97,7 +97,7 @@ The language is ready when the reader can do every task, and your team sees no r
 
 ### Common mistake
 
-**Taking every English word on the screen for a missing translation.** The developer looks first. For a date, a number or a time such as "2 hours ago", start on the page about locale, because software writes them. For other words, search the list of texts. A word without a translation goes to the translator, and a word that has one goes to the developer, unless the translation is the same word, such as "Download" in German. A word that is not in the list has to be added first. [Pseudolocalization](pseudolocalization.md), a test with fake text, finds many such words before the translation starts. Names of brands and people can stay.
+**Taking every English word on the screen for a missing translation.** The developer looks first. For a date, a number or a time such as "2 hours ago", start on the page about locale, because software writes them. For other words, search the list of texts. A word without a translation goes to the translator, and a word that has one goes to the developer, unless the translation is the same word, such as "Download" in German. A word that is not in the list has to be added first. Pseudolocalization finds many such words before the translation starts. Names of brands and people can stay.
 
 ***
 

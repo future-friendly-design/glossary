@@ -29,6 +29,17 @@ Translation is only one part of this. Before a translator gets the first word, y
 | You want to test before there is a translation | [Pseudolocalization](pseudolocalization.md) |
 | You want to know whether the translated words are right | [Localization](localization.md) |
 
+#### When your product stays in one language
+
+People with names in Arabic, Hindi or Chinese can use a product that is only in English. Then you need no translator and no list of texts until you add a language. You need the parts that save, show and sort a name:
+
+* **Ask for it:** W3C, the group that writes web standards, says to think about one field for the whole name, and not to require a family name ([Personal names around the world](https://www.w3.org/International/questions/qa-personal-names)).
+* **Save it:** [UTF-8](../text-in-software/utf-8.md), and [Grapheme cluster](../text-in-software/grapheme-cluster.md) for a limit on its length.
+* **Show it:** [Font coverage](../fonts/font-coverage.md), [Truncation](truncation.md) and [Language tag](language-tag.md).
+* **Sort it:** [Collation](collation.md).
+
+For dates and hours, see [Locale](locale.md).
+
 #### When you add a language
 
 These steps are for a product that has one language now. If you add several languages, do steps 1 and 2 for all of them first. Steps 3 to 6 are for the product: you do most of that work once, and look at it again for each new language. Step 7 starts again with each language. So ask for time and money for the product, and for each language. If you are the only designer, you still need a developer, and people who read each language.
