@@ -111,8 +111,8 @@ The test does not find a text that nobody wrote down. So for each component, the
 ### In practice
 
 * **Look the pieces up.** On this [search page](https://r12a.github.io/app-subtags/), the developer types the English name of the language under "Find", and takes the result with exactly this name and the type "language". `ja` is the language Japanese,<sup>22</sup> and `JP` is the region Japan.<sup>23</sup>
-* **Keep it short.** Japanese is `ja`. Add a piece only when it tells this text apart from another.<sup>24</sup> For Chinese, that is the form of the writing: `zh-Hans` for Simplified and `zh-Hant` for Traditional. `zh-CN` names a place, and not the form.<sup>25</sup>
-* **Write a rule for the language, and not for one region.** `:lang(fr)` also reaches text with the tag `fr-CA`, but `:lang(fr-CA)` does not reach text with `fr`.<sup>26</sup> A stronger or later rule can still win, as the page on [Noto fonts](../fonts/noto-fonts.md) explains. The page on [faux italic](../fonts/faux-italic.md) has such rules too.
+* **Keep it short.** Japanese is `ja`. Add a piece only when it tells this text apart from another.<sup>24</sup> For Chinese, that is the form of the writing: `zh-Hans` for Simplified and `zh-Hant` for Traditional. `zh-CN` names a place, and not the form.<sup>25</sup> A CSS rule for `:lang(zh-Hans)` does not reach it.<sup>26</sup> The page on [fallback fonts](../fonts/fallback-font.md#in-practice) has two rules that reach both kinds of tag.
+* **Write a rule for the language, and not for one region.** `:lang(fr)` also reaches text with the tag `fr-CA`, but `:lang(fr-CA)` does not reach text with `fr`.<sup>27</sup> A stronger or later rule can still win, as the page on [Noto fonts](../fonts/noto-fonts.md) explains. The page on [faux italic](../fonts/faux-italic.md) has such rules too.
 
 ***
 
@@ -238,4 +238,5 @@ The test does not find a text that nobody wrote down. So for each component, the
 23. "Type: region Subtag: JP Description: Japan" - IANA Language Subtag Registry [https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry](https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry)
 24. "The golden rule when creating language tags is to keep the tag as short as possible. Avoid region, script or other subtags except where they add useful distinguishing information" - Language tags in HTML and XML, W3C Internationalization [https://www.w3.org/International/articles/language-tags/](https://www.w3.org/International/articles/language-tags/)
 25. "People had to bend something like zh-CN (meaning Chinese as spoken in China) to mean Simplified Chinese, even in Singapore" - Language tags in HTML and XML, W3C Internationalization [https://www.w3.org/International/articles/language-tags/](https://www.w3.org/International/articles/language-tags/)
-26. Our test, December 2026, in Chrome 159 and Firefox 162: a rule for `:lang(fr)` worked on text with `fr` and with `fr-CA`. A rule for `:lang(fr-CA)` did not work on text with `fr`
+26. Our test, January 2027, in Chrome 159 and Firefox 162: a rule for `:lang(zh-Hans)` worked on text with `zh-Hans` and `zh-Hans-CN`, and not on text with `zh-CN`
+27. Our test, December 2026, in Chrome 159 and Firefox 162: a rule for `:lang(fr)` worked on text with `fr` and with `fr-CA`. A rule for `:lang(fr-CA)` did not work on text with `fr`
