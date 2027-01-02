@@ -23,7 +23,7 @@ child_of: internationalization
 contrasts_with:
   - locale
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -88,7 +88,7 @@ Your own rule can start from this table:
 | A quote, a title or a name in the design | The person who put it there | The designer writes it beside the text in the [handoff](../../design-terms/design-systems/handoff.md): "Arabic, `ar`, right to left". The developer puts it in the code |
 | A translated page | The translator | The developer takes it from the list of translations, such as `fr-CA`. A text that is still in English there needs `en`, and on an Arabic page also `dir="ltr"` |
 | An article | Its writer | The writer, in a field for the language. Your team adds this field to the form where articles are written |
-| What people type, such as names and comments | The person who typed it | The person, in a field beside the text: "Which language is your name in?" The developer puts the answer in the code. Without an answer, do not guess from the country or the characters: the developer writes an empty tag, `lang=""`.<sup>16</sup> 直美 can then still get Chinese shapes. With `dir="auto"`, the browser finds the direction from the first character that has one, such as a letter. For an Arabic comment that starts with "iPhone", that is wrong, so when you know that the text is Arabic, use `dir="rtl"` ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)) |
+| What people type, such as names and comments | The person who typed it | The person, in a field beside the text: "Which language is your name in?" The developer puts the answer in the code. Without an answer, do not guess from the country or the characters: the developer writes an empty tag, `lang=""`.<sup>16</sup> 直美 can then still get Chinese shapes. With `dir="auto"`, the browser finds the direction from the first character that has one, such as a letter. For an Arabic comment that starts with "iPhone", that is wrong, so when you know that the text is Arabic, use `dir="rtl"` ([bidirectional text](../../language-terms/writing-systems-and-scripts/bidirectional-text.md)). The page on [truncation](truncation.md) says how the names in a list stay on one side |
 
 Then test the page:
 
@@ -102,7 +102,7 @@ Then test the page:
 3. **Look at the texts.** 直美 has the tall line on the left, as in the picture. If the tag is right and the shape is not, look at the list of fonts in the CSS, as the page on [fallback fonts](../fonts/fallback-font.md) explains. The Arabic starts on the right.
 4. **Listen.** Ask somebody who uses a screen reader in Arabic to play the quote. The screen reader also needs a voice for Arabic.
 
-The test does not find a text that nobody wrote down. So for each component, the designer writes in the specification whether it can show a second language.
+The test does not find a text that nobody wrote down. So for each component, the designer writes in the specification, the page that says how it looks and behaves, whether it can show a second language.
 
 ### Common mistake
 
@@ -141,7 +141,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 
 <details>
 
-<summary>To know what a tag does: what changes with it, and what does not? (7)</summary>
+<summary>To know what a tag does: what changes with it, and what does not? (8)</summary>
 
 * [Accessibility](../../design-terms/design-systems/accessibility.md): means that people with disabilities can use what you make. Without a tag, a screen reader can read French aloud as if it were English. WCAG 2.2, the web accessibility standard, requires a tag for each page at Level A
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): used to write Arabic, Persian, Urdu and other languages, from right to left. The tag alone does not set that direction, so a developer has to set it as well
@@ -150,6 +150,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 * [CJK](../../language-terms/writing-systems-and-scripts/cjk.md): the writing systems of China, Japan and Korea. Readers of each expect some shared characters to be drawn differently, and the tag is how you ask for the right shapes
 * [Font](../fonts/font.md): the file that holds the shapes software uses to show text. Some browsers use the tag to choose one, so a wrong tag can bring shapes made for another language
 * [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): the way a script runs, such as from right to left. A developer sets it with `dir`, and `lang` has no effect on it
+* [Truncation](truncation.md): cutting text short to fit. The direction decides which end of a name is cut, and the tag does not, so give each name a direction too
 
 </details>
 

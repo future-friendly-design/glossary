@@ -18,7 +18,7 @@ related:
   - text-expansion
 child_of: internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -80,7 +80,7 @@ Say your team has built the card from the picture, and German comes next year. I
 
 The team takes these steps:
 
-1. **Decide what stops a release, and write it down.** For example, stop it for a cut in a text that may never be cut, for text that was typed into the code, and for a sentence in pieces. There, people lose words, or a translator cannot change them. A label that wraps and looks less good can wait. The page on truncation helps with the list of text that may never be cut.
+1. **Decide what stops a release, and write it down.** For example, stop it for a cut in a text that may never be cut, for text that was typed into the code, and for a sentence in pieces. There, people lose words, or a translator cannot change them. A label that people can read, and that only looks less good, does not stop the release. The designer still repairs it afterwards. The page on truncation helps with the list of text that may never be cut.
 2. **Try it in the design file first.** This needs no developer. The designer copies the component and pastes these texts into it, one after the other. Both have more than 30 characters, enough for a label of up to 15:
    * `[Šéţţîñĝš one two three four five]` has spaces, so it can wrap, which means that it continues on the next line.
    * `[Šéţţîñĝšéţţîñĝšéţţîñĝšéţţîñĝš]` is one long word, like those in German or Finnish.
@@ -89,13 +89,15 @@ The team takes these steps:
 
 3. **Switch it on in the product.** The developer does this in a test version, and never in the one that customers get. "[In practice](#in-practice)" shows how.
 4. **Look at every component that shows text, before each release.** The designer opens each one with the fake text, at the width of a small phone, and compares it with the checklist. Start with buttons, tabs and table headings, because short labels grow the most.<sup>12</sup> The people in the last column of the checklist repair what stops the release, and the designer looks again.
+
+   Then check the names that only a screen reader says, such as "More" for a button with three dots. You cannot see them on the screen. The developer opens the accessibility tree, the list that the browser gives to a screen reader. In Chrome's developer tools, it is under Elements, Accessibility, and in Firefox's under Accessibility.<sup>13</sup> Open each menu first, because the names in a closed one can be missing. A name without accents was often typed into the code.
 5. **Test the real translation too,** when it is ready, with people who read the language. Look then at everything that the fake text cannot show, such as Arabic letters that join.
 
 A long fake word may break onto the next line without a hyphen. That is right too.
 
 ### Common mistake
 
-**Testing short labels with 40% more text.** Microsoft suggests this number for English text. The same page says that a real translation can be "200% or even 400% longer", which is 3 or 5 times as long.<sup>13</sup> So "Save" can pass this test, and its translation can still be cut. Use the rule from text expansion: never less than 25 characters.
+**Testing short labels with 40% more text.** Microsoft suggests this number for English text. The same page says that a real translation can be "200% or even 400% longer", which is 3 or 5 times as long.<sup>14</sup> So "Save" can pass this test, and its translation can still be cut. Use the rule from text expansion: never less than 25 characters.
 
 ### In practice
 
@@ -109,8 +111,8 @@ A long fake word may break onto the next line without a hyphen. That is right to
   }
   ```
 
-  "Save" becomes "\[Save SaveSaveSaveSaveSaveSave]", 31 characters with one long word. Load the page again, and it is gone. This worked in Chrome 159 and Firefox 162.<sup>14</sup> It shows only where there is no room. It changes text that was typed into the code too, so it cannot show you which text that is. And a sentence with one bold word gets several pairs of brackets, which is not a mistake here.
-* **For the whole test, use a tool that swaps the list of texts.** The developer looks for "pseudo" in the documentation of the tool that your product uses for translations. FormatJS, a set of code for web pages, has it.<sup>15</sup> Android and Apple's Xcode have fake languages for apps, also one that runs from right to left.<sup>16</sup> <sup>17</sup> We did not try these three. If the tool makes short labels shorter than 25 characters, test those with the two texts from step 2.
+  "Save" becomes "\[Save SaveSaveSaveSaveSaveSave]", 31 characters with one long word. Load the page again, and it is gone. This worked in Chrome 159 and Firefox 162.<sup>15</sup> It shows only where there is no room. It changes text that was typed into the code too, so it cannot show you which text that is. And a sentence with one bold word gets several pairs of brackets, which is not a mistake here.
+* **For the whole test, use a tool that swaps the list of texts.** The developer looks for "pseudo" in the documentation of the tool that your product uses for translations. FormatJS, a set of code for web pages, has it.<sup>16</sup> Android and Apple's Xcode have fake languages for apps, also one that runs from right to left.<sup>17</sup> <sup>18</sup> We did not try these three. If the tool makes short labels shorter than 25 characters, test those with the two texts from step 2.
 
 ***
 
@@ -186,8 +188,9 @@ A long fake word may break onto the next line without a hyphen. That is right to
 10. "sets the text direction of the original left-to-right messages to the right-to-left direction, which reverses the order of the characters in the original message" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
 11. "Translations can also be shorter than the source text. Shrinkage generally causes fewer issues than growth and is challenging to simulate, so isn't used with pseudo" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
 12. "Strings that are one or two words commonly grow proportionally longer than strings with more words" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-13. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
-14. Our test, December 2026, on a page with a heading, a sentence and four buttons. The code found a button with a fixed width and one that cannot break a long word. It changes the text of a dropdown and of a field with several lines too, and not what is typed in a field with one line, or the description of an image
-15. "Whether we should compile messages into pseudo locales instead", with `en-XA` as one of them, and "Requires --ast" - CLI, FormatJS, read 30 December 2026 [https://formatjs.github.io/docs/tooling/cli](https://formatjs.github.io/docs/tooling/cli)
-16. "adds Latin accents to the base English UI text, expands the original text by adding non-accented text, and brackets each message unit to expose potential issues from expanded text" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
-17. "Double-Length Pseudolanguage: Doubles the length of localizable strings", "Accented Pseudolanguage: Adds accents to the localizable strings" and "Right-to-Left Pseudolanguage: Runs the app as if the language has right-to-left writing direction" - Test localizations, Xcode Help, Apple, read 30 December 2026 [https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html](https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html)
+13. "toggle Show accessibility tree" - Accessibility features reference, Chrome DevTools [https://developer.chrome.com/docs/devtools/accessibility/reference](https://developer.chrome.com/docs/devtools/accessibility/reference), and "a tree diagram representing all the items in the accessibility tree for the current page" - Accessibility Inspector, Firefox Source Docs [https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/index.html](https://firefox-source-docs.mozilla.org/devtools-user/accessibility_inspector/index.html). Our test, January 2027, in Chrome 159: the tree had the title of the page, the name of a button with three dots, the description of a picture and the hint in a field. It did not have a button in a hidden menu
+14. "When the source language is English, a good heuristic is to lengthen the text by 40%. In practice, there can be extreme cases where a string may be 200% or even 400% longer when translated into a real language" - Pseudolocalization, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization](https://learn.microsoft.com/en-us/globalization/methodology/pseudolocalization)
+15. Our test, December 2026, on a page with a heading, a sentence and four buttons. The code found a button with a fixed width and one that cannot break a long word. It changes the text of a dropdown and of a field with several lines too, and not what is typed in a field with one line, or the description of an image
+16. "Whether we should compile messages into pseudo locales instead", with `en-XA` as one of them, and "Requires --ast" - CLI, FormatJS, read 30 December 2026 [https://formatjs.github.io/docs/tooling/cli](https://formatjs.github.io/docs/tooling/cli)
+17. "adds Latin accents to the base English UI text, expands the original text by adding non-accented text, and brackets each message unit to expose potential issues from expanded text" - Test your app with pseudolocales, Android Developers [https://developer.android.com/guide/topics/resources/pseudolocales](https://developer.android.com/guide/topics/resources/pseudolocales)
+18. "Double-Length Pseudolanguage: Doubles the length of localizable strings", "Accented Pseudolanguage: Adds accents to the localizable strings" and "Right-to-Left Pseudolanguage: Runs the app as if the language has right-to-left writing direction" - Test localizations, Xcode Help, Apple, read 30 December 2026 [https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html](https://help.apple.com/xcode/mac/current/en.lproj/dev499a9529e.html)

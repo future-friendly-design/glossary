@@ -16,7 +16,7 @@ related:
   - pseudolocalization
 child_of: internationalization
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ Say your product has a button for FAQ, and it adds German. The button has a fixe
 Before there is a translation, the team takes these steps:
 
 1. **Find a length to draw.** The designer takes the longest English label of each component, and counts its characters with the spaces. The first table says how much longer to draw it: take the higher number in its row. A label of 28 characters becomes about 50. Never draw less than 25 characters, because very short labels can grow far more: FAQ would get 9, and the German label has 23. At this length, the component has to look good. A longer label must still be readable.
-2. **Choose what the component does, and write it in its specification.** For example:
+2. **Choose what the component does, and write it in its specification,** the page that says how it looks and behaves. For example:
    * A button or a link grows. When it is as wide as the space around it, its text wraps.
    * A row of buttons continues on a second line.
    * A menu gets as wide as its longest item. When it reaches the edge of the screen, the item wraps.

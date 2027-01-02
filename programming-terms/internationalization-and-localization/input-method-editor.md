@@ -16,7 +16,7 @@ child_of: internationalization
 contrasts_with:
   - keyboard-layout
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ In 2026, people reported a chat that sent the message at this Enter, and a list 
 
 The team takes these steps:
 
-1. **The designer writes in the specification of each text field what waits:**
+1. **The designer writes in the specification of each text field what waits.** That is the page that says how it looks and behaves:
 
    | May follow unfinished text | Waits for confirmed text |
    | --- | --- |

@@ -10,7 +10,7 @@ related: [language-tag, cldr, icu, internationalization, localization, collation
 child_of: internationalization
 contrasts_with: [language-tag]
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: "Intl.Locale (MDN)"
@@ -39,7 +39,7 @@ For example, here are one date and one number in six locales. The first part of 
 | `fr-FR` | French, France | 03/04/2026 | 123 456,789 |
 | `ar-EG` | Arabic, Egypt | ٣ أبريل ٢٠٢٦ | ١٢٣٬٤٥٦٫٧٨٩ |
 
-This is what Chrome 159 and Firefox 162 wrote.<sup>2</sup> The last date has the month as a word. Its row has [digits](../../language-terms/writing-systems-and-scripts/digit.md) of the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).
+This is what Chrome 159 and Firefox 162 wrote.<sup>2</sup> Nobody named a form for the first five dates, so the browser chose one. A form that a developer names can look different: the short one for `en-US` is 4/3/26. The last date has the month as a word, because we asked for it. Its row has [digits](../../language-terms/writing-systems-and-scripts/digit.md) of the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md).
 
 **A locale is easy to mix up with a [language tag](language-tag.md).** The code often looks the same, and it answers another question. A language tag says which language a text is in.<sup>3</sup> A locale says how the reader expects dates and numbers to be written.<sup>4</sup> Say a page in English, for readers in Canada, quotes a sentence in French. The quote has the language tag `fr`. The date below it follows the locale `en-CA`.
 
@@ -51,7 +51,7 @@ Not everything comes from the locale. Take the line "1 item in your cart: $1,234
 | The words | A translator. The page on [ICU](icu.md) shows how "1 item" and "2 items" work in other languages |
 | The currency and the amount | Your team. In the code, the currency has no default, so a developer has to name it<sup>5</sup> |
 | Whether tax is in the price | Your team, by the law of the place where you sell. In the EU, buyers have to be told the price with all taxes<sup>6</sup> |
-| The hour, when a line has one | Your team chooses the time zone, and the developer names it in the code.<sup>7</sup> A sale that ends in Toronto on April 3 at 11 p.m. ends in India on 4 April at 8:30 in the morning<sup>8</sup> |
+| The day, and the hour when a line has one | A date without an hour, such as a birthday, is the same day everywhere. The code has to say so, or 3 April can become April 2 in Toronto. For a line with an hour, your team chooses the time zone, and the developer names it in the code.<sup>7</sup> A sale that ends in Toronto on April 3 at 11 p.m. ends in India on 4 April at 8:30 in the morning<sup>8</sup> |
 
 So the same price, in Canadian dollars, is $1,234.50 for `en-CA`, 1 234,50 $ for `fr-CA` and 1 234,50 $CA for `fr-FR`.
 
@@ -76,11 +76,17 @@ Say your shop is in English and French for Canada, and it adds Arabic for Egypt.
 The team takes these steps:
 
 1. **List your locales, each with its place.** The designer does this with the people who decide where you sell. Without a place, the software chooses one itself: `en` gave the date 4/3/2026, as in the United States, and `fr` gave the one for France.<sup>16</sup>
-2. **Choose which of the five comes first, and write it in the specification.** For example: what the person chose, and only without that the phone or the browser. The product remembers the choice for the next visit.
+2. **Choose which of the five comes first, and write it in the specification,** the page that says how your product looks and behaves. For example: what the person chose, and only without that the phone or the browser. The product remembers the choice for the next visit.
 3. **Draw two settings, one for the language and one for the region.** A person can read English and live in Egypt. The developer joins the two into one locale, here `en-EG`. Look at what comes out: `en-EG` gave 4/3/2026, and somebody in Egypt can read that as 4 March. So use the long form, with the month as a word: "April 3, 2026".<sup>17</sup> The language setting can also switch your language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language), the design decisions that change with the active language.
 4. **Ask people who read Arabic which digits they expect.** `ar-EG` gave ١٢٣. Plain `ar`, and `ar-AE` for the United Arab Emirates, gave 123. If your readers in Egypt prefer 123, the developer writes `ar-EG-u-nu-latn`.<sup>18</sup> The [font](../fonts/font.md) needs the digits that you choose.
-5. **Mark every date, number and price as a value.** The designer writes "date, long form" in the specification, and not "April 3, 2026". The component leaves room for the longest one, and software writes the value.
-6. **Test it.** The developer shows a date and the price of 1,234.50 Canadian dollars in each locale. The designer compares the price with the three on this page, and asks somebody who reads Arabic whether the one for `ar-EG` is right. A new version of the software can change a detail, so ask somebody who reads the language before you call it a mistake. The developer finds the cause of a difference. These are the usual ones:
+5. **Mark every date, number and price as a value.** The designer writes "date, long form" in the specification, and not "April 3, 2026". The component leaves room for the longest one, and software writes the value. In our test, "September 28, 2026" was 1.6 times as wide as "April 3, 2026".<sup>19</sup>
+6. **Test it.** The developer shows the 28th day of each month of 2026, in the form that you chose, and the price of 1,234.50 Canadian dollars, in each locale. The designer looks at three things:
+   * Each English date says 28. Then the developer sets the computer to the time of Toronto, and after that to the time of Berlin. No date changes, in any locale.
+   * The longest date fits into its place.
+   * The price is the same as the three on this page.
+
+   Somebody who reads Arabic says whether the date and the price for `ar-EG` are right. A new version of the software can change a detail, so ask somebody who reads the language before you call it a mistake. The developer finds the cause of a difference. These are the usual ones:
+   * A date is one day too early: the code reads it in one time zone and writes it in another.
    * The price looks the same in `en-CA` and `fr-CA`: somebody typed the price as text, or the software did not get the locale.
    * `en-CA` shows CA$1,234.50: the place is missing.
    * The price has another currency: see the mistake below.
@@ -90,7 +96,7 @@ The team takes these steps:
 
 ### Common mistake
 
-**Taking the currency from the locale.** The developer sets euros for everybody with `fr-FR`. A price of 1,234.50 Canadian dollars then becomes 1 234,50 €: the same number, and another price. No error appears. A locale only says how to write an amount. Whether the amount is right is a separate question,<sup>19</sup> so save each price together with its currency. The people who set your prices decide the amount in each currency.
+**Taking the currency from the locale.** The developer sets euros for everybody with `fr-FR`. A price of 1,234.50 Canadian dollars then becomes 1 234,50 €: the same number, and another price. No error appears. A locale only says how to write an amount. Whether the amount is right is a separate question,<sup>20</sup> so save each price together with its currency. The people who set your prices decide the amount in each currency.
 
 ***
 
@@ -162,7 +168,7 @@ The team takes these steps:
 4. "An identifier (such as a language tag) for a set of international preferences" - Internationalization Glossary, W3C Group Note: Locale [https://www.w3.org/TR/i18n-glossary/#dfn-locale](https://www.w3.org/TR/i18n-glossary/#dfn-locale)
 5. "There is no default value; if the style is "currency", the currency property must be provided" - Intl.NumberFormat() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat)
 6. "you have to be clearly informed about the total price, including all taxes and additional charges" - Pricing and payments, Your Europe, European Union [https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm](https://europa.eu/youreurope/citizens/consumers/shopping/pricing-payments/index_en.htm)
-7. "Depending on the application, it may want to also remember the user's time zone, preferred currency", beside the locale - Unicode Technical Standard #35, version 49: What is a Locale? [https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale](https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale). In code, the setting is `timeZone`, and "The default is the runtime's time zone" - Intl.DateTimeFormat() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat)
+7. "Depending on the application, it may want to also remember the user's time zone, preferred currency", beside the locale - Unicode Technical Standard #35, version 49: What is a Locale? [https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale](https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale). In code, the setting is `timeZone`, and "The default is the runtime's time zone" - Intl.DateTimeFormat() constructor, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat/DateTimeFormat). "When the time zone offset is absent, date-only forms are interpreted as a UTC time" - Date, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Date). Our test, January 2027, in Chrome 159 and Firefox 162: the saved date `2026-04-03` was April 2 on a computer set to Toronto, and April 3 on one set to Berlin. With `timeZone: "UTC"`, it was April 3 on both
 8. Our test, December 2026, in Chrome 159 and Firefox 162: one moment, written for `en-CA` in the time zone of Toronto and for `en-IN` in the time zone of India
 9. "Format numbers, dates, times and currency amounts according the conventions of a chosen locale" - ICU: International Components for Unicode, What is ICU? [https://icu.unicode.org/](https://icu.unicode.org/)
 10. "That does not imply that a locale is a collection of data; it is simply shorthand for "the set of data associated with the locale id X"" - Unicode Technical Standard #35, version 49: What is a Locale? [https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale](https://www.unicode.org/reports/tr35/tr35-79/tr35.html#Locale)
@@ -174,4 +180,5 @@ The team takes these steps:
 16. Our test, December 2026, in Chrome 159 and Firefox 162: `en` gave the same date and price as `en-US`, and `fr` the same as `fr-FR`
 17. "it is usually best to use explicit month names and 4-digit years for Gregorian dates" - Date formats, W3C Internationalization [https://www.w3.org/International/questions/qa-date-format](https://www.w3.org/International/questions/qa-date-format). Our test, December 2026: `en-EG` gave 4/3/2026, and April 3, 2026 in the long form, in Chrome 159 and Firefox 162
 18. Our test, December 2026, in Chrome 159 and Firefox 162. `ar-EG`, `ar-SA` and most other Arabic locales gave ١٢٣. `ar`, `ar-AE`, `ar-DZ`, `ar-LY`, `ar-MA` and `ar-TN` gave 123. With `ar-EG-u-nu-latn`, 1234.5 was written as 1,234.5
-19. "Displaying numeric values using the correct format for the currency is a separate issue from ensuring that the amount is appropriate or equivalent" - Format currency values, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/locale/currency-formatting](https://learn.microsoft.com/en-us/globalization/locale/currency-formatting)
+19. Our test, January 2027, in Chrome 159 and Firefox 162, in Arial at 16 pixels: 145 and 90 pixels. The longest month is another one in other languages: in Thai, of the 28th days of 2026, it was November, and in Hindi October
+20. "Displaying numeric values using the correct format for the currency is a separate issue from ensuring that the amount is appropriate or equivalent" - Format currency values, Microsoft Learn [https://learn.microsoft.com/en-us/globalization/locale/currency-formatting](https://learn.microsoft.com/en-us/globalization/locale/currency-formatting)
