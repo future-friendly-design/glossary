@@ -1,7 +1,7 @@
 # 0033. The record of what the maintainer has read is in each entry, and the to-do list is in Linear
 
 **Status:** Accepted
-**Last updated:** 2026-12-26
+**Last updated:** 2027-01-01
 
 ### What we learned:
 When the Airtable tracker was parked ([0023](0023-the-airtable-tracker-is-frozen.md)), its tick for "I wrote or reviewed this page" went with it.
@@ -38,7 +38,7 @@ The line and the check are Claude's choice, after Sam asked how to be sure that 
 The check cannot see Linear, so it cannot tell whether the entry really is on the list.
 
 Only the maintainer ticks a page as read.
-When the wording of a page they have ticked changes, whoever changes it clears the tick and says what changed.
+**Changed 2027-01-01:** the tick stays when the wording changes later, and the maintainer hears in one line what changed. Before, whoever changed the page cleared it. This is Claude's reading of Sam's words: "My sign off says that the content is good enough to ship, anything after that is making it even stronger. Its not frozen just because I checked it." A change that she has to see first is agreed before it goes in, so it clears no tick either.
 Two ways in are not covered by the check: pages saved in GitBook go straight to `main`, and a contributor's pull request from a fork is not asked for the line.
 For the second, whoever merges it adds the page to the list, as the contribution process says.
 

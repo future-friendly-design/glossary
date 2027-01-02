@@ -171,7 +171,7 @@ Maintainer review: in Linear
   Leave ticket numbers and private details out, because the repo is public.
 - **Maintainer review:** the pages the maintainer still has to read are checklists in the glossary's Linear project, one for each section, assigned to them.
   Before you open the pull request, add a line there for every new entry, and make the checklist if the section has none; then write `in Linear`.
-  When you change the wording of an entry, add it too, or clear its tick and say in a few words what changed.
+  When you change the wording of an entry, add it too. If it is ticked, the tick stays, and you tell the maintainer in one line what changed (Claude's reading of Sam's words in the record below).
   Write `none` only when no entry is new and the wording is the same, such as a change to links, sources or frontmatter other than `summary`.
   Never tick a page for the maintainer; see [adr-decisions/0033](adr-decisions/0033-the-record-of-what-the-maintainer-has-read-is-in-each-entry.md).
 - Read the notes the check prints: they name records that may be out of date because a file they describe has changed.
