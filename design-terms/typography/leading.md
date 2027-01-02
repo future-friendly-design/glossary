@@ -40,7 +40,7 @@ The word is said like "bedding". It comes from metal type, when print shops put 
 
 | What they mean | What it measures | Who uses it this way |
 | --- | --- | --- |
-| The whole step | From one line to the next. This is the same as line height | [Apple](https://developer.apple.com/design/human-interface-guidelines/typography), in its guidelines for app design,<sup>6</sup> and [Adobe InDesign](https://helpx.adobe.com/indesign/using/leading.html)<sup>5</sup> |
+| The whole step | From one line to the next. This is the same as [line height](line-height.md) | [Apple](https://developer.apple.com/design/human-interface-guidelines/typography), in its guidelines for app design,<sup>6</sup> and [Adobe InDesign](https://helpx.adobe.com/indesign/using/leading.html)<sup>5</sup> |
 | Only the extra space | In print, what is added to the [font size](font-size.md). In CSS, what is left of the line height when the [height that the font sets aside](../../programming-terms/fonts/ascent-and-descent.md) is taken away | Many authors who write about print,<sup>7</sup> [CSS](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/),<sup>8</sup> and Apple in the code of its fonts<sup>9</sup> |
 
 The whole step does not start at a baseline everywhere. Japanese typesetting has two similar ideas under its own names. The line feed is the whole step, usually measured between the centres of the frames that the [characters](../../programming-terms/text-in-software/character.md) sit in. The line gap is the empty space between two lines.<sup>10</sup> In [vertical text](../../terms/vertical-text.md), where a line is a column, both are measured from one column to the next.

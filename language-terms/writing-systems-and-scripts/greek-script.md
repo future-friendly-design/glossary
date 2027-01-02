@@ -18,7 +18,7 @@ related:
   - font-coverage
 child_of: alphabet
 status: voice-passed
-updated: 2026-07-06T00:00:00.000Z
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -57,7 +57,7 @@ These properties of the Greek script apply to any [language](../linguistics/lang
 | [Autonym](../linguistics/autonym.md) | Ελληνικό αλφάβητο                                                                                                                                               |
 | Languages                            | Greek                                                                                                                                                           |
 | Letter case                          | Bicameral (uppercase and lowercase)<sup>2</sup>                                                                                                                 |
-| [Marks](mark.md)                     | Modern Greek uses two diacritics, the tonos (stress accent) and the dialytika (diaeresis); classical (polytonic) spelling adds more accents and breathing marks |
+| [Marks](mark.md)                     | Modern Greek uses two [diacritics](diacritic.md), the tonos (stress accent) and the dialytika (diaeresis); classical (polytonic) spelling adds more accents and breathing marks |
 | Numerals                             | Common ASCII [digits](digit.md) (Greek also has a traditional system that uses letters as numbers)                                                                          |
 | Script type                          | [Alphabet](alphabet.md)                                                                                                                                         |
 | [Symbols](symbol.md)                 | Separate letters for consonants and vowels, in uppercase and lowercase                                                                                          |
