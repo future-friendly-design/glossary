@@ -161,7 +161,7 @@ To set up your own spacing, try this.
 * [Breakpoint](breakpoint.md): the width at which a design changes. Some teams change the space there too, so agree with your developers on which amounts change
 * [Font size](../typography/font-size.md): the number that sets how large text is. Space in `rem` grows when a reader sets a larger text size, and not when only the font size of a label changes
 * [Localization (l10n)](../../programming-terms/internationalization-and-localization/localization.md): adapting a product to a language and a place. Translated text can be longer, shorter or taller, so test the space with it
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs. Space made for the left of a word is on the wrong side in Arabic or Hebrew, and space named `start` or `inline` can follow the text
 
 </details>
 

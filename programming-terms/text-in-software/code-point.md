@@ -105,7 +105,7 @@ If you are counting text for a limit, a [truncation](../internationalization-and
 
 <details>
 
-<summary>To support a new script: does it have numbers yet? (2)</summary>
+<summary>To support a new language: do the symbols of its script have numbers yet? (2)</summary>
 
 * [Script](../../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Not every script has numbers in Unicode, and without them other people's software cannot read the text
 * [Unicode Standard](unicode-standard.md): the published specification with all the numbers. Look up which version added a character, because an older phone or font may not know it yet

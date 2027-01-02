@@ -4,7 +4,7 @@
 
 When your [design system](../../design-terms/design-system.md) chooses a [typeface](typeface.md), it is choosing the visual identity of written content. In programming, each typeface comes as one or more font files, which software loads and then reads during [text shaping](../text-shaping-and-layout/text-shaping.md). Text needs both: the font, and a [shaping engine](../text-shaping-and-layout/shaping-engine.md), the software that uses it.
 
-A [font](font.md) is a file that holds the shape for each [character](../text-in-software/character.md) of text, called a [glyph](glyph.md), plus instructions for how to swap and place those glyphs during the text shaping process. A font has a limited number of glyphs specific to the script or scripts it was designed to support.
+A [font](font.md) is a file that holds the shape for each [character](../text-in-software/character.md) of text, called a [glyph](glyph.md), plus instructions for how to swap and place those glyphs during the text shaping process. A font has a limited number of glyphs specific to the [script](../../language-terms/writing-systems-and-scripts/script.md) or scripts it was designed to support.
 
 Text shaping happens before text appears on a screen: software reads the font file and picks the right shapes (glyphs) for each character of text and decides where they go. When the text contains a character the font doesn’t have a glyph for, the software either borrows a shape from another font, called a [fallback font](fallback-font.md), or shows an empty box, called [tofu](tofu.md).
 
@@ -23,7 +23,7 @@ Set a page in a font made only for the [Latin script](../../language-terms/writi
 | Empty boxes in place of text | [Tofu](tofu.md). If the boxes are only on old phones, open [Unicode Standard](../text-in-software/unicode-standard.md) too |
 | Some characters, or one language, in another style than the rest | [Fallback font](fallback-font.md) |
 | A bold that looks smeared, or dots that run together | [Faux bold](faux-bold.md) |
-| Slanted text in a script that has no italic | [Faux italic](faux-italic.md) |
+| Slanted text in a language whose script has no italic | [Faux italic](faux-italic.md) |
 | Medium, the weight between regular and bold, that looks like regular | [Font weight](font-weight.md) |
 | Prices that do not line up in a column | [Figure styles](../../design-terms/typography/figure-styles.md) |
 | A word that is right on the website, and broken in a video, an image or a PDF | [Text shaping](../text-shaping-and-layout/text-shaping.md). [OpenType](opentype.md) has the case of a certificate |
@@ -35,7 +35,7 @@ Set a page in a font made only for the [Latin script](../../language-terms/writi
 | A reader says: "These are not our letters" | [SIL fonts](sil.md) |
 | A label that moved when the font changed | [Ascent and descent](ascent-and-descent.md) |
 | Pages that load slowly because of their fonts | [Font subsetting](font-subsetting.md), and [Variable font](variable-font.md) |
-| You look for a font for a script or a language | [Noto fonts](noto-fonts.md), then [SIL fonts](sil.md) |
+| You look for a font for a language or its script | [Noto fonts](noto-fonts.md), then [SIL fonts](sil.md) |
 | You want to know whether you may use a font on a website or in an app | [Font](font.md) says who checks this. [SIL fonts](sil.md) has a table for one licence that many free fonts have |
 
 #### When you add a language

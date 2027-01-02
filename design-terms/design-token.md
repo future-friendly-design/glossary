@@ -24,7 +24,7 @@ child_of: design-system
 contrasts_with:
   - figma-variable
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -148,7 +148,7 @@ To try this in your own system, start here.
 * [Line height](typography/line-height.md): when it is saved as a token with no unit, such as `1.5`, it still follows the font size in code after a theme raises it. In Figma, check the value that arrives, because a tool can turn it into pixels
 * [Theme](theme.md): the styling decisions for one context, such as a brand or dark mode. It gives the same token another value, so the token's name has to be the same in every theme
 * [Theme dimension](design-tokens/theme-dimension.md): one switch, such as brand, or light and dark. With separate switches, a team can add a brand and does not have to make a new theme for every mix
-* [Typeface](../programming-terms/fonts/typeface.md): the design of symbols and marks. A token named for a role, such as `font-family-body`, can hold another typeface for another script
+* [Typeface](../programming-terms/fonts/typeface.md): the design of symbols and marks. A token named for a role, such as `font-family-body`, can hold another typeface for another language
 
 </details>
 

@@ -173,7 +173,7 @@ Your team can find this before the video goes out:
 * [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): the direction of English, and of Devanagari too. So a script that runs this way can still need a lot of shaping
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): the direction of Arabic and Hebrew. Arabic text can start from the right and still be shown as separate letters
 * [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. In Thai, software has to find the words before it can end a line, so look at the ends of the lines too
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. HarfBuzz, a widely used shaping engine, leaves it to other software, so test it as well as the shapes
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs. HarfBuzz, a widely used shaping engine, leaves it to other software, so test it as well as the shapes
 
 </details>
 

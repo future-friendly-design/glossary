@@ -18,7 +18,7 @@ related:
   - design-token
 child_of: token-name
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -71,7 +71,7 @@ Capital letters can do the same. Token names that differ only in casing are like
 
 **Expect your names to change, and plan for it before you name things.** All token names are modified during the transformation stage, according to what the engineers prefer.<sup>11</sup> That is normal, and these changes are easy for engineers to make with a few lines of code.
 
-Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>12</sup> Casing means the use of capital and small letters in scripts that have both. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
+Common changes are to the [casing](casing.md) and punctuation, and flattening to remove groups.<sup>12</sup> Casing means the use of capital and small letters in a script that has both, such as Latin. Differences between kebab case (`font-size`), camel case (`fontSize`) and lowercase (`fontsize`) may not survive, and neither may a difference between capitals and small letters. A name part that is only a single letter can get lost too.
 
 These come from Future Friendly UI, Sam Gordashko's design system. They show each path in the token file beside the name in the stylesheet, the file that tells a web page how to look.
 
