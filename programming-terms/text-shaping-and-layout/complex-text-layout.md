@@ -120,7 +120,7 @@ In every tool, test the shapes, as in step 3 above.
 
 ### In practice
 
-* **Keep letter spacing at zero for scripts that connect.** Extra space can pull connected letters apart, depending on the tool.<sup>28</sup> A [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) is the styling for one context, such as a language. If your design system has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), named design decisions, give them the value zero in the theme for these languages. In Figma, make a text style with zero for them. Start at zero for Devanagari too, because the space can break the bar along the top of a word.<sup>29</sup> Hindi is sometimes spaced out on purpose, for example in decorative text.<sup>29</sup>
+* **Keep letter spacing at zero for scripts that connect.** Extra space can pull connected letters apart, depending on the tool.<sup>28</sup> A [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language) is the styling for one context, such as a language. If your design system has [letter spacing](../../design-terms/typography/letter-spacing.md) [tokens](../../design-terms/design-token.md), named design decisions, give them the value zero in the theme for these languages. In Figma, make a text style with zero for them. Start at zero for Devanagari too, because the space can break the bar along the top of a word.<sup>29</sup> Hindi is sometimes spaced out on purpose, for example in decorative text.<sup>29</sup> The page on [letter spacing](../../design-terms/typography/letter-spacing.md#definition) says what to ask first.
 
 ***
 
