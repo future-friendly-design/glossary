@@ -19,7 +19,7 @@ related:
   - script-rules
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -41,7 +41,7 @@ tags:
 
 ## Definition
 
-In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns glyphs that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "x," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it. The alphabetic baseline is the name of the line that Latin letters sit on.
+In [typography](../../terms/typography.md), the baseline refers to an invisible line that aligns [glyphs](../../programming-terms/fonts/glyph.md) that are placed together in a line of text. For example, in the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), the bottoms of the letters "x," "n," and "m" rest on top of the alphabetic baseline, while the tail of "g" (known as the [descender](descender.md)) drops below it. The alphabetic baseline is the name of the line that Latin letters sit on.
 
 However, not every [script](../../language-terms/writing-systems-and-scripts/script.md), the set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md), [marks](../../language-terms/writing-systems-and-scripts/mark.md) and [rules](../../language-terms/writing-systems-and-scripts/script-rules.md) used to write one or more [languages](../../language-terms/linguistics/language.md), sits its symbols on top of a baseline. The line a script aligns to depends on the script, and there are several baseline types. While this glossary doesn't cover every script, here are some you may want to explore. Select a linked term to open its glossary page:
 
@@ -77,7 +77,7 @@ The first four are shown here with Latin letters, and some other scripts use the
 | [Ascender](ascender.md) | Only the part of a letter above the x-height, such as the top of a b<sup>10</sup> | It starts at the x-height. How high it reaches is measured from the baseline |
 | [Descender](descender.md) | Only the part of a letter below the baseline, such as the tail of a g | Yes, down to the end of the tail |
 | [Line height](line-height.md) | How much space each line of text takes up, including the text | No. When every line has the same font, font size and line height, it is the distance from one baseline to the next<sup>11</sup> |
-| [Font size](font-size.md) | The number you set, such as 16px. It is the size of an imaginary box that each symbol is designed in, and not the height of a letter<sup>12</sup> | No |
+| [Font size](font-size.md) | The number you set, such as 16px. It is the size of an imaginary box that each glyph is designed in, and not the height of a letter<sup>12</sup> | No |
 
 [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) have no capital and lowercase letters, so there is no cap height or x-height to measure.<sup>13</sup>
 

@@ -17,7 +17,7 @@ related:
   - script
   - script-programming
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -46,16 +46,16 @@ This page is about "script" in typography: a typeface drawn to look like handwri
 
 In [typography](../../terms/typography.md), a script typeface is a typeface drawn to look like handwriting.<sup>1</sup> A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) shares. In English, for example, the letters are often connected and slanted,<sup>2</sup> as on a wedding invitation. Script typefaces include Snell Roundhand, Zapfino and Mistral.<sup>3</sup> People also say "a script font", or only "a script". Some script typefaces look very formal, and others look casual.<sup>2</sup>
 
-This look has a cost. Script typefaces are usually less [legible](legibility.md): it is harder to tell their [characters](../../programming-terms/text-in-software/character.md) apart.<sup>4</sup> So they mostly suit short, large text.<sup>5</sup> Where the letters connect, [tracking](tracking.md), an even change to the space between characters, does harm: added space can break the connections.<sup>6</sup>
+This look has a cost. Script typefaces are usually less [legible](legibility.md): it is harder to tell their [characters](../../programming-terms/text-in-software/character.md) apart.<sup>4</sup> So they mostly suit short, large text.<sup>5</sup> Where the letters connect, [tracking](tracking.md), an even change to the space between characters (called letter spacing in Figma and CSS), does harm: added space can break the connections.<sup>6</sup>
 
 Each script typeface covers only some [languages](../../language-terms/linguistics/language.md). Here are five typefaces that look like handwriting:
 
-| Typeface | What it looks like | Languages that it has the letters for, besides English<sup>7</sup> |
+| Typeface | What it looks like | Languages that it [has the letters for](../../programming-terms/fonts/font-coverage.md), besides English<sup>7</sup> |
 | --- | --- | --- |
 | Pacifico | Writing with a brush<sup>8</sup> | French, Vietnamese, and Russian, which is written in [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters |
 | Kalam | Quick, everyday writing with a pen<sup>9</sup> | French, and Hindi, which is written in the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script |
 | Aref Ruqaa | Ruqʻah,<sup>10</sup> a style that people still use for everyday writing in part of the Middle East<sup>11</sup> | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), and French. Its English and French letters look plainer |
-| Ma Shan Zheng | The writing on the short poems and blessings beside the door of a home or a temple<sup>12</sup> | Chinese, in Simplified [characters](../../language-terms/writing-systems-and-scripts/han-characters.md) |
+| Ma Shan Zheng | The writing on the short poems and blessings beside the door of a home or a temple<sup>12</sup> | Chinese, in [Simplified Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) |
 | Mali | The handwriting of a child in grade 6<sup>13</sup> | French, Vietnamese, and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) |
 
 A script typeface does not look special in every language. Connected letters can make an English heading look handwritten. In Arabic they do not, because the letters [connect](../../language-terms/writing-systems-and-scripts/joining.md) in plain typefaces too.<sup>14</sup> In Chinese, typefaces in a style called Kai have clear features of handwriting, and they are common in official documents and textbooks.<sup>15</sup>
@@ -121,11 +121,12 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 
 <details>
 
-<summary>To carry the feeling into another language: which letters does the typeface have, and what do readers see? (7)</summary>
+<summary>To carry the feeling into another language: which letters does the typeface have, and what do readers see? (8)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect in plain typefaces too, so connected letters alone do not look like handwriting to its readers
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): some handwriting fonts, such as Pacifico, cover it as well as Latin. Check this for each font before you choose it
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi. Kalam looks like handwriting and has letters for both Hindi and English. Many other script typefaces have none for Hindi
+* [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. Check it for each language before you choose a script typeface
 * [Han characters script](../../language-terms/writing-systems-and-scripts/han-characters.md): a script used to write Chinese. Kai, a style with clear handwriting features, is common in official documents and textbooks
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): the rule that connects the letters of a word, as in Arabic. Keep those connections whole in every typeface, plain or handwritten
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): printed Latin letters usually stand apart, so connected letters look like handwriting

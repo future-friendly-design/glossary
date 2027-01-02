@@ -119,11 +119,11 @@ On the web, CSS exposes this directly: the `hanging` value of `dominant-baseline
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Hanging baseline</summary>
+<summary>Backlinks: 10 pages that link to Hanging baseline</summary>
 
 **Writing systems & script terms (6):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Devanagari script](devanagari.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tibetan script](tibetan-script.md)
 
-**Typography (2):** [Baseline](../../design-terms/typography/baseline.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
+**Typography (3):** [Baseline](../../design-terms/typography/baseline.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 

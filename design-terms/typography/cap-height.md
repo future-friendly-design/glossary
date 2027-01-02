@@ -12,7 +12,7 @@ related:
   - vertical-trim
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -51,7 +51,7 @@ Type designers record cap height as one of four vertical measurements of a typef
 
 If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button, and to the scripts and typefaces your product uses. It matters because an icon that is centred on the text box, the invisible box around the text, can still look too high or too low beside a label.<sup>12</sup> In a script with capitals, your team can centre the icon on the capitals instead: turn on [vertical trim](vertical-trim.md#example) for the label, and centre the icon and the label on each other.<sup>13</sup> So your team has to decide what an icon lines up with in each script, and check it again when the typeface changes. Then the icon looks level with the words.
 
-Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>14</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
+Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>14</sup> A [`rem`](font-size.md#definition) is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
 
 The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>15</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding, the [space](../design-tokens/spacing.md) between the text box and the edge of the button. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>16</sup>
 

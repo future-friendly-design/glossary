@@ -18,7 +18,7 @@ related:
   - kerning
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -70,7 +70,7 @@ How much space you can add depends on the [script](../../language-terms/writing-
 
 If we zoom out to look at a [design system](../design-system.md), letter spacing is part of typography, and is related to legibility, readability and the languages you support. It matters because a [text style](../design-systems/text-style.md) sets the spacing of all its text, in every language. One setting does not work for every language, so letter spacing may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide which text styles keep the font's own spacing, which ones get a little more, and which languages need another value. Then the characters in a small label can be easier to tell apart (legibility), a long text can stay comfortable to read (readability), and words stay whole.
 
-Say the "rn" in a small form label, "Return date", looks like an "m". So a designer adds a little letter spacing to the label's text style, and the letters are easier to tell apart. The paragraphs are comfortable to read, so they keep the font's own spacing. Later the font changes, and the new one has its own spacing, so the designer looks at labels and paragraphs again.
+Say the "rn" in a small form label, "Return date", looks like an "m". The label has to stay small, so a designer adds a little letter spacing to its text style, and the letters are easier to tell apart. The paragraphs are comfortable to read, so they keep the font's own spacing. Later the font changes, and the new one has its own spacing, so the designer looks at labels and paragraphs again.
 
 Then the product adds Arabic, where most letters of a word connect,<sup>17</sup> so the value has to be zero. That is a signal that your tokens may need a language theme. In the code, English keeps the added space, and Arabic overrides it with zero. In Figma, each text style that changes the space needs a second style for Arabic.
 
@@ -78,7 +78,7 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 | Do | Don't |
 | --- | --- |
-| Start with zero, and keep it for paragraphs. If lowercase labels of your product look crowded at their own size, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>26</sup> <sup>27</sup> <sup>28</sup> |
+| Start with zero, and keep it for paragraphs. If lowercase labels of your product look crowded at their own size, use the next larger size. If they have to stay small, add `0.01em` (`1%` in Figma) at a time, and stop at `0.04em`. [Legibility](legibility.md#do-and-dont) says what to look for. | Look for one right number for small labels. No value suits every font.<sup>25</sup> At about 12 pixels, three published design systems add 0 to about 4 percent, each for its own typeface.<sup>26</sup> <sup>27</sup> <sup>28</sup> |
 | Give a language its own value. In CSS, `.label:lang(ar), .label:lang(hi) { letter-spacing: 0 }` sets labels to zero where the page has the [language tag](../../programming-terms/internationalization-and-localization/language-tag.md) for Arabic or Hindi.<sup>29</sup> Add `.label:lang(fa)` for Persian and `.label:lang(ur)` for Urdu, and do the same for every other class that adds space. In Figma, make text styles for these languages, at `0%`. | Use the English value for every language. |
 | In Figma, type a percentage into the text style. | Save it in a [Figma variable](../figma-variable.md), a named value. Figma reads its number as fixed pixels.<sup>30</sup> |
 

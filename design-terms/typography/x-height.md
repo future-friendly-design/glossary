@@ -15,7 +15,7 @@ related:
   - descender
   - typography
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -54,7 +54,7 @@ The [font size](font-size.md) is the height of an imaginary box that each [glyph
 
 If we zoom out to look at a [design system](../design-system.md), the x-height is part of typography, and is related to the sizes in your [text styles](../design-systems/text-style.md), to legibility and to the languages you support. It matters because two typefaces can look like two different sizes, even when the font size is the same. One font size may not suit every language, so it may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So when the typeface changes, or you add a language, your team has to decide the size of each text style again, and look hardest at the small ones. Then people can still tell the letters apart in a caption or a label.
 
-Say your team changes its typeface from Open Sans to Georgia, which has a smaller x-height. A button label is still `1rem` (16px), but it looks smaller and can be harder to read. A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. So the team raises the size to `1.125rem` (18px), and the lowercase letters are about as tall as before. The [line height](line-height.md) is saved as 1.5 times the font size, so it grows from 24 to 27 pixels. If the button grows with its text, it is now 3 pixels taller. We measured this in Chrome in December 2026.
+Say your team changes its typeface from Open Sans to Georgia, which has a smaller x-height. A button label is still `1rem` (16px), but it looks smaller and can be harder to read. A [`rem`](font-size.md#definition) is a unit based on the reader's base text size, which is usually 16 pixels. So the team raises the size to `1.125rem` (18px), and the lowercase letters are about as tall as before. The [line height](line-height.md) is saved as 1.5 times the font size, so it grows from 24 to 27 pixels. If the button grows with its text, it is now 3 pixels taller. We measured this in Chrome in December 2026.
 
 Compare the typefaces again when you add a language. In a language with many accents, a typeface with a very large x-height can be harder to read. Some scripts, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), have no lowercase letters,<sup>12</sup> so there is no x-height to compare. Put a few words in that script beside a few words in your main font, and see if they look the same size. If they do not, change the font size of one of them. When a whole language needs another size, that is a signal that your tokens may need a language theme. It can switch the size in the code and in Figma.
 

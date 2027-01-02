@@ -11,7 +11,7 @@ related:
   - legibility
   - readability
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,7 +52,7 @@ If we zoom out to look at a [design system](../design-terms/design-system.md), t
 
 Open almost any screen of a product and a lot of what you see is text. Somebody decided how that text looks, or nobody did and the defaults decided for them.
 
-In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text style is a font family, a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again. The page on [readability](../design-terms/typography/readability.md#do-and-dont) has values to start from.
+In a design system, typography is a [composite design decision](../design-terms/design-tokens/composite-token.md). It has lots of different parts in it. The bare minimum to create a text style is a [font family](../programming-terms/fonts/typeface.md), a [font weight](../programming-terms/fonts/font-weight.md), a font size, a line height and letter spacing. It is always a composite because those things have to work in harmony. A colour is one value. A text style is several values that only make sense together, so changing one of them, such as the typeface, means checking the others again. The page on [readability](../design-terms/typography/readability.md#do-and-dont) has values to start from.
 
 Those decisions are used on every screen, so they are worth making on purpose. They only reach the screen when the code uses the same font and the same values as the design. To check this, the designer reads the size, the weight, the line height and the letter spacing of one heading and one paragraph in each language on the finished page, and the name of the font that was really used, as the page on [fallback fonts](../programming-terms/fonts/fallback-font.md#in-practice) shows, and compares them with the text style for that language. The page on [kerning](../design-terms/typography/kerning.md#why-it-matters-in-design-systems) has the steps: type `font-size`, `font-weight`, `line-height` or `letter-spacing` in place of `kern`. To compare a line height or a letter spacing in pixels with a percentage, divide it by the font size: 27 ÷ 16 is about 1.69, or `169%`, and 0.8 ÷ 16 is 0.05, or `5%`. A letter spacing of `normal` is zero. Where the two differ, the designer and the developer decide which one is right, and change the other.
 
@@ -126,7 +126,7 @@ Two languages that share a script can need different values too. A line height t
 * [Latin script](../language-terms/writing-systems-and-scripts/latin-script.md): a lot of advice about typography is written for Latin letters. Check whether it holds for the script you are adding
 * [Mark](../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one, such as an accent. Marks can need more space between lines
 * [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Its rules decide which typography settings still make sense
-* [Segmentation](../programming-terms/text-in-software/segmentation.md): finding where a word or a sentence ends. In Thai and Chinese, software cannot use spaces for it, so test the search and shortened titles
+* [Segmentation](../programming-terms/text-in-software/segmentation.md): finding where a word or a sentence ends. In Thai and Chinese, software cannot use spaces for it, so test the search, and any text that code cuts short after a whole word
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs, such as right to left in Arabic. It decides on which side each line starts
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects

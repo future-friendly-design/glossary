@@ -12,7 +12,7 @@ related:
   - x-height
   - ascent-and-descent
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,7 +48,7 @@ The opposite of a descender is an [ascender](ascender.md), the part of a glyph t
 
 Other scripts can have descenders too. A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set of symbols used to write one or more [languages](../../language-terms/linguistics/language.md). In the [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md), descenders can reach much further below the baseline than in Latin.<sup>4</sup> Each [Chinese character](../../language-terms/writing-systems-and-scripts/han-characters.md) is usually designed in a square, and the bottom of that square is usually a little lower than the baseline that Latin letters sit on.<sup>5</sup> So the bottom of the character can reach a little below that line, but no part of it is called a descender.<sup>6</sup>
 
-Digits can also have descenders. In the [figure style](figure-styles.md) called oldstyle, a design for a whole set of digits, the 3, 4, 5, 7 and 9 usually have them.<sup>7</sup>
+[Digits](../../language-terms/writing-systems-and-scripts/digit.md) can also have descenders. In the [figure style](figure-styles.md) called oldstyle, a design for a whole set of digits, the 3, 4, 5, 7 and 9 usually have them.<sup>7</sup>
 
 Descenders can hang out of a text box, the invisible box around the text. This happens when the [line height](line-height.md), the space that each line takes up, is small. It also happens when a setting called [vertical trim](vertical-trim.md) moves the bottom edge of the box up to the baseline. On the web, vertical trim is off until somebody turns it on.<sup>8</sup>
 
@@ -56,7 +56,7 @@ A descender is easy to mix up with the [descent](../../programming-terms/fonts/a
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the padding (the space around the text) in [components](../component.md), such as buttons, and to vertical trim. They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
+If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the [padding](../design-tokens/spacing.md) (the space around the text) in [components](../component.md), such as buttons, and to vertical trim. They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
 
 Put the word "page" in a button, and HELLO in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the "p" and the "g" hang below. The padding is the same number in both buttons, and it looks tighter under "page". Without a trim, both boxes keep room for descenders, so there is more space under both words, and still less under "page" than under HELLO. We tested this in Chrome in December 2026. So look at both words before you choose the padding, and choose it for "page", which has less room.
 
@@ -74,13 +74,14 @@ A new language can also use up the space between the lines. In French, a capital
 
 <details>
 
-<summary>To give text enough room: what has to change when descenders are longer? (8)</summary>
+<summary>To give text enough room: what has to change when descenders are longer? (9)</summary>
 
 * [Component](../component.md): a reusable part of an interface, such as a button. When its text box ends at the baseline, the padding looks tighter under a word with descenders
 * [CSS](../../programming-terms/css.md): the code that styles web pages. With `line-height: normal`, the room for descenders comes from the font, so it can change when the font does
 * [Design system](../design-system.md): saves the line height and the padding, and with them the room below a line of text. Look at both again when the typeface or the language changes
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of the symbols. Its "descender" number tells software how much room to leave below the baseline
 * [Line height](line-height.md): how much space each line takes up. If it is too tight, descenders can touch the next line, or be cut off by the edge of a box
+* [Spacing](../design-tokens/spacing.md): the empty space between things, such as the padding in a button. When the text box ends at the baseline, descenders hang into the padding
 * [Text style](../design-systems/text-style.md): saves the line height together with the font and the size. When a new typeface has longer descenders, check each text style again
 * [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares. Some typefaces have longer descenders than others, so the old line height can be too tight
 * [Vertical trim](vertical-trim.md): can end the text box at the baseline. Then the tail of a p hangs below the box, and the padding under it looks tighter
@@ -104,12 +105,13 @@ A new language can also use up the space between the lines. In French, a capital
 
 <details>
 
-<summary>To name the parts of a glyph: which word is right? (7)</summary>
+<summary>To name the parts of a glyph: which word is right? (8)</summary>
 
 * [Ascender](ascender.md): the opposite, the part of a glyph that reaches higher than short symbols, for example the top of a lowercase b beside an x
 * [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): two numbers that belong to a whole font. The descent is often called "descender" in a font file, so ask whether somebody means that number or the tail of a letter
 * [Baseline](baseline.md): the invisible line that symbols are lined up on. In a letter such as p, the part below it is the descender
 * [Character](../../programming-terms/text-in-software/character.md): one unit of text, such as a letter or a digit. A lowercase p is a character, and its shape in a font has a descender
+* [Digit](../../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. In the oldstyle design, some digits have descenders
 * [Figure styles](figure-styles.md): the different designs of digits in a font. In the oldstyle design, the 3, 4, 5, 7 and 9 usually have descenders
 * [Glyph](../../programming-terms/fonts/glyph.md): the shape a font holds for a character. A descender is a part of that shape
 * [x-height](x-height.md): the height of short lowercase letters, such as x. It is measured up from the baseline, and a descender goes down from it

@@ -166,13 +166,13 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>Backlinks: 34 pages that link to Text style</summary>
+<summary>Backlinks: 35 pages that link to Text style</summary>
 
 **Design systems (3):** [Figma variable](../figma-variable.md) · [Style](style.md) · [Theme](../theme.md)
 
 **Writing systems & script terms (1):** [Georgian script (Mkhedruli)](../../language-terms/writing-systems-and-scripts/georgian-script.md)
 
-**Typography (14):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Font size](../typography/font-size.md) · [Kerning](../typography/kerning.md) · [Leading](../typography/leading.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Script (typeface)](../typography/script-typeface.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
+**Typography (15):** [Ascender](../typography/ascender.md) · [Descender](../typography/descender.md) · [Figure styles](../typography/figure-styles.md) · [Font size](../typography/font-size.md) · [Kerning](../typography/kerning.md) · [Leading](../typography/leading.md) · [Legibility](../typography/legibility.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Readability](../typography/readability.md) · [Script (typeface)](../typography/script-typeface.md) · [Small caps](../typography/small-caps.md) · [Tracking](../typography/tracking.md) · [Vertical trim](../typography/vertical-trim.md) · [x-height](../typography/x-height.md)
 
 **Design tokens (4):** [Breakpoint](../design-tokens/breakpoint.md) · [Composite token](../design-tokens/composite-token.md) · [Emphasis](../design-tokens/emphasis.md) · [Hierarchy](../design-tokens/hierarchy.md)
 
