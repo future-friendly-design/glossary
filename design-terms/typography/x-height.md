@@ -131,9 +131,11 @@ Compare the typefaces again when you add a language. In a language with many acc
 
 <details>
 
-<summary>Backlinks: 10 pages that link to x-height</summary>
+<summary>Backlinks: 11 pages that link to x-height</summary>
 
 **Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
+
+**Design tokens (1):** [Scale](../design-tokens/scale.md)
 
 **Font terms (3):** [Fallback font](../../programming-terms/fonts/fallback-font.md) · [Font](../../programming-terms/fonts/font.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

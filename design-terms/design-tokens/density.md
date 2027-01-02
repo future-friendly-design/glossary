@@ -22,7 +22,7 @@ child_of: theme-dimension
 contrasts_with:
   - breakpoint
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -105,7 +105,7 @@ When you plan your own, try this.
 
 * [Accessibility](../design-systems/accessibility.md): smaller spacing brings buttons closer together. WCAG 2.2 requires a target of at least 24 by 24 CSS pixels, or enough space around it, at Level AA, with a few exceptions
 * [Component](../component.md): a part you reuse, such as a button. One button can serve every density when the space inside it changes, so nobody needs to build a smaller copy
-* [Letter spacing](../typography/letter-spacing.md): the adjustment of the space between all the characters. People can disagree on whether density changes it, so ask before you build the switch. Leave it alone in scripts whose symbols join, such as Arabic, because added space can break the words
+* [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. People can disagree on whether density changes it, so ask before you build the switch. Leave it alone in scripts whose symbols join, such as Arabic, because added space can break the words
 * [Line height](../typography/line-height.md): how much space each line of text takes up. If the rows of a table get shorter, it may have to change too
 * [Spacing](spacing.md): the empty space between things and inside them. Some systems change it inside components and others between things on the screen, so say which one you mean
 * [Typography](../../terms/typography.md): every choice about how text looks. A client may say that it stays the same and still expect smaller text in a compact table

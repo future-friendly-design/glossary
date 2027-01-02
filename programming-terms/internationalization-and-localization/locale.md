@@ -125,10 +125,11 @@ The team takes these steps:
 
 <details>
 
-<summary>To design for more than one locale: what is left for people to do? (4)</summary>
+<summary>To design for more than one locale: what is left for people to do? (5)</summary>
 
 * [Component](../../design-terms/component.md): a reusable piece of an interface. A date or a price can come out longer, shorter or in other digits, so leave room for that in each component that shows one
 * [Design system](../../design-terms/design-system.md): the design decisions that teams share. Say there that dates, numbers and prices are values that software formats, so that nobody types them as fixed text
+* [Figure styles](../../design-terms/typography/figure-styles.md): different designs for digits, such as digits of equal width. A locale can bring other digits, such as ٠ to ٩ for `ar-EG`, so test that those line up in a column too
 * [Localization (l10n)](localization.md): adapting a product to one language and place. Software can look up the formats for a locale, and people still have to translate the words and check the pictures
 * [Theme](../../design-terms/theme.md): the styling decisions for one context, such as a language. When a person chooses another language, the typeface can change too, so look at each language with its own
 
