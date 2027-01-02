@@ -152,7 +152,7 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The kerning in a font works only between its own glyphs, so in a browser a glyph from the fallback has none with a glyph from the main font beside it
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
 * [Typeface](typeface.md): the design that a font carries. Compare the design of the fallback with the design of your main font, in one line of mixed text
-* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size
+* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size. In CSS, `font-size-adjust` can make the two match, and the page on x-height says what to check. It is not `size-adjust`, which makes a whole font larger or smaller
 
 </details>
 

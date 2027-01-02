@@ -22,7 +22,7 @@ child_of: design-token
 contrasts_with:
   - scaling
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -153,13 +153,14 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To use the steps: which one, and when does it change? (5)</summary>
+<summary>To use the steps: which one, and when does it change? (6)</summary>
 
 * [Alias token](alias-token.md): takes its value from another token. A name such as `sm` can take its value from step 2, so the step can change and the name stay
 * [Decision token](decision-token.md): named for how a value is meant to be used. It can use one step in light mode and another in dark mode, and keep its name
 * [Design system](../design-system.md): when its spacing has a scale, the team can set rules such as "one step smaller inside a card than around it"
 * [Mode](../design-systems/mode.md): one of the sets of values you can switch between, such as light and dark. A soft background on a light page can be far too bright on a dark one, so the same step may not work in both
 * [Theme](../theme.md): the styling decisions for one context. A dark theme does not always need a separate scale, because it can use other steps of the one you have
+* [x-height](../typography/x-height.md): the height of short lowercase letters. After a change of typeface, text on the same step can look smaller or larger, and it can happen that no step looks like the old size
 
 </details>
 

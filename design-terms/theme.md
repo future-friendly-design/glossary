@@ -23,7 +23,7 @@ contrasts_with:
   - extended-collection
   - mode
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -179,7 +179,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <summary>To support another language: which settings may need another value? (4)</summary>
 
-* [Letter spacing](typography/letter-spacing.md): the space between the characters. Arabic needs zero, so a small space that helps in English cannot be one setting for every language
+* [Letter spacing](typography/letter-spacing.md): the space between the characters in a piece of text. Arabic needs zero added space, so a small space that helps in English cannot be one setting for every language
 * [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
 * [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own
 * [Typography](../terms/typography.md): the work of deciding how text looks. Some of its decisions hold for every language, and some have to be made again for one

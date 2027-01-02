@@ -170,7 +170,7 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 9 pages that link to Line length</summary>
+<summary>Backlinks: 10 pages that link to Line length</summary>
 
 **Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Readability](readability.md)
 
@@ -180,7 +180,7 @@ If another way suits your team, use it.
 
 **Design systems (1):** [Accessibility](../design-systems/accessibility.md)
 
-**Font terms (1):** [Typeface](../../programming-terms/fonts/typeface.md)
+**Font terms (2):** [Font weight](../../programming-terms/fonts/font-weight.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 
 **Browse by topic (1):** [Typography](../../terms/typography.md)
 
