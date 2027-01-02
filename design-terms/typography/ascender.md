@@ -13,7 +13,7 @@ related:
   - baseline
   - ascent-and-descent
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -59,7 +59,7 @@ If we zoom out to look at a [design system](../design-system.md), ascenders are 
 
 Type two lines of text. The ascenders in the second line reach up towards the descenders in the first, and the line height keeps them apart. Then your team changes to a typeface with taller ascenders. If the line height stays the same, the letters can touch.<sup>15</sup> So somebody raises the line height in the [text style](../design-systems/text-style.md), and every [component](../component.md) that holds this text, such as a button, a field or a table row, may need to grow.
 
-A new language can need even more room. In the Arabic script, a line height that works for English can be too tight, because the ascenders can reach further. Test it with real text, and ask somebody who reads the script. If Arabic needs another value, that is a signal that one line height for every language is not enough. The page on line height says where to save a value for one language.
+A new language can need even more room. In the Arabic script, a line height that works for English can be too tight, because the ascenders can reach further. Test it with the words and the box under "Do and don't" on [Line height](line-height.md#do-and-dont), where nothing may be cut off, and ask somebody who reads the script. If Arabic needs another value, that is a signal that one line height for every language is not enough. The page on line height says where to save a value for one language.
 
 ***
 

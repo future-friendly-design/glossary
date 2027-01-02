@@ -56,8 +56,8 @@ Line height is also connected to:
 | Connected to | How they are connected |
 | --- | --- |
 | Languages that share a script | Vietnamese uses Latin letters, as French does, but can stack two marks on one letter,<sup>9</sup> so it can need taller lines. |
-| Other scripts | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters tend to reach further than Latin ones.<sup>10</sup> In 16px Noto Sans Arabic, our test words fit at `1.5`, or `2` with vowel marks, which most Arabic text leaves out.<sup>11</sup> |
-| [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font has its own [ascenders](ascender.md) and [descenders](descender.md), and stores [how much room it needs](../../programming-terms/fonts/ascent-and-descent.md), so a new one may not fit the old value. At 20px, `1.5` fits our Thai words in Noto Sans Thai, but not in Noto Sans Thai Looped.<sup>12</sup> |
+| Other scripts | [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) letters tend to reach further than Latin ones.<sup>10</sup> Start at `1.69`, or at `2` with vowel marks, which most Arabic text leaves out: in 16px Noto Sans Arabic, our test words then fitted.<sup>11</sup> [Readability](readability.md#do-and-dont) has numbers for Chinese, Japanese and Urdu too, where lines are often further apart than in English. |
+| [Typeface](../../programming-terms/fonts/typeface.md) and [font](../../programming-terms/fonts/font.md) | Each font has its own [ascenders](ascender.md) and [descenders](descender.md), and stores [how much room software leaves for it](../../programming-terms/fonts/ascent-and-descent.md), so a new one may not fit the old value. At 20px, `1.5` fits our Thai words in Noto Sans Thai, but not in Noto Sans Thai Looped.<sup>12</sup> |
 | [Accessibility](../design-systems/accessibility.md) | Some people need more space between lines. The WCAG 2.2 standard requires that nothing is lost when a reader raises the line height to 1.5 times the font size, with other text spacing (Level AA).<sup>13</sup> |
 | [Line length](line-length.md), how far a line runs | Longer lines usually need more space between them,<sup>14</sup> so check the line height when a column gets wider. |
 
@@ -65,8 +65,8 @@ Line height is also connected to:
 
 | Do | Don't |
 | --- | --- |
-| Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese or อยู่ in Thai. Put them in a box one line tall that hides the rest. It passes when no mark is cut off, at every size the text style uses. | Test with English and call every language done. |
-| Check the line height of headings as well as paragraphs, because the lines of a heading are often tighter. | Fix the paragraphs and stop there. |
+| Test the line height in each language, with real words that have marks above or below, such as MẪU and Việt in Vietnamese, อยู่ in Thai or تاريخ in Arabic. Put each word in a box one line tall, with no padding above or below, that hides what goes past its edge (`overflow: hidden` in CSS, Clip content on a frame in Figma), beside a large copy that hides nothing. It passes when no mark is cut off or missing, at every size the text style uses. | Test with English and call every language done. |
+| Test your headings in the same way, because their lines are often tighter. [Readability](readability.md#do-and-dont) has line heights to start from, for the headings and paragraphs of several languages. | Fix the paragraphs and stop there. |
 
 ### Common mistake
 
@@ -76,7 +76,7 @@ Line height is also connected to:
 
 1. **The line height.** Raise it for the language. In the code, a [theme](../theme.md) can give the token another value, or a CSS rule such as `:lang(th) { line-height: 1.69; }` can do it for text that is marked as Thai.<sup>19</sup> For Vietnamese, write `:lang(vi)`. The number depends on your font, so test it. Another rule on the same text can override it, so check the result. In Figma, give the language its own text style.
 2. **The box.** Give it a minimum height, never a fixed one, so that buttons, rows and fields grow with their text.
-3. **[Vertical trim](vertical-trim.md).** Turn it off, or leave room for the marks outside the box.
+3. **[Vertical trim](vertical-trim.md).** Turn it off in a script without capital letters, such as Thai or Arabic, or, in one with capitals, leave room for the marks outside the box.
 4. **The font.** If the marks are cut off in one app and not in another, the [limits stored in the font](../../programming-terms/fonts/ascent-and-descent.md) may be the cause.
 
 **Changing the font and keeping the old line height.** A line height you type in Figma, in pixels or as a percentage, doesn't respond to the changes in the font. Only the Auto setting does.<sup>20</sup> It leaves the number to the font, so keep your percentage, and check each text style again with the new font.
@@ -160,8 +160,8 @@ If another way suits your team, use it.
 
 <summary>To choose or change a font: will the old line height still fit? (5)</summary>
 
-* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two measurements in a font that say how much room the font needs
-* [Font](../../programming-terms/fonts/font.md): each file stores how much room it needs
+* [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md): the two measurements in a font that tell software how much room to leave, and a mark can reach past them
+* [Font](../../programming-terms/fonts/font.md): each file stores how much room software leaves for its text
 * [Noto fonts](../../programming-terms/fonts/noto-fonts.md): a collection of free fonts for many scripts. Two Noto fonts for one script can leave different room, so test the one you use
 * [Script (typeface)](script-typeface.md): a typeface that looks like handwriting. It is a different thing from the scripts, such as Thai, that can need taller lines
 * [Typeface](../../programming-terms/fonts/typeface.md): a new one may not fit the old line height

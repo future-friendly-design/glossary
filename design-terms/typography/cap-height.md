@@ -12,7 +12,7 @@ related:
   - vertical-trim
   - typography
 status: voice-passed
-updated: 2026-12-29
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -49,21 +49,21 @@ Type designers record cap height as one of four vertical measurements of a typef
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button, and to the scripts and typefaces your product uses. It matters because an icon that is centred on the text box, the invisible box around the text, can still look too high or too low beside a label.<sup>12</sup> In a script with capitals, your team can centre the icon on the capitals instead. So your team has to decide what an icon lines up with in each script, and check it again when the typeface changes. Then the icon looks level with the words.
+If we zoom out to look at a [design system](../design-system.md), cap height is part of typography, and is related to the [components](../component.md) that put an icon beside text, such as a button, and to the scripts and typefaces your product uses. It matters because an icon that is centred on the text box, the invisible box around the text, can still look too high or too low beside a label.<sup>12</sup> In a script with capitals, your team can centre the icon on the capitals instead: turn on [vertical trim](vertical-trim.md#example) for the label, and centre the icon and the label on each other.<sup>13</sup> So your team has to decide what an icon lines up with in each script, and check it again when the typeface changes. Then the icon looks level with the words.
 
-Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>13</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
+Say your team puts an icon beside a heading of `2.5rem` (40px), at a set distance from the baseline, as some icon sets do.<sup>14</sup> A `rem` is a unit based on the reader's base text size, which is usually 16 pixels. The icon is centred on the capitals. Then the typeface changes from Cormorant Garamond to Lora, and the capitals get 3 pixels taller, as we measured in Chrome in December 2026. The middle of the capitals moves up by 1.5 pixels, and the icon does not, so it looks a little too low. If your team keeps that distance in one component, somebody changes it there once, and the icon moves up by 1.5 pixels wherever the component is used.
 
-The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>14</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>15</sup>
+The size of a button can change too. [Vertical trim](vertical-trim.md) can end the text box at the top of the capitals.<sup>15</sup> With taller capitals, that box gets taller, and the button may grow, so check the padding. Without a trim, the button's height usually depends on the [line height](line-height.md).<sup>16</sup>
 
-When you add a language in a script without capitals, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>16</sup> or Hebrew, ask somebody who reads the script what the icon should line up with.
+When you add a language in a script without capitals, such as [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md)<sup>17</sup> or Hebrew, ask somebody who reads the script what the icon should line up with.
 
 ### Do and don't
 
 | Do | Don't |
 | --- | --- |
-| In one Figma text layer, type a large "Hx" in the old and new font.<sup>17</sup> Compare their heights. | Compare only font sizes. |
-| Choose a label size that keeps the x about the same height. Lowercase letters matter more in small text.<sup>18</sup> For labels in capitals, compare the H. Then check the icon. | Match only the H. The new x can be much shorter than the old.<sup>19</sup> |
-| Test labels in the product, with your languages' accents, such as É (French) and Ế (Vietnamese). For cut-off accents, see the page Line height. | Use `overflow: hidden` with a trim. This can hide accents, so Ế looks like E.<sup>20</sup> |
+| In one Figma text layer, type a large "Hx" in the old and new font.<sup>18</sup> Compare their heights. | Compare only font sizes. |
+| Choose a label size that keeps the x about the same height. Lowercase letters matter more in small text.<sup>19</sup> For labels in capitals, compare the H. Then check that the middle of the icon is still at the middle of the H. | Match only the H. The new x can be much shorter than the old.<sup>20</sup> |
+| Test labels in the product, with your languages' accents, such as É (French) and Ế (Vietnamese). For cut-off accents, see [Line height](line-height.md#common-mistake). | Use `overflow: hidden` with a trim. This can hide accents, so Ế looks like E.<sup>21</sup> |
 
 ***
 
@@ -146,11 +146,12 @@ When you add a language in a script without capitals, such as [Arabic](../../lan
 10. "the vertical metrics you enter for each of your masters: ascender, cap height, x-height and descender" - Vertical metrics, Glyphs [https://glyphsapp.com/learn/vertical-metrics](https://glyphsapp.com/learn/vertical-metrics)
 11. "these are metrics of the font as a whole and need not correspond to the ascender and descender of any individual glyph" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
 12. "It’s easy to vertically center the text container to an icon" "this often doesn’t yield the intended visual effect" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024, section 6 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-13. "vertical-align: -.125em" - Bootstrap Icons 1.13.2, bootstrap-icons.css [https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css](https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css)
-14. "Use the cap-height baseline as the over edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
-15. Our own test, December 2026: a button with the label Save, 16px text, a 24px line height and 12px of padding, in 23 fonts, in Chrome 159 and Firefox 162 on a Mac. Without a trim, it was 48 pixels tall in every font. With the line height left to the font (`normal`), it was 40 to 48 pixels. With `text-box: trim-both cap alphabetic` on the label, it was 34 to 36.2 pixels. With an icon of 20 pixels beside the trimmed label, it was 44 pixels tall in every font, because the icon was taller than the capitals
-16. "There is no case distinction" - Arabic orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
-17. "Many text properties can be set on individual characters" - Working with Text, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/working-with-text/](https://developers.figma.com/docs/plugins/working-with-text/)
-18. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
-19. Our own test, December 2026: the H and the x of both fonts from Google Fonts, at the same font size, in Chrome 159 and Firefox 162 on a Mac. As a share of the font size, the H was 71.4 percent in Open Sans and 72.3 percent in Josefin Sans. The x was 53.5 and 41.4 percent. With the H equally tall, the x of Josefin Sans is 24 percent shorter
-20. Our own test, December 2026: ẾÉH in Open Sans and Inter, with 32px text and a 48px line height, in Chrome 159 and Firefox 162 on a Mac. With `text-box: trim-both cap alphabetic` and `overflow: hidden` on the label, both accents were gone. Without the trim, both were whole
+13. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: a 16px icon beside an H at 16px, in seven fonts, both centred with flexbox. Without a trim, the middle of the H was up to 2px away from the middle of the icon. With `text-box: trim-both cap alphabetic` on the label, it was at most 0.5px away
+14. "vertical-align: -.125em" - Bootstrap Icons 1.13.2, bootstrap-icons.css [https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css](https://unpkg.com/bootstrap-icons@1.13.2/font/bootstrap-icons.css)
+15. "Use the cap-height baseline as the over edge" - CSS Inline Layout Module Level 3, W3C Working Draft, 18 December 2024 [https://www.w3.org/TR/2024/WD-css-inline-3-20241218/](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)
+16. Our own test, December 2026: a button with the label Save, 16px text, a 24px line height and 12px of padding, in 23 fonts, in Chrome 159 and Firefox 162 on a Mac. Without a trim, it was 48 pixels tall in every font. With the line height left to the font (`normal`), it was 40 to 48 pixels. With `text-box: trim-both cap alphabetic` on the label, it was 34 to 36.2 pixels. With an icon of 20 pixels beside the trimmed label, it was 44 pixels tall in every font, because the icon was taller than the capitals
+17. "There is no case distinction" - Arabic orthography notes, r12a [https://r12a.github.io/scripts/arab/arb.html](https://r12a.github.io/scripts/arab/arb.html)
+18. "Many text properties can be set on individual characters" - Working with Text, Figma Developer Docs, Plugin API [https://developers.figma.com/docs/plugins/working-with-text/](https://developers.figma.com/docs/plugins/working-with-text/)
+19. "Legibility of fonts, especially at small font sizes, is determined more by the size of lowercase letters than by the size of uppercase letters" - font-size-adjust, MDN Web Docs [https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust](https://developer.mozilla.org/en-US/docs/Web/CSS/font-size-adjust)
+20. Our own test, December 2026: the H and the x of both fonts from Google Fonts, at the same font size, in Chrome 159 and Firefox 162 on a Mac. As a share of the font size, the H was 71.4 percent in Open Sans and 72.3 percent in Josefin Sans. The x was 53.5 and 41.4 percent. With the H equally tall, the x of Josefin Sans is 24 percent shorter
+21. Our own test, December 2026: ẾÉH in Open Sans and Inter, with 32px text and a 48px line height, in Chrome 159 and Firefox 162 on a Mac. With `text-box: trim-both cap alphabetic` and `overflow: hidden` on the label, both accents were gone. Without the trim, both were whole
