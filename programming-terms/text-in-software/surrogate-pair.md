@@ -8,15 +8,15 @@ keywords:
 level: advanced
 depth: core
 summary: >-
-  A surrogate pair is two UTF-16 code units used together to store one character
-  that does not fit in a single unit.
+  A surrogate pair is two code units, small pieces of stored text, that together
+  hold one character whose number is too big for one unit of UTF-16.
 related:
   - utf-16
   - plane-bmp
   - code-point
 child_of: utf-16
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -36,7 +36,7 @@ tags:
 
 ## Definition
 
-A surrogate pair is two UTF-16 code units used together to store one character that does not fit in a single unit.<sup>1</sup>
+A surrogate pair is two code units, small pieces of stored text, that together hold one character whose number is too big for one unit of UTF-16.<sup>1</sup>
 
 For example, 👍 is one [character](character.md), and [UTF-16](utf-16.md) stores it in two halves. A surrogate is something that stands in for something else: here, the two halves together stand in for one number that is too big.
 
@@ -60,19 +60,19 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product has a heading that appears piece by piece. The developer's code takes the heading apart with `split("")`, which cuts after every code unit,<sup>7</sup> and moves each piece by itself. "Welcome" looks right. Then the product opens in Hong Kong, and a heading has the word 𨋢 in it. That one character becomes two � in Chrome, and two small boxes in Firefox. The team looks for another font, which does not help.
 
-So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. In such a heading, no word is cut at the end of a line. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character. Characters that belong to no single script in Unicode, such as spaces, the digits 0 to 9, punctuation, € and emoji, do not count.
+So the designer writes in the specification: "A heading appears one [grapheme cluster](grapheme-cluster.md) at a time only when all its words are in the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) or the [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) script, and the page runs from left to right. In such a heading, no word is cut at the end of a line. Every other heading appears as a whole." A grapheme cluster is roughly what a reader counts as one character. English is written in Latin, and Hindi in Devanagari. A developer builds this by looking up the script of every character, and finds the clusters with `Intl.Segmenter`, a tool in the browser, and not with rules of their own. Characters that belong to no single script in Unicode, such as spaces, the digits 0 to 9, punctuation, € and emoji, do not count.
 
 The designer adds these texts:
 
 | Text | What has to happen |
 | --- | --- |
-| Welcome to our shop 👍 | 👍 appears whole, in one step. In a narrow window, no word is cut at the end of a line |
+| Welcome to our café 👍🏽 👨‍👩‍👧 🇨🇦 | The é, the thumb, the family and the flag each appear whole, in one step. In a narrow window, no word is cut at the end of a line |
 | स्वागत ("welcome"), in Hindi | It appears in three steps, स्वा, ग and त |
-| Take the 𨋢 to floor 3 | It appears in one step |
+| Each of these by itself, on a page that runs from left to right: Take the 𨋢 to floor 3; مرحبا ("hello"), in Arabic; வணக்கம் ("hello"), in Tamil; and a word in each script that your product supports, apart from Latin and Devanagari | Each one appears in one step |
 | Google Maps, on a page that runs from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md) | It appears in one step |
 | Google Maps میں خوش آمدید ("welcome to Google Maps"), in Urdu, on the same page | It appears in one step, with Google Maps on the right |
 
-To see whether the code breaks one of these texts, a developer puts each one on a page twice: in the heading, and in a line below it that does not move, with the same style and direction. The designer compares the two in Chrome and in Firefox. When the heading has finished, the shapes and their order have to be the same. The spaces between letters can differ a little, and Latin letters that the line joins into one shape, such as "fi" in some fonts ([ligature](../fonts/ligature.md)), can stand apart in the heading. No � and no box may appear, also not on the way there. If the line below has a box too, a font is missing, so repair that first. The rule has a limit: in our test, the small hook above the Hindi word नैर्ऋत्य ("south-west") became a whole र in the heading.<sup>6</sup>
+To count the steps, a developer makes the code print the pieces that it moves, and compares them with the table. For the first text, the developer stores the é as two characters, with `"café".normalize("NFD")`, because the code can also split a letter from its accent. To see whether the code breaks one of these texts, the developer then puts each one on a page twice: in the heading, and in a line below it that does not move, with the same style and direction. The designer compares the two in Chrome and in Firefox. When the heading has finished, the shapes and their order have to be the same. The spaces between letters can differ a little, and Latin letters that the line joins into one shape, such as "fi" in some fonts ([ligature](../fonts/ligature.md)), can stand apart in the heading. No � and no box may appear, also not on the way there. If the line below has a box too, a font is missing, so repair that first. The rule has a limit: in our test, the small hook above the Hindi word नैर्ऋत्य ("south-west") became a whole र in the heading.<sup>6</sup>
 
 Why as a whole? In our test, letters came apart in [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md), which [connects](../../language-terms/writing-systems-and-scripts/joining.md) them, and in [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md). A Chinese line could start with a comma, and on a page that runs from right to left, Google Maps became Maps Google.<sup>6</sup> So add another script to the rule only after somebody who reads it has compared real words, in a narrow window too.
 
