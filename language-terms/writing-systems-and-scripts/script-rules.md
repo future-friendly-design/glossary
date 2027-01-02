@@ -22,7 +22,7 @@ related:
   - stacking-script
 child_of: script
 status: voice-passed
-updated: 2026-06-22T00:00:00.000Z
+updated: 2027-01-01
 contributors:
   - sam-gordashko
 further_reading:
@@ -58,7 +58,7 @@ While this glossary doesn't cover every script rule (or every script), here's a 
 | Breaking    | how the script marks word and line boundaries, which is not always a space                                                | [Thai](thai-script.md) has no word spaces: ภาษาไทย ("Thai language") is written solid                  | [Segmentation](../../programming-terms/text-in-software/segmentation.md), [Tsheg](tsheg.md)                                                                                                           |
 | Combination | how [marks](../../programming-terms/text-in-software/combining-mark.md) attach to symbols and how symbols cluster or fuse | [Devanagari](devanagari.md) conjuncts                                                                  | [Conjunct](conjunct.md), [Mark](mark.md), [Combining mark](../../programming-terms/text-in-software/combining-mark.md)                                                                                |
 | Direction   | which way the script runs: left to right, right to left, or top to bottom                                                 | [Arabic](arabic-script.md) runs right to left ←; Japanese [tategaki](tategaki.md) runs top to bottom ↓ | [Text direction](text-direction.md), [Left-to-right](left-to-right.md), [Right-to-left](right-to-left.md), [Bidirectional text](bidirectional-text.md), [Vertical text](../../terms/vertical-text.md) |
-| Joining     | whether letters connect and change shape by their position in a word                                                      | Arabic letters join: ب ح ث → بحث                                                                       | [Joining](joining.md), [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)                                                                                                |
+| Joining     | whether letters connect and change shape by their position in a word                                                      | Arabic letters join: ب ح ث become بحث                                                                       | [Joining](joining.md), [Text shaping](../../programming-terms/text-shaping-and-layout/text-shaping.md)                                                                                                |
 | Ordering    | when the order symbols are stored in differs from the order they are displayed in                                         | Indic [reph](reph.md)                                                                                  | [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md), [Reph](reph.md)                                                                                                          |
 | Stacking    | how symbols pile into a vertical stack                                                                                    | [Tibetan](tibetan-script.md) stacks                                                                    | [Stacking script](stacking-script.md), [Conjunct](conjunct.md)                                                                                                                                        |
 

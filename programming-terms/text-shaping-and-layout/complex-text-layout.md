@@ -50,7 +50,7 @@ These are four things that can happen in such a script. This glossary does not c
 
 | What happens | Example | Glossary term |
 | --- | --- | --- |
-| Letters connect | In كتب, the Arabic letters ك, ت and ب connect<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
+| Letters connect | In كتب, the Arabic letters ك and ت and ب connect<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
 | Two letters become one shape | In لا, the Arabic letters ل and ا are one shape<sup>5</sup> | [Ligature](../fonts/ligature.md) |
 | Consonants merge | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>6</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
 | A [mark](../../language-terms/writing-systems-and-scripts/mark.md) appears before the consonant it is stored after | The vowel mark in the Devanagari कि<sup>7</sup> | [Reordering](reordering.md) |
