@@ -41,7 +41,7 @@ The word is said like "bedding". It comes from metal type, when print shops put 
 | What they mean | What it measures | Who uses it this way |
 | --- | --- | --- |
 | The whole step | From one line to the next. This is the same as line height | [Apple](https://developer.apple.com/design/human-interface-guidelines/typography), in its guidelines for app design,<sup>6</sup> and [Adobe InDesign](https://helpx.adobe.com/indesign/using/leading.html)<sup>5</sup> |
-| Only the extra space | In print, what is added to the type size. In CSS, what is left of the line height when the [height that the font sets aside](../../programming-terms/fonts/ascent-and-descent.md) is taken away | Many authors who write about print,<sup>7</sup> and [CSS](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)<sup>8</sup> |
+| Only the extra space | In print, what is added to the font size. In CSS, what is left of the line height when the [height that the font sets aside](../../programming-terms/fonts/ascent-and-descent.md) is taken away | Many authors who write about print,<sup>7</sup> and [CSS](https://www.w3.org/TR/2024/WD-css-inline-3-20241218/)<sup>8</sup> |
 
 The whole step does not start at a baseline everywhere. Japanese typesetting has two similar ideas under its own names. The line feed is the whole step, usually measured between the centres of the frames that the [characters](../../programming-terms/text-in-software/character.md) sit in. The line gap is the empty space between two lines.<sup>9</sup> In [vertical text](../../terms/vertical-text.md), where a line is a column, both are measured from one column to the next.
 
@@ -51,9 +51,9 @@ The same spelling has another meaning in [components](../component.md), where it
 
 If we zoom out to look at a [design system](../design-system.md), leading is part of typography, and is related to [line height](line-height.md) and to [handoff](../design-systems/handoff.md), when a design goes to the people who build it. It matters because people use this one word for two measurements, so the same number can give two different line heights. So your team has to decide which of the two a number means, and save it under one name, line height. Then, on the website too, people see the space that the designer chose between the lines.
 
-A [brand](../design-tokens/brand.md) guideline may say "16 point type with 24 point leading". For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
+A [brand](../design-tokens/brand.md) guideline may say "16 point type with 24 point leading". A point is a unit for font sizes that comes from print. For a print designer today, that is usually the whole step, from one baseline to the next. Say the [font](../../programming-terms/fonts/font.md) sets aside 19 points for its symbols. Somebody who reads the 24 as extra space in the CSS meaning adds it to the 19, and the lines end up 43 points apart. Then the cards and rows that hold this text can be taller on the website than in the design.
 
-So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, ask what it is added to. In print, that is the type size, so 16 point type with 4 points of extra space has a line height of 20 points.<sup>11</sup> In the CSS meaning, that is the height that the font sets aside at that text size, which is its [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) together. Save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
+So when a number arrives with the word leading, first ask which of the two measurements it is. If it is only the extra space, ask what it is added to. In print, that is the [font size](font-size.md), so 16 point type with 4 points of extra space has a line height of 20 points.<sup>11</sup> In the CSS meaning, that is the height that the font sets aside at that font size, which is its [ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) together. Save the result as line height. Check the value again when you add a [language](../../language-terms/linguistics/language.md) or change the [typeface](../../programming-terms/fonts/typeface.md).
 
 ### Example
 
@@ -110,11 +110,12 @@ Now suppose the font sets aside 19px for its symbols. In the first meaning of th
 
 <details>
 
-<summary>To talk about leading: what else can the word, or the space, mean? (6)</summary>
+<summary>To talk about leading: what else can the word, or the space, mean? (7)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): runs from right to left, so its leading edge is on the right
 * [Component](../component.md): a part of an interface, such as a button. Its leading edge is the side where the text starts, and has nothing to do with the space between lines
 * [Design system](../design-system.md): is shared by many teams. If two of them read one number in two ways, the same text gets two line heights, so save the number once, as line height
+* [Font size](font-size.md): the number that sets how large text is. In print, leading in the sense of extra space is added to it
 * [Tracking](tracking.md): a change to the space between characters. Leading is about the space between lines
 * [Vertical text](../../terms/vertical-text.md): text in columns. There the step runs from one column to the next, and not from top to bottom
 * [Vertical trim](vertical-trim.md): removes the extra space above the first line and below the last one, and part of that is what CSS calls leading

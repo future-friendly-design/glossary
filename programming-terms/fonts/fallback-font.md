@@ -67,7 +67,7 @@ Chrome has an exception: it can stay with the main font, although that font has 
 
 If we zoom out to look at a [design system](../../design-terms/design-system.md), a fallback font is part of [typography](../../terms/typography.md), and is related to the [languages](../../language-terms/linguistics/language.md) you support, to [line height](../../design-terms/typography/line-height.md), the space that one line of text takes up, and to the list of fonts in your [CSS](../css.md). It matters because some readers see this font instead of your main font. If this font does not fit, marks can be cut off, or a label can be too big for its button. One list may not suit every language, so it may need to live in the language [theme](../../design-terms/theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../../design-terms/design-token.md) (named design decisions) that changes with the active language. So your team has to decide which font to put in that list for each script or language, and which line height leaves room for marks, such as [accents](../../language-terms/writing-systems-and-scripts/diacritic.md). Then those readers are more likely to get text that they can read and that fits its button.
 
-Say your product adds a language, and your main font has no shapes for its script. The labels in that language are then in a fallback. They can look bigger or smaller than your other labels, even at the same font size.<sup>18</sup> Fonts for different scripts can also need different room above and below the [baseline](../../design-terms/typography/baseline.md), the invisible line that text is lined up on.<sup>19</sup> A font stores that room as its [ascent and descent](ascent-and-descent.md).
+Say your product adds a language, and your main font has no shapes for its script. The labels in that language are then in a fallback. They can look bigger or smaller than your other labels, even at the same [font size](../../design-terms/typography/font-size.md).<sup>18</sup> Fonts for different scripts can also need different room above and below the [baseline](../../design-terms/typography/baseline.md), the invisible line that text is lined up on.<sup>19</sup> A font stores that room as its [ascent and descent](ascent-and-descent.md).
 
 When the line height is left to the font (`normal` in CSS), the line can get taller, and the button with it.<sup>20</sup> With a set line height, the line usually does not grow, and the marks above or below a symbol can reach past it and be cut off.
 
@@ -145,14 +145,15 @@ Judging the fallback on your own screen. Somebody who designs or builds the prod
 
 <details>
 
-<summary>To match the fallback with the main font: what do you compare? (6)</summary>
+<summary>To match the fallback with the main font: what do you compare? (7)</summary>
 
 * [Faux bold](faux-bold.md): bold that software imitates. The fallback may have no bold, so the same style can be real bold in one script and imitated in another
+* [Font size](../../design-terms/typography/font-size.md): the number that sets how large text is. The fallback gets the same one, and can still look larger or smaller
 * [Font weight](font-weight.md): how thick the strokes are. The fallback can look heavier or lighter than the main font, so compare them in one line
 * [Kerning](../../design-terms/typography/kerning.md): adjusting the space between two glyphs. The kerning in a font works only between its own glyphs, so in a browser a glyph from the fallback has none with a glyph from the main font beside it
 * [OpenType features](opentype-features.md): named instructions in a font file. The fallback may not have the feature you switched on, such as digits that line up, and nothing warns you
 * [Typeface](typeface.md): the design that a font carries. Compare the design of the fallback with the design of your main font, in one line of mixed text
-* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size. In CSS, `font-size-adjust` can make the two match, and the page on x-height says what to check. It is not `size-adjust`, which makes a whole font larger or smaller
+* [x-height](../../design-terms/typography/x-height.md): the height of the short lowercase letters. If it is different in the fallback, that text looks like another size. In CSS, `font-size-adjust` can make the two match, and the page on x-height says what to check. It is not `size-adjust`, which goes in the `@font-face` rule that loads a font, and makes all of that font larger or smaller by a percentage
 
 </details>
 

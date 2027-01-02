@@ -45,7 +45,7 @@ For example, take the word SETTINGS on a button. With a little tracking, every g
 
 Figma<sup>5</sup> and [CSS](../../programming-terms/css.md), the code that styles web pages,<sup>6</sup> call this setting [letter spacing](letter-spacing.md). Letter spacing is also the name for the space that a font has before anybody changes it.<sup>7</sup>
 
-A tracking of 50 is 5 percent of the font size. The number counts thousandths of an em,<sup>8</sup> as in the design tool Adobe InDesign,<sup>9</sup> and one em is the font size.<sup>10</sup> In Figma, that is `5%`. For CSS, divide by 1000: `0.05em`.<sup>11</sup>
+A tracking of 50 is 5 percent of the [font size](font-size.md). The number counts thousandths of an em,<sup>8</sup> as in the design tool Adobe InDesign,<sup>9</sup> and one em is the font size.<sup>10</sup> In Figma, that is `5%`. For CSS, divide by 1000: `0.05em`.<sup>11</sup>
 
 In some [scripts](../../language-terms/writing-systems-and-scripts/script.md), added space between the characters can break a word into pieces. The table shows which ones. A script is a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
 
@@ -122,11 +122,12 @@ So your team sets the tracking to zero for Hindi, and the line stays whole. That
 
 <details>
 
-<summary>To save it and use it again: where does the value live? (6)</summary>
+<summary>To save it and use it again: where does the value live? (7)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. It calls tracking `letter-spacing`, and a value in `em` grows with the font size
 * [Design system](../design-system.md): shares one text style across many labels, so one tracking value can reach every language in the product
 * [Design token](../design-token.md): a named design decision that tools and code share. Save tracking as a share of the font size, and check that each tool reads it that way
+* [Font size](font-size.md): the number that sets how large text is. Save tracking as a share of it, so that the space grows with the text
 * [Letter spacing](letter-spacing.md): the space itself, and the setting for tracking in Figma and CSS. A tracking of 50 is `0.05em` in CSS and `5%` in Figma
 * [Text style](../design-systems/text-style.md): saves tracking together with the font, the weight, the size and the line height, so that every label gets the same
 * [Theme](../theme.md): in the code, it can give the tracking token another value for one language, such as zero for Hindi or Arabic

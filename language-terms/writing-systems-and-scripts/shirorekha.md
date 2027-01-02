@@ -116,7 +116,7 @@ A quick thing to keep in mind: the shirorekha is just one of a script's rules. A
 
 <summary>To space the text well: will one value work for every language? (8)</summary>
 
-* [Arabic script](arabic-script.md): a script where most letters connect. Extra letter spacing breaks those connections, just as it breaks a shirorekha
+* [Arabic script](arabic-script.md): a script where most letters connect. Extra letter spacing can break those connections, just as it can break a shirorekha
 * [Baseline](../../design-terms/typography/baseline.md): the line that symbols are placed on. Latin letters sit on a bottom line, and most letters with a shirorekha hang from the top
 * [Character](../../programming-terms/text-in-software/character.md): the unit of text that software stores. When Devanagari text is spaced out on purpose, the space goes after each syllable, not after each character
 * [Hanging baseline](hanging-baseline.md): an invisible line at the top that symbols hang from. The shirorekha is the visible stroke that runs along it

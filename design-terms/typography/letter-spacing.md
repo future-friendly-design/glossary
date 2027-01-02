@@ -54,7 +54,7 @@ Letter spacing also affects [readability](readability.md), how comfortably a rea
 
 Every font comes with its own letter spacing, usually chosen by the type designer.<sup>7</sup> In Figma<sup>8</sup> and in [CSS](../../programming-terms/css.md), the code that styles web pages, letter spacing is also a setting that adds or removes space.<sup>9</sup> Zero keeps the font's own spacing.<sup>10</sup> Typographers call adding or removing space [tracking](tracking.md).<sup>11</sup> It changes every gap, and [kerning](kerning.md) only certain pairs, such as "To".<sup>12</sup>
 
-Write the value as a share of the font size, so the space grows with the text. For example, 1 percent is `1%` in Figma,<sup>13</sup> <sup>14</sup> `0.01em` in CSS, where `1em` is the font size,<sup>15</sup> and "tracking 10" in some [brand](../design-tokens/brand.md) guidelines.<sup>16</sup>
+Write the value as a share of the [font size](font-size.md), so the space grows with the text. For example, 1 percent is `1%` in Figma,<sup>13</sup> <sup>14</sup> `0.01em` in CSS, where `1em` is the font size,<sup>15</sup> and "tracking 10" in some [brand](../design-tokens/brand.md) guidelines.<sup>16</sup>
 
 How much space you can add depends on the [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more [languages](../../language-terms/linguistics/language.md). This glossary does not cover every script. Select a linked term to read more:
 
@@ -140,13 +140,14 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>To save the value: what does each tool do with the number? (7)</summary>
+<summary>To save the value: what does each tool do with the number? (8)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give only a number, such as "tracking 50", so turn it into em or a percentage before you save it
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Write the value in `em` on the text itself, because a value in pixels stays the same when the text gets larger
 * [Design system](../design-system.md): shares one text style across many labels, so one letter spacing value reaches all of them
 * [Design token](../design-token.md): a named design decision that tools and code share. Check whether the number arrives as pixels or as a share of the font size in each tool
 * [Figma variable](../figma-variable.md): a named value that you can use again in Figma. A number variable for letter spacing is read as pixels, so it does not follow the font size
+* [Font size](font-size.md): the number that sets how large text is. Save letter spacing as a share of it, so that the space grows with the text
 * [Text style](../design-systems/text-style.md): saves the letter spacing with the font, the size and the line height. In Figma, a percentage typed there follows the font size
 * [Theme](../theme.md): the styling decisions for one context, such as a language. In the code, the theme for Arabic can set the space to zero, and English can keep the value of the brand
 

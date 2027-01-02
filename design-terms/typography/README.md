@@ -50,6 +50,16 @@ In typography, a descender is the part of a glyph that drops below the baseline,
 
 
 
+#### How large the text is
+
+The font size is the height of the box that each glyph is designed in, and not of the glyph itself. So two typefaces can look like different sizes at the same font size.
+
+[**Font size**](font-size.md)
+
+In typography, font size is the number that sets how large text is, such as 16 pixels.
+
+
+
 #### Space between characters
 
 Letter spacing is the space between characters, and the name of the setting for it in Figma and CSS. Kerning adjusts the space between specific glyphs, the shapes in a font, usually one pair. Tracking adjusts the space between all the characters of a piece of text by the same amount.

@@ -48,7 +48,7 @@ A [script](../../language-terms/writing-systems-and-scripts/script.md) is a set 
 
 The x-height can be saved as a number inside the [font](../../programming-terms/fonts/font.md), the file that holds a [typeface](../../programming-terms/fonts/typeface.md)'s shapes.<sup>5</sup> On the web, every font has a number for the x-height.<sup>6</sup> If the file does not hold one, the browser works it out or uses a set value.<sup>7</sup> So a font for a script without lowercase letters has a number too, but it may not match the height of any symbol in that script.
 
-The font size is the height of an imaginary box that each [glyph](../../programming-terms/fonts/glyph.md), the shape of a [character](../../programming-terms/text-in-software/character.md) in a font, is designed in, and not of the glyph itself.<sup>8</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>9</sup> In small text, the size of the lowercase letters matters more for [legibility](legibility.md), how easily people can tell characters apart, than the size of the capitals.<sup>10</sup> But a very large x-height leaves less room for [accents](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>11</sup>
+The [font size](font-size.md) is the height of an imaginary box that each [glyph](../../programming-terms/fonts/glyph.md), the shape of a [character](../../programming-terms/text-in-software/character.md) in a font, is designed in, and not of the glyph itself.<sup>8</sup> A typeface with a large x-height fills more of that box, so its text looks much bigger at the same size.<sup>9</sup> In small text, the size of the lowercase letters matters more for [legibility](legibility.md), how easily people can tell characters apart, than the size of the capitals.<sup>10</sup> But a very large x-height leaves less room for [accents](../../language-terms/writing-systems-and-scripts/diacritic.md).<sup>11</sup>
 
 ### Why it matters in design systems
 
@@ -78,7 +78,7 @@ Compare the typefaces again when you add a language. In a language with many acc
 
 <summary>To change the typeface: will text of the same size look bigger or smaller? (5)</summary>
 
-* [Design system](../design-system.md): saves its text sizes as numbers. When its typeface changes, check every size again, because the new x-height can make the text look bigger or smaller
+* [Design system](../design-system.md): saves its font sizes as numbers. When its typeface changes, check every size again, because the new x-height can make the text look bigger or smaller
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes of a typeface. The x-height can be saved in it as a number
 * [Legibility](legibility.md): how easily a reader can tell characters apart. At small sizes, the x-height matters more than the height of the capitals
 * [Line height](line-height.md): how much space each line takes up. When it is saved as a multiple of the font size, a bigger size for a typeface with a small x-height makes each line taller too
@@ -88,12 +88,13 @@ Compare the typefaces again when you add a language. In a language with many acc
 
 <details>
 
-<summary>To set the sizes in the design file and in the code: what do you check? (6)</summary>
+<summary>To set the sizes in the design file and in the code: what do you check? (7)</summary>
 
 * [CSS](../../programming-terms/css.md): the code that styles web pages. Its property `font-size-adjust` can change the size of a fallback font until the x-heights match
 * [Design token](../design-token.md): a named design decision that tools and code share. The font size in a token can stay the same while the text looks bigger or smaller, because a new typeface can have a different x-height
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font software uses when the main one cannot show the text. If its x-height is different, that text can look like another size
-* [Scale](../design-tokens/scale.md): a range of values in order, such as text sizes from small to large. With a new typeface, there may be no step that looks like the old size, so ask your team whether you can add one in between
+* [Font size](font-size.md): the number that sets how large text is. It measures the box that a glyph is designed in, so change it until the x-heights match
+* [Scale](../design-tokens/scale.md): a range of values in order, such as font sizes from small to large. With a new typeface, there may be no step that looks like the old size, so ask your team whether you can add one in between
 * [Text style](../design-systems/text-style.md): saves the font, the size and the line height together. The typeface can change there while the size stays the same, so set a new size when the x-height is different
 * [Theme](../theme.md): the styling decisions for one context, such as a language. A theme can hold another font size for a script that looks smaller than your main one
 
@@ -131,9 +132,9 @@ Compare the typefaces again when you add a language. In a language with many acc
 
 <details>
 
-<summary>Backlinks: 11 pages that link to x-height</summary>
+<summary>Backlinks: 12 pages that link to x-height</summary>
 
-**Typography (6):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
+**Typography (7):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Font size](font-size.md) · [Legibility](legibility.md) · [Small caps](small-caps.md)
 
 **Design tokens (1):** [Scale](../design-tokens/scale.md)
 

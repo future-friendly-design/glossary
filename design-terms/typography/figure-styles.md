@@ -76,7 +76,7 @@ Each style is a set of [glyphs](../../programming-terms/fonts/glyph.md), the sha
 | Tabular | `tnum` | `tabular-nums`<sup>16</sup> |
 | Proportional | `pnum` | `proportional-nums`<sup>17</sup> |
 
-You can ask for two styles at once, as in `font-variant-numeric: lining-nums tabular-nums`. In Figma, open the type settings, then Details, then Numbers. Tabular is called Monospace there.<sup>18</sup>
+You can ask for two styles at once, as in `font-variant-numeric: lining-nums tabular-nums`. In Figma, open the type settings, in the right sidebar under Typography, then Details, then Numbers. Tabular is called Monospace there.<sup>18</sup>
 
 In some fonts, the digits 0 to 9 have the same width from the start.<sup>19</sup> In others, you have to ask for tabular figures, and not every font has them.<sup>20</sup> When they are missing, a browser shows the ordinary digits of the font,<sup>21</sup> and nothing warns you.
 

@@ -182,13 +182,13 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>Backlinks: 33 pages that link to Accessibility</summary>
+<summary>Backlinks: 34 pages that link to Accessibility</summary>
 
 **Design systems (9):** [Component](../component.md) · [Design system](../design-system.md) · [Documentation](documentation.md) · [Handoff](handoff.md) · [Interaction state](interaction-state.md) · [Mode](mode.md) · [Selection state](selection-state.md) · [Style](style.md) · [Validation state](validation-state.md)
 
 **Language & linguistic terms (8):** [Agglutinative language](../../language-terms/linguistics/agglutinative-language.md) · [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md) · [Language](../../language-terms/linguistics/language.md) · [Phoneme](../../language-terms/linguistics/phoneme.md) · [Sign language](../../language-terms/linguistics/sign-language.md) · [UNESCO endangerment scale](../../language-terms/linguistics/unesco-endangerment-scale.md)
 
-**Typography (6):** [Legibility](../typography/legibility.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Line length](../typography/line-length.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
+**Typography (7):** [Font size](../typography/font-size.md) · [Legibility](../typography/legibility.md) · [Letter spacing](../typography/letter-spacing.md) · [Line height](../typography/line-height.md) · [Line length](../typography/line-length.md) · [Readability](../typography/readability.md) · [Tracking](../typography/tracking.md)
 
 **Design tokens (7):** [Brand](../design-tokens/brand.md) · [Breakpoint](../design-tokens/breakpoint.md) · [Colour ramp](../design-tokens/colour-ramp.md) · [Density](../design-tokens/density.md) · [Elevation](../design-tokens/elevation.md) · [Emphasis](../design-tokens/emphasis.md) · [Spacing](../design-tokens/spacing.md)
 

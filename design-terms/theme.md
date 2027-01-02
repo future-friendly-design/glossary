@@ -114,7 +114,7 @@ Which tokens belong in it is different for each project, because it depends on t
 2. **Try each setting in each language,** with real text, together with somebody who reads the language.
 3. **When a language needs another value, give that setting a token in the language theme.** For the other languages, the token can point to the value of the brand.
 
-**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the font size. The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
+**In Figma, not every setting can switch.** The typeface, the weight and the size can come from variables, so they can change with the mode.<sup>12</sup> A percentage that you type into a text style, for line height or letter spacing, stays the same in every mode. A number variable can switch, but Figma reads its number for letter spacing as pixels,<sup>13</sup> so the space no longer follows the [font size](typography/font-size.md). The Figma text styles of Future Friendly UI save line height and letter spacing as percentages. So in Figma, a language that needs another percentage needs another text style. In the code, the theme can switch both.
 
 ***
 
@@ -177,8 +177,9 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>To support another language: which settings may need another value? (4)</summary>
+<summary>To support another language: which settings may need another value? (5)</summary>
 
+* [Font size](typography/font-size.md): the number that sets how large text is. If one language needs larger text, its theme can hold another value
 * [Letter spacing](typography/letter-spacing.md): the space between the characters in a piece of text. Arabic needs zero added space, so a small space that helps in English cannot be one setting for every language
 * [Line height](typography/line-height.md): how much space each line takes up. Marks that reach far up or down need more of it, so a theme for a language can hold a higher value
 * [Text style](design-systems/text-style.md): one name for all the settings of a text. Where a setting cannot switch in Figma, the language needs a text style of its own
@@ -197,7 +198,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 <details>
 
-<summary>Backlinks: 94 pages that link to Theme</summary>
+<summary>Backlinks: 95 pages that link to Theme</summary>
 
 **Design systems (15):** [Accessibility](design-systems/accessibility.md) · [Breaking change](breaking-change.md) · [Component](component.md) · [Design system](design-system.md) · [Extended collection](design-systems/extended-collection.md) · [Figma variable](figma-variable.md) · [Interaction state](design-systems/interaction-state.md) · [Mode](design-systems/mode.md) · [Parent component](design-systems/parent-component.md) · [Platform](design-systems/platform.md) · [Source of truth](source-of-truth.md) · [Style](design-systems/style.md) · [Text style](design-systems/text-style.md) · [Validation state](design-systems/validation-state.md) · [Variable collection](design-systems/variable-collection.md)
 
@@ -205,7 +206,7 @@ Which tokens belong in it is different for each project, because it depends on t
 
 **Language & linguistic terms (2):** [ISO 639](../language-terms/linguistics/iso-639.md) · [Language](../language-terms/linguistics/language.md)
 
-**Typography (12):** [Baseline](typography/baseline.md) · [Kerning](typography/kerning.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Line length](typography/line-length.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
+**Typography (13):** [Baseline](typography/baseline.md) · [Font size](typography/font-size.md) · [Kerning](typography/kerning.md) · [Legibility](typography/legibility.md) · [Letter spacing](typography/letter-spacing.md) · [Line height](typography/line-height.md) · [Line length](typography/line-length.md) · [Readability](typography/readability.md) · [Script (typeface)](typography/script-typeface.md) · [Small caps](typography/small-caps.md) · [Tracking](typography/tracking.md) · [Vertical trim](typography/vertical-trim.md) · [x-height](typography/x-height.md)
 
 **Design tokens (18):** [Alias token](design-tokens/alias-token.md) · [Brand](design-tokens/brand.md) · [Breakpoint](design-tokens/breakpoint.md) · [Colour ramp](design-tokens/colour-ramp.md) · [Component-specific token](design-tokens/component-specific-token.md) · [Composite token](design-tokens/composite-token.md) · [Decision token](design-tokens/decision-token.md) · [Density](design-tokens/density.md) · [Design token](design-token.md) · [Emphasis](design-tokens/emphasis.md) · [Option token](design-tokens/option-token.md) · [Scale](design-tokens/scale.md) · [Theme dimension](design-tokens/theme-dimension.md) · [Token description](design-tokens/token-description.md) · [Token name](design-tokens/token-name.md) · [Token structure](design-tokens/token-structure.md) · [Token value](design-tokens/token-value.md) · [White-label](design-tokens/white-label.md)
 

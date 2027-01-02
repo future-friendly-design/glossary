@@ -58,11 +58,11 @@ If we zoom out to look at the entire [design system](../design-system.md), the b
 
 The job of the baseline in the design system is to keep a line of text level, even when it mixes sizes or [fonts](../../programming-terms/fonts/font.md). An icon beside the text is often placed in another way: it is centred. So when the baseline moves up or down, the text moves with it, and the icon does not.
 
-Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the font decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>6</sup> So when a team changes the font, and keeps the text size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>7</sup>
+Take a button with an icon and the word Save. The icon is centred in the button. The word sits on the baseline, and the font decides how high that line is inside the [line height](line-height.md), the space that one line of text takes up.<sup>6</sup> So when a team changes the font, and keeps the font size and the line height, the word can move a little higher or lower. The icon has not moved, so it may no longer look centred beside the word.<sup>7</sup>
 
-<figure><img src="../../.gitbook/assets/baseline-two-fonts.png" alt="The same button in two fonts, with an icon and the word Save. The icon is at the same height in both. The word is higher in Newsreader than in Open Sans."><figcaption><p>The same button in two fonts, Open Sans and Newsreader, with the same text size, line height and padding. Drawn in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
+<figure><img src="../../.gitbook/assets/baseline-two-fonts.png" alt="The same button in two fonts, with an icon and the word Save. The icon is at the same height in both. The word is higher in Newsreader than in Open Sans."><figcaption><p>The same button in two fonts, Open Sans and Newsreader, with the same font size, line height and padding. Drawn in Chrome 159 on a Mac, December 2026.</p></figcaption></figure>
 
-So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a language and the team chooses another font for it. Then look at the places where text sits beside an icon, and move the icon up or down where it no longer looks centred beside the text.
+So a new font can shift the text in every [component](../component.md) that uses it, such as buttons, menus and tabs. The same thing can happen when the product adds a language and the team chooses another font for it. Then first put the text back in the middle, as on [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md#why-it-matters-in-design-systems). After that, look at the places where text sits beside an icon, and move the icon only where it still does not look centred.
 
 Thinking about a multi-language design system, it's important to remember that the alphabetic baseline is one way of aligning text, it is not universal. Calculating typography design decisions using the baseline of one script (most commonly Latin for English language support) will not scale across all languages. Line height, [vertical trim](vertical-trim.md) and any text alignment pinned to a bottom baseline may need to be rebuilt when adding support for new languages in your design system. That is a signal: some of these decisions may need to live in a language [theme](../theme.md#when-one-setting-does-not-suit-every-language), the decisions that change with the active language.
 
@@ -76,8 +76,8 @@ The first four are shown here with Latin letters, and some other scripts use the
 | [x-height](x-height.md) | The height of the short lowercase letters, such as x | Yes, up to the top of the x<sup>9</sup> |
 | [Ascender](ascender.md) | Only the part of a letter above the x-height, such as the top of a b<sup>10</sup> | It starts at the x-height. How high it reaches is measured from the baseline |
 | [Descender](descender.md) | Only the part of a letter below the baseline, such as the tail of a g | Yes, down to the end of the tail |
-| [Line height](line-height.md) | How much space each line of text takes up, including the text | No. When every line has the same font, text size and line height, it is the distance from one baseline to the next<sup>11</sup> |
-| Font size | The number you set, such as 16px. It is the size of an imaginary box that each symbol is designed in, and not the height of a letter<sup>12</sup> | No |
+| [Line height](line-height.md) | How much space each line of text takes up, including the text | No. When every line has the same font, font size and line height, it is the distance from one baseline to the next<sup>11</sup> |
+| [Font size](font-size.md) | The number you set, such as 16px. It is the size of an imaginary box that each symbol is designed in, and not the height of a letter<sup>12</sup> | No |
 
 [Arabic](../../language-terms/writing-systems-and-scripts/arabic-script.md) and [Hebrew](../../language-terms/writing-systems-and-scripts/hebrew-script.md) have no capital and lowercase letters, so there is no cap height or x-height to measure.<sup>13</sup>
 
@@ -140,9 +140,10 @@ The first four are shown here with Latin letters, and some other scripts use the
 
 <details>
 
-<summary>To set the space around lines of text: what depends on the baseline? (5)</summary>
+<summary>To set the space around lines of text: what depends on the baseline? (6)</summary>
 
 * [Component](../component.md): a reusable piece of a user interface, such as a button. A new font can move the text in a component up or down while a centred icon stays where it is, so check every component that puts text beside an icon
+* [Font size](font-size.md): the number that sets how large text is. When it changes, the ascenders and descenders reach further from the baseline, or less far
 * [Leading](leading.md): an older word for line height. It can also mean only the extra space, as it does in CSS, so do not read a CSS leading value as the distance between baselines
 * [Line height](line-height.md): usually measured from one baseline to the next. When symbols reach further from the baseline, the line height may have to go up
 * [Theme](../theme.md): the styling decisions for one context, such as a language. When the symbols of a script reach further from the baseline, its theme can hold another line height

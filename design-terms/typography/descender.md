@@ -56,7 +56,7 @@ A descender is easy to mix up with the [descent](../../programming-terms/fonts/a
 
 ### Why it matters in design systems
 
-If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the padding in [components](../component.md), such as buttons, and to vertical trim. They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
+If we zoom out to look at a [design system](../design-system.md), descenders are part of typography, and are related to the padding (the space around the text) in [components](../component.md), such as buttons, and to vertical trim. They matter because they hang down into the space under a label. So your team has to decide where that space starts, at the baseline or below the descenders, and how much of it there is. Then the tail of a p has room in a small button, and people can see the whole letter.
 
 Put the word "page" in a button, and HELLO in the one beside it. With a vertical trim, both text boxes end at the baseline, and the tails of the "p" and the "g" hang below. The padding is the same number in both buttons, and it looks tighter under "page". Without a trim, both boxes keep room for descenders, so there is more space under both words, and still less under "page" than under HELLO. We tested this in Chrome in December 2026. So look at both words before you choose the padding, and choose it for "page", which has less room.
 

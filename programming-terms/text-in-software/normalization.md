@@ -53,7 +53,7 @@ For example, the é in the name José can be stored in two ways that look the sa
 
 All four also put [marks](../../language-terms/writing-systems-and-scripts/mark.md) in a fixed order. A letter can have one mark above it and one below it, and a person can type either one first. After normalization, both match.<sup>5</sup> This is not only about accents. The Korean syllable 한 can be stored as one character, or as its three letters,<sup>6</sup> and these two match as well.
 
-Normalization does not make look-alikes match, such as the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) "a" and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) а. It does not make a search for Zoe find Zoë, and it does not give text the right length for a character limit. The page on [code points](code-point.md) says what to do about look-alikes, and "In practice" about the other two.
+Normalization does not make look-alikes match, such as the [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) "a" and the [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) а. It does not make a search for Zoe find Zoë, and it does not give text the right length for a character limit. The page on [code points](code-point.md) says what to do about look-alikes, and "[In practice](#in-practice)" about the other two.
 
 ### Why it matters in design systems
 

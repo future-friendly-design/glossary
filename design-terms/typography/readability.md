@@ -42,18 +42,18 @@ A block of text is a paragraph or more. For example, picture a long help article
 
 Readability is a different question from [legibility](legibility.md), which is how easily a reader can see and recognise [characters](../../programming-terms/text-in-software/character.md), and tell one from another. Text that is hard to make out is also harder to read. But every character can be clear, and the paragraph can still be tiring to read.
 
-Readability also depends on the person, on the words, and on how the block is set. Here are four things that a designer can change:
+Readability also depends on the person, on the words, and on how the text is laid out. Here are four things that a designer can change:
 
-* **The size of the type.**<sup>4</sup>
+* **How large the text is,** set with the [font size](font-size.md).<sup>4</sup>
 * **The length of each line,** called the [line length](line-length.md), or the [measure](measure.md).<sup>5</sup>
 * **The space between the lines,** set with [line height](line-height.md). [Leading](leading.md) is an older word for it.
-* **The space between the characters,** called [letter spacing](letter-spacing.md). Changing it evenly is called [tracking](tracking.md). In a paragraph, leave it at zero, which keeps the spacing of the [font](../../programming-terms/fonts/font.md).
+* **The space between the characters,** called [letter spacing](letter-spacing.md). Changing it evenly is called [tracking](tracking.md). In a paragraph, leave letter spacing at zero, in Figma and in CSS. That keeps the spacing that comes with the [font](../../programming-terms/fonts/font.md).
 
-"Do and don't" has numbers to start with.
+Further down this page, [Do and don't](#do-and-dont) has a font size, a line height and a maximum width to start from.
 
-Some people change the spacing of text themselves, because more space helps them read.<sup>6</sup> WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, requires that your page still shows everything, and still works, when they add space up to set values (1.4.12, Level AA).<sup>7</sup>
+Some people change the spacing of text themselves, because more space helps them read.<sup>6</sup> WCAG 2.2, the standard for [accessible](../design-systems/accessibility.md) web content, requires that your page still shows everything, and still works, when they add space (requirement 1.4.12, Level AA).<sup>7</sup> The [test](#test-a-website-with-a-readers-spacing) on this page adds as much as WCAG asks for.
 
-The word also has a second meaning, used in writing and content work. There, readability is a measure of how complex the words and sentences are, and it is usually reported as a reading level.<sup>8</sup> Formulas such as Flesch-Kincaid give the score.<sup>9</sup> This entry is about how the text is set, and not about the wording.
+The word also has a second meaning, used in writing and content work. There, readability is a measure of how complex the words and sentences are, and it is usually reported as a reading level.<sup>8</sup> Formulas such as Flesch-Kincaid give the score.<sup>9</sup> This page is about how the text looks, and not about the wording.
 
 ### Why it matters in design systems
 
@@ -74,16 +74,16 @@ Readability is also connected to:
 
 | Do | Don't |
 | --- | --- |
-| Start long pages in English at a text size of `1rem` (16px), a line height of `1.5` (`150%` in Figma) and, for each paragraph, a maximum width of `36rem` (576px). In Open Sans, a line then holds about 73 characters.<sup>15</sup> The design systems Atlassian and Carbon use this size and line height for long text.<sup>16</sup> <sup>17</sup> | Use `36rem` for every typeface. In a narrower one, more characters fit in a line. The steps to find your width, and to set it in Figma and in code, are on [Line length](line-length.md#in-your-tools-and-code). |
-| In English, start a large heading, such as `2rem` (32px), at a line height of `1.25` (`125%` in Figma).<sup>18</sup> Start the rows of a table with a lot of data at a text size of `0.875rem` (14px) and a line height of `1.2858` (`128.58%` in Figma), which is 18px.<sup>19</sup> In Arabic, Hindi, Thai, Urdu and Vietnamese, start headings, table rows and small labels at the values that the next row gives for paragraphs. In Chinese, Japanese and Korean, start them at `1.5`: at `1.25`, the characters were whole, but an English g beside them was cut off.<sup>20</sup> | Give an English heading the `1.5` of a paragraph. Lines too far apart no longer look like one text.<sup>21</sup> |
+| Start long pages in English at a font size of `1rem` (16px), a line height of `1.5` (`150%` in Figma) and, for each paragraph, a maximum width of `36rem` (576px). In Open Sans, a line then holds about 73 characters.<sup>15</sup> The design systems Atlassian and Carbon use this size and line height for long text.<sup>16</sup> <sup>17</sup> | Use `36rem` for every typeface. In a narrower one, more characters fit in a line. The steps to find your width, and to set it in Figma and in code, are on [Line length](line-length.md#in-your-tools-and-code). |
+| In English, start a large heading, such as `2rem` (32px), at a line height of `1.25` (`125%` in Figma).<sup>18</sup> Start the rows of a table with a lot of data at a font size of `0.875rem` (14px) and a line height of `1.2858` (`128.58%` in Figma), which is 18px.<sup>19</sup> In Arabic, Hindi, Thai, Urdu and Vietnamese, start headings, table rows and small labels at the line height that the next row gives for paragraphs. In Chinese, Japanese and Korean, start them at `1.5`: at `1.25`, the characters were whole, but an English g beside them was cut off.<sup>20</sup> | Give an English heading the `1.5` of a paragraph. Lines too far apart no longer look like one text.<sup>21</sup> |
 | In Arabic, Chinese, Hindi, Japanese, Thai and Vietnamese, start paragraphs at a line height of `1.69` (`169%` in Figma), about what Google's Material 3 uses for text of `1rem`.<sup>20</sup> In Korean, start at `1.5`, as the design system of the South Korean government does.<sup>22</sup> If your Arabic text has vowel marks, start at `2`. Urdu in the Nastaliq style needs far more: in Noto Nastaliq Urdu, start at `3.2`.<sup>20</sup> | Use the English line height for every language. In Arabic, Hindi, Thai, Urdu and Vietnamese, marks above or below another symbol can be cut off. For Chinese and Japanese, `1.5` is the low end of what is common: line heights run from `1.5` to `2`.<sup>23</sup> <sup>24</sup> |
-| Put your product's own text in the page or card where people will read it, and test its paragraphs and headings for marks that are cut off, as on [Line height](line-height.md#do-and-dont). Then show two versions to somebody who reads the language, on a phone and on a wide screen: your old page, and the same page with the new size, line height and width. For a new page in another language, take the width from [the steps on Line length](line-length.md#in-your-tools-and-code), and where the row above starts at `1.69`, show the page at `1.69` and at `2`, in Korean at `1.5` and at `1.69`, in Arabic with vowel marks at `2` and at `2.4`, and in Urdu at `3.2` and at `3.7`.<sup>20</sup> Ask: "Which one is easier to read? Did you lose your place?" Use the one they choose, also if it is the old one. If they see no difference, keep the old page, or the line height you started with. | Judge by placeholder text, such as "Lorem ipsum", or by a single line. One line cannot show that lines are too close. |
+| Put your product's own text in the page or card where people will read it, and test its paragraphs and headings for marks that are cut off, as on [Line height](line-height.md#do-and-dont). Then show two versions to somebody who reads the language, on a phone and on a wide screen: your old page, and the same page with the new size, line height and width. For a new page in another language, take the width from [the steps on Line length](line-length.md#in-your-tools-and-code), and where the row above starts at `1.69`, show the page at `1.69` and at `2`, in Korean at `1.5` and at `1.69`, in Arabic with vowel marks at `2` and at `2.4`, and in Urdu at `3.2` and at `3.7`.<sup>20</sup> The second number is only a little higher, so that there is something to compare. Ask: "Which one is easier to read? Did you lose your place?" Use the one they choose, also if it is the old one, as long as no mark is cut off in it. If they see no difference, keep the old page, or the line height you started with. | Judge by placeholder text, such as "Lorem ipsum", or by a single line. One line cannot show that lines are too close. |
 | Line paragraphs up where each line starts: on the left in English, Hindi, Thai and horizontal Chinese, and on the right in Arabic. In [CSS](../../programming-terms/css.md), the code that styles web pages, `text-align: start` does both, if the code also marks Arabic as right to left, with `dir="rtl"`.<sup>25</sup> | Justify English text. That stretches each line so that both edges are straight, and the uneven spaces can join up into "rivers of white" down the page.<sup>26</sup> Chinese is different: the text of a book is normally justified.<sup>27</sup> For a web page, show both ways to somebody who reads Chinese, and ask which one is easier to read. |
 
 #### Test a website with a reader's spacing
 
 1. On a computer, show the bookmarks bar of Chrome or Firefox. Open this [list by Dylan Barrell](https://dylanb.github.io/bookmarklets.html), and drag "1.4.12 Text Spacing" onto the bar. This short piece of code only changes the spacing on a page, until you load that page again.
-2. Open a page of your product. If all its text is in English, go on to step 3. In another language, a line height can be more than `1.5` times the text size, such as `1.69` in Thai. The bookmark lowers them to `1.5`, and that can cut off marks that are safe on your page.<sup>28</sup> So first ask a developer for a copy of the bookmark that changes every line height below `1.5` to `1.5`, and leaves the higher ones as they are. Where the line height is `normal`, the font decides it, so the code has to measure a line first. Try the copy on a page with all your languages. It is right when lines of English at `1.2` and at `normal` move apart, and no lines in any language move closer together.
+2. Open a page of your product. If all its text is in English, go on to step 3. In another language, a line height can be more than `1.5` times the font size, such as `1.69` in Thai. The bookmark lowers them to `1.5`, and that can cut off marks that are safe on your page.<sup>28</sup> So first ask a developer for a copy of the bookmark that changes every line height below `1.5` to `1.5`, and leaves the higher ones as they are. Where the line height is `normal`, the font decides it, so the code has to measure a line first. Try the copy on a page with all your languages. It is right when lines of English at `1.2` and at `normal` move apart, and no lines in any language move closer together.
 3. Select the bookmark, or the copy. The code sets the space between lines, paragraphs, characters and words to the values in WCAG.<sup>29</sup> It worked if the space between characters or words changes. If a language does not use one of these, WCAG asks only for the others.<sup>30</sup> So when an Arabic or a Hindi word comes apart in this test, that is not a failure.
 4. Look at all the text, and first at buttons, menus, cards and table headings, in a window as wide as your screen and in one as narrow as you can make it. It fails if words are cut off or cover each other, and the reader has no other way to see them.<sup>31</sup> Open each menu, dialog and error message too, and select the bookmark again while it is open, because the code changes only what is on the page at that moment.<sup>32</sup> In a language that you cannot read, open the page in a second window too, without the bookmark, and compare. In our test, a button with a fixed width showed "Change your booki".<sup>33</sup>
 5. Ask a developer to replace the fixed `width` with a `min-width`, or the fixed `height` with a `min-height`, and to keep its number. For example, `width: 170px` becomes `min-width: 170px`. Then the box can grow. Load the page again, and repeat steps 3 and 4.
@@ -106,7 +106,7 @@ In these names, `body-md` is the medium size for paragraphs, and `statement-2xl`
 
 Between two paragraphs, leave the height of one line.
 
-`39rem` is wider than the `36rem` under "Do and don't", for two reasons. The test sentence has 78 characters, and `36rem` holds about 73. It is also measured in semi-bold, the widest text in these paragraphs. In the regular weight, the sentence would give `38rem`. At `39rem`, a line of regular text holds about 80 characters.<sup>35</sup> If you do not know yet how many characters you want in a line, start with `36rem`. For another typeface, measure the sentence again. For another language, take the line height from "Do and don't", and the width from [the steps on Line length](line-length.md#in-your-tools-and-code).
+`39rem` is wider than the `36rem` under "[Do and don't](#do-and-dont)", for two reasons. The test sentence has 78 characters, and `36rem` holds about 73. It is also measured in semi-bold, the widest text in these paragraphs. In the regular weight, the sentence would give `38rem`. At `39rem`, a line of regular text holds about 80 characters.<sup>35</sup> If you do not know yet how many characters you want in a line, start with `36rem`. For another typeface, measure the sentence again. For another language, take the line height from "[Do and don't](#do-and-dont)", and the width from [the steps on Line length](line-length.md#in-your-tools-and-code).
 
 If another way suits your team, use it.
 
@@ -120,10 +120,11 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To make a paragraph comfortable to read: which settings work together? (10)</summary>
+<summary>To make a paragraph comfortable to read: which settings work together? (11)</summary>
 
 * [Breakpoint](../design-tokens/breakpoint.md): the width at which a design changes for a smaller or larger screen. Large headings can get another size there, while paragraphs keep theirs
 * [Design token](../design-token.md): a named design decision that tools and code share. When a token holds the line height, one change makes text easier or harder to read in every component that uses it
+* [Font size](font-size.md): the number that sets how large text is. Larger text needs a wider column to keep as many characters in a line
 * [Leading](leading.md): an older word for line height. It can also mean only the extra space between lines, so ask which one a piece of advice is about
 * [Letter spacing](letter-spacing.md): the setting for tracking in Figma and CSS. Some readers change it themselves to make text easier to read
 * [Line height](line-height.md): how much space each line takes up. Lines that are too close are hard to follow, and lines that are too far apart stop looking like a paragraph
@@ -174,9 +175,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Readability</summary>
+<summary>Backlinks: 12 pages that link to Readability</summary>
 
-**Typography (6):** [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Line length](line-length.md) · [Measure](measure.md) · [Tracking](tracking.md)
+**Typography (7):** [Font size](font-size.md) · [Legibility](legibility.md) · [Letter spacing](letter-spacing.md) · [Line height](line-height.md) · [Line length](line-length.md) · [Measure](measure.md) · [Tracking](tracking.md)
 
 **Language & linguistic terms (1):** [L2 speakers (second language)](../../language-terms/linguistics/l2-speakers.md)
 

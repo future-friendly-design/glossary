@@ -115,7 +115,7 @@ These are not translation problems. They are structural problems, and they are s
 * [Baseline](../../design-terms/typography/baseline.md): the line that symbols are lined up on. Not every script sits on a bottom one, so alignment made for Latin may need to be done again
 * [Conjunct](conjunct.md): a shape made when consonants join with no vowel between them, as in Devanagari. A font needs this shape as well as the separate consonants
 * [Hanging baseline](hanging-baseline.md): a line at the top that symbols hang from. Next to Latin, the tops of the two scripts do not line up by default
-* [Joining](joining.md): makes letters connect and change shape by their place in a word. Added letter spacing pulls them apart, so keep it at zero
+* [Joining](joining.md): makes letters connect and change shape by their place in a word. Added letter spacing can pull them apart, so keep it at zero
 * [Mark](mark.md): a symbol that is added to another symbol. The rules say where marks go and how they stack, and that decides how tall your lines have to be
 * [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md): showing symbols in a different order from the stored one. Changing the font does not fix the order, because software does this work
 * [Script](script.md): the set of symbols and marks that the rules belong to. A new language in a script you support already brings no new script rules

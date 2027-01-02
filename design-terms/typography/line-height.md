@@ -37,7 +37,7 @@ license: CC-BY-4.0
 
 In [typography](../../terms/typography.md), line height is how much space each line of text takes up, including the text itself.<sup>1</sup>
 
-For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the font size.<sup>2</sup> Raise it to `2` and each line gets 32px. The text stays the same size, and the lines sit further apart.
+For example, a line height of `1.5` on 16px text gives each line 24px, because the number is multiplied by the [font size](font-size.md).<sup>2</sup> Raise it to `2` and each line gets 32px. The text stays the same size, and the lines sit further apart.
 
 An older word is [leading](leading.md), from the strips of lead that printers put between lines of metal type.<sup>3</sup> It can mean only the extra space between the lines, without the text.<sup>4</sup>
 
@@ -45,9 +45,9 @@ An older word is [leading](leading.md), from the strips of lead that printers pu
 
 If we zoom out to look at a [design system](../design-system.md), line height is part of typography, and is related to your [text styles](../design-systems/text-style.md), to the [components](../component.md) that hold text, and to the [languages](../../language-terms/linguistics/language.md) you support. It matters because a text style gives every language the same line height, and some languages need more room for their [marks](../../language-terms/writing-systems-and-scripts/mark.md), such as [accents](../../language-terms/writing-systems-and-scripts/diacritic.md). One line height may not suit every language, so it may need to live in the language [theme](../theme.md#when-one-setting-does-not-suit-every-language). That is the part of your [design tokens](../design-token.md) (named design decisions) that changes with the active language. So your team has to decide the line height of each text style, which languages need another value, and which components must grow. Then the marks have room, and the lines are easier to [read](readability.md).
 
-Take a list row with two lines of English at `1rem` (16px). A `rem` is the reader's base text size, usually 16 pixels. The line height is a token with the value `1.5`, so each line is 24px. With 12px of padding above and below, the row is 72px.
+Take a list row with two lines of English at `1rem` (16px). A `rem` is the reader's base text size, usually 16 pixels. The line height is a token with the value `1.5`, so each line is 24px. With 12px of padding, the empty [space](../design-tokens/spacing.md) inside the row, above and below, the row is 72px.
 
-Then your product adds Thai, written in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) letters and marks tend to reach further up and down than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) ones.<sup>5</sup> In [Noto Sans Thai Looped](../../programming-terms/fonts/noto-fonts.md) at `1.5`, the mark under อยู่ reaches the edge of its line.<sup>6</sup> So your team tries `1.69`, about what Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses at 16px for Arabic, Hindi, Thai and Vietnamese.<sup>7</sup> That leaves room. Your team goes no higher, because lines too far apart stop looking like one paragraph.<sup>8</sup> The row grows to about 78px. Buttons and form fields may need to grow.
+Then your product adds Thai, written in another [script](../../language-terms/writing-systems-and-scripts/script.md), a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) used to write one or more languages. [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) letters and marks tend to reach further up and down than [Latin](../../language-terms/writing-systems-and-scripts/latin-script.md) ones.<sup>5</sup> In [Noto Sans Thai Looped](../../programming-terms/fonts/noto-fonts.md) at `1.5`, the mark under อยู่ reaches the edge of its line.<sup>6</sup> So your team tries `1.69`, about what Google's [Material 3](https://m3.material.io/styles/typography/type-scale-tokens) uses at 16px for Arabic, Hindi, Thai and Vietnamese.<sup>7</sup> That leaves room. Lines too far apart stop looking like one paragraph,<sup>8</sup> so somebody who reads Thai sees the page at `1.69` and at `2`, and chooses, as on [Readability](readability.md#do-and-dont). At `1.69`, the row grows to about 78px. Buttons and form fields may need to grow.
 
 The token now needs two values. That is a signal that your tokens may need a language theme, which switches the value in the code. In Figma, a typed percentage ignores the theme, so Thai needs a second text style. A team without tokens makes the same style, and sets `1.69` for Thai in code.
 
@@ -184,19 +184,21 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>To space text well: which other spacing words will you meet? (3)</summary>
+<summary>To space text well: which other spacing words will you meet? (5)</summary>
 
+* [Font size](font-size.md): the number that the line height is multiplied by. When the text gets larger, each line gets taller
 * [Leading](leading.md): an older word for it, which can also mean only the extra space between lines
 * [Line length](line-length.md): how long a line runs, and longer lines usually need more space between them
+* [Spacing](../design-tokens/spacing.md): the empty space between things, such as the padding in a row. It is added to the line height, so check both when a row is too tall
 * [Vertical trim](vertical-trim.md): removes the extra space above and below text, so that the label in a button can look centred
 
 </details>
 
 <details>
 
-<summary>Backlinks: 60 pages that link to Line height</summary>
+<summary>Backlinks: 61 pages that link to Line height</summary>
 
-**Typography (12):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Line length](line-length.md) · [Measure](measure.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
+**Typography (13):** [Ascender](ascender.md) · [Baseline](baseline.md) · [Cap height](cap-height.md) · [Descender](descender.md) · [Font size](font-size.md) · [Leading](leading.md) · [Legibility](legibility.md) · [Line length](line-length.md) · [Measure](measure.md) · [Readability](readability.md) · [Script (typeface)](script-typeface.md) · [Vertical trim](vertical-trim.md) · [x-height](x-height.md)
 
 **Writing systems & script terms (15):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Diacritic](../../language-terms/writing-systems-and-scripts/diacritic.md) · [Hanging baseline](../../language-terms/writing-systems-and-scripts/hanging-baseline.md) · [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md) · [Mark](../../language-terms/writing-systems-and-scripts/mark.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Stacking script](../../language-terms/writing-systems-and-scripts/stacking-script.md) · [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md) · [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md) · [Tone mark](../../language-terms/writing-systems-and-scripts/tone-mark.md) · [Vertical text](../../terms/vertical-text.md) · [Writing system](../../language-terms/writing-systems-and-scripts/writing-system.md)
 

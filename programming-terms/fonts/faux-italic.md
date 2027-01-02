@@ -73,7 +73,7 @@ Say your product sells books, and it shows each title in italic. In English, ita
 
 The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A shop may do it in another way. So show the table to somebody who reads the language, such as your translator, before you use it.
 
-**Is your language not here,** such as Bengali? The designer asks a reader two questions, with a page of the product on the screen: how do you write the title of a book, and how do you make one word stand out? Then the designer writes both answers in the specification, and the developer adds a rule for that language, as under "In practice".
+**Is your language not here,** such as Bengali? The designer asks a reader two questions, with a page of the product on the screen: how do you write the title of a book, and how do you make one word stand out? Then the designer writes both answers in the specification, and the developer adds a rule for that language, as under "[In practice](#in-practice)".
 
 ### Common mistake
 
@@ -90,7 +90,7 @@ The rules for titles in Arabic, Hindi and Thai come from guides for subtitles. A
 
   The rules work only where the text has the right [language tag](../internationalization-and-localization/language-tag.md), here `ja` or `hi`. They also reach longer tags, such as `hi-Latn`, Hindi in Latin letters. Ask the reader about such text too.
 * **Forbid the faked slant as well,** in each language whose reader does not want it, in case somebody forgets a rule. For three languages: `:lang(ar), :lang(hi), :lang(ja) { font-synthesis-style: none; }`.<sup>33</sup> A real italic or oblique in the font still works. A stronger rule in your CSS can win over this one, and over the rules above. Do this after the step above. If you only forbid the slant, titles and emphasis look like the text around them.<sup>34</sup>
-* **Look for faked slants, and ask a reader.** Under "In practice", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, points at a title and at a stressed word, and asks about each one: is it clear why this stands out?
+* **Look for faked slants, and ask a reader.** Under "[In practice](faux-bold.md#in-practice)", the page on faux bold has one test for both, faked bold and faked italic, with who does each step. Then the designer shows the finished screen to somebody who reads the language, points at a title and at a stressed word, and asks about each one: is it clear why this stands out?
 
 ***
 

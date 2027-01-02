@@ -62,8 +62,8 @@ This relationship comes from Future Friendly UI, Sam Gordashko's design system. 
 
 | Step | Token | What it holds |
 | --- | --- | --- |
-| The size of the text | `brand-calculated.font-sizes.label-sm` | `0.75rem`, which is 12 pixels in most browsers |
-| The size of the icon beside it | `brand-calculated.icon.label-sm.size-standard` | A reference to the text size above |
+| The [font size](../typography/font-size.md) of the text | `brand-calculated.font-sizes.label-sm` | `0.75rem`, which is 12 pixels in most browsers |
+| The size of the icon beside it | `brand-calculated.icon.label-sm.size-standard` | A reference to the font size above |
 | The name that components use | `dimension.size.icon.label-sm.size-standard` | A reference to the icon size above |
 | One place it is used | `action.button.sm.icon.width` | A reference to the name above |
 
@@ -102,11 +102,12 @@ To find the relationships in your own system, try these.
 
 <details>
 
-<summary>To find what is connected: what do the parts share, and where can it hide? (4)</summary>
+<summary>To find what is connected: what do the parts share, and where can it hide? (5)</summary>
 
 * [Component](../component.md): a part you reuse, such as a button. The pages that use it are connected to it, so they can get a mistake as well as a fix
 * [Design system](../design-system.md): is spread over design files, code and what people know, so a relationship can be missing from the file you have open
 * [Design token](../design-token.md): a design decision with a name. Components that use the same token are connected through it, so one new value can change a button and a menu together
+* [Font size](../typography/font-size.md): how large text is. An icon beside a label can take its size from it, so both change together
 * [Token name](../design-tokens/token-name.md): what design tools and code use to ask for a token. A name that says which component the token is for shows you one place that a change will reach
 
 </details>

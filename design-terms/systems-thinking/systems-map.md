@@ -43,7 +43,7 @@ A systems map visualizes the relationships between the parts of the system, prov
 
 A [system](system.md) is a set of related parts that work together within a specific context to achieve a goal, and a [relationship](relationship.md) is how two of those parts are connected. At its simplest, a map is a few notes with lines between them. It leaves out most of the detail on purpose, so that you can see how a change in one area may reach the others. It is one of the tools of [systems thinking](systems-thinking.md), which means exploring a topic by looking at how its parts are connected.
 
-Some people draw systems maps with no lines at all. The section "How teams do it" shows why.
+Some people draw systems maps with no lines at all. The section "[How teams do it](#how-teams-do-it)" shows why.
 
 ### Why it matters in design systems
 
@@ -74,7 +74,7 @@ This is part of a map for Future Friendly UI, Sam Gordashko's design system, zoo
 
 | This note | Has a line to | Because |
 | --- | --- | --- |
-| Text size of a small label | Icon size beside a small label | The icon is the same size as the text |
+| [Font size](../typography/font-size.md) of a small label | Icon size beside a small label | The icon is the same size as the text |
 | Icon size beside a small label | Button, menu, select, input | They all use it for their icons |
 
 It is only two rows, and it already answers a real question: if the text gets bigger, what else has to be checked?
@@ -102,8 +102,9 @@ A map can also be tidy, with rows and columns, or a list in a text file. The rig
 
 <details>
 
-<summary>To draw a map: what goes on the notes, and what goes between them? (4)</summary>
+<summary>To draw a map: what goes on the notes, and what goes between them? (5)</summary>
 
+* [Font size](../typography/font-size.md): how large text is. On a map, it can be one of the notes, with a line to the icon that follows it
 * [Relationship](relationship.md): how a change to one part influences another. On many maps it is a line. Some people add arrows and some leave them off, so ask what a line means before you compare two maps
 * [System](system.md): a set of related parts that work together. Each part can be one note, and one map can be about one part of a bigger system
 * [System boundary](system-boundary.md): the line between what is inside and what is outside. Some maps show the parts on both sides of it

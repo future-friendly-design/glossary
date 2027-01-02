@@ -87,7 +87,7 @@ The team takes these steps:
 
    For a longer label, the first step on the page about text expansion gives the length.
 
-3. **Switch it on in the product.** The developer does this in a test version, and never in the one that customers get. "In practice" shows how.
+3. **Switch it on in the product.** The developer does this in a test version, and never in the one that customers get. "[In practice](#in-practice)" shows how.
 4. **Look at every component that shows text, before each release.** The designer opens each one with the fake text, at the width of a small phone, and compares it with the checklist. Start with buttons, tabs and table headings, because short labels grow the most.<sup>12</sup> The people in the last column of the checklist repair what stops the release, and the designer looks again.
 5. **Test the real translation too,** when it is ready, with people who read the language. Look then at everything that the fake text cannot show, such as Arabic letters that join.
 

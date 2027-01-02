@@ -155,8 +155,8 @@ The list of weights in step 1 is one part of adding a language. The page on [fon
 
 <summary>To make a text bolder: what do you look at again? (2)</summary>
 
-* [Line length](../../design-terms/typography/line-length.md): how far a line runs. Bold text is usually wider, so measure your maximum with the boldest weight that your paragraphs use
-* [Tracking](../../design-terms/typography/tracking.md): the adjustment of the space between all the characters in a piece of text by the same amount. In some fonts, the letters of a bolder label look crowded, and a little added space can help in English
+* [Line length](../../design-terms/typography/line-length.md): how far a line runs. Bold text is usually wider, so a maximum that you measured in regular can be too narrow for it. The approach at the end of that page measures the boldest weight
+* [Tracking](../../design-terms/typography/tracking.md): the adjustment of the space between all the characters in a piece of text by the same amount. In some fonts, the letters of a bolder label look crowded, and a little added space can help in English. The page on letter spacing says how much
 
 </details>
 
