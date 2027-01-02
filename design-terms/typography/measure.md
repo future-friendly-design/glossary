@@ -8,7 +8,7 @@ depth: core
 summary: In typography, measure is the length of a line of text, usually counted in characters per line.
 related: [line-length, line-height, typography]
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: "Line length (Butterick's Practical Typography)"
@@ -64,7 +64,7 @@ Change the width of a paragraph of body text until this sentence just fits on on
 <summary>To turn a measure into a width: what do you set, and where? (7)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. Its guideline may give a measure in characters, and the team has to turn that into a width
-* [Component](../component.md): a card or a dialog limits how wide its text can get. The same width holds more or fewer characters after a change of typeface or script
+* [Component](../component.md): a card or a dialog limits how wide its text can get. The same width holds more or fewer characters after a change of typeface, language or script
 * [CSS](../../programming-terms/css.md): the code that styles web pages. A measure becomes a maximum width there
 * [Design system](../design-system.md): shares components across teams. Set a maximum width for text once, so that each team does not have to choose its own
 * [Design token](../design-token.md): a named design decision that tools and code share. Save the width, and give the token a name that your team knows

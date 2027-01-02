@@ -97,7 +97,7 @@ Two languages that share a script can need different values too. A line height t
 
 * [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
-* [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font or script
+* [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font or language
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It may have to change when you add a language
 * [Line length](../design-terms/typography/line-length.md): how far a line runs. Lines that are too long make the next one hard to find, so set a maximum
 * [Measure](../design-terms/typography/measure.md): the typographer's word for line length. You may meet it in a guideline
@@ -128,7 +128,7 @@ Two languages that share a script can need different values too. A line height t
 * [Script](../language-terms/writing-systems-and-scripts/script.md): a set of symbols used to write one or more languages. Its rules decide which typography settings still make sense
 * [Segmentation](../programming-terms/text-in-software/segmentation.md): finding where a word or a sentence ends. In Thai and Chinese, software cannot use spaces for it, so test the search, and any text that code cuts short after a whole word
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
-* [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs, such as right to left in Arabic. It decides on which side each line starts
+* [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs, such as right to left in Arabic. It decides on which side each line starts
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects
 
 </details>

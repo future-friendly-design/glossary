@@ -21,7 +21,7 @@ related:
   - breaking-change
 child_of: design-system
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -159,7 +159,7 @@ To try this with your own components, start here.
 <summary>To use a component in more languages: what has to be able to change? (4)</summary>
 
 * [Internationalization (i18n)](../programming-terms/internationalization-and-localization/internationalization.md): making a product ready for other languages. When the words are kept apart from the component, a translation can be put in without building it again
-* [Line height](typography/line-height.md): how much space each line takes up. Some scripts need taller lines, and then the button may have to grow too
+* [Line height](typography/line-height.md): how much space each line takes up. Some languages need taller lines, and then the button may have to grow too
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): text in some scripts runs from right to left, so the parts of a component may have to change sides
 * [Text expansion](../programming-terms/internationalization-and-localization/text-expansion.md): a translation can need more space than the original, so a button that fits the word "Views" may not fit the same word in the next language
 

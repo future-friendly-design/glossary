@@ -121,7 +121,7 @@ If a word looks wrong in a Noto font, show it in a font from another maker too. 
 
 <details>
 
-<summary>To find a script in the collection: under which name do you look? (6)</summary>
+<summary>To find a family in the collection: under which name do you look? (6)</summary>
 
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): is in Noto Sans and Noto Serif, together with Latin and Greek, so you may not need another family
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi

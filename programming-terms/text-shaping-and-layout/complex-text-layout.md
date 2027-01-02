@@ -195,7 +195,7 @@ In every tool, test the shapes, as in step 3 above.
 * [ICU](../internationalization-and-localization/icu.md): a collection of code for text in many languages. It once had an engine for this work, which has been removed, so older advice may be out of date
 * [Left-to-right](../../language-terms/writing-systems-and-scripts/left-to-right.md): a direction of writing. It does not tell you that a script is simple: Devanagari runs this way
 * [Right-to-left](../../language-terms/writing-systems-and-scripts/right-to-left.md): a direction of writing. When Arabic starts from the right edge, only the direction is done
-* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way a script runs. Check it as well as the shaping, because one can be right and the other wrong
+* [Text direction](../../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs. Check it as well as the shaping, because one can be right and the other wrong
 
 </details>
 
