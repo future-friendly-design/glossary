@@ -48,7 +48,7 @@ The end of the file name tells you a little:
 | --- | --- |
 | `.ttf` or `.otf` | An OpenType font<sup>2</sup> |
 | `.ttc` or `.otc` | Several OpenType fonts in one file<sup>3</sup> |
-| `.woff2` | The same kind of font, packed into a smaller file for websites, with nothing taken out.<sup>4</sup> In 2025, about 65 percent of the fonts that web pages asked for were in this form<sup>5</sup> |
+| `.woff2` | The same kind of font, packed into a smaller file for websites.<sup>4</sup> In 2025, about 65 percent of the fonts that web pages asked for were in this form<sup>5</sup> |
 
 This is what an OpenType font can hold:
 

@@ -111,7 +111,7 @@ The test does not find a text that nobody wrote down. So for each component, the
 ### In practice
 
 * **Look the pieces up.** On this [search page](https://r12a.github.io/app-subtags/), the developer types the English name of the language under "Find", and takes the result with exactly this name and the type "language". `ja` is the language Japanese,<sup>22</sup> and `JP` is the region Japan.<sup>23</sup>
-* **Keep it short.** Japanese is `ja`. Add a piece only when it tells this text apart from another.<sup>24</sup> For Chinese, that is the form of the writing: `zh-Hans` for Simplified and `zh-Hant` for Traditional. `zh-CN` names a place, and not the form.<sup>25</sup> A CSS rule for `:lang(zh-Hans)` does not reach it.<sup>26</sup> The page on [fallback fonts](../fonts/fallback-font.md#in-practice) has two rules that reach both kinds of tag.
+* **Keep it short.** Japanese is `ja`. Add a piece only when it tells this text apart from another.<sup>24</sup> For Chinese, that is the form of the writing: `zh-Hans` for Simplified and `zh-Hant` for Traditional. `zh-CN` names a place, and not the form.<sup>25</sup> A CSS rule for `:lang(zh-Hans)` does not reach it.<sup>26</sup> The page on [fallback fonts](../fonts/fallback-font.md#in-practice) has rules that reach both kinds of tag.
 * **Write a rule for the language, and not for one region.** `:lang(fr)` also reaches text with the tag `fr-CA`, but `:lang(fr-CA)` does not reach text with `fr`.<sup>27</sup> A stronger or later rule can still win, as the page on [Noto fonts](../fonts/noto-fonts.md) explains. The page on [faux italic](../fonts/faux-italic.md) has such rules too.
 
 ***

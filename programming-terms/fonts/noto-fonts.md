@@ -124,7 +124,7 @@ If a word looks wrong in a Noto font, show it in a font from another maker too. 
 <summary>To find a family in the collection: under which name do you look? (7)</summary>
 
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): is in Noto Sans and Noto Serif, together with Latin and Greek, so you may not need another family
-* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi. The Noto Sans from Google Fonts has most of its characters too, so with that one first in your list, the other is hardly used
+* [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): has its own family, Noto Sans Devanagari, for languages such as Hindi. The Noto Sans from Google Fonts has the symbols of Hindi too, so with that one first in your list, the other is hardly used
 * [Ethiopic script](../../language-terms/writing-systems-and-scripts/ethiopic-script.md): has its own family, Noto Sans Ethiopic, for languages such as Amharic
 * [Greek script](../../language-terms/writing-systems-and-scripts/greek-script.md): is in Noto Sans and Noto Serif, together with Latin and Cyrillic, so do not look for a family with Greek in its name
 * [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md): is in Noto Sans and Noto Serif. The families for other scripts can have Latin letters too, so the order of the list decides which ones people see

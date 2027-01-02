@@ -150,7 +150,7 @@ Ask a developer for your own font file, and test it in the same way, with words 
 
 <summary>To name what you see: is it a ligature or something else? (6)</summary>
 
-* [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): its և looks like a ligature and is one stored character, so no setting takes it apart
+* [Armenian script](../../language-terms/writing-systems-and-scripts/armenian-script.md): its և looks like a ligature and is one stored character, so switching ligatures off does not take it apart
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. A ligature still counts as two or more of them in the stored text
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that join, in scripts such as Devanagari. Often they become one glyph, and sometimes the first one only loses its upright line
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect and each keep a glyph of their own. In a ligature, one glyph takes the place of several
