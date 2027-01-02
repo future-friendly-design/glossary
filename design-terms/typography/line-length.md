@@ -171,9 +171,9 @@ If another way suits your team, use it.
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Line length</summary>
+<summary>Backlinks: 11 pages that link to Line length</summary>
 
-**Typography (4):** [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Readability](readability.md)
+**Typography (5):** [Font size](font-size.md) · [Legibility](legibility.md) · [Line height](line-height.md) · [Measure](measure.md) · [Readability](readability.md)
 
 **Writing systems & script terms (1):** [Vertical text](../../terms/vertical-text.md)
 

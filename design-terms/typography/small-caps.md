@@ -185,9 +185,9 @@ If your labels have the class name `label`, a developer writes `.label:lang(ar),
 
 <details>
 
-<summary>Backlinks: 10 pages that link to Small caps</summary>
+<summary>Backlinks: 11 pages that link to Small caps</summary>
 
-**Typography (3):** [Figure styles](figure-styles.md) · [Tracking](tracking.md) · [x-height](x-height.md)
+**Typography (4):** [Figure styles](figure-styles.md) · [Font size](font-size.md) · [Tracking](tracking.md) · [x-height](x-height.md)
 
 **Font terms (5):** [Font subsetting](../../programming-terms/fonts/font-subsetting.md) · [Font weight](../../programming-terms/fonts/font-weight.md) · [Glyph](../../programming-terms/fonts/glyph.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [Typeface](../../programming-terms/fonts/typeface.md)
 

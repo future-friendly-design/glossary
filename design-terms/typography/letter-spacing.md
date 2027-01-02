@@ -164,9 +164,9 @@ Then the product adds Arabic, where most letters of a word connect,<sup>17</sup>
 
 <details>
 
-<summary>Backlinks: 27 pages that link to Letter spacing</summary>
+<summary>Backlinks: 28 pages that link to Letter spacing</summary>
 
-**Typography (4):** [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
+**Typography (5):** [Font size](font-size.md) · [Kerning](kerning.md) · [Legibility](legibility.md) · [Readability](readability.md) · [Tracking](tracking.md)
 
 **Writing systems & script terms (8):** [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md) · [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md) · [Hebrew script](../../language-terms/writing-systems-and-scripts/hebrew-script.md) · [Joining](../../language-terms/writing-systems-and-scripts/joining.md) · [Mongolian script (traditional)](../../language-terms/writing-systems-and-scripts/mongolian-script.md) · [Shirorekha](../../language-terms/writing-systems-and-scripts/shirorekha.md) · [Tamil script](../../language-terms/writing-systems-and-scripts/tamil-script.md) · [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md)
 
