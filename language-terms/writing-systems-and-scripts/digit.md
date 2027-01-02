@@ -62,7 +62,7 @@ The digits 0 to 9 are used with many scripts, and many scripts also have a set o
 | [Arabic](arabic-script.md)-Indic digits | ٠١٢٣٤٥٦٧٨٩ | ٢٠٢٦ | Arabic, in most Arabic-speaking countries<sup>4</sup> |
 | Extended Arabic-Indic digits | ۰۱۲۳۴۵۶۷۸۹ | ۲۰۲۶ | Persian, Urdu and others<sup>5</sup> |
 
-**The table does not say which set your readers expect,** because one language can use two. Arabic is usually written with 0 to 9 in Morocco and with ٠ to ٩ in Egypt.<sup>6</sup>
+**The table does not say which set your readers expect.** One language can use two. Arabic is usually written with 0 to 9 in Morocco and with ٠ to ٩ in Egypt.<sup>6</sup>
 
 **Two sets can look almost the same.** Arabic has ٤ for four, and Persian has ۴ for four. They are two different [characters](../../programming-terms/text-in-software/character.md).<sup>7</sup>
 
@@ -85,27 +85,18 @@ Say your shop adds Marathi and Hindi, two languages in the Devanagari script. Yo
 
 So the team does this, for each language:
 
-1. **Ask which digits readers expect.** The designer shows two lines, such as these for Hindi, to the person who translates the product and to two customers who read it. Which one do they expect in your shop? For another language, a developer makes the lines with the code [below](#in-your-tools-and-code), once with `-u-nu-latn` and once with the other set. CLDR has 〇 to 九, `hanidec`, for Chinese, and no other set for Russian.<sup>12</sup>
+1. **Ask which digits readers expect.** The designer shows two lines, such as these for Hindi, to the person who translates the product and to two customers who read it. Which one do they expect in your shop? For another language, a developer makes the lines on a web page with the code [below](#in-your-tools-and-code), in your currency: once with `-u-nu-latn`, and once with the digits of its own script, if it has them. In the Arabic script, the phone number goes in `bdo`, as in step 5.
    * ₹1,234.50, 3 अप्रैल 2026, 012-345
    * ₹१,२३४.५०, ३ अप्रैल २०२६, ०१२-३४५
 
    Ask about the phone number separately. If people disagree, use the set that most of them expect.
 2. **Write the answer in the specification,** with the locale: "Hindi, prices and dates: ० to ९, `hi-IN-u-nu-deva`". Always name the set. Without a name, `ar-EG`, Arabic for Egypt, gives ٠ to ٩, and plain `ar` gives 0 to 9.<sup>14</sup>
 3. **Find the digits that somebody typed.** A developer shows a test version of the whole product, in every language, with `hi-IN-u-nu-deva` as the locale for prices, dates and counts. Do this also when you chose 0 to 9: a typed 2026 stands out there. On each screen, the designer looks for a price, date or count with 0 to 9. It was typed into the code or your texts, or its code has no locale, so the developer repairs it. Leave out phone numbers, because a locale does not change them.
-4. **Check the font on a web page.** A developer sets one price to 1234567890, in the set that you chose. In Chrome, look under Rendered Fonts, as the page on [fallback fonts](../../programming-terms/fonts/fallback-font.md) shows. If a font is there that your team did not choose, the developer adds one with these digits to the list of fonts. Do not check this in Figma. It replaces a missing character with one from a [Noto font](../../programming-terms/fonts/noto-fonts.md).<sup>15</sup> For a column of prices, also test the [figure styles](../../design-terms/typography/figure-styles.md#examples).
+4. **Check the font on a web page.** A developer sets one price to 1234567890, in the set that you chose. In Chrome, look under Rendered Fonts, as the page on [fallback fonts](../../programming-terms/fonts/fallback-font.md) shows. If a font is there that your team did not choose, the developer adds one with these digits to the list of fonts. Do not check this in Figma. It replaces a missing character with one from a [Noto font](../../programming-terms/fonts/noto-fonts.md).<sup>15</sup> For a column of prices, also test [figure styles](../../design-terms/typography/figure-styles.md#examples).
 5. **Look at a phone number in the Arabic script.** Its words run from [right to left](right-to-left.md), and digits from [left to right](left-to-right.md).<sup>16</sup> So 012-345 can appear as 345-012.<sup>17</sup> A developer puts this number in your product, in the set that you chose for phone numbers, after رقم الهاتف, Arabic for "phone number".<sup>18</sup> It is right when 012 stands on the left.<sup>19</sup> If not, the developer puts the number in `bdo`, as below.
-6. **Paste digits into your fields and your search.** Do this in each browser that you support, with each set of digits that your readers can type. These samples are for Hindi:
+6. **Paste digits into your phone field and your search.** Do this in each browser that you support, with each set of digits that your readers can type. For Hindi, paste a number that the form accepts, such as ०१२३४५, into the phone field. A developer checks that it is saved in 0 to 9, such as 012345. Then save two products, Test 2026 and Test २०२६. Each search, for 2026 and for २०२६, has to find both, with the names as you typed them. The repair is [below](#in-your-tools-and-code).
 
-   | Where | Paste | What is right |
-   | --- | --- | --- |
-   | Phone field | A number that the form accepts, such as ०१२३४५ | The same number in 0 to 9, such as 012345, is saved |
-   | Amount field | ₹१,२३४.५०, a price as your product writes it | 1234.50 is saved. If the form refuses the ₹, paste the price without it |
-   | Amount field | ₹१२,३४,५६७, a high price without decimals, written the same way | 1234567 is saved |
-   | Amount field | 1,234.50, and then 1,5 | 1234.50 and 1.5 are saved, or the form refuses them |
-   | Amount field | 12a | The form refuses it |
-   | Search, with two products, Test 2026 and Test २०२६ | 2026, and then २०२६ | Each finds both, with the names as you typed them |
-
-   A developer looks at what was saved. How to repair a field or a search is [below](#in-your-tools-and-code).
+   This tests digits, and not the signs in an amount: 1,234 is more than a thousand in English, and a little more than one in German.<sup>20</sup> So before a form saves an amount, it shows the amount that it read, written as your product writes prices. Then people can correct it.
 
 ### In your tools and code
 
@@ -120,7 +111,7 @@ new Intl.DateTimeFormat(locale, { dateStyle: "long" }).format(new Date(2026, 3, 
 
 The last line is for a phone number, which is text, so a locale alone does not change it. Use it only if readers expect these digits there.
 
-| Digits | At the end of the locale<sup>20</sup> |
+| Digits | At the end of the locale<sup>21</sup> |
 | --- | --- |
 | 0 to 9 | `-u-nu-latn` |
 | ० to ९ | `-u-nu-deva` |
@@ -128,7 +119,9 @@ The last line is for a phone number, which is text, so a locale alone does not c
 | Arabic-Indic, ٠ to ٩ | `-u-nu-arab` |
 | Extended Arabic-Indic, ۰ to ۹ | `-u-nu-arabext` |
 
-**Check each language in each browser that you support.** A developer pastes this line, with your locale and without `-u-nu-`, into the browser's console, a place to run code:<sup>21</sup>
+CLDR has a name for each other set too, such as `beng` for Bengali and `hanidec`, 〇 to 九, for Chinese.
+
+**Check each language in each browser that you support.** A developer pastes this line, with your locale and without `-u-nu-`, into the browser's console, a place to run code:<sup>22</sup>
 
 ```js
 Intl.NumberFormat.supportedLocalesOf("hi-IN").map(l => new Intl.NumberFormat(l).format(2026))  // ["2,026"]
@@ -144,7 +137,7 @@ It shows the set that this browser uses first. An empty list, `[]`, means that t
 
 That worked for every set in our test. `<bdi>`, which is the usual choice for names, failed for ٠ to ٩ in both browsers.<sup>17</sup>
 
-**To read the digits that people type,** turn them into 0 to 9 when the person sends the form:<sup>22</sup>
+**To read the digits that people type,** turn them into 0 to 9 when the person sends the form:<sup>23</sup>
 
 ```js
 // In Unicode, the digits of a set follow each other, from zero to nine. So n, the count of digits before this one, gives its value.
@@ -161,7 +154,6 @@ This works for every set in the table above, and for other sets of ten digits. I
 
 * **In a search,** compare copies of both texts, and keep the names as people typed them.
 * **In a field,** use `type="text"`, or `type="tel"` for a phone number, because Chrome kept nothing of १२३४ with `type="number"`. Check the number after `plainDigits`, and not before, as the steps on the page about [full-width](../../programming-terms/text-in-software/full-width.md) show.
-* **For an amount,** `plainDigits` is not enough, because the signs differ by language too: 1.234 in German is 1,234 in English.<sup>22</sup> A developer needs a tool that reads the number format of each of your languages, and tests it with the rows in step 6, in the locale that you wrote in step 2. Show people the amount again before you save it.
 
 ***
 
@@ -259,7 +251,7 @@ This works for every set in the table above, and for other sets of ten digits. I
 9. "The traditional Chinese system for writing numerals is not a decimal radix system" - The Unicode Standard, Version 18.0, Core Specification, 22.3.8 CJK Numerals [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-22/). The value of 十 is in Table 4-5 of chapter 4
 10. "Digit, Numeral digit, and Numeral are used as synonyms" - Arabic & Persian Layout Requirements, W3C, 6.1 Data formats & numbers [https://www.w3.org/TR/alreq/](https://www.w3.org/TR/alreq/)
 11. "represents self-contained content, potentially with an optional caption" - The Figure with Optional Figure Caption element, MDN [https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/figure](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/figure)
-12. In CLDR 49.1, the element `defaultNumberingSystem` is `deva` for Marathi [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml). For Hindi it takes the general value, `latn`, and the native digits are `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml). For Chinese, the native digits are `hanidec` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/zh.xml), and for Russian they are the general value, `latn` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ru.xml). Chrome 159 and Firefox 162 wrote both prices as here, with `mr-IN` and `hi-IN`, January 2027
+12. In CLDR 49.1, the element `defaultNumberingSystem` is `deva` for Marathi [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/mr.xml). For Hindi it takes the general value, `latn`, and the native digits are `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/hi.xml). Chrome 159 and Firefox 162 wrote both prices as here, with `mr-IN` and `hi-IN`, January 2027
 13. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with Inter from Google Fonts: each digit from ० to ९ changed when we changed the second font in the list, and the digits 0 to 9 did not. Chrome's developer tools named Devanagari MT for the ten digits in text marked as Hindi or Marathi, and Kohinoor Devanagari in other text. Both come with a Mac. Another device can have another one
 14. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: `hi-IN`, `ar-EG` and `ar`, with and without the name of a set, for a price, a date and a phone number. Both browsers gave the same
 15. "If a font doesn't support a character you input, Figma will render that specific character in a Noto font" - Add text in Chinese, Japanese, and Korean, Figma Learn [https://help.figma.com/hc/en-us/articles/360040449673](https://help.figma.com/hc/en-us/articles/360040449673)
@@ -267,6 +259,7 @@ This works for every set in the table above, and for other sets of ten digits. I
 17. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: a number between two Arabic words, in a paragraph that runs from right to left, with 0 to 9, with ٠ to ٩ and with ۰ to ۹. The parts changed places when a hyphen or a space stood between them, and not when a period or a no-break space did. With `<bdi>`, also with `dir="ltr"`, they still did for ٠ to ٩. With `<bdo dir="ltr">` every number kept its order, also with + and brackets. The line with "phone number" in Arabic gave the same in each set. "Part numbers may also require directional overrides" - Unicode Standard Annex #9: Unicode Bidirectional Algorithm [https://www.unicode.org/reports/tr9/](https://www.unicode.org/reports/tr9/). W3C says that `bdo` is not for the normal management of text in two directions: "it’s only for special cases, mostly educational" - Inline markup and bidirectional text in HTML [https://www.w3.org/International/articles/inline-bidi-markup/](https://www.w3.org/International/articles/inline-bidi-markup/)
 18. "Phone number" is رقم الهاتف in the Arabic translation of the Settings app, in the line `mobile_network_phone_number_title` - Android Open Source Project [https://android.googlesource.com/platform/packages/apps/Settings/+/refs/heads/main/res/values-ar/strings.xml](https://android.googlesource.com/platform/packages/apps/Settings/+/refs/heads/main/res/values-ar/strings.xml)
 19. "Don’t reverse the order of numerals in a specific number", with a phone number as one of the examples - Right to left, Human Interface Guidelines, Apple [https://developer.apple.com/design/human-interface-guidelines/right-to-left](https://developer.apple.com/design/human-interface-guidelines/right-to-left)
-20. The sets and their digits are in the file numberingSystems.xml of CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/numberingSystems.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/numberingSystems.xml). "These subtags provide additional data about the locale and are added to locale identifiers using the -u extension key" - Intl.Locale: numberingSystem, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Locale/numberingSystem](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/numberingSystem)
-21. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with the codes of more than 20 languages. The line gave `[]` for Wancho (`nnp`) in both browsers, where `nnp-u-nu-wcho` gave 2,026 in a browser set to English, and `en-u-nu-wcho` gave the digits of Wancho. Chrome set to Arabic for Egypt wrote ٢٬٠٢٦ for `nnp-u-nu-wcho`. The line gave `[]` for Nepali in Chrome, and २,०२६ in Firefox, which wrote the price and the date for `ne-u-nu-deva` in Nepali. The method "returns an array containing those of the provided locales that are supported in number formatting without having to fall back to the runtime's default locale" - Intl.NumberFormat.supportedLocalesOf(), MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/NumberFormat/supportedLocalesOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/supportedLocalesOf). In CLDR 49.1, Nepali has `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ne.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ne.xml)
-22. "a full set of digits has been encoded in a contiguous range, with ascending order of Numeric\_Value, and with the digit zero as the first code point in the range" - The Unicode Standard, Version 18.0, Core Specification, chapter 4 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/). Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: the code was right for 77 of the 78 sets of digits in CLDR 49.1. The other one is the Chinese 〇 to 九, which it leaves as they are. In a field with `type="number"`, Chrome kept nothing of १२३४, and Firefox kept 1234. With `type="text"`, both kept it. Both wrote 1234 as 1.234 in German and as 1,234 in English
+20. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: both wrote the number 1234 in English as 1,234, and the number 1.234 in German as 1,234 too
+21. The sets and their digits are in the file numberingSystems.xml of CLDR 49.1 [https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/numberingSystems.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/supplemental/numberingSystems.xml). "These subtags provide additional data about the locale and are added to locale identifiers using the -u extension key" - Intl.Locale: numberingSystem, MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/Locale/numberingSystem](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/Locale/numberingSystem)
+22. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with the codes of more than 20 languages. The line gave `[]` for Wancho (`nnp`) in both browsers, where `nnp-u-nu-wcho` gave 2,026 in a browser set to English, and `en-u-nu-wcho` gave the digits of Wancho. Chrome set to Arabic for Egypt wrote ٢٬٠٢٦ for `nnp-u-nu-wcho`. The line gave `[]` for Nepali in Chrome, and २,०२६ in Firefox, which wrote the price and the date for `ne-u-nu-deva` in Nepali. The method "returns an array containing those of the provided locales that are supported in number formatting without having to fall back to the runtime's default locale" - Intl.NumberFormat.supportedLocalesOf(), MDN [https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global\_Objects/Intl/NumberFormat/supportedLocalesOf](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/supportedLocalesOf). In CLDR 49.1, Nepali has `deva` [https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ne.xml](https://github.com/unicode-org/cldr/blob/release-49-1/common/main/ne.xml)
+23. "a full set of digits has been encoded in a contiguous range, with ascending order of Numeric\_Value, and with the digit zero as the first code point in the range" - The Unicode Standard, Version 18.0, Core Specification, chapter 4 [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-4/). Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac: the code was right for 77 of the 78 sets of digits in CLDR 49.1. The other one is the Chinese 〇 to 九, which it leaves as they are. In a field with `type="number"`, Chrome kept nothing of १२३४, and Firefox kept 1234. With `type="text"`, both kept it
