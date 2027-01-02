@@ -1,4 +1,4 @@
-"""Three mistakes that are right in the file and wrong on the page. check_glossary.py and check_templates.py use this."""
+"""Four mistakes that are right in the file and wrong on the page. check_glossary.py and check_templates.py use this."""
 import html
 import re
 import unicodedata
@@ -133,6 +133,49 @@ def misplaced_numbers(text):
             before = re.sub(f"{START}.*?{END}", "", block[:m.start()])
             if last_direction(before) == "R":
                 yield " ".join(before[-30:].split())
+
+
+def swapped_items(text):
+    """The lists of right-to-left items in a line that runs from left to right, such as "ك, ت and ب". The second one is drawn in front of the first.
+
+    What stands between two such items takes their direction, a digit counts as an item after them, and a bracket
+    follows what is in it and before it (Unicode Bidirectional Algorithm, rules N0 to N2). An English word in between
+    keeps the order. Left out: a sum such as ل + ا, which is read from right to left, and a sample in quotation marks.
+    """
+    def one_sample(m):
+        return m[0] if "L" in map(strong, m[0]) else m[0][0] + re.sub(r"[^\w\s]", " ", m[0][1:-1]) + m[0][-1]
+    for block, _ in blocks_of(text):
+        if first_direction(block) == "R":
+            continue
+        line = " ".join(re.sub(f"{START}.*?{END}", "", block).split())
+        plain = re.sub(r'"[^"]*"|“[^”]*”', one_sample, line)
+        pairs, opened = {}, []
+        for i, c in enumerate(plain):
+            if c in "([{":
+                opened.append(i)
+            elif c in ")]}" and opened and plain[opened[-1]] == "([{"[")]}".index(c)]:
+                pairs[opened.pop()] = i
+        item, letter, english, found = None, "", set(), []  # the last item, the last letter's direction, the brackets that run as English, and the places
+        for i, c in enumerate(plain):
+            if i in pairs:
+                inside = set(map(strong, plain[i:pairs[i]]))
+                if "L" in inside or "R" in inside and item is None:
+                    english |= {i, pairs[i]}
+            letter = strong(c) or letter
+            kind = unicodedata.bidirectional(c)
+            if strong(c) == "L" or i in english or kind == "EN" and letter != "R":
+                item = None
+            elif strong(c) == "R" or kind in ("AN", "EN"):
+                between = plain[item + 1:i] if item is not None else ""
+                in_a_number = between in tuple(".,:/") and plain[i - 2].isdigit() and c.isdigit()
+                if re.search(r'[][,;:.!?/|·•→←⇒↔–—(){}"“”&]', between) and not in_a_number:
+                    start = line.rfind(" ", 0, item) + 1
+                    if found and found[-1][1] >= start:
+                        start = found.pop()[0]
+                    found.append((start, (line + " ").index(" ", i)))
+                item = i
+        for start, end in found:
+            yield line[start:end].rstrip(",;:.")
 
 
 def english_in_cells(text):

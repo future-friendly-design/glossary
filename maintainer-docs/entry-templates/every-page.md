@@ -234,9 +234,10 @@ It does not repeat "Why it matters" or the example.
 
 - **A source number after Arabic or Hebrew letters** is drawn in front of them, also with a full stop in between. Put an English word between them: "appear as كتب in a word", and then the number. `check_glossary.py` finds it.
 - **A table cell that starts with Arabic or Hebrew and also holds English** is drawn from right to left. Start it with an English word, unless the whole cell is a sample in that language.
+- **Arabic or Hebrew items with only a comma, an arrow or another mark between them** are drawn in the opposite order. Put an English word between them: "ك, then ت, then ب".
 - **A numbered step** needs an empty line before it when it follows a paragraph. Without one, any number but 1 is drawn as part of the paragraph.
 
-`check_templates.py` prints a reminder for the last two.
+`check_templates.py` prints a reminder for the last three.
 
 ## Length
 

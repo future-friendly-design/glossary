@@ -51,7 +51,7 @@ Some swaps are needed, and others are a style choice:
 
 | What is typed | What appears | Is the swap needed? |
 | --- | --- | --- |
-| The Arabic letters ك, ت and ب | كتب | Yes. Most letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md) |
+| The Arabic letters ك, then ت, then ب | كتب | Yes. Most letters of a word connect, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md) |
 | The Arabic letters ل and ا | لا | Yes. The pair is written as one shape<sup>6</sup> |
 | The Devanagari consonants क and ष, with a [mark](../../language-terms/writing-systems-and-scripts/mark.md) between them that removes a vowel | क्ष | Yes. The two merge into a [conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md)<sup>7</sup> |
 | "f" and "i" | One merged "fi", in some fonts | No. It is a style choice<sup>8</sup> |
@@ -75,7 +75,7 @@ So test with several words. These are a start. The Arabic words also test the ma
 
 | Word | It looks right when | It looks wrong when |
 | --- | --- | --- |
-| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | Each letter connects to the next one, except after ا, ر and other letters that never do | There is a gap in another place, or a letter has the wrong shape |
+| Arabic: العَرَبِيَّة and كِتَابًا ("a book") | Each letter connects to the next one, except after ا and ر, and other letters that never do | There is a gap in another place, or a letter has the wrong shape |
 | Arabic: سلام ("peace") | The ل and the ا form one shape, لا | They stand side by side as two upright strokes. In a few modern fonts, this is on purpose<sup>13</sup> |
 | Hindi: हिन्दी | The न is short and joins the द | A small mark hangs under the न |
 | Hindi: मार्च ("March") | A small hook stands above the च | A whole र stands before the च |
