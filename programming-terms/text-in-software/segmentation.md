@@ -147,7 +147,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 
 <details>
 
-<summary>Backlinks: 16 pages that link to Segmentation</summary>
+<summary>Backlinks: 17 pages that link to Segmentation</summary>
 
 **Text encoding & character terms (4):** [Grapheme](grapheme.md) · [Grapheme cluster](grapheme-cluster.md) · [Normalization](normalization.md) · [Unicode Standard](unicode-standard.md)
 
@@ -157,7 +157,7 @@ Splitting text at the spaces to count words or to prepare it for a search. The J
 
 **Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
 
-**Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
+**Browse by topic (2):** [Characters, encoding & text model](../../terms/characters-encoding.md) · [Typography](../../terms/typography.md)
 
 </details>
 

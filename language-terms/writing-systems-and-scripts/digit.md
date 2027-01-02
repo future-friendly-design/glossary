@@ -219,11 +219,13 @@ This works for every set in the table above, and for other sets of ten digits. I
 
 <details>
 
-<summary>Backlinks: 35 pages that link to Digit</summary>
+<summary>Backlinks: 37 pages that link to Digit</summary>
 
 **Writing systems & script terms (28):** [Arabic script](arabic-script.md) · [Armenian script](armenian-script.md) · [Bengali-Assamese script](bengali-assamese.md) · [Bidirectional text](bidirectional-text.md) · [Canadian Aboriginal Syllabics script](canadian-aboriginal-syllabics.md) · [Cyrillic script](cyrillic.md) · [Devanagari script](devanagari.md) · [Ethiopic script](ethiopic-script.md) · [Georgian script (Mkhedruli)](georgian-script.md) · [Greek script](greek-script.md) · [Han characters script](han-characters.md) · [Hangul script](hangul.md) · [Hebrew script](hebrew-script.md) · [Hiragana script](hiragana.md) · [Katakana script](katakana.md) · [Latin script](latin-script.md) · [Mongolian script (traditional)](mongolian-script.md) · [Ol Chiki script](ol-chiki.md) · [Orthography](orthography.md) · [Syloti Nagri script](syloti-nagri.md) · [Symbol](symbol.md) · [Tamil script](tamil-script.md) · [Tategaki](tategaki.md) · [Text direction](text-direction.md) · [Thai script](thai-script.md) · [Tibetan script](tibetan-script.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
 **Language & linguistic terms (1):** [Language](../linguistics/language.md)
+
+**Typography (2):** [Figure styles](../../design-terms/typography/figure-styles.md) · [Legibility](../../design-terms/typography/legibility.md)
 
 **Font terms (3):** [Font coverage](../../programming-terms/fonts/font-coverage.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md)
 

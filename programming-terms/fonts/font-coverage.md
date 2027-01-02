@@ -178,7 +178,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>Backlinks: 66 pages that link to Font coverage</summary>
+<summary>Backlinks: 67 pages that link to Font coverage</summary>
 
 **Font terms (13):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -193,6 +193,8 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 **Text shaping & layout terms (3):** [Complex text layout](../text-shaping-and-layout/complex-text-layout.md) · [Shaping engine](../text-shaping-and-layout/shaping-engine.md) · [Text shaping](../text-shaping-and-layout/text-shaping.md)
 
 **Text encoding & character terms (3):** [Character encoding](../text-in-software/character-encoding.md) · [Combining mark](../text-in-software/combining-mark.md) · [Plane / Basic Multilingual Plane](../text-in-software/plane-bmp.md)
+
+**Browse by topic (1):** [Typography](../../terms/typography.md)
 
 </details>
 
