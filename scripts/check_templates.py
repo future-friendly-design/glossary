@@ -18,8 +18,9 @@ The wording is in scripts/words-to-avoid.txt. There, code and the quotes under C
 It also lists the inline code that holds a letter of another script, or a Latin letter with a mark, because what a
 reader is meant to see is plain text. It cannot judge English words. Strings that look like code are left out.
 
-And it lists two things that GitBook can draw wrongly, on landing pages too: a table cell that starts with a right-to-left
-letter and also holds English, and a numbered step that is drawn as part of the text before it. See scripts/display.py.
+And it lists three things that GitBook can draw wrongly, on landing pages too: a table cell that starts with a right-to-left
+letter and also holds English, a list of Arabic or Hebrew items that is drawn in the wrong order, and a numbered step that is
+drawn as part of the text before it. See scripts/display.py.
 """
 import argparse
 import os
@@ -28,7 +29,7 @@ import re
 import subprocess
 import unicodedata
 
-from display import english_in_cells, lost_steps, text_blocks, without_frontmatter
+from display import english_in_cells, lost_steps, swapped_items, text_blocks, without_frontmatter
 from pages import list_files, printable, without_code
 
 FOLDER = "maintainer-docs/entry-templates"
@@ -149,6 +150,9 @@ def display(texts):
         for cell in english_in_cells(text):
             yield (f"{path} has a table cell that starts with a right-to-left letter and also holds English: \"{cell}\". GitBook draws the "
                    "whole cell from right to left. Start it with an English word, unless the whole cell is a sample in that language")
+        for items in swapped_items(text):
+            yield (f"{path} has right-to-left items with no English word between them: \"{items}\". In an English sentence they are drawn in the "
+                   "opposite order. Write \"and\" or \"then\" between them, unless it is one sample in that language")
         for step in lost_steps(text):
             yield f"{path} has \"{step}\" straight after a line of text. If it is a numbered step, put an empty line before it, or it is drawn as part of that text"
 

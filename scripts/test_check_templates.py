@@ -134,6 +134,17 @@ class Display(unittest.TestCase):
                      "سلام means peace", "```\n| سلام means peace | a |\n```", "| `<b>` سلام | a |", "Text\n\n    | سلام means peace | a |", "<!--\n| سلام means peace | a |\n-->"):
             self.assertEqual(list(d.english_in_cells(text)), [], text)
 
+    def test_items_in_the_wrong_order(self):
+        for text in ("The Arabic letters ك, ت and ب", "| The Arabic letters ك, ت and ب | كتب |", "such as سلام, ل and ا are", "was أحمد, ياسمين, Anna, Zlatan", "(in ב, כ, and פ it", "Letters join: ب ح ث → بحث",
+                     "a ك/ت b", "a ك · ت b", "a ك; ت b", "a كتب (دار) b", "a \"كتب\", \"دار\" b", "They write كتب. سلام means peace", "a [كتب](a.md), [دار](b.md) b", "a `كتب`, `دار` b", "a **كتب**, **دار** b",
+                     "In كتب, 3 letters join", "a كتب, 3, دار b", "the digits ٣, ٤ and ٥", "the digits ٠–٩ here", "a كتب, ۳ b", "a كتب: دار b", "a كتب – دار b", "a كتب<sup>5</sup>, دار b", "a كتب,\nدار b"):
+            self.assertEqual(len(list(d.swapped_items(text))), 1, text)
+        self.assertEqual(list(d.swapped_items("Our test: كتب, دار, مرحبا and سلام, then ك, ت too")), ["كتب, دار, مرحبا", "ك, ت"])
+        for text in ("ك, then ت, then ب", "In كتب, the Arabic letters ك and ت and ب", "a كتب and دار b", "(ل + ا) forms لا", "look like ك ت ب instead", "ب ح ث become بحث", "| ب, ت | two |", "a word (كتب), دار b", "a كتب (دار or book) b",
+                     "a كتب (\"book\"), دار (\"house\") b", "a **كتب** b", "says \"مرحبا, كيف حالك\" here", "says مرحبا، كيف حالك؟ here", "the digits ۳, ۴ and ۵", "the digits ٠ to ٩", "gave ١٬٢٣٤٫٥ and", "is ٣ أبريل ٢٠٢٦ here",
+                     "a بسعر 1,000 دولار b", "the letters a, b, 3, 4", "क, ख and ग", "```\nx ك, ت\n```", "a كتب<br>b دار", "1. a كتب.\n2. دار is b", "See ![ك, ت](b.png) b"):
+            self.assertEqual(list(d.swapped_items(text)), [], text)
+
     def test_a_step_that_is_drawn_as_text(self):
         for text in ("1. One.\n\nLook at the order.\n3. **Three.** Ask.", "Text\n2) Two", "1. One\n\n   More on one\n   2. Two", "* A bullet\n  2. Two", "**Bold**\n  12. Twelve", "Text\nmore text\n2. Two\n3. Three"):
             self.assertEqual(len(list(d.lost_steps(text))), 1, text)
@@ -143,10 +154,11 @@ class Display(unittest.TestCase):
             self.assertEqual(list(d.lost_steps(text)), [], text)
 
     def test_the_reminders(self):
-        lines = list(c.display({"x.md": "| سلام means peace |\n\ntext\n2. Two", "y.md": "fine"}))
-        self.assertEqual(len(lines), 2)
+        lines = list(c.display({"x.md": "| سلام means peace |\n\na ك, ت b\n\ntext\n2. Two", "y.md": "fine"}))
+        self.assertEqual(len(lines), 3)
         self.assertIn('"سلام means peace"', lines[0])
-        self.assertIn('"2. Two"', lines[1])
+        self.assertIn('"ك, ت"', lines[1])
+        self.assertIn('"2. Two"', lines[2])
 
 
 if __name__ == "__main__":
