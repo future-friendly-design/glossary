@@ -21,7 +21,7 @@ related:
   - text-shaping
 child_of: text-shaping
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,7 +52,7 @@ Whether a script reorders has to be checked one script at a time. This glossary 
 | Script | What is stored | What appears | Is anything reordered? |
 | --- | --- | --- | --- |
 | [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md) | The consonant क, then the vowel mark for "i" | कि | Yes. This vowel mark is the only one in modern Devanagari that is written on the left<sup>7</sup> |
-| Devanagari | The consonants क, र and म, with a mark after र that removes its vowel | कर्म | Yes. The consonant र is stored before म, and appears as a small hook above म, called a [reph](../../language-terms/writing-systems-and-scripts/reph.md)<sup>8</sup> <sup>9</sup> |
+| Devanagari | The consonants क, र and म, with a [virama](../../language-terms/writing-systems-and-scripts/virama.md) after र. A consonant has a vowel of its own, usually "a", and this mark removes it | कर्म | Yes. The consonant र is stored before म, and appears as a small hook above म, called a [reph](../../language-terms/writing-systems-and-scripts/reph.md)<sup>8</sup> <sup>9</sup> |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md) | The consonant க, then the vowel mark for "e" | கெ | Yes. The vowel mark appears on the left<sup>10</sup> |
 | [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) | The vowel symbol ไ, then the consonant ก | ไก | No. A vowel on the left is also typed and stored first<sup>11</sup> |
 
@@ -91,7 +91,7 @@ A circle in that line has two common causes:
 
 ### In practice
 
-* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". The page on grapheme clusters has the tests. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
+* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". The page on [UTF-16](../text-in-software/utf-16.md) shows how to see a wrong cut in a preview. If the browser cuts by width, the page on [truncation](../internationalization-and-localization/truncation.md) says what to do. The page on grapheme clusters has tests for a counter and for a limit. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
 * **Test a word that reorders in each tool.** हिन्दी has a vowel mark on the left, and मार्च ("March") has a reph. The page on shaping engines has a picture of both, right and wrong. Ask somebody who reads the language whether every symbol is where it belongs.
 
 ***
@@ -120,7 +120,7 @@ A circle in that line has two common causes:
 
 <details>
 
-<summary>To fix a mark on the wrong side: what do you change? (7)</summary>
+<summary>To fix a mark on the wrong side: what do you change? (8)</summary>
 
 * [Character](../text-in-software/character.md): one unit of text, such as a letter. When the tool is the cause, leave the stored order as it is, because moving a mark breaks the word in tools that shape text
 * [Design system](../../design-terms/design-system.md): write down who repairs what: the developer or the maker of a tool the software, and a reader of the language the text
@@ -129,17 +129,20 @@ A circle in that line has two common causes:
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. A vowel mark that appears before its consonant can be correct, so ask a reader before you change anything
 * [OpenType](../fonts/opentype.md): the most widely used format for font files. For Devanagari, a font in this format is not meant to do the reordering
 * [Shaping engine](shaping-engine.md): the software that does the reordering, by its own rules for the scripts that need it. A mark on the wrong side usually means that a tool did not do it
+* [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes the vowel of a consonant. When a font shows it between two consonants, the mark for "i" stands after it, and that is the right place
 
 </details>
 
 <details>
 
-<summary>To cut or count text: how do you keep a syllable together? (4)</summary>
+<summary>To cut or count text: how do you keep a syllable together? (6)</summary>
 
 * [Component](../../design-terms/component.md): a reusable part of an interface. One that divides a message can leave a vowel mark without its consonant, on a circle of dots
 * [Grapheme cluster](../text-in-software/grapheme-cluster.md): roughly what a reader sees as one character. Ask for text to be cut by these, so a consonant keeps its vowel mark
 * [Segmentation](../text-in-software/segmentation.md): dividing text into units, such as words. It finds the places where text can usually be cut safely
 * [Symbol](../../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. If you cut the last stored one from कि, the symbol on the left is the one that goes
+* [Truncation](../internationalization-and-localization/truncation.md): cutting text short so that it fits. When the browser cuts by width, it can cut inside a syllable in Devanagari, so its page says what to do there
+* [UTF-16](../text-in-software/utf-16.md): a way of storing text in pieces of one size. Code that cuts by these pieces can take a vowel mark off its consonant, and its page has a test for that
 
 </details>
 

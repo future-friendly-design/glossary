@@ -22,7 +22,7 @@ related:
   - matra
 child_of: text-shaping
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,8 +52,10 @@ These are four things that can happen in such a script. This glossary does not c
 | --- | --- | --- |
 | Letters connect | In كتب, the Arabic letters ك and ت and ب connect<sup>4</sup> | [Joining](../../language-terms/writing-systems-and-scripts/joining.md) |
 | Two letters become one shape | In لا, the Arabic letters ل and ا are one shape<sup>5</sup> | [Ligature](../fonts/ligature.md) |
-| Consonants merge | The Devanagari consonants क and ष, with no vowel between them, appear as क्ष<sup>6</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
+| Consonants merge | The Devanagari consonants क and ष appear as क्ष, when a [virama](../../language-terms/writing-systems-and-scripts/virama.md) is stored between them. This mark removes the vowel that the first one has of its own<sup>6</sup> | [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md) |
 | A [mark](../../language-terms/writing-systems-and-scripts/mark.md) appears before the consonant it is stored after | The vowel mark in the Devanagari कि<sup>7</sup> | [Reordering](reordering.md) |
+
+Thai needs something else: sometimes one mark has to stand on top of another. The page on text shaping shows this.
 
 "Complex" is about the work for the software. It says nothing about how hard a script is to read or to write. The word compares these scripts with the [Latin script](../../language-terms/writing-systems-and-scripts/latin-script.md), above all with English.<sup>8</sup> English text is shaped too, and usually needs less work.
 
@@ -73,9 +75,15 @@ Say your team makes a brochure in Adobe InDesign, and it needs an Arabic version
 Then the team takes three steps:
 
 1. **Write the settings beside each tool,** in the guidelines of the design system. [In your tools and code](#in-your-tools-and-code) shows what to set in common tools. The person who uses the tool most does this. Say who has to install or switch on what.
-2. **Test the direction with a mixed line.** Paste "سلام Figma 2026!" into the tool, without the quotation marks, and set the direction to right to left. This page is in English, so even here the line stands in the wrong order. Then compare the order with the picture below the steps.<sup>13</sup> Do not look only at the edge: a line can stand at the right edge and still run from left to right. There are three results:
-   * **The order in the box marked "Correct":** the direction is right.
-   * **The order in the box marked "Wrong":** the line still runs from left to right. Look at the setting again. If it is on, show the line to the seller, or to the developer of your own product.
+2. **Test the direction with three mixed lines.** Paste each one into the tool, without the quotation marks, in a text box of its own. For Hebrew, put שלום in the place of سلام. This page is in English, so the first two stand in the wrong order here. You can still copy them, because the stored order is right.
+   * "سلام Figma 2026!", with the direction set to right to left. It has to look like the box marked "Correct" in the picture below the steps.<sup>13</sup>
+   * "Figma سلام 2026!", also set to right to left. From the right end to the left, it has Figma, then the Arabic word, then 2026, then the exclamation mark.
+   * "Say سلام to Figma!", set to left to right. "Say" has to stand at the left end, and the exclamation mark at the right end.
+
+   Do not look only at the edge: a line can stand at the right edge and still run from left to right. If a line is wrong:
+   * **Only the second line is wrong:** look at the setting again. Somebody may have lined up the text on the right, and not set the direction. If the direction is set, the tool probably goes by the first letter, and not by your setting. Then an Arabic text that starts with an English name goes wrong, so show this line to the seller, or to the developer of your own product.
+   * **Only the third line is wrong:** the tool probably turns every line that has Arabic in it. Show it to the same person.
+   * **The first line looks like the box marked "Wrong":** it still runs from left to right. Look at the setting again. If it is on, show the line to the seller, or to the developer of your own product.
    * **Another order:** the tool has another problem, so show it to the seller.
 3. **Test the shapes too.** The page on [shaping engines](shaping-engine.md) has seven words, with a picture. Ask somebody who reads the language to look at both results.
 
@@ -101,6 +109,8 @@ This is what the makers' own pages say about writing from right to left. We read
 
 * **Adobe InDesign:** select Adobe World-Ready Paragraph Composer, as for Arabic. It supports Hindi too.<sup>25</sup> If the menu does not have it, try the Middle Eastern version of InDesign.<sup>16</sup> It is the one for Arabic and Hebrew, and its interface is in English.<sup>26</sup>
 * **LibreOffice:** set a font for Hindi in the same font setting as for Arabic. In a version before 26.2, switch on complex text layout first, for Hindi too.<sup>9</sup>
+
+**Is your text in Thai?** Thai runs from left to right too. In LibreOffice, set a font for it in the same place as for Hindi.<sup>9</sup> For another tool, search its help pages for "Thai".
 
 In every tool, test the shapes, as in step 3 above.
 
@@ -142,13 +152,14 @@ In every tool, test the shapes, as in step 3 above.
 
 <details>
 
-<summary>To write a test plan: which words do you try? (5)</summary>
+<summary>To write a test plan: which words do you try? (6)</summary>
 
 * [Conjunct](../../language-terms/writing-systems-and-scripts/conjunct.md): two or more consonants that merge. Try a word that has one, in every tool
 * [Joining](../../language-terms/writing-systems-and-scripts/joining.md): letters that connect. Try more than one word, such as سلام and العَرَبِيَّة in Arabic, because one easy word can hide a gap
 * [Ligature](../fonts/ligature.md): one shape that stands for two or more characters. Try a word with a required one, such as lam and alef in Arabic
 * [Mark](../../language-terms/writing-systems-and-scripts/mark.md): a small symbol that is added to another one. Try a word with marks, and look at where each one sits
 * [Reordering](reordering.md): showing symbols in a different order from the stored one. Try a word with a vowel mark that has to appear before its consonant
+* [Virama](../../language-terms/writing-systems-and-scripts/virama.md): a mark that removes the vowel of a consonant. Try हिन्दी, where it is stored after the न. If you can see it there, the font or the tool may lack something
 
 </details>
 
@@ -227,7 +238,7 @@ In every tool, test the shapes, as in step 3 above.
 10. "Standard Script - Any non-complex script; any script that does not require re-ordering or contextual analysis in the shaping process" - Developing OpenType Fonts for Standard Scripts (Microsoft) [https://learn.microsoft.com/en-us/typography/script-development/standard](https://learn.microsoft.com/en-us/typography/script-development/standard)
 11. "Bidirectional rendering is handling of text that reads both left-to-right and right-to-left" is the first of the "properties that a complex script might have" - About Complex Scripts (Microsoft) [https://learn.microsoft.com/en-us/windows/win32/intl/about-complex-scripts](https://learn.microsoft.com/en-us/windows/win32/intl/about-complex-scripts)
 12. "These features require the Middle Eastern or North African version of InDesign" - Control text direction in InDesign, Adobe Help, read on 30 December 2026 [https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/change-text-direction.html](https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/change-text-direction.html)
-13. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. With no direction set, the letters of سلام were connected and in the right order, and the line stood on the left with the ! on the right. With `dir="rtl"`, the line stood on the right with the ! on the left
+13. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac. With no direction set, the letters of سلام were connected and in the right order, and the line stood on the left with the ! on the right. With `dir="rtl"`, the line stood on the right with the ! on the left. In January 2027, in the same browsers, we tried "Figma سلام 2026!" too. With `dir="rtl"` both lines were right. With `dir="auto"`, which takes the direction from the first letter, only the line that starts with Arabic was right. "Say سلام to Figma!" was right with `dir="ltr"`, and wrong with `dir="rtl"`. With שלום, the results were the same
 14. "By default, Figma automatically handles text direction based on language detection. However, you can override text direction with controls", in the menu "Text > Text direction", and "In Figma Design files, text layers default to left alignment" - Add right-to-left text, Figma Learn, read on 30 December 2026 [https://help.figma.com/hc/en-us/articles/4972283635863](https://help.figma.com/hc/en-us/articles/4972283635863)
 15. "Add dir="rtl" to the html tag any time the overall document direction is right-to-left (RTL)" - Structural markup and right-to-left text in HTML (W3C) [https://www.w3.org/International/questions/qa-html-dir](https://www.w3.org/International/questions/qa-html-dir)
 16. "World-Ready composers let you create and edit text in Middle Eastern and other complex-script languages" and "To access full right-to-left and typographic support for these languages, install Hebrew or Arabic versions of InDesign" - Set up World-Ready composers for Arabic and Hebrew, Adobe Help, read on 1 January 2027 [https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/set-up-arabic-and-hebrew.html](https://helpx.adobe.com/indesign/desktop/language-and-proofing/arabic-and-hebrew/set-up-arabic-and-hebrew.html). We did not try it in InDesign

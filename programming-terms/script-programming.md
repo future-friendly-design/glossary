@@ -26,7 +26,7 @@ summary: In programming, a script is a set of written instructions that a comput
 related: [script, script-typeface, css, design-token, style-dictionary, design-system]
 contrasts_with: [script, script-typeface]
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors: [sam-gordashko]
 further_reading:
   - title: "Command line crash course (MDN)"
@@ -52,7 +52,7 @@ For example, this script renames layers in Figma. It is part of a plugin, a tool
 
 ```js
 for (const layer of figma.currentPage.selection) {
-  layer.name = layer.name.replace("btn", "button");
+  layer.name = layer.name.replaceAll("btn", "button");
 }
 ```
 

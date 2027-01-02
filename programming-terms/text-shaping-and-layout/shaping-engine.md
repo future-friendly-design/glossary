@@ -19,7 +19,7 @@ related:
   - complex-text-layout
 child_of: text-shaping
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,16 +66,16 @@ If we zoom out to look at a [design system](../../design-terms/design-system.md)
 
 Say your product is in English, Arabic and Hindi, and your team wants to buy a tool that makes images for social media, with a headline on each one. The seller says: "We support all languages." The designer asks for a trial, types the Hindi word हिन्दी, and saves the image. The tall mark belongs at the very start, and in the image it stands after the first consonant. The font is not the cause, so another font does not repair it.
 
-Before you buy, take four steps:
+Before you buy, take four steps. If you have the tool already, start at step 2:
 
 1. **Ask the seller.** The person who buys the tool sends these questions:
    * Does the tool shape the text in the finished file too, and not only while you type?
    * Which shaping engine does it use? HarfBuzz is a common answer: Chrome, Firefox, Figma, LibreOffice and Adobe InDesign use it, say its makers.<sup>13</sup> DirectWrite on Windows<sup>14</sup> and CoreText on a Mac<sup>15</sup> are two others. The name shows that the seller knows the subject. It does not replace step 2.
    * Who has checked the text in each of our languages? Can that person read the language?
-   * How do we set the text to run from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md)? The page on [complex text layout](complex-text-layout.md) has a line that tests this.
+   * How do we set the text to run from [right to left](../../language-terms/writing-systems-and-scripts/right-to-left.md)? The page on [complex text layout](complex-text-layout.md) has three lines that test this.
    * Can we use our own fonts?
    * If a word is wrong, who repairs it, and where do we report it?
-2. **Try these words.** The designer copies them from the table into the tool, in the [Noto fonts](../fonts/noto-fonts.md) of the picture: Noto Sans for each script, and Noto Serif Tibetan. If you cannot choose these fonts there, use one that the tool has for the script. A wrong word can then also come from that font, so ask the seller which of the two it is. Then the designer compares the finished file with the picture. The rings show where to look:<sup>16</sup>
+2. **Try these words.** The designer copies them from the table into the tool, in the [Noto fonts](../fonts/noto-fonts.md) of the picture: Noto Sans for each script, and Noto Serif Tibetan. If you cannot choose these fonts there, use one that the tool has for the script. A wrong word can then also come from that font, so ask the seller which of the two it is. For a script that runs from right to left, such as Arabic, the designer also puts in the three lines from step 2 on the page about complex text layout, because a single word does not show the order of a whole line. That page says what is right. Then the designer compares the words in the finished file with the picture. The rings show where to look:<sup>16</sup>
 
 <figure><img src="../../.gitbook/assets/shaping-engine-test-words.png" alt="Seven words, each shown twice: when the tool shapes the text, and when it does not. Without shaping, the letters of the two Arabic words stand apart and in the opposite order, and small marks pile up in the second word. In the first Hindi word, the tall mark stands after the first letter, and a small slanted mark hangs below. In the second Hindi word, a whole letter takes the place of the small hook on top. In the Tamil word, the round mark stands on the right. In the Thai word, two marks run into each other. In the Tibetan word, the curved mark is on the second letter, and the small letter below is under the last one. Orange rings are around these places."><figcaption><p>From top to bottom, the seven words of the table, in Noto fonts. Left: Chrome 159. Right: Pillow 11.3, with a setting that does not shape. December 2026.</p></figcaption></figure>
 
@@ -83,16 +83,16 @@ Before you buy, take four steps:
 | --- | --- |
 | Arabic: سلام ("peace") | The letters connect, except the last one |
 | Arabic: العَرَبِيَّة ("Arabic") | Each small mark is clear of the letters and of the other marks. Some tools connect the letters and still fail here<sup>17</sup> |
-| Hindi: हिन्दी ("Hindi") | A tall mark stands at the very start. The small slanted stroke under the word, in a ring on the right side of the picture, is not there |
+| Hindi: हिन्दी ("Hindi") | A tall mark stands at the very start. The small slanted mark under the word, in a ring in the right half of the picture, is not there |
 | Hindi: मार्च ("March") | A small hook stands on top, at the end |
 | [Tamil](../../language-terms/writing-systems-and-scripts/tamil-script.md): மே ("May") | The mark with two loops stands on the left |
 | [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ ("here") | Two marks stand above each letter, one over the other |
-| [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད ("Tibetan") | The curved mark is on the first letter, and the small letter below is under the third. The dot in the middle is not a letter |
+| [Tibetan](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད ("Tibetan") | The curved mark is on the first letter, and the small letter below is under ས, the third one. The dot in the middle is not a letter |
 
-3. **Ask somebody who reads the language.** You can compare shapes, and only a reader can say that a word is right. They add words of their own, because no list tests everything. For a script that is not in the table, this person writes the list.
-4. **Decide for each script.** The tool passes when every word is right in the finished file. This tests the tool, and not your own font: the pages on GSUB and GPOS have words for that. If a word is wrong, tell the seller, with a picture of the wrong word, a picture of the right one, and the name of the font. Until it is repaired, use another tool for this language, and write that in the guidelines of the design system.
+3. **Ask somebody who reads the language.** You can compare shapes, and only a reader can say that a word is right. They add words of their own, because no list tests everything. Also show them a text of three lines, as in step 3 on the page about text shaping, because a tool can show every word correctly and then cut one in two at the end of a line. For a script that is not in the table, this person writes the list.
+4. **Decide for each script.** The tool passes when every word is right in the finished file, and the reader says yes to the text of three lines. For a script that runs from right to left, the three lines for the direction have to be right there too. These seven words test the tool, and not your own font: the pages on GSUB and GPOS have words for that in Arabic, Hindi, Vietnamese and Yoruba. For Thai, use ที่นี่ again, and ปี ("year"). In both, each mark has to stay clear of the other marks and of the tall strokes, and the mark in ปี may not hang far out on the left.<sup>18</sup> Then ask the reader. For another script, somebody who reads the language writes the list. If a word or a line is wrong, tell the seller, with a picture of it, a picture of the right one, and the name of the font. For the direction, first look at the setting, as the page on complex text layout says. Until it is repaired, use another tool for this language, and write that in the guidelines of the design system.
 
-If your own team builds the tool, the developer adds a shaping engine, such as HarfBuzz, and tries the same words on the server too, the computer that makes the finished images. As with Pillow, the engine can be there on one computer and missing on another.
+If your own team builds the tool, such as the code that makes the picture beside a shared link, the developer adds a shaping engine, such as HarfBuzz, and tries the same words on the server too, the computer that makes the finished images. As with Pillow, the engine can be there on one computer and missing on another.
 
 ***
 
@@ -195,3 +195,4 @@ If your own team builds the tool, the developer adds a shaping engine, such as H
 15. "You could use Uniscribe if you are writing Windows software; you could use CoreText on macOS; or you could use HarfBuzz" - Why do I need a shaping engine?, HarfBuzz Manual [https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html](https://harfbuzz.github.io/why-do-i-need-a-shaping-engine.html)
 16. Our own test, December 2026. Correct: Chrome 159 and Firefox 162 on a Mac, in Noto fonts. Without shaping: Pillow 11.3 with its basic layout, in the same fonts. The Thai word สวัสดี ("hello") looked right without shaping, so it is no test. The names of Hindi and Tibetan and the months are from the Unicode data collection CLDR, version of December 2026 [https://github.com/unicode-org/cldr/tree/main/common/main](https://github.com/unicode-org/cldr/tree/main/common/main)
 17. Our own test, December 2026: we put the ready-made connected shapes of Noto Sans Arabic into Pillow 11.3 by hand, in the order of the screen, with no shaping engine. سلام looked right. In العَرَبِيَّة, two marks touched each other, and one ran into the dot of its letter
+18. Our own test, January 2027, in Chrome 159 and Firefox 162 on a Mac, with copies of Noto Sans Thai. Without GSUB and GPOS, the two marks in ที่นี่ ran into each other. Without GSUB alone, they did not, and the mark in ปี hung out on the left. Without GPOS alone, all marks were in place. "ปี" is in the Unicode data collection CLDR [https://github.com/unicode-org/cldr/blob/main/common/main/th.xml](https://github.com/unicode-org/cldr/blob/main/common/main/th.xml)

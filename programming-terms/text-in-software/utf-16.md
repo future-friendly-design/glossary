@@ -108,9 +108,11 @@ The server, the computer that receives the message, can count in another way. 馃
 
 <details>
 
-<summary>Backlinks: 7 pages that link to UTF-16</summary>
+<summary>Backlinks: 8 pages that link to UTF-16</summary>
 
 **Text encoding & character terms (6):** [Character encoding](character-encoding.md) 路 [Code unit](code-unit.md) 路 [Grapheme cluster](grapheme-cluster.md) 路 [Plane / Basic Multilingual Plane](plane-bmp.md) 路 [Surrogate pair](surrogate-pair.md) 路 [UTF-8](utf-8.md)
+
+**Text shaping & layout terms (1):** [Reordering](../text-shaping-and-layout/reordering.md)
 
 **Browse by topic (1):** [Characters, encoding & text model](../../terms/characters-encoding.md)
 
