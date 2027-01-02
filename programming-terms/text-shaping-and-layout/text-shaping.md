@@ -18,7 +18,7 @@ related:
   - gpos
   - opentype
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -48,7 +48,7 @@ A [mark](../../language-terms/writing-systems-and-scripts/mark.md) is a symbol t
 | Word | What shaping did |
 | --- | --- |
 | [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): سلام | Chose the form of each letter that connects to its neighbours, which is called [joining](../../language-terms/writing-systems-and-scripts/joining.md).<sup>2</sup> Shaping also made ل and ا into one shape<sup>3</sup> |
-| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md): हिन्दी | Moved the tall mark to the start. It is stored after the first letter. This is called [reordering](reordering.md).<sup>4</sup> Shaping also joined two consonants, so there is no small mark below |
+| [Devanagari](../../language-terms/writing-systems-and-scripts/devanagari.md): हिन्दी | Moved the tall mark to the start. It is stored after the first letter. This is called [reordering](reordering.md).<sup>4</sup> Shaping also joined two consonants, so there is no small slanted mark below |
 | [Thai script](../../language-terms/writing-systems-and-scripts/thai-script.md): ที่นี่ | Placed the upper mark on top of the lower one<sup>5</sup> |
 | [Tibetan script](../../language-terms/writing-systems-and-scripts/tibetan-script.md): བོད་སྐད | Set one consonant under another, which is called [stacking](../../language-terms/writing-systems-and-scripts/stacking-script.md).<sup>6</sup> It also put the curved mark on the first letter |
 
@@ -76,15 +76,15 @@ Say your product adds Arabic, and the website looks right. Then somebody makes a
 Your team can find this before the video goes out:
 
 1. **List the tools.** The designer writes down every tool that turns your text into shapes: the design tool, the website, the app, and the tools that make videos, PDF files, images and slides. Ask the developer and the people who make videos and documents, because each of them knows other tools.
-2. **Put test words through each tool.** The person who uses the tool does this. The page on shaping engines has the words, and says what you should see. Look at the finished file, and not only at the window where you type.
+2. **Put test words through each tool.** The person who uses the tool does this. The page on shaping engines has the words, and says what you should see. For a script that runs from right to left, it also sends you to two lines that test the direction. Look at the finished file, and not only at the window where you type. These words test the tool, in the Noto fonts. On your website and in your app, test your own font too, with the words on the pages about GSUB and GPOS.
 3. **Ask somebody who reads the language,** such as your translator: is each word written the way you expect?
 4. **Write the answers beside each script,** in the guidelines of the design system. For example: "Arabic: the design tool, the website and the app. Not for subtitles." For each "not", the person who uses the tool reports the wrong word to its makers.
 5. **Test again after a big update of a tool.** The same person does this, because a new version can shape text in another way.
 
 **What can you do for the video today?** Here are three ways:
 
-* **On your website, keep the subtitles out of the picture.** The developer adds them as a text file beside the video, in the format WebVTT. Then the browser shapes them. In our test, Chrome and Firefox showed Arabic and Hindi subtitles correctly.<sup>16</sup>
-* **Try another part of the same tool.** In the report about Kdenlive, titles were right where subtitles were wrong.
+* **On your website, keep the subtitles out of the picture.** The developer adds them as a text file beside the video, in the format WebVTT. Then the browser shapes them. In our test, Chrome and Firefox showed Arabic and Hindi subtitles correctly.<sup>16</sup> But when a line in Arabic starts with an English word, such as the name of a product, the browser runs the whole line from left to right. So the developer writes `&rlm;`, the code for an invisible character, at the start of that line.<sup>16</sup>
+* **Try another part of the same tool.** In the report about Kdenlive, titles were right where subtitles were wrong, once the option for right-to-left text was on.
 * **Use another tool for the subtitles.** Put the test words through that one first.
 
 ### Common mistake
@@ -93,7 +93,7 @@ Your team can find this before the video goes out:
 
 ### In practice
 
-* **In Hindi and Arabic, style whole words, and not parts of a word.** Bold, a larger size, a border, or padding (space inside a box) on only some of the letters can break the word. In our test, each of the four broke a Hindi word in Chrome and in Firefox. Firefox also took an Arabic word apart each time. Chrome did so only in some fonts.<sup>19</sup> The rules for web pages allow this at a border or at padding.<sup>20</sup> A full colour, a background colour and an underline changed no shape. A see-through colour can show dark spots where Arabic letters overlap.<sup>21</sup> In one Chinese and one Thai word that we tried, bold on a part of the word broke nothing.<sup>22</sup>
+* **In Hindi and Arabic, style whole words, and not parts of a word.** Bold, a larger size, a border, or padding (space inside a box) on only some of the letters can break the word. In our test, each of the four broke a Hindi word in Chrome and in Firefox. Firefox also took an Arabic word apart each time. Chrome did so only in some fonts.<sup>19</sup> The rules for web pages require this at a border or at padding.<sup>20</sup> A full colour, a background colour and an underline changed no shape. A see-through colour can show dark spots where Arabic letters overlap.<sup>21</sup> In one Chinese and one Thai word that we tried, bold on a part of the word broke nothing.<sup>22</sup>
 * **You can still make the first letter large, in some scripts.** In English it is fine. In Hindi, make the whole first written syllable large, and not one letter: a consonant, or all the consonants that merge, with the marks. In हिन्दी, that is हि.<sup>23</sup> In [CSS](../css.md), the code that styles web pages, `::first-letter` did this in both browsers.<sup>24</sup> In Arabic, a large first letter is rare,<sup>25</sup> and browsers can take it off the word: Firefox did so in every font that we tried, and Chrome in some. Use a colour there, or nothing.
 * **Let an Arabic heading appear as a whole.** An animation that moves letters one by one can take a word apart too. In some other scripts, the letters may move. The page on [surrogate pairs](../text-in-software/surrogate-pair.md) has a rule for this to copy into your specification, and headings to test it with.
 * **Set the language of the text.** The developer does this with a [language tag](../internationalization-and-localization/language-tag.md), a short code for the language. Browsers use it to choose glyphs.<sup>26</sup> For example, some [Cyrillic](../../language-terms/writing-systems-and-scripts/cyrillic.md) letters have one shape in Russian and another in Bulgarian,<sup>27</sup> if the font has both. Without the tag, a reader of Bulgarian may get the Russian ones.
@@ -229,7 +229,7 @@ Your team can find this before the video goes out:
 13. "HarfBuzz won't help you with bidirectionality" and "HarfBuzz won't help you with line breaking, hyphenation, or justification" - What HarfBuzz doesn't do, HarfBuzz Manual [https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html](https://harfbuzz.github.io/what-harfbuzz-doesnt-do.html)
 14. Our own test, December 2026: we saved a page with words in Arabic, Hindi, Thai, Tamil and Tibetan as a PDF from Chrome 159 on a Mac. The program pdftoppm, which draws a PDF, showed the same shapes in the same places
 15. "While the text appears correctly shaped in the Subtitle Editor, the preview shows individual, disconnected letters", and "Internal Title Clips render Arabic correctly when the RTL option is enabled" - Bug 513925, KDE Bugtracking System, reported for version 25.12.0 on 28 December 2025, and still open on 30 December 2026 [https://bugs.kde.org/show_bug.cgi?id=513925](https://bugs.kde.org/show_bug.cgi?id=513925)
-16. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: a video with a WebVTT file, with العَرَبِيَّة and سلام, and with हिन्दी, मार्च and किताब. The letters connected, the marks were in place, and the Arabic line ran from right to left with no setting
+16. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: a video with a WebVTT file, with العَرَبِيَّة and سلام, and with हिन्दी, मार्च and किताब. The letters connected, the marks were in place, and the Arabic line ran from right to left with no setting. For a line that starts with an English word: the direction "is determined by looking up the first strong directional character in each line", and "the author can use an U+200E LEFT-TO-RIGHT MARK or U+200F RIGHT-TO-LEFT MARK character at the start of the line to correct it" - WebVTT: The Web Video Text Tracks Format (W3C) [https://www.w3.org/TR/webvtt1/](https://www.w3.org/TR/webvtt1/). `&rlm;` stands for U+200F. In our test, January 2027, in the same browsers, "Figma سلام 2026!" ran from left to right without it, and from right to left with it
 17. "glyphs and characters do not strictly correspond one-to-one. For example, a user might type two characters, which might be better represented with a single ligature glyph. Conversely, the same character might take different forms at the beginning, middle, or end of a word" - Advanced typographic tables: OpenType Layout, OpenType specification (Microsoft) [https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1](https://learn.microsoft.com/en-us/typography/opentype/spec/ttochap1)
 18. Nonspacing Mark: "It generally does not consume space along the visual baseline in and of itself" - Unicode Glossary [https://www.unicode.org/glossary/#nonspacing\_mark](https://www.unicode.org/glossary/#nonspacing_mark)
 19. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac, in Noto Sans Arabic and Noto Sans Devanagari. We changed the middle letter of كتب and the न् of हिन्दी. Padding, a border, bold and a larger size each broke the Hindi word in both browsers. In the Arabic word, Firefox showed three separate letters each time. Chrome kept the connected shapes, and padding left gaps between them. We also tried the Arabic word in five fonts of the Mac. Firefox did the same in all five. Chrome showed separate letters in Geeza Pro, Damascus and Al Nile, and connected shapes in Arial and Tahoma. Colour, background colour and an underline changed no shape in any font

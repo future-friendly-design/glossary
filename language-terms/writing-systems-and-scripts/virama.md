@@ -94,13 +94,15 @@ A virama is a kind of [mark](mark.md). In an [abugida](abugida.md), each consona
 
 <details>
 
-<summary>Backlinks: 11 pages that link to Virama</summary>
+<summary>Backlinks: 13 pages that link to Virama</summary>
 
 **Writing systems & script terms (9):** [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Devanagari script](devanagari.md) · [Mark](mark.md) · [Nukta](nukta.md) · [Reph](reph.md) · [Syloti Nagri script](syloti-nagri.md) · [Tamil script](tamil-script.md)
 
 **Font terms (1):** [Ligature](../../programming-terms/fonts/ligature.md)
 
 **Internationalization & localization terms (1):** [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
+
+**Text shaping & layout terms (2):** [Complex text layout](../../programming-terms/text-shaping-and-layout/complex-text-layout.md) · [Reordering](../../programming-terms/text-shaping-and-layout/reordering.md)
 
 </details>
 
