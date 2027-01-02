@@ -93,7 +93,7 @@ Do this for a new size or language, and when the [typeface](../../programming-te
    * **For a new language,** at the size of your main language, and one step larger on your [scale](../design-tokens/scale.md), the range of sizes you choose from. For a new size, that size and one step larger.
 2. **Look at the [marks](../../language-terms/writing-systems-and-scripts/mark.md) first,** small symbols added to others. If one is cut off, raise the [line height](line-height.md#do-and-dont), and not the size.
 3. **Ask somebody who reads the language to read it all aloud,** on a phone and a computer, at 100% zoom. After a change, also ask: "Which one is easier to read?" [Legibility](legibility.md#what-to-check-in-each-script) says what to look at.
-4. **Keep the smaller size when no word is guessed or read wrong.** If one is, or if the old text was easier, go one step larger and ask again. If that does not help, choose another typeface, weight or style.
+4. **Keep the size, or the smaller one of two, when no word is guessed or read wrong.** If one is, or if the old text was easier, go one step larger and ask again. If that does not help, choose another typeface, weight or style.
 
 #### Test a finished page with larger text
 
