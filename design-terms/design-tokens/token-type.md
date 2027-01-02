@@ -20,7 +20,7 @@ related:
   - composite-token
 child_of: design-token
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -84,7 +84,7 @@ This is a selection of types from Future Friendly UI, Sam Gordashko's design sys
 | `dimension` | `dimension.stroke-width.standard`, `1px` | a size or distance, here the thickness of a border |
 | `number` | `brand-calculated.line-heights.label-md-comfortable`, `1.2858` | a plain number, here a [line height](../typography/line-height.md) |
 | `fontFamily` | `typeface.font-families.inter` | which [typeface](../../programming-terms/fonts/typeface.md) is used |
-| `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick the strokes of a font are |
+| `fontWeight` | `typeface.font-weights.inter-600-semibold` | the [font weight](../../programming-terms/fonts/font-weight.md), how thick the strokes of a [font](../../programming-terms/fonts/font.md) are |
 | `shadow` | `elevation.small-container.on-theme.standard` | the shadow that lifts a small panel off the page |
 
 Look at `dimension` and `number`. A `dimension` token is a numeric value that also has a unit attached to it, such as `px` for pixels.<sup>14</sup> A `number` token has no unit,<sup>15</sup> so this line height of `1.2858` means about 1.29 times the font size.
@@ -123,9 +123,10 @@ To try this in your own system, start here.
 
 <details>
 
-<summary>To choose the right type: which kind of value is it? (8)</summary>
+<summary>To choose the right type: which kind of value is it? (9)</summary>
 
 * [Composite token](composite-token.md): one token with several values that belong together. Types such as `shadow` and `typography` are for these
+* [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. The type `fontWeight` is about how thick its strokes are
 * [Font size](../typography/font-size.md): how large text is. It is saved as a `dimension`, a number with its unit
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. It has a type of its own, `fontWeight`
 * [Line height](../typography/line-height.md): a multiplier such as `1.5` has no unit, so its type is `number` and not `dimension`

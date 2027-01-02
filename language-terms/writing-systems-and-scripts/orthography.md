@@ -20,7 +20,7 @@ related:
   - autonym
 child_of: writing-system
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -72,7 +72,7 @@ American and British English share one language and the same [Latin script](lati
 
 ### Common mistake
 
-**The right script does not mean the right language support.** A font with full Latin glyphs has no opinion on whether the spelling is "color" or "colour", whether every noun is capitalized (in German, it is), or which quotation marks French expects.<sup>4</sup> Those live in the orthography, not the script. Choosing a script gets the symbols on screen; it says nothing about the spelling, casing, and punctuation rules a language expects. A language code alone does not settle it either, since some languages (Serbian, Kurdish) use more than one orthography.
+**The right script does not mean the right language support.** A font with full Latin [glyphs](../../programming-terms/fonts/glyph.md) has no opinion on whether the spelling is "color" or "colour", whether every noun is capitalized (in German, it is), or which quotation marks French expects.<sup>4</sup> Those live in the orthography, not the script. Choosing a script gets the symbols on screen; it says nothing about the spelling, casing, and punctuation rules a language expects. A language code alone does not settle it either, since some languages (Serbian, Kurdish) use more than one orthography.
 
 **Code has its own orthography, and it does not follow the user's locale.** The text a person reads should follow their language: a Canadian reader should see "colour" and "centre", not "color" and "center". But the CSS property that sets text colour is spelled `color`, the US way, in every stylesheet in the world, no matter what language the page is in.<sup>5</sup> A [design-token](../../design-terms/design-token.md) type named `color` is the same. The mistake is "correcting" `color` to `colour` in the code because the site is Canadian. The browser does not recognize a property called `colour`, so it throws that whole declaration away and the colour silently never applies.<sup>6</sup>
 

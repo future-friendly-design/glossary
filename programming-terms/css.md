@@ -182,13 +182,13 @@ These are easy to mix up when a designer and a developer talk.
 
 <details>
 
-<summary>Backlinks: 57 pages that link to CSS</summary>
+<summary>Backlinks: 58 pages that link to CSS</summary>
 
 **Programming Terms (1):** [Script (programming)](script-programming.md)
 
 **Language & linguistic terms (2):** [Agglutinative language](../language-terms/linguistics/agglutinative-language.md) · [ISO 639](../language-terms/linguistics/iso-639.md)
 
-**Typography (16):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Font size](../design-terms/typography/font-size.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
+**Typography (17):** [Ascender](../design-terms/typography/ascender.md) · [Descender](../design-terms/typography/descender.md) · [Figure styles](../design-terms/typography/figure-styles.md) · [Font size](../design-terms/typography/font-size.md) · [Kerning](../design-terms/typography/kerning.md) · [Leading](../design-terms/typography/leading.md) · [Legibility](../design-terms/typography/legibility.md) · [Letter spacing](../design-terms/typography/letter-spacing.md) · [Line height](../design-terms/typography/line-height.md) · [Line length](../design-terms/typography/line-length.md) · [Measure](../design-terms/typography/measure.md) · [Readability](../design-terms/typography/readability.md) · [Script (typeface)](../design-terms/typography/script-typeface.md) · [Small caps](../design-terms/typography/small-caps.md) · [Tracking](../design-terms/typography/tracking.md) · [Vertical trim](../design-terms/typography/vertical-trim.md) · [x-height](../design-terms/typography/x-height.md)
 
 **Design tokens (11):** [Breakpoint](../design-terms/design-tokens/breakpoint.md) · [Casing](../design-terms/design-tokens/casing.md) · [Controlled vocabulary](../design-terms/design-tokens/controlled-vocabulary.md) · [Design token](../design-terms/design-token.md) · [Elevation](../design-terms/design-tokens/elevation.md) · [Naming pattern](../design-terms/design-tokens/naming-pattern.md) · [Separator](../design-terms/design-tokens/separator.md) · [Spacing](../design-terms/design-tokens/spacing.md) · [Style Dictionary](../design-terms/design-tokens/style-dictionary.md) · [Token flattening](../design-terms/design-tokens/token-flattening.md) · [Token name](../design-terms/design-tokens/token-name.md)
 

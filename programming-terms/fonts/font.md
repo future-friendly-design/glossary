@@ -161,7 +161,7 @@ So it's important to check that the font you are using supports all the language
 
 <details>
 
-<summary>Backlinks: 126 pages that link to Font</summary>
+<summary>Backlinks: 127 pages that link to Font</summary>
 
 **Font terms (18):** [Ascent and descent](ascent-and-descent.md) · [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Faux italic](faux-italic.md) · [Font coverage](font-coverage.md) · [Font subsetting](font-subsetting.md) · [Font weight](font-weight.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Ligature](ligature.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [OpenType features](opentype-features.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -171,7 +171,7 @@ So it's important to check that the font you are using supports all the language
 
 **Typography (19):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Cap height](../../design-terms/typography/cap-height.md) · [Descender](../../design-terms/typography/descender.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Font size](../../design-terms/typography/font-size.md) · [Kerning](../../design-terms/typography/kerning.md) · [Leading](../../design-terms/typography/leading.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Line height](../../design-terms/typography/line-height.md) · [Line length](../../design-terms/typography/line-length.md) · [Measure](../../design-terms/typography/measure.md) · [Readability](../../design-terms/typography/readability.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md) · [x-height](../../design-terms/typography/x-height.md)
 
-**Design tokens (2):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Option token](../../design-terms/design-tokens/option-token.md)
+**Design tokens (3):** [Composite token](../../design-terms/design-tokens/composite-token.md) · [Option token](../../design-terms/design-tokens/option-token.md) · [Token type](../../design-terms/design-tokens/token-type.md)
 
 **Design systems (2):** [Component anatomy](../../design-terms/design-systems/component-anatomy.md) · [Design element](../../design-terms/design-systems/design-element.md)
 

@@ -214,7 +214,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 <details>
 
-<summary>Backlinks: 54 pages that link to Devanagari script</summary>
+<summary>Backlinks: 55 pages that link to Devanagari script</summary>
 
 **Writing systems & script terms (18):** [Abugida](abugida.md) · [Bengali-Assamese script](bengali-assamese.md) · [Brahmic scripts](brahmic-scripts.md) · [Conjunct](conjunct.md) · [Digit](digit.md) · [Hanging baseline](hanging-baseline.md) · [Mark](mark.md) · [Matra](matra.md) · [Nukta](nukta.md) · [Ol Chiki script](ol-chiki.md) · [Reph](reph.md) · [Script rules](script-rules.md) · [Shirorekha](shirorekha.md) · [Tamil script](tamil-script.md) · [Text direction](text-direction.md) · [Virama](virama.md) · [Wancho script](wancho-script.md) · [Warang Citi script](warang-citi.md)
 
@@ -222,7 +222,7 @@ If your [design system](../../design-terms/design-system.md) supports languages 
 
 **Typography (10):** [Ascender](../../design-terms/typography/ascender.md) · [Baseline](../../design-terms/typography/baseline.md) · [Figure styles](../../design-terms/typography/figure-styles.md) · [Kerning](../../design-terms/typography/kerning.md) · [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md) · [Tracking](../../design-terms/typography/tracking.md) · [Vertical trim](../../design-terms/typography/vertical-trim.md)
 
-**Font terms (8):** [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
+**Font terms (9):** [Ascent and descent](../../programming-terms/fonts/ascent-and-descent.md) · [Faux italic](../../programming-terms/fonts/faux-italic.md) · [Font coverage](../../programming-terms/fonts/font-coverage.md) · [GSUB](../../programming-terms/fonts/gsub.md) · [Ligature](../../programming-terms/fonts/ligature.md) · [Noto fonts](../../programming-terms/fonts/noto-fonts.md) · [OpenType](../../programming-terms/fonts/opentype.md) · [OpenType features](../../programming-terms/fonts/opentype-features.md) · [SIL fonts](../../programming-terms/fonts/sil.md)
 
 **Internationalization & localization terms (2):** [Case mapping](../../programming-terms/internationalization-and-localization/case-mapping.md) · [Truncation](../../programming-terms/internationalization-and-localization/truncation.md)
 

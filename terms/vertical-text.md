@@ -19,7 +19,7 @@ related:
   - right-to-left
 child_of: text-direction
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -66,7 +66,7 @@ So for a [design system](../design-terms/design-system.md), vertical text is mor
 <summary>To set the direction: which way does the text run, and what if two directions meet? (6)</summary>
 
 * [CJK](../language-terms/writing-systems-and-scripts/cjk.md): a name for Chinese, Japanese and Korean writing together. Columns are the tradition and horizontal lines are now common, so ask your readers which they expect
-* [Left-to-right](../language-terms/writing-systems-and-scripts/left-to-right.md): runs in horizontal lines, and is the default on the web. Even traditional Mongolian text appears in horizontal lines on a web page until a developer sets `writing-mode`
+* [Left-to-right](../language-terms/writing-systems-and-scripts/left-to-right.md): runs in horizontal lines, and is the default on the web. Even traditional Mongolian text appears in horizontal lines on a web page until a developer sets `writing-mode`. An English heading that stands on its side in a table takes `sideways-lr` or `sideways-rl`, and not a `vertical` value
 * [Mongolian script (traditional)](../language-terms/writing-systems-and-scripts/mongolian-script.md): its first column is on the left. In Chinese, Japanese and Korean it is on the right, so the CSS value for those, `vertical-rl`, puts Mongolian columns in the wrong order. Use `vertical-lr`
 * [Right-to-left](../language-terms/writing-systems-and-scripts/right-to-left.md): runs in horizontal lines, as in Arabic. Japanese columns are ordered from right to left too, but do not set `dir="rtl"` for them, because a line that is shorter than the column then moves to the bottom
 * [Script](../language-terms/writing-systems-and-scripts/script.md): the directions that are possible come from the script, not from the language. Mongolian runs in columns in its traditional script and in horizontal lines in Cyrillic, so find out which script your readers use

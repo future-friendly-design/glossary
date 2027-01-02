@@ -22,7 +22,7 @@ related:
   - breakpoint
 child_of: style
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -94,7 +94,7 @@ Naming text styles `H1`, `H2` and `P`. Those are names for the parts of a web pa
 
 The last word of `lg-expressive` is an [emphasis](../design-tokens/emphasis.md) word too. It is no heavier than `strong`, and in English it stands out by being italic.
 
-In English, in its `white-label` brand, `font.statement.2xl-strong` is Inter, semi-bold, with a line height of `1.25`. Its size is `2rem` on mobile and `2.5rem` on desktop, because the size changes at a [breakpoint](../design-tokens/breakpoint.md). `rem` is a unit that grows with the text size a reader has set. The name of the style is the same on both. The style does not hold a maximum line length, so that has a token of its own. [Readability](../typography/readability.md#future-friendly-approach-to-readability) shows how they work together.
+In English, in its `white-label` brand, `font.statement.2xl-strong` is Inter, semi-bold, with a line height of `1.25`. Its size is `2rem` on mobile and `2.5rem` on desktop, because the size changes at a [breakpoint](../design-tokens/breakpoint.md). `rem` is a unit that grows with the text size a reader has set. The name of the style is the same on both. The style does not hold a maximum [line length](../typography/line-length.md), so that has a token of its own. [Readability](../typography/readability.md#future-friendly-approach-to-readability) shows how they work together.
 
 To try this with your own text styles, start here.
 
@@ -129,11 +129,12 @@ To try this with your own text styles, start here.
 
 <details>
 
-<summary>To fill in a text style: what does a text style hold? (7)</summary>
+<summary>To fill in a text style: what does a text style hold? (8)</summary>
 
 * [Font size](../typography/font-size.md): the number that sets how large text is. When it changes with the screen, the name of the style can stay the same
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. In Figma, type it as a percentage into the style itself, because a number variable is read as pixels
 * [Line height](../typography/line-height.md): how much space each line takes up. It is saved with the size, because the two only look right together
+* [Line length](../typography/line-length.md): how far a line runs. A text style does not hold its maximum, so save that in a token of its own
 * [OpenType features](../../programming-terms/fonts/opentype-features.md): instructions built into a font, some of them optional. In Figma, a text style can save which of the optional ones are on, such as kerning, or digits of equal width for prices. A font that does not have one cannot show it
 * [Readability](../typography/readability.md): how comfortably a reader moves through a block of text. It depends on the size and the line height in the style, and on the line length, which you save beside it
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. It is one of the settings, and it can come from a variable. When it changes, look at the size and the line height of every style again, because the new one can look larger or smaller, and sit higher or lower

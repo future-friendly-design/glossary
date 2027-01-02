@@ -27,7 +27,7 @@ child_of: design-system
 contrasts_with:
   - figma-variable
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -62,7 +62,7 @@ Design tools save sets of settings in similar ways, and teams differ on what the
 | Who | What it does |
 | --- | --- |
 | [Primer](https://primer.style/product/getting-started/figma/), by GitHub, in Figma | Uses styles for text and shadows for now, and wants to move everything to variables<sup>6</sup> |
-| [Penpot](https://help.penpot.app/user-guide/design-systems/assets/), another design tool | Saves typography styles for text.<sup>7</sup> It also has a token that groups several text settings<sup>8</sup> |
+| [Penpot](https://help.penpot.app/user-guide/design-systems/assets/), another design tool | Saves [typography](../../terms/typography.md) styles for text.<sup>7</sup> It also has a token that groups several text settings<sup>8</sup> |
 | [Sketch](https://www.sketch.com/docs/components-and-styles/text-and-layer-styles/layer-styles/), another design tool | Has Text Styles for text and Layer Styles for shapes.<sup>9</sup> You choose whether a text style includes colour and alignment<sup>10</sup> |
 
 ### Common mistake
@@ -128,13 +128,14 @@ To try this in your own file, start here.
 
 <details>
 
-<summary>To save text settings: what has to stay together? (5)</summary>
+<summary>To save text settings: what has to stay together? (6)</summary>
 
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. When people set it by hand, two headings can end up almost the same
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It can be right for one size and wrong for another, so save the two together
 * [Line height](../typography/line-height.md): how much space each line takes up. It is easy to forget when somebody copies only the size
 * [Text style](text-style.md): the kind of style that holds the settings for text
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of the symbols and marks of a script. The size and line height that suit one may not suit another, so save them together
+* [Typography](../../terms/typography.md): every choice about how text looks. A text style saves several of these choices together
 
 </details>
 

@@ -18,7 +18,7 @@ related:
   - design-system
 child_of: systems-thinking
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -52,7 +52,7 @@ When a team sees all of this as one system, it checks the connections as well as
 
 | Zoom level | The system you are looking at | Some of its parts |
 | --- | --- | --- |
-| Zoomed out | The design system | Naming, typography, components, design tokens, code, documentation |
+| Zoomed out | The design system | Naming, [typography](../../terms/typography.md), components, design tokens, code, documentation |
 | One step in | Typography | Font family, font weight, font size, [line height](../typography/line-height.md), [letter spacing](../typography/letter-spacing.md) |
 
 You can zoom in on naming, or on components, in the same way. Each one opens up into parts of its own.
@@ -89,7 +89,7 @@ To describe a system you work on, try writing down four things, one idea per sti
 
 <details>
 
-<summary>To zoom in on a design system: what smaller parts do you find? (6)</summary>
+<summary>To zoom in on a design system: what smaller parts do you find? (7)</summary>
 
 * [Component](../component.md): a reusable piece of an interface, and a small system of its own. The container of a button sets rules for the label and the icon inside it
 * [Component anatomy](../design-systems/component-anatomy.md): the parts inside a component and how they are related. It is what you see when you zoom in on one component
@@ -97,6 +97,7 @@ To describe a system you work on, try writing down four things, one idea per sti
 * [Design token](../design-token.md): a design decision written down with a name. When two parts of the system use the same one, a new value changes both
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. It is one part of typography, and it can depend on the typeface and the size
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one part of typography, and a taller line can mean that a button has to grow
+* [Typography](../../terms/typography.md): every choice about how text looks. It is one part of a design system, and has smaller parts of its own, such as the line height
 
 </details>
 

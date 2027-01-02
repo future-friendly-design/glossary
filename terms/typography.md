@@ -63,9 +63,10 @@ Ask these questions with somebody who reads the language:
 * Does your [font have every symbol](../programming-terms/fonts/font-coverage.md#in-practice) that the language needs?
 * Which [direction](../language-terms/writing-systems-and-scripts/text-direction.md) does the text run in?
 * Are there marks above or below the symbols? That can change the [line height](../design-terms/typography/line-height.md#why-it-matters-in-design-systems).
-* Do the symbols of a word [connect](../language-terms/writing-systems-and-scripts/joining.md), as in Arabic, or [hang from a line](../language-terms/writing-systems-and-scripts/hanging-baseline.md), as in Hindi? If so, keep the [tracking](../design-terms/typography/tracking.md) at zero. If not, start at zero too, and add some only for [words in capitals](../design-terms/typography/tracking.md#do-and-dont), or when a reader says that the text looks better with it.
+* Do the symbols of a word [connect](../language-terms/writing-systems-and-scripts/joining.md), as in [Arabic](../language-terms/writing-systems-and-scripts/arabic-script.md), or [hang from a line](../language-terms/writing-systems-and-scripts/hanging-baseline.md), as in Hindi? If they connect, keep the [tracking](../design-terms/typography/tracking.md) at zero. If not, start at zero too, and add some only for [words in capitals](../design-terms/typography/tracking.md#do-and-dont), or when a reader says that the text looks better with it.
+* Which [digits](../language-terms/writing-systems-and-scripts/digit.md) do readers expect? Hindi can use 0 to 9 or ० to ९, so check that your font has the set that they choose.
 * Does the script have capital letters? If not, [small caps](../design-terms/typography/small-caps.md) do not work.
-* Is there a space after each word? In Thai and Chinese there is not, so software cannot find a word by looking for spaces. The page on [segmentation](../programming-terms/text-in-software/segmentation.md) says what to test.
+* Is there a space after each word? In [Thai](../language-terms/writing-systems-and-scripts/thai-script.md) and Chinese there is not, so software cannot find a word by looking for spaces. The page on [segmentation](../programming-terms/text-in-software/segmentation.md) says what to test.
 
 Then show the finished page to that person, and ask which words look wrong.
 
@@ -97,7 +98,7 @@ Two languages that share a script can need different values too. A line height t
 
 * [Kerning](../design-terms/typography/kerning.md): a change to the space between one pair of glyphs. Most kerning is already in the font
 * [Leading](../design-terms/typography/leading.md): an older word for line height, which can also mean only the extra space between lines
-* [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font or language
+* [Letter spacing](../design-terms/typography/letter-spacing.md): the space between characters, and the setting for it in Figma and CSS. Start with zero, and choose it again for a new font, language or script
 * [Line height](../design-terms/typography/line-height.md): how much space each line takes up. It may have to change when you add a language
 * [Line length](../design-terms/typography/line-length.md): how far a line runs. Lines that are too long make the next one hard to find, so set a maximum
 * [Measure](../design-terms/typography/measure.md): the typographer's word for line length. You may meet it in a guideline
@@ -118,8 +119,10 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>To add a language: which decisions do you make again? (10)</summary>
+<summary>To add a language: which decisions do you make again? (13)</summary>
 
+* [Arabic script](../language-terms/writing-systems-and-scripts/arabic-script.md): most letters of a word connect, so keep the tracking at zero
+* [Digit](../language-terms/writing-systems-and-scripts/digit.md): a symbol for a whole number from zero to nine. Some languages can use more than one set, so ask readers which one they expect
 * [Hanging baseline](../language-terms/writing-systems-and-scripts/hanging-baseline.md): a top line that the symbols of some scripts hang from. Alignment that was chosen for Latin text may look wrong with them
 * [Joining](../language-terms/writing-systems-and-scripts/joining.md): the rule that connects the letters of a word, as in Arabic. Added letter spacing can break the connections
 * [Language](../language-terms/linguistics/language.md): two languages can need different typography, even when they share a script
@@ -129,6 +132,7 @@ Two languages that share a script can need different values too. A line height t
 * [Segmentation](../programming-terms/text-in-software/segmentation.md): finding where a word or a sentence ends. In Thai and Chinese, software cannot use spaces for it, so test the search, and any text that code cuts short after a whole word
 * [Symbol](../language-terms/writing-systems-and-scripts/symbol.md): one visual part of a script, such as a letter. Typography decides how the symbols look, not what they mean
 * [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md): which way text runs, such as right to left in Arabic. It decides on which side each line starts
+* [Thai script](../language-terms/writing-systems-and-scripts/thai-script.md): has no space after each word, so software cannot find the end of a word by looking for spaces
 * [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md): the symbols and rules for writing one language. Go through its parts one by one, and ask which typography setting each part affects
 
 </details>
@@ -172,7 +176,7 @@ Two languages that share a script can need different values too. A line height t
 
 <details>
 
-<summary>Backlinks: 49 pages that link to Typography</summary>
+<summary>Backlinks: 51 pages that link to Typography</summary>
 
 **Writing systems & script terms (9):** [Abjad](../language-terms/writing-systems-and-scripts/abjad.md) · [Joining](../language-terms/writing-systems-and-scripts/joining.md) · [Mark](../language-terms/writing-systems-and-scripts/mark.md) · [Orthography](../language-terms/writing-systems-and-scripts/orthography.md) · [Script](../language-terms/writing-systems-and-scripts/script.md) · [Script rules](../language-terms/writing-systems-and-scripts/script-rules.md) · [Symbol](../language-terms/writing-systems-and-scripts/symbol.md) · [Text direction](../language-terms/writing-systems-and-scripts/text-direction.md) · [Writing system](../language-terms/writing-systems-and-scripts/writing-system.md)
 
@@ -180,7 +184,9 @@ Two languages that share a script can need different values too. A line height t
 
 **Design tokens (6):** [Brand](../design-terms/design-tokens/brand.md) · [Composite token](../design-terms/design-tokens/composite-token.md) · [Density](../design-terms/design-tokens/density.md) · [Scale](../design-terms/design-tokens/scale.md) · [Token type](../design-terms/design-tokens/token-type.md) · [White-label](../design-terms/design-tokens/white-label.md)
 
-**Design systems (4):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md) · [Theme](../design-terms/theme.md)
+**Design systems (5):** [Breaking change](../design-terms/breaking-change.md) · [Component](../design-terms/component.md) · [Design system](../design-terms/design-system.md) · [Style](../design-terms/design-systems/style.md) · [Theme](../design-terms/theme.md)
+
+**Systems thinking (1):** [System](../design-terms/systems-thinking/system.md)
 
 **Font terms (11):** [Ascent and descent](../programming-terms/fonts/ascent-and-descent.md) · [Fallback font](../programming-terms/fonts/fallback-font.md) · [Font](../programming-terms/fonts/font.md) · [Font coverage](../programming-terms/fonts/font-coverage.md) · [Font weight](../programming-terms/fonts/font-weight.md) · [Glyph](../programming-terms/fonts/glyph.md) · [Ligature](../programming-terms/fonts/ligature.md) · [OpenType features](../programming-terms/fonts/opentype-features.md) · [Tofu](../programming-terms/fonts/tofu.md) · [Typeface](../programming-terms/fonts/typeface.md) · [Variable font](../programming-terms/fonts/variable-font.md)
 

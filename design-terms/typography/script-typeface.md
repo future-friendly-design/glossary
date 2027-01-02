@@ -46,7 +46,7 @@ This page is about "script" in typography: a typeface drawn to look like handwri
 
 In [typography](../../terms/typography.md), a script typeface is a typeface drawn to look like handwriting.<sup>1</sup> A [typeface](../../programming-terms/fonts/typeface.md) is the design that a set of [symbols](../../language-terms/writing-systems-and-scripts/symbol.md) and [marks](../../language-terms/writing-systems-and-scripts/mark.md) shares. In English, for example, the letters are often connected and slanted,<sup>2</sup> as on a wedding invitation. Script typefaces include Snell Roundhand, Zapfino and Mistral.<sup>3</sup> People also say "a script font", or only "a script". Some script typefaces look very formal, and others look casual.<sup>2</sup>
 
-This look has a cost. Script typefaces are usually less [legible](legibility.md): it is harder to tell their [characters](../../programming-terms/text-in-software/character.md) apart.<sup>4</sup> So they mostly suit short, large text.<sup>5</sup> Where the letters connect, [tracking](tracking.md), an even change to the space between characters (called letter spacing in Figma and CSS), does harm: added space can break the connections.<sup>6</sup>
+This look has a cost. Script typefaces are usually less [legible](legibility.md): it is harder to tell their [characters](../../programming-terms/text-in-software/character.md) apart.<sup>4</sup> So they mostly suit short, large text.<sup>5</sup> Where the letters connect, [tracking](tracking.md), an even change to the space between characters (called [letter spacing](letter-spacing.md) in Figma and [CSS](../../programming-terms/css.md)), does harm: added space can break the connections.<sup>6</sup>
 
 Each script typeface covers only some [languages](../../language-terms/linguistics/language.md). Here are five typefaces that look like handwriting:
 
@@ -58,7 +58,7 @@ Each script typeface covers only some [languages](../../language-terms/linguisti
 | Ma Shan Zheng | The writing on the short poems and blessings beside the door of a home or a temple<sup>12</sup> | Chinese, in [Simplified Chinese characters](../../language-terms/writing-systems-and-scripts/han-characters.md) |
 | Mali | The handwriting of a child in grade 6<sup>13</sup> | French, Vietnamese, and [Thai](../../language-terms/writing-systems-and-scripts/thai-script.md) |
 
-A script typeface does not look special in every language. Connected letters can make an English heading look handwritten. In Arabic they do not, because the letters [connect](../../language-terms/writing-systems-and-scripts/joining.md) in plain typefaces too.<sup>14</sup> In Chinese, typefaces in a style called Kai have clear features of handwriting, and they are common in official documents and textbooks.<sup>15</sup>
+A script typeface does not look special in every language. Connected letters can make an English heading look handwritten. In Arabic they do not, because the letters [connect](../../language-terms/writing-systems-and-scripts/joining.md) in plain typefaces too.<sup>14</sup> In Chinese, typefaces in a style called Kai have clear features of handwriting, and they are common in textbooks and official documents. In Taiwan, most official documents use one.<sup>15</sup>
 
 ### Why it matters in design systems
 
@@ -87,7 +87,7 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 **Also called:**
 
 * Script: the short name in [Monotype's guide to type styles](https://www.monotype.com/resources/guide-type-styles). It is easy to mix up with the scripts that languages are written in
-* `cursive`: the name in [CSS](https://www.w3.org/TR/css-fonts-3/#generic-font-families), the code that styles web pages, for fonts that look more like handwriting than print
+* `cursive`: the name in [CSS](https://www.w3.org/TR/css-fonts-3/#generic-font-families), the code that styles web pages, for fonts that look more like handwriting than print. It does not mean the connected letters of a script such as Arabic
 
 ### Related terms and mentions
 
@@ -105,13 +105,14 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 
 <details>
 
-<summary>To use one for a brand: where does it work, and where does it not? (9)</summary>
+<summary>To use one for a brand: where does it work, and where does it not? (10)</summary>
 
 * [Brand](../design-tokens/brand.md): the decisions that make a product look and feel unique. If the brand uses a script typeface, choose again for each language that it does not cover
 * [Design system](../design-system.md): when it adds a language that the script typeface does not cover, headings in that language lose the look, so choose a typeface for it too
 * [Fallback font](../../programming-terms/fonts/fallback-font.md): the font that is used when yours has no shape for a character. It can replace a handwriting font with a plain one, and nothing looks broken
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes. Check which languages a handwriting font can show before a brand depends on it
 * [Legibility](legibility.md): how easily a reader can tell characters apart. Handwriting styles are usually less legible, so use another typeface for labels and passwords
+* [Letter spacing](letter-spacing.md): the name of tracking in Figma and CSS. Keep it at zero where the letters connect, because added space can break the connections
 * [Line height](line-height.md): how much space each line takes up. Handwriting can reach higher than plain type, so test it again with the script typeface
 * [Text style](../design-systems/text-style.md): saves the typeface and the other settings of a text together. Without tokens, a language with another typeface needs a text style of its own
 * [Theme](../theme.md): the styling decisions for one context, such as a language. Under one token name, it can hold a typeface with the same feeling for each language
@@ -121,9 +122,10 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 
 <details>
 
-<summary>To carry the feeling into another language: which letters does the typeface have, and what do readers see? (8)</summary>
+<summary>To carry the feeling into another language: which letters does the typeface have, and what do readers see? (9)</summary>
 
 * [Arabic script](../../language-terms/writing-systems-and-scripts/arabic-script.md): its letters connect in plain typefaces too, so connected letters alone do not look like handwriting to its readers
+* [CSS](../../programming-terms/css.md): the code that styles web pages. A developer sets another typeface there for a language whose letters the first one does not have
 * [Cyrillic script](../../language-terms/writing-systems-and-scripts/cyrillic.md): some handwriting fonts, such as Pacifico, cover it as well as Latin. Check this for each font before you choose it
 * [Devanagari script](../../language-terms/writing-systems-and-scripts/devanagari.md): used to write Hindi. Kalam looks like handwriting and has letters for both Hindi and English. Many other script typefaces have none for Hindi
 * [Font coverage](../../programming-terms/fonts/font-coverage.md): the characters that a font has shapes for. Check it for each language before you choose a script typeface
@@ -181,7 +183,7 @@ In your guidelines, write "script typeface" in full, because "script" alone has 
 12. "reminiscent of fonts used to display "yinglian," the short poems and blessings traditionally posted on either side of the entryway to a home or temple" - Description of Ma Shan Zheng, Google Fonts [https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/DESCRIPTION.en_us.html](https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/DESCRIPTION.en_us.html). Google Fonts lists the font for `chinese-simplified`, and not for Traditional Chinese [https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/METADATA.pb](https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/METADATA.pb)
 13. "inspired by a 6th graders' handwriting" - Description of Mali, Google Fonts [https://raw.githubusercontent.com/google/fonts/main/ofl/mali/DESCRIPTION.en_us.html](https://raw.githubusercontent.com/google/fonts/main/ofl/mali/DESCRIPTION.en_us.html)
 14. "The Arabic script is cursive, even in its printed form" - The Unicode Standard, Version 18.0, Chapter 9: West Asia-I, Arabic [https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/](https://www.unicode.org/versions/Unicode18.0.0/core-spec/chapter-9/)
-15. "A major typeface, which provides calligraphic styles for Chinese text. It shows notable handwriting features. Kai is commonly used in official documents and textbooks" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.1.5 Generic font families: generic(kai) [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai)
+15. "A major typeface, which provides calligraphic styles for Chinese text. It shows notable handwriting features. Kai is commonly used in official documents and textbooks. Most official documents in Taiwan use Kai in full text" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 2.1.5 Generic font families: generic(kai) [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#valdef-font-family-generic-kai)
 16. "If no matching face exists or the matched face does not contain a glyph for the character to be rendered, the next family name is selected and the previous three steps repeated" - CSS Fonts Module Level 4, W3C Working Draft, 3 December 2026, 5.2 Matching font styles [https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-style-matching](https://www.w3.org/TR/2026/WD-css-fonts-4-20261203/#font-style-matching)
 17. Our own test, December 2026, in Chrome 159 and Firefox 162 on a Mac: one line with "Welcome", مرحبا and नमस्ते, set in Pacifico from Google Fonts, with only Pacifico in the list of fonts. Seven other handwriting fonts from Google Fonts had no shapes for the two words either: Allura, Caveat, Dancing Script, Great Vibes, Kaushan Script, Parisienne and Sacramento
 18. Our own test, January 2027, in Chrome 159 on a Mac. With "Handwritten", the list had five families for Thai, three for Hindi, one for Arabic and four for Simplified Chinese [https://fonts.google.com/](https://fonts.google.com/)

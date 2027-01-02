@@ -95,7 +95,7 @@ The name reads from the widest group to the narrowest: `colors` for the kind of 
 To try this in your own system, start here.
 
 * **Name with care.** The name is how a person, a tool or an agent (software that does tasks for you) finds the decision, so agree on its rules, called a [naming convention](design-tokens/naming-convention.md), with the people who will use it.
-* **Notice when one value does not suit every language.** A line height that fits English can be too tight for Thai. That is a signal: this decision may need to live in a language [theme](theme.md#when-one-setting-does-not-suit-every-language), the part of your token structure that changes with the active language. The token keeps its name, and Thai gets a value of its own.
+* **Notice when one value does not suit every language.** A [line height](typography/line-height.md) that fits English can be too tight for Thai. That is a signal: this decision may need to live in a language [theme](theme.md#when-one-setting-does-not-suit-every-language), the part of your token structure that changes with the active language. The token keeps its name, and Thai gets a value of its own.
 * **Record why, not only what.** A token can hint at why a decision exists, through its name or description. It does not hold the full reasoning behind it.<sup>13</sup> Why you chose it over something else belongs in an [architecture decision record](architecture-decision-record.md), a short note of a decision and its reasons.
 * **Keep the source of truth in code.** Bring the tokens into design tools through an import, a plugin or an automation, so a change is made once and travels to everyone.
 

@@ -151,9 +151,11 @@ When you start working with the format, try this.
 
 <details>
 
-<summary>Backlinks: 22 pages that link to Design Tokens Community Group</summary>
+<summary>Backlinks: 23 pages that link to Design Tokens Community Group</summary>
 
 **Design tokens (17):** [Alias token](alias-token.md) · [Brand](brand.md) · [Composite token](composite-token.md) · [Design token](../design-token.md) · [Hierarchy](hierarchy.md) · [Option token](option-token.md) · [Scale](scale.md) · [Style Dictionary](style-dictionary.md) · [Syntax](syntax.md) · [Theme dimension](theme-dimension.md) · [Token description](token-description.md) · [Token flattening](token-flattening.md) · [Token group](token-group.md) · [Token name](token-name.md) · [Token structure](token-structure.md) · [Token type](token-type.md) · [Token value](token-value.md)
+
+**Typography (1):** [Letter spacing](../typography/letter-spacing.md)
 
 **Design systems (5):** [Deprecation](../design-systems/deprecation.md) · [Mode](../design-systems/mode.md) · [Source of truth](../source-of-truth.md) · [Text style](../design-systems/text-style.md) · [Theme](../theme.md)
 

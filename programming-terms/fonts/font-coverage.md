@@ -178,7 +178,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 <details>
 
-<summary>Backlinks: 69 pages that link to Font coverage</summary>
+<summary>Backlinks: 70 pages that link to Font coverage</summary>
 
 **Font terms (13):** [Fallback font](fallback-font.md) · [Faux bold](faux-bold.md) · [Font](font.md) · [Font subsetting](font-subsetting.md) · [Glyph](glyph.md) · [GPOS](gpos.md) · [GSUB](gsub.md) · [Noto fonts](noto-fonts.md) · [OpenType](opentype.md) · [SIL fonts](sil.md) · [Tofu](tofu.md) · [Typeface](typeface.md) · [Variable font](variable-font.md)
 
@@ -186,7 +186,7 @@ With each choice, check the [line height](../../design-terms/typography/line-hei
 
 **Language & linguistic terms (9):** [Autonym](../../language-terms/linguistics/autonym.md) · [Creole](../../language-terms/linguistics/creole.md) · [Endangered language](../../language-terms/linguistics/endangered-language.md) · [Glottolog](../../language-terms/linguistics/glottolog.md) · [Language](../../language-terms/linguistics/language.md) · [Language family](../../language-terms/linguistics/language-family.md) · [Macrolanguage](../../language-terms/linguistics/macrolanguage.md) · [Pidgin](../../language-terms/linguistics/pidgin.md) · [SILICON](../../language-terms/linguistics/silicon.md)
 
-**Typography (3):** [Legibility](../../design-terms/typography/legibility.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md)
+**Typography (4):** [Legibility](../../design-terms/typography/legibility.md) · [Letter spacing](../../design-terms/typography/letter-spacing.md) · [Script (typeface)](../../design-terms/typography/script-typeface.md) · [Small caps](../../design-terms/typography/small-caps.md)
 
 **Internationalization & localization terms (2):** [CLDR](../internationalization-and-localization/cldr.md) · [Internationalization (i18n)](../internationalization-and-localization/internationalization.md)
 

@@ -21,7 +21,7 @@ child_of: design-token
 contrasts_with:
   - token-group
 status: voice-passed
-updated: 2027-01-01
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,7 +56,7 @@ These design systems and tools all keep several values under one name. They use 
 
 | Who | What it keeps together | An example |
 | --- | --- | --- |
-| [Primer](https://primer.style/product/primitives/typography/), by GitHub | For text: the weight, size, line height and font<sup>2</sup> | `--text-body-shorthand-large`<sup>3</sup> |
+| [Primer](https://primer.style/product/primitives/typography/), by GitHub | For text: the weight, size, [line height](../typography/line-height.md) and font<sup>2</sup> | `--text-body-shorthand-large`<sup>3</sup> |
 | [Telerik](https://www.telerik.com/design-system/docs/foundation/guides/design-tokens/introduction/), by Progress | For text: all the settings for a heading | `$Header 1`<sup>4</sup> |
 | [Fluent 2](https://fluent2.microsoft.design/design-tokens), by Microsoft | Shadows and text<sup>5</sup> | |
 | [Penpot](https://help.penpot.app/user-guide/design-systems/design-tokens/), a design tool | Text,<sup>6</sup> and shadows<sup>7</sup> | |
@@ -69,7 +69,7 @@ In Figma, a [variable](../figma-variable.md) holds a single value, and a [style]
 
 **Keep the primitives single, and put them together in your decisions.** Where do you use composite tokens? Primitives, the values typed straight in as [option tokens](option-token.md), are usually defined on their own, such as a font family by itself. The shared [decision tokens](decision-token.md), and especially [component-specific tokens](component-specific-token.md), can use composites.
 
-Think of one text style, the saved look of a piece of text such as a heading. In Figma it looks like one thing. At the very least, a font family, a font weight, a font size, a line height and letter spacing have to work in harmony in order to define a font style. That is why a [text style](../design-systems/text-style.md) is a composite.
+Think of one text style, the saved look of a piece of text such as a heading. In Figma it looks like one thing. At the very least, a [font family](../../programming-terms/fonts/typeface.md), a font weight, a font size, a line height and letter spacing have to work in harmony in order to define a font style. That is why a [text style](../design-systems/text-style.md) is a composite.
 
 Shadows are composites too, because they have many decisions within them. A border is a composite because it includes what colour, what width and what style. Corner radius is its own token. You can apply it without a border.
 
@@ -117,13 +117,14 @@ Try it with one heading from your own system. Write down every setting it has, a
 
 <details>
 
-<summary>To save the look of text: which settings go in? (6)</summary>
+<summary>To save the look of text: which settings go in? (7)</summary>
 
 * [Font](../../programming-terms/fonts/font.md): the file that holds the shapes software uses to show text. A family name in the token does not say which font files your product has, so check those too
 * [Font size](../typography/font-size.md): the number that sets how large text is. It is one of the five parts, and the line height is a multiple of it
 * [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes are. A weight that is in the token and not in the font files can come out as another weight or an imitation
 * [Letter spacing](../typography/letter-spacing.md): the space between the characters in a piece of text. The shared format allows only `px` or `rem` for it, so ask whether your tool can read a share of the font size, such as `0.02em`. The line height is a number with no unit
 * [Line height](../typography/line-height.md): how much space each line takes up. It is one of the five parts, and it is easy to miss when the settings are put together by hand
+* [Typeface](../../programming-terms/fonts/typeface.md): the design that a set of symbols shares, called a font family in code. It is one of the settings that have to work together in a text style
 * [Typography](../../terms/typography.md): every choice about how text looks. In the shared format, it is the name of the composite type for text, with five required parts
 
 </details>

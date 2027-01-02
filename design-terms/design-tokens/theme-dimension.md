@@ -20,7 +20,7 @@ related:
   - variable-collection
 child_of: theme
 status: voice-passed
-updated: 2026-12-30
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -78,7 +78,7 @@ Thinking of themes as rows and columns in a spreadsheet. Variables in Figma sit 
 | Colour mode | `light-mode`, `dark-mode` | Which colours are used for each job |
 | Screen size | `mobile`, `desktop` | The size of headings, among other things |
 | [Density](density.md) | `classic` | [Spacing](spacing.md). There is one option so far, so there is nothing to switch yet |
-| Language | `en`, `fr`, `de`, `nl`, `uk` | The typeface and the weights a language needs, among other things. These are the codes for English, French, German, Dutch and Ukrainian |
+| Language | `en`, `fr`, `de`, `nl`, `uk` | The typeface and the [weights](../../programming-terms/fonts/font-weight.md) a language needs, among other things. These are the codes for English, French, German, Dutch and Ukrainian |
 
 Multiply the options, 2 × 2 × 2 × 1 × 5, and you get 40 combinations. Nobody designed 40 versions. The design system holds the 12 options, and the software puts them together.
 
@@ -116,8 +116,9 @@ When you plan your own switches, try this.
 
 <details>
 
-<summary>To give each decision to one switch: what does each one change? (4)</summary>
+<summary>To give each decision to one switch: what does each one change? (5)</summary>
 
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. In this example the language decides it, together with the typeface
 * [Line height](../typography/line-height.md): how much space each line of text takes up. Before you build a density switch, ask if it changes with density, because people on one team can disagree
 * [Spacing](spacing.md): the empty space between things and inside them. Density and screen size can both change it, so decide which switch controls which spaces
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. A team can choose one for a brand and another for a language, so decide which switch has the last word

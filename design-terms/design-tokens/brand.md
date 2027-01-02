@@ -22,7 +22,7 @@ related:
   - design-system
 child_of: theme
 status: voice-passed
-updated: 2026-12-26
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -56,7 +56,7 @@ Brands usually differ in a few places.
 | What can change | What to look at |
 | --- | --- |
 | Colour | The signature colour, which is the one people know the brand by, an accent colour to go with it, and a neutral, such as a grey, for boxes and containers |
-| [Typography](../../terms/typography.md) | The [typeface](../../programming-terms/fonts/typeface.md) and which weights of it are used, such as regular or bold |
+| [Typography](../../terms/typography.md) | The [typeface](../../programming-terms/fonts/typeface.md) and which [weights](../../programming-terms/fonts/font-weight.md) of it are used, such as regular or bold |
 | Shape | How round or square things are. Some brands are round and playful, and others are square, sharp and serious |
 | [Density](density.md) | How tight or roomy the [spacing](spacing.md) is. It can also be a switch of its own |
 
@@ -139,11 +139,12 @@ When you set up your own brands, try this.
 
 <details>
 
-<summary>To list what makes a brand different: what changes besides the main colour? (6)</summary>
+<summary>To list what makes a brand different: what changes besides the main colour? (7)</summary>
 
 * [Accessibility](../design-systems/accessibility.md): text has to be readable in every brand. White text can be easy to read on one brand's colour and hard to read on another's, so check the contrast again
 * [Colour ramp](colour-ramp.md): one colour in steps, for jobs such as backgrounds, borders and text. Check the greys too, because a new brand that still has the old greys can look like the old brand
 * [Density](density.md): how tight or roomy the spacing in an interface is. A team can make it part of the brand, or give it a separate switch that works with every brand
+* [Font weight](../../programming-terms/fonts/font-weight.md): how thick the strokes of a font are. A brand chooses which ones it uses, such as regular and bold
 * [Spacing](spacing.md): the empty space between things and inside them. All your brands may share it, because some differ only in colour and typeface
 * [Typeface](../../programming-terms/fonts/typeface.md): the design of symbols and marks. A brand's typeface covers the scripts it was drawn for, so Thai or Arabic text may need another one
 * [Typography](../../terms/typography.md): every choice about how text looks. A brand can bring a typeface and a choice of weights, such as regular and bold

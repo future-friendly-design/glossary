@@ -14,7 +14,7 @@ related:
   - script-rules
 child_of: script
 status: voice-passed
-updated: 2026-06-23T00:00:00.000Z
+updated: 2027-01-02
 contributors:
   - sam-gordashko
 further_reading:
@@ -43,7 +43,7 @@ The term symbol is used to describe the visual elements of any script in general
 
 ### Why it matters in design systems
 
-In a [design system](../../design-terms/design-system.md) the symbol of a script is rarely where you make a decision, it matters because it's a shared reference point for language support across linguistics, typography, and computer programming. While these disciplines are all related to a design system, they are unique, and often use the same terms to mean different things, which can get pretty confusing!
+In a [design system](../../design-terms/design-system.md) the symbol of a script is rarely where you make a decision, it matters because it's a shared reference point for language support across linguistics, [typography](../../terms/typography.md), and computer programming. While these disciplines are all related to a design system, they are unique, and often use the same terms to mean different things, which can get pretty confusing!
 
 The goal is to understand how the concept of a symbol, regardless of its script-specific name, maps to related terms across linguistics, typography, and computer programming, so you can make user-friendly design decisions specific to the language you are working on.
 
