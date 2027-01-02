@@ -110,7 +110,7 @@ This is what the makers' own pages say about writing from right to left. We read
 * **Adobe InDesign:** select Adobe World-Ready Paragraph Composer, as for Arabic. It supports Hindi too.<sup>25</sup> If the menu does not have it, try the Middle Eastern version of InDesign.<sup>16</sup> It is the one for Arabic and Hebrew, and its interface is in English.<sup>26</sup>
 * **LibreOffice:** set a font for Hindi in the same font setting as for Arabic. In a version before 26.2, switch on complex text layout first, for Hindi too.<sup>9</sup>
 
-**Is your text in Thai?** Thai runs from left to right too. In LibreOffice, set a font for it in the same place as for Hindi.<sup>9</sup> For the other tools, we have not looked for a setting for Thai.
+**Is your text in Thai?** Thai runs from left to right too. In LibreOffice, set a font for it in the same place as for Hindi.<sup>9</sup> For another tool, search its help pages for "Thai".
 
 In every tool, test the shapes, as in step 3 above.
 

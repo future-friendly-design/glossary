@@ -91,7 +91,7 @@ A circle in that line has two common causes:
 
 ### In practice
 
-* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". To test it in the finished product, the designer types plain letters with no spaces, one fewer than the limit, then क्षि, and then a few more words. The first piece has to end in the whole क्षि, or in the whole क्षि and then three dots. The page on [UTF-16](../text-in-software/utf-16.md) does the same with a preview. If the component cuts by width, and not by a number, take the page on [truncation](../internationalization-and-localization/truncation.md). The page on grapheme clusters has tests for a counter and for a limit. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
+* **Ask the developer how text is cut, in each component that shortens or divides it.** The designer names the unit in the specification: "cut between grapheme clusters". The page on [UTF-16](../text-in-software/utf-16.md) shows how to see a wrong cut in a preview. If the browser cuts by width, the page on [truncation](../internationalization-and-localization/truncation.md) says what to do. The page on grapheme clusters has tests for a counter and for a limit. The rule does not protect every shape: the Tamil shape க்ஷ counts as two clusters, so a cut can still split it.<sup>22</sup>
 * **Test a word that reorders in each tool.** हिन्दी has a vowel mark on the left, and मार्च ("March") has a reph. The page on shaping engines has a picture of both, right and wrong. Ask somebody who reads the language whether every symbol is where it belongs.
 
 ***
