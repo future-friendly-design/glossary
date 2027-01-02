@@ -185,7 +185,7 @@ People who enlarge the text meet more cuts. WCAG 2.2 requires, at Level AA, that
 
 <details>
 
-<summary>Backlinks: 18 pages that link to Truncation</summary>
+<summary>Backlinks: 19 pages that link to Truncation</summary>
 
 **Internationalization & localization terms (5):** [Internationalization (i18n)](internationalization.md) · [Language tag](language-tag.md) · [Localization (l10n)](localization.md) · [Pseudolocalization](pseudolocalization.md) · [Text expansion](text-expansion.md)
 
